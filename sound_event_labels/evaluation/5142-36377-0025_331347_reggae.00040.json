@@ -1,0 +1,29 @@
+{
+  "source_file": "5142-36377-0025_331347_reggae.00040.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.6497
+    },
+    {
+      "label": "Breaking",
+      "score": 0.2946
+    },
+    {
+      "label": "Crack",
+      "score": 0.1053
+    }
+  ],
+  "keywords": [
+    "Thunk",
+    "Breaking",
+    "Crack"
+  ],
+  "reference": [
+    "Computer keyboard",
+    "Typing"
+  ]
+}

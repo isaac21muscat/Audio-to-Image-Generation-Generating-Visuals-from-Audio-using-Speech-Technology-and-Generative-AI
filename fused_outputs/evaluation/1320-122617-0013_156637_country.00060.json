@@ -1,0 +1,51 @@
+{
+  "source_file": "1320-122617-0013_156637_country.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "delivered in a strong tone of ascent. Announced the gratification, the savage would receive and witnessing such an exhibition of weakness in an enemy so long hated and so much feared.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.3477
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5178355276584625,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4793778955936432,
+    "entropy": 2.368688602417365,
+    "all_scores": {
+      "hiphop": 0.4793778955936432,
+      "blues": 0.18277321755886078,
+      "reggae": 0.09998570382595062,
+      "rock": 0.06640734523534775,
+      "metal": 0.04989548400044441,
+      "country": 0.04935425892472267,
+      "disco": 0.042182307690382004,
+      "jazz": 0.013959608040750027,
+      "pop": 0.009623412042856216,
+      "classical": 0.006440840661525726
+    }
+  }
+}

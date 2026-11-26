@@ -1,0 +1,76 @@
+{
+  "source_file": "672-122797-0004_406587_disco.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In winter, when the snow-lake littering on the ground, a hare would often come leaping along and jump right over to the little tree.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Pour",
+      "Water",
+      "Trickle, dribble",
+      "Water tap, faucet",
+      "Liquid",
+      "Sink (filling or washing)"
+    ],
+    "detections": [
+      {
+        "label": "Pour",
+        "score": 0.5621
+      },
+      {
+        "label": "Water",
+        "score": 0.4604
+      },
+      {
+        "label": "Trickle, dribble",
+        "score": 0.2812
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.19
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1788
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.1437
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43101656436920166,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8424107432365417,
+    "entropy": 1.0691656685970645,
+    "all_scores": {
+      "hiphop": 0.8424107432365417,
+      "reggae": 0.03970392420887947,
+      "disco": 0.035494349896907806,
+      "blues": 0.02450038120150566,
+      "metal": 0.02111348882317543,
+      "rock": 0.01161123439669609,
+      "jazz": 0.00845790933817625,
+      "country": 0.007670533377677202,
+      "pop": 0.006080472841858864,
+      "classical": 0.002957070479169488
+    }
+  }
+}

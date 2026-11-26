@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143397-0019.flac",
+  "model": "Whisper base",
+  "transcription": "The past he regretted. He was discontented with the present, and the future he had reason to dread. The Oriental bishops, successively, disengaged their cause from his unpopular name, and each day decreased the number of the schismatics who revered Nostoreus as the confessor of the faith.",
+  "combined_file": "1673-143397-0019_391293_pop.00054.wav",
+  "condition": "clean",
+  "reference": "THE PAST HE REGRETTED HE WAS DISCONTENTED WITH THE PRESENT AND THE FUTURE HE HAD REASON TO DREAD THE ORIENTAL BISHOPS SUCCESSIVELY DISENGAGED THEIR CAUSE FROM HIS UNPOPULAR NAME AND EACH DAY DECREASED THE NUMBER OF THE SCHISMATICS WHO REVERED NESTORIUS AS THE CONFESSOR OF THE FAITH",
+  "wer": 0.02127659574468085,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 47,
+  "utterance_id": "1673-143397-0019",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

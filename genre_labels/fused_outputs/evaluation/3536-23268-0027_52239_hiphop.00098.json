@@ -1,0 +1,50 @@
+{
+  "source_file": "3536-23268-0027_52239_hiphop.00098.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "What he said he looked with so much sincerity that had she been burning with rage at his late behavior She must have forgiven him for the regret which he so forcibly expressed",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Zipper (clothing)",
+        "score": 0.8761
+      }
+    ],
+    "keywords": [
+      "Zipper (clothing)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5360479950904846,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8175503611564636,
+    "entropy": 1.1371791918238148,
+    "all_scores": {
+      "hiphop": 0.8175503611564636,
+      "reggae": 0.0691583976149559,
+      "jazz": 0.042642008513212204,
+      "disco": 0.02677534893155098,
+      "blues": 0.017657887190580368,
+      "pop": 0.008546985685825348,
+      "metal": 0.006072337739169598,
+      "rock": 0.004430769942700863,
+      "classical": 0.0037596554029732943,
+      "country": 0.003406172152608633
+    }
+  }
+}

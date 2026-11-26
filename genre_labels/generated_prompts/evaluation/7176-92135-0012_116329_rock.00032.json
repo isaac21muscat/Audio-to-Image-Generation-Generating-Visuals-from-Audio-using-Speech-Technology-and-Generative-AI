@@ -1,0 +1,14 @@
+{
+  "source_file": "7176-92135-0012_116329_rock.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, empty room with a shattered window, a silent figure in the background, and a faintly visible, old-fashioned television set in the corner, with a faint, hiphop-inspired music playing in the background.",
+  "word_count": 34,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

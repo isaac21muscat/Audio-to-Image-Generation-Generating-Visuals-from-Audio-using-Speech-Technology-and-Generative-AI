@@ -1,0 +1,18 @@
+{
+  "source_file": "251-118436-0019_170960_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Yell",
+      "score": 0.1852
+    }
+  ],
+  "keywords": [
+    "Yell"
+  ],
+  "reference": [
+    "Cough"
+  ]
+}

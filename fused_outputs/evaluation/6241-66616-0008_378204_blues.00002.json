@@ -1,0 +1,61 @@
+{
+  "source_file": "6241-66616-0008_378204_blues.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Curiously enough, the blood of Wabi ran almost pure to his Indian forefathers. While Minotaki, as she became older, developed less of the wild beauty of her mother and more of the softer loveliness of the white race. Her wealth of soft, jet black hair and her great dark eyes contrasting with the lighter skin of her father's blood.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Gunshot, gunfire",
+      "Artillery fire",
+      "Fusillade"
+    ],
+    "detections": [
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.3737
+      },
+      {
+        "label": "Artillery fire",
+        "score": 0.1677
+      },
+      {
+        "label": "Fusillade",
+        "score": 0.1276
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4081580539544423,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.4803366959095001,
+    "entropy": 2.1766447609215662,
+    "all_scores": {
+      "reggae": 0.4803366959095001,
+      "blues": 0.17632950842380524,
+      "hiphop": 0.17459174990653992,
+      "country": 0.06000789999961853,
+      "rock": 0.047668855637311935,
+      "disco": 0.043019168078899384,
+      "jazz": 0.005941429175436497,
+      "metal": 0.005427473224699497,
+      "pop": 0.004298544488847256,
+      "classical": 0.0023786078672856092
+    }
+  }
+}

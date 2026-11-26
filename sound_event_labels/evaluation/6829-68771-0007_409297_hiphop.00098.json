@@ -1,0 +1,25 @@
+{
+  "source_file": "6829-68771-0007_409297_hiphop.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Shatter",
+      "score": 0.3895
+    },
+    {
+      "label": "Breaking",
+      "score": 0.1641
+    }
+  ],
+  "keywords": [
+    "Shatter",
+    "Breaking"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Glass",
+    "Shatter"
+  ]
+}

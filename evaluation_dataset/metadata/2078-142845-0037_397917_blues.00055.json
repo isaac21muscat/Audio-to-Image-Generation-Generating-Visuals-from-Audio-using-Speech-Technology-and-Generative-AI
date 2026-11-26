@@ -1,0 +1,52 @@
+{
+  "combined_file": "2078-142845-0037_397917_blues.00055.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2078-142845-0037.flac",
+    "ground_truth_transcription": "MODE PUT THE FLOUR INTO A BASIN MIX THE SUGAR WELL WITH IT MAKE A HOLE IN THE CENTRE AND STIR IN THE YEAST AND MILK WHICH SHOULD BE LUKEWARM WITH ENOUGH OF THE FLOUR TO MAKE IT THE THICKNESS OF CREAM"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "397917.wav",
+    "ground_truth_labels": [
+      "Squeak",
+      "Rattle",
+      "Slam",
+      "Wood",
+      "Door",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/07q6cd_",
+      "/m/07qn4z3",
+      "/m/07rjzl8",
+      "/m/083vt",
+      "/m/02dgv",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "blues.00055.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 4
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 15.87,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 1.599,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "5338-24640-0005_272380_hiphop.00008.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man stands in a dimly lit room, surrounded by old books and papers, with a hint of a cityscape outside the window. He wears a thoughtful expression, with a hint of a smile, as he speaks into a microphone.",
+  "word_count": 40,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

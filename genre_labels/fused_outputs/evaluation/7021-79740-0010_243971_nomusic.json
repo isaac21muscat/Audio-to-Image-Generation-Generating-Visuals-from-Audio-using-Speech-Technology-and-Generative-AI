@@ -1,0 +1,49 @@
+{
+  "source_file": "7021-79740-0010_243971_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Dellia came to the parlor and with an air of great mystery, back in the children's side and set to them in a whisper, leave and down and rosely here and don't say a word to them.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Rain on surface",
+        "score": 0.4299
+      },
+      {
+        "label": "Rain",
+        "score": 0.394
+      },
+      {
+        "label": "Raindrop",
+        "score": 0.3305
+      }
+    ],
+    "keywords": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005442415984968345,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

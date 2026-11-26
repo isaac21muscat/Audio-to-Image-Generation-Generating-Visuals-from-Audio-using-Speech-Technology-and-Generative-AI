@@ -1,0 +1,14 @@
+{
+  "source_file": "908-31957-0001_85702_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, sunlit scene unfolds: a child sits beneath a tree, eyes closed in bliss, surrounded by a wooden picnic bench and a nearby wooden fence, with a wooden object, possibly a wooden block, being rubbed with a gentle, repetitive motion.",
+  "word_count": 41,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

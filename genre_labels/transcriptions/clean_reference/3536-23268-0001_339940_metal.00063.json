@@ -1,0 +1,20 @@
+{
+  "source_file": "3536-23268-0001.flac",
+  "model": "Whisper base",
+  "transcription": "Every time he beheld the object of his passion, for he still continued his visits, though not so frequently as here to for, he pleaded his cause with such ardor that Miss Woodley, who was sometimes present and ever compassionate, could not resist wishing him success.",
+  "combined_file": "3536-23268-0001_339940_metal.00063.wav",
+  "condition": "clean",
+  "reference": "EVERY TIME HE BEHELD THE OBJECT OF HIS PASSION FOR HE STILL CONTINUED HIS VISITS THOUGH NOT SO FREQUENTLY AS HERETOFORE HE PLEADED HIS CAUSE WITH SUCH ARDOUR THAT MISS WOODLEY WHO WAS SOMETIMES PRESENT AND EVER COMPASSIONATE COULD NOT RESIST WISHING HIM SUCCESS",
+  "wer": 0.06818181818181818,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 43,
+  "reference_words": 44,
+  "utterance_id": "3536-23268-0001",
+  "speaker_id": "3536",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

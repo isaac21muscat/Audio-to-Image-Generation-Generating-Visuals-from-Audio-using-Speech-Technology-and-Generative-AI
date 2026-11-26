@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-24615-0004_417947_metal.00024.wav",
+  "model": "Whisper base",
+  "transcription": "Yet the physiognomy of the people, when more closely examined, was far from exhibiting the indifference of stupidity. Their features were rough, but remarkably intelligent. Gray, but the very reverse of stupid, and from among the young women, an artist might have chosen more than one model whose features and form resembled those of the nervous.",
+  "combined_file": "5338-24615-0004_417947_metal.00024.wav",
+  "condition": "evaluation",
+  "reference": "YET THE PHYSIOGNOMY OF THE PEOPLE WHEN MORE CLOSELY EXAMINED WAS FAR FROM EXHIBITING THE INDIFFERENCE OF STUPIDITY THEIR FEATURES WERE ROUGH BUT REMARKABLY INTELLIGENT GRAVE BUT THE VERY REVERSE OF STUPID AND FROM AMONG THE YOUNG WOMEN AN ARTIST MIGHT HAVE CHOSEN MORE THAN ONE MODEL WHOSE FEATURES AND FORM RESEMBLED THOSE OF MINERVA",
+  "wer": 0.05454545454545454,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 53,
+  "reference_words": 55,
+  "utterance_id": "5338-24615-0004",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

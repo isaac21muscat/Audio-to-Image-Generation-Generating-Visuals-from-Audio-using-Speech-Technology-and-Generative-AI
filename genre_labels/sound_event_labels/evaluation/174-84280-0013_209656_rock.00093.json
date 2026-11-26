@@ -1,0 +1,12 @@
+{
+  "source_file": "174-84280-0013_209656_rock.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Door",
+    "Slam"
+  ]
+}

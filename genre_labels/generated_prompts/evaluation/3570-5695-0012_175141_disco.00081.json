@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5695-0012_175141_disco.00081.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a gentle stream flowing through it, surrounded by lush greenery and a light drizzle of rain, with raindrops falling onto the surface below, and a distant waterfall in the background, set against a grey and misty sky.",
+  "word_count": 41,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

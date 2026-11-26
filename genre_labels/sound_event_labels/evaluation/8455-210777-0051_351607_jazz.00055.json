@@ -1,0 +1,13 @@
+{
+  "source_file": "8455-210777-0051_351607_jazz.00055.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Animal",
+    "Insect",
+    "Wild animals"
+  ]
+}

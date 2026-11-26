@@ -1,0 +1,14 @@
+{
+  "source_file": "6241-66616-0009_235180_hiphop.00025.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged outdoorsman stands in a wilderness setting, surrounded by trees, with a broken glass or object lying nearby, as a hiphop beat plays in the background.",
+  "word_count": 27,
+  "clip_tokens": 34,
+  "fits_clip_limit": true
+}

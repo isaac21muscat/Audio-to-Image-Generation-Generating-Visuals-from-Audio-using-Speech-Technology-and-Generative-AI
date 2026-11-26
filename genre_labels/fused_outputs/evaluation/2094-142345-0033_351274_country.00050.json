@@ -1,0 +1,55 @@
+{
+  "source_file": "2094-142345-0033_351274_country.00050.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When she had that bad illness and I was only 11 years old, she used to say, you'll have a friend on earth in your aunt Rachel if I'm taken from you. For she has a kind heart and I'm sure I've found it so.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.1411
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.1319
+      }
+    ],
+    "keywords": [
+      "Skateboard",
+      "Vehicle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5363876223564148,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5802751183509827,
+    "entropy": 1.910449269333852,
+    "all_scores": {
+      "rock": 0.5802751183509827,
+      "country": 0.2379692792892456,
+      "disco": 0.03757331147789955,
+      "metal": 0.034941207617521286,
+      "pop": 0.02688893862068653,
+      "reggae": 0.023066548630595207,
+      "blues": 0.021761557087302208,
+      "hiphop": 0.019485117867588997,
+      "classical": 0.013957761228084564,
+      "jazz": 0.0040811956860125065
+    }
+  }
+}

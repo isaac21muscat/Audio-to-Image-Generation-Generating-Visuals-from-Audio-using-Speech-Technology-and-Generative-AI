@@ -1,0 +1,28 @@
+{
+  "source_file": "2300-131720-0032_88466_disco.00090.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Jackhammer",
+      "score": 0.3014
+    },
+    {
+      "label": "Engine",
+      "score": 0.1692
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.1037
+    }
+  ],
+  "keywords": [
+    "Jackhammer",
+    "Engine",
+    "Vehicle"
+  ],
+  "reference": [
+    "Tools"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "source_file": "5694-64025-0014_56531_hiphop.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But as I said before Reader, a private soldier is but an automaton. And there was nothing of what is going on among the generals. And I am only giving the Chronicles a little things in events that came under my own observation as I saw them then and remember them now.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Basketball bounce"
+    ],
+    "detections": [
+      {
+        "label": "Basketball bounce",
+        "score": 0.1034
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.462295800447464,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6647410988807678,
+    "entropy": 1.6797896132703816,
+    "all_scores": {
+      "hiphop": 0.6647410988807678,
+      "reggae": 0.12489406019449234,
+      "blues": 0.1179732158780098,
+      "jazz": 0.026561079546809196,
+      "disco": 0.019982006400823593,
+      "country": 0.01928149163722992,
+      "rock": 0.012274364940822124,
+      "metal": 0.005698085762560368,
+      "pop": 0.0048025380820035934,
+      "classical": 0.0037920495960861444
+    }
+  }
+}

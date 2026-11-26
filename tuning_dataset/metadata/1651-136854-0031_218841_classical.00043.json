@@ -1,0 +1,46 @@
+{
+  "combined_file": "1651-136854-0031_218841_classical.00043.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "1651-136854-0031.flac",
+    "ground_truth_transcription": "THIS IDLE CHARGE HAS BEEN ECHOED FROM ONE BABBLER TO ANOTHER WHO HAVE CONFOUNDED JOHNSON'S ESSAYS WITH JOHNSON'S DICTIONARY AND BECAUSE HE THOUGHT IT RIGHT IN A LEXICON OF OUR LANGUAGE TO COLLECT MANY WORDS WHICH HAD FALLEN INTO DISUSE BUT WERE SUPPORTED BY GREAT AUTHORITIES IT HAS BEEN IMAGINED THAT ALL OF THESE HAVE BEEN INTERWOVEN INTO HIS OWN COMPOSITIONS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "218841.wav",
+    "ground_truth_labels": [
+      "Water_tap_and_faucet",
+      "Liquid",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/02jz0l",
+      "/m/04k94",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "classical.00043.wav",
+    "ground_truth_genre": "classical",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 22.1,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 6.008,
+    "sfx_looped": true,
+    "music_source_seconds": 30.008,
+    "music_looped": false,
+    "peak_normalisation_db": -2.539
+  }
+}

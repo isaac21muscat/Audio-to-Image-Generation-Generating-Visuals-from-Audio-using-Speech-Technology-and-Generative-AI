@@ -1,0 +1,23 @@
+{
+  "source_file": "3570-5694-0000_361871_rock.00080.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Single-lens reflex camera",
+      "score": 0.3176
+    },
+    {
+      "label": "Camera",
+      "score": 0.2055
+    }
+  ],
+  "keywords": [
+    "Single-lens reflex camera",
+    "Camera"
+  ],
+  "reference": [
+    "Chewing, mastication"
+  ]
+}

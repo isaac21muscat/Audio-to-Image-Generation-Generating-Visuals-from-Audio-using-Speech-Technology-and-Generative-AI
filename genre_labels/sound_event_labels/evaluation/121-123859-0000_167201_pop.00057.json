@@ -1,0 +1,36 @@
+{
+  "source_file": "121-123859-0000_167201_pop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Purr",
+      "score": 0.5704
+    },
+    {
+      "label": "Animal",
+      "score": 0.3037
+    },
+    {
+      "label": "Cat",
+      "score": 0.2086
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1668
+    }
+  ],
+  "keywords": [
+    "Purr",
+    "Animal",
+    "Cat",
+    "Domestic animals, pets"
+  ],
+  "reference": [
+    "Animal",
+    "Cat",
+    "Domestic animals, pets",
+    "Purr"
+  ]
+}

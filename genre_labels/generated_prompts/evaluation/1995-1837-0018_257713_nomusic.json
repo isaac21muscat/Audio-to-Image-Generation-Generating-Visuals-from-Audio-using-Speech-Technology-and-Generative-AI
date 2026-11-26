@@ -1,0 +1,14 @@
+{
+  "source_file": "1995-1837-0018_257713_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a winding canal and a lagoon in the background, a small pig in the foreground, surrounded by lush greenery and a tranquil creek.",
+  "word_count": 27,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

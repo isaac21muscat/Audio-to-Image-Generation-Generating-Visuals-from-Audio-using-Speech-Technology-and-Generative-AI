@@ -1,0 +1,44 @@
+{
+  "combined_file": "251-137823-0004_203594_reggae.00040.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "251-137823-0004.flac",
+    "ground_truth_transcription": "ELECTRONIC EQUIPMENT CASCADED FROM THE WALL SHELVES AND A HEAVY DUTY CHAIN HOIST CAME LOOSE FROM ITS OVERHEAD TRACK PLUNGING TO THE FLOOR WITH A TERRIFYING CRASH"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "203594.wav",
+    "ground_truth_labels": [
+      "Screaming",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/03qc9zr",
+      "/m/09l8g"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "reggae.00040.wav",
+    "ground_truth_genre": "reggae",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.985,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.974,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

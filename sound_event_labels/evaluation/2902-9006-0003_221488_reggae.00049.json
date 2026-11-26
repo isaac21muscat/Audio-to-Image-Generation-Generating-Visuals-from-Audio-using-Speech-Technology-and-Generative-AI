@@ -1,0 +1,19 @@
+{
+  "source_file": "2902-9006-0003_221488_reggae.00049.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Liquid",
+      "score": 0.1399
+    }
+  ],
+  "keywords": [
+    "Liquid"
+  ],
+  "reference": [
+    "Gurgling",
+    "Water"
+  ]
+}

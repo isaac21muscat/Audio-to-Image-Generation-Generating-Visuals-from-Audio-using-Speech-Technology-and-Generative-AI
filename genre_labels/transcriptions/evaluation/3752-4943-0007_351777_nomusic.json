@@ -1,0 +1,20 @@
+{
+  "source_file": "3752-4943-0007_351777_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Kirkland, ghastly pale bleeding with his will and shirt torn and his blue eyes wide open with terror, was clinging to the bars.",
+  "combined_file": "3752-4943-0007_351777_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "KIRKLAND GHASTLY PALE BLEEDING WITH HIS WOOLLEN SHIRT TORN AND HIS BLUE EYES WIDE OPEN WITH TERROR WAS CLINGING TO THE BARS",
+  "wer": 0.09090909090909091,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 21,
+  "reference_words": 22,
+  "utterance_id": "3752-4943-0007",
+  "speaker_id": "3752",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0001.flac",
+  "model": "Whisper base",
+  "transcription": "Another and far more important reason than the delivery of a pair of embroidered gloves impelled Hester at this time to seek an interview with a personage of so much power and activity in the affairs of the settlement.",
+  "combined_file": "1221-135767-0001_215572_classical.00000.wav",
+  "condition": "clean",
+  "reference": "ANOTHER AND FAR MORE IMPORTANT REASON THAN THE DELIVERY OF A PAIR OF EMBROIDERED GLOVES IMPELLED HESTER AT THIS TIME TO SEEK AN INTERVIEW WITH A PERSONAGE OF SO MUCH POWER AND ACTIVITY IN THE AFFAIRS OF THE SETTLEMENT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 39,
+  "utterance_id": "1221-135767-0001",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

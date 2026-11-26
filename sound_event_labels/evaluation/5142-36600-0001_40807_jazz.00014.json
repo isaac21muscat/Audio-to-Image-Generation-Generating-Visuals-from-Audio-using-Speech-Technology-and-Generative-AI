@@ -1,0 +1,46 @@
+{
+  "source_file": "5142-36600-0001_40807_jazz.00014.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunder",
+      "score": 0.6958
+    },
+    {
+      "label": "Thunderstorm",
+      "score": 0.6274
+    },
+    {
+      "label": "Rain",
+      "score": 0.5931
+    },
+    {
+      "label": "Rain on surface",
+      "score": 0.4458
+    },
+    {
+      "label": "Raindrop",
+      "score": 0.2815
+    }
+  ],
+  "keywords": [
+    "Thunder",
+    "Thunderstorm",
+    "Rain",
+    "Rain on surface",
+    "Raindrop"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Water",
+    "Wild animals"
+  ]
+}

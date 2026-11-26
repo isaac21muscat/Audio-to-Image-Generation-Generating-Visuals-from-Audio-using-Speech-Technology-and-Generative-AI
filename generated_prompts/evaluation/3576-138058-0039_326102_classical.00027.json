@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0039_326102_classical.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A squire stands in a rural landscape with a drill and camera equipment nearby, a single-lens reflex camera and power tools scattered about.",
+  "word_count": 23,
+  "clip_tokens": 29,
+  "fits_clip_limit": true
+}

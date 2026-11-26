@@ -1,0 +1,49 @@
+{
+  "source_file": "5536-43359-0011_119088_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Whenever in the course of the Daily Hunt, the Red Hunter comes upon a scene that is strikingly beautiful or sublime, a black thunder cloud with the rainbows glowing arch above the mountain. A white waterfall in the heart of the Green Gorge, a vast ferry tinged with the blood red of sunset, he pauses for an instant in the attitude of worship.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cutlery, silverware",
+        "score": 0.6329
+      },
+      {
+        "label": "Dishes, pots, and pans",
+        "score": 0.6316
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.5134
+      }
+    ],
+    "keywords": [
+      "Cutlery, silverware",
+      "Dishes, pots, and pans",
+      "Coin (dropping)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005561862761775653,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

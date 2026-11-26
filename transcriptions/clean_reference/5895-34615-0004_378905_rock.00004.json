@@ -1,0 +1,20 @@
+{
+  "source_file": "5895-34615-0004.flac",
+  "model": "Whisper base",
+  "transcription": "It seemed evident that a mysterious and probably occult science, which was to surgery what alchemy was to chemistry, had chiseled his flesh, evidently at a very tender age, and manufactured his countenance with premeditation.",
+  "combined_file": "5895-34615-0004_378905_rock.00004.wav",
+  "condition": "clean",
+  "reference": "IT SEEMED EVIDENT THAT A MYSTERIOUS AND PROBABLY OCCULT SCIENCE WHICH WAS TO SURGERY WHAT ALCHEMY WAS TO CHEMISTRY HAD CHISELLED HIS FLESH EVIDENTLY AT A VERY TENDER AGE AND MANUFACTURED HIS COUNTENANCE WITH PREMEDITATION",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 35,
+  "utterance_id": "5895-34615-0004",
+  "speaker_id": "5895",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

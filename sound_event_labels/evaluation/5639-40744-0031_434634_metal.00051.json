@@ -1,0 +1,22 @@
+{
+  "source_file": "5639-40744-0031_434634_metal.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1563
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Mechanical fan",
+    "Mechanisms",
+    "Rail transport",
+    "Train",
+    "Vehicle"
+  ]
+}

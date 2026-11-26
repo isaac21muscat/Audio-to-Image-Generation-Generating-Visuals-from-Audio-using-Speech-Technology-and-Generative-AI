@@ -1,0 +1,14 @@
+{
+  "source_file": "84-121123-0026_376507_hiphop.00068.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A gentle gentleman stands in a doorway, holding a key, with a domestic animal, possibly a dog, by his side, in a warm and inviting setting, with a subtle hiphop vibe in the background.",
+  "word_count": 34,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

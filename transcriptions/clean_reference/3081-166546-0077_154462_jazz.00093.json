@@ -1,0 +1,20 @@
+{
+  "source_file": "3081-166546-0077.flac",
+  "model": "Whisper base",
+  "transcription": "Miss Clark started and her sweet face showed a moment's perplexity. Did I? She queried musingly.",
+  "combined_file": "3081-166546-0077_154462_jazz.00093.wav",
+  "condition": "clean",
+  "reference": "MISS CLARKE STARTED AND HER SWEET FACE SHOWED A MOMENT'S PERPLEXITY DID I SHE QUERIED MUSINGLY",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 16,
+  "reference_words": 17,
+  "utterance_id": "3081-166546-0077",
+  "speaker_id": "3081",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

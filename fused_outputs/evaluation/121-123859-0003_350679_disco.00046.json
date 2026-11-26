@@ -1,0 +1,44 @@
+{
+  "source_file": "121-123859-0003_350679_disco.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Love is a babe, then might I not say so to give full growth to that which still does grow?",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4935227831204732,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.3115463852882385,
+    "entropy": 2.50779584376605,
+    "all_scores": {
+      "disco": 0.3115463852882385,
+      "rock": 0.27410537004470825,
+      "reggae": 0.18519137799739838,
+      "country": 0.08963961154222488,
+      "pop": 0.048791542649269104,
+      "blues": 0.036162786185741425,
+      "hiphop": 0.028434624895453453,
+      "metal": 0.011965040117502213,
+      "classical": 0.0075458320789039135,
+      "jazz": 0.006617434322834015
+    }
+  }
+}

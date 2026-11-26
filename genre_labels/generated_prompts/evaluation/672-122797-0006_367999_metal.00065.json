@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0006_367999_metal.00065.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small room with an electric shaver, an electric toothbrush, and a tree growing tall, set against a backdrop of a metal music scene with a guitar or a similar metal instrument in the foreground.",
+  "word_count": 35,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

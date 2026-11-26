@@ -1,0 +1,14 @@
+{
+  "source_file": "5142-36377-0022_198397_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit room with a worn, wooden chair in the center, its back partially hidden by a figure's bony hands resting on it. A glass object sits on a nearby surface, partially reflected in its smooth surface.",
+  "word_count": 38,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

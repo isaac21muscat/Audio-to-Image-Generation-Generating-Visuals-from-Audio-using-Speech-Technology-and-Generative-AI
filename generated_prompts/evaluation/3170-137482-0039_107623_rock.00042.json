@@ -1,0 +1,14 @@
+{
+  "source_file": "3170-137482-0039_107623_rock.00042.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ornate study with a large, leather-bound bookshelf and a single, flickering candle on a wooden desk, where a figure sits, surrounded by papers and quills, with a faint, shadowy thump and tap of footsteps echoing in the background, amidst a subtle, hiphop-inspired atmosphere.",
+  "word_count": 46,
+  "clip_tokens": 68,
+  "fits_clip_limit": true
+}

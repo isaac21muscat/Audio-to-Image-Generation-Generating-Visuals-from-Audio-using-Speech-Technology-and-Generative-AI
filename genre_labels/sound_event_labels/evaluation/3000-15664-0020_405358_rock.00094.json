@@ -1,0 +1,24 @@
+{
+  "source_file": "3000-15664-0020_405358_rock.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Animal",
+      "score": 0.1141
+    }
+  ],
+  "keywords": [
+    "Animal"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Car passing by",
+    "Motor vehicle (road)",
+    "Siren",
+    "Tick",
+    "Vehicle"
+  ]
+}

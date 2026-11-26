@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0021_266394_disco.00046.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit disco dance floor, with a lone figure in the center, surrounded by flashing lights and a distant crowd, under a disco ball's vibrant glow, amidst a haze of fog.",
+  "word_count": 32,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

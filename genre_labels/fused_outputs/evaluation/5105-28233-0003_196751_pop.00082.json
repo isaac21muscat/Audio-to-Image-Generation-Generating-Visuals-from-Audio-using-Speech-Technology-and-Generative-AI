@@ -1,0 +1,70 @@
+{
+  "source_file": "5105-28233-0003_196751_pop.00082.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "We don't spin tops as a favorite saying amongst artillery officers Indicating that they do not shirt their duty back from those pursuits But it must be confessed that Servadack being naturally idle was very much given to spinning tops",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.5574
+      },
+      {
+        "label": "Car",
+        "score": 0.5402
+      },
+      {
+        "label": "Race car, auto racing",
+        "score": 0.1922
+      },
+      {
+        "label": "Tire squeal",
+        "score": 0.1611
+      },
+      {
+        "label": "Car passing by",
+        "score": 0.1092
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car",
+      "Race car, auto racing",
+      "Tire squeal",
+      "Car passing by"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5776478052139282,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.6911797523498535,
+    "entropy": 1.4779753585715252,
+    "all_scores": {
+      "country": 0.6911797523498535,
+      "rock": 0.19178232550621033,
+      "blues": 0.053394440561532974,
+      "pop": 0.012619313783943653,
+      "classical": 0.010410432703793049,
+      "reggae": 0.010123859159648418,
+      "hiphop": 0.00985171552747488,
+      "metal": 0.009034257382154465,
+      "disco": 0.008157484233379364,
+      "jazz": 0.0034463752526789904
+    }
+  }
+}

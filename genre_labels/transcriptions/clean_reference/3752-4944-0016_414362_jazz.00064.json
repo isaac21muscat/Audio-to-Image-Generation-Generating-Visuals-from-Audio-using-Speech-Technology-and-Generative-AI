@@ -1,0 +1,20 @@
+{
+  "source_file": "3752-4944-0016.flac",
+  "model": "Whisper base",
+  "transcription": "He seems to me to be truly penitent for his offenses. A misguided but not a hypocritical man, if my knowledge of human nature goes for anything, I hope he is said north.",
+  "combined_file": "3752-4944-0016_414362_jazz.00064.wav",
+  "condition": "clean",
+  "reference": "HE SEEMS TO ME TO BE TRULY PENITENT FOR HIS OFFENCES A MISGUIDED BUT NOT A HYPOCRITICAL MAN IF MY KNOWLEDGE OF HUMAN NATURE GOES FOR ANYTHING I HOPE HE IS SAID NORTH",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "3752-4944-0016",
+  "speaker_id": "3752",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

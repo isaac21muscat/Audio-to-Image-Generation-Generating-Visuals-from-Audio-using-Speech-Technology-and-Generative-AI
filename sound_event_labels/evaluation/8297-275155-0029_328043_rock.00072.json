@@ -1,0 +1,12 @@
+{
+  "source_file": "8297-275155-0029_328043_rock.00072.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Fire",
+    "Tick"
+  ]
+}

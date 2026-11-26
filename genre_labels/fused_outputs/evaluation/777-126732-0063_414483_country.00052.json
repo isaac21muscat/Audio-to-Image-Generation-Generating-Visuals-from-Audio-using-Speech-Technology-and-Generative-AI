@@ -1,0 +1,50 @@
+{
+  "source_file": "777-126732-0063_414483_country.00052.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Down below in the quiet narrow street measured footsteps approach the house, then died away unhurried infirm As if the passerby had started to pace out all eternity from gas lamp to gas lamp in the night without end And the drowsy ticking of the old clock on the landing they came distinctly audible in the bedroom",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2394
+      }
+    ],
+    "keywords": [
+      "Vehicle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3682011465231578,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.48633909225463867,
+    "entropy": 1.771283113553716,
+    "all_scores": {
+      "country": 0.48633909225463867,
+      "rock": 0.37752479314804077,
+      "metal": 0.053666144609451294,
+      "classical": 0.019926773384213448,
+      "blues": 0.01913890801370144,
+      "pop": 0.017110876739025116,
+      "hiphop": 0.009321698918938637,
+      "disco": 0.009051855653524399,
+      "reggae": 0.005782388150691986,
+      "jazz": 0.0021374973002821207
+    }
+  }
+}

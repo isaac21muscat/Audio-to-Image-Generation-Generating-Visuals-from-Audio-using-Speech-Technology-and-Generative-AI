@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0047.flac",
+  "model": "Whisper base",
+  "transcription": "David caught the exaltation and gave no further thought to anything but the duty of the hour, finding himself stronger and braver for that long look into the illuminated face of the woman he loved.",
+  "combined_file": "3853-163249-0047_415296_disco.00081.wav",
+  "condition": "clean",
+  "reference": "DAVID CAUGHT THE EXALTATION AND GAVE NO FURTHER THOUGHT TO ANY THING BUT THE DUTY OF THE HOUR FINDING HIMSELF STRONGER AND BRAVER FOR THAT LONG LOOK INTO THE ILLUMINATED FACE OF THE WOMAN HE LOVED",
+  "wer": 0.05555555555555555,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "3853-163249-0047",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

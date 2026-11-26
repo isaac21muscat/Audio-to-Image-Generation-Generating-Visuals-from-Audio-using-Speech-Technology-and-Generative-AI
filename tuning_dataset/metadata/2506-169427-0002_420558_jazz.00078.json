@@ -1,0 +1,44 @@
+{
+  "combined_file": "2506-169427-0002_420558_jazz.00078.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "2506-169427-0002.flac",
+    "ground_truth_transcription": "TO SPEAK THE TRUTH HE HAD WANTONLY INVOLVED HIMSELF IN A MULTITUDE OF SMALL BOOK DEBTS OF THIS STAMP WHICH NOTWITHSTANDING EUGENIUS'S FREQUENT ADVICE HE TOO MUCH DISREGARDED THINKING THAT AS NOT ONE OF THEM WAS CONTRACTED THRO ANY MALIGNANCY BUT ON THE CONTRARY FROM AN HONESTY OF MIND AND A MERE JOCUNDITY OF HUMOUR THEY WOULD ALL OF THEM BE CROSS'D OUT IN COURSE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "420558.wav",
+    "ground_truth_labels": [
+      "Crackle",
+      "Crushing"
+    ],
+    "ground_truth_mids": [
+      "/m/07pzfmf",
+      "/m/07plct2"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00078.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 28.21,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.656,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -1.116
+  }
+}

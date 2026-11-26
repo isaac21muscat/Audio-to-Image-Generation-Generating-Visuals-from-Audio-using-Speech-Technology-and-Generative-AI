@@ -1,0 +1,44 @@
+{
+  "combined_file": "5105-28241-0004_21314_jazz.00013.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5105-28241-0004.flac",
+    "ground_truth_transcription": "ALTHOUGH ONLY A MODERATE BREEZE WAS BLOWING THE SEA WAS ROUGH A CIRCUMSTANCE TO BE ACCOUNTED FOR ONLY BY THE DIMINUTION IN THE FORCE OF THE EARTH'S ATTRACTION RENDERING THE LIQUID PARTICLES SO BUOYANT THAT BY THE MERE EFFECT OF OSCILLATION THEY WERE CARRIED TO A HEIGHT THAT WAS QUITE UNPRECEDENTED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "21314.wav",
+    "ground_truth_labels": [
+      "Cough",
+      "Respiratory_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/01b_21",
+      "/m/09hlz4"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00013.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 4
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 17.415,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 1.567,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -5.204
+  }
+}

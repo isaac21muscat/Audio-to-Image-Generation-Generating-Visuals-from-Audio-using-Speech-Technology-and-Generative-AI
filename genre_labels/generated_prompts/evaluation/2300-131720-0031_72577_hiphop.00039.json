@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0031_72577_hiphop.00039.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned laboratory setting with a lone figure standing near a complex, steam-powered apparatus, surrounded by various contraptions and tools. In the background, a group of people are clapping and applauding, with a faintly visible DJ or musician in the distance, spinning a hiphop record.",
+  "word_count": 47,
+  "clip_tokens": 67,
+  "fits_clip_limit": true
+}

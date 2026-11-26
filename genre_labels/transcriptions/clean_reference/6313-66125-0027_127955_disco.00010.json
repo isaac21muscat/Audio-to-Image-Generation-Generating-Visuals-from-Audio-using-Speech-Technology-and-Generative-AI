@@ -1,0 +1,20 @@
+{
+  "source_file": "6313-66125-0027.flac",
+  "model": "Whisper base",
+  "transcription": "Nor was the sense of security increased when, in shifting his position, the torch fell from his grasp. The faggot's scattering is a slip down between the limbs of the tree, and whirling in ever diminishing circles, until finally he heard them platter on the rocks below.",
+  "combined_file": "6313-66125-0027_127955_disco.00010.wav",
+  "condition": "clean",
+  "reference": "NOR WAS HIS SENSE OF SECURITY INCREASED WHEN IN SHIFTING HIS POSITION THE TORCH FELL FROM HIS GRASP THE FAGOTS SCATTERING AS THEY SLIPPED DOWN BETWEEN THE LIMBS OF THE TREE AND WHIRLING IN EVER DIMINISHING CIRCLES UNTIL FINALLY HE HEARD THEM CLATTER ON THE ROCKS BELOW",
+  "wer": 0.14893617021276595,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 41,
+  "reference_words": 47,
+  "utterance_id": "6313-66125-0027",
+  "speaker_id": "6313",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

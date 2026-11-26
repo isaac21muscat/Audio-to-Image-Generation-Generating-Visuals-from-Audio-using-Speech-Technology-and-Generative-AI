@@ -1,0 +1,60 @@
+{
+  "source_file": "3170-137482-0010_390240_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Yet there are a few private rooms which contain a table surrounded with benches, in which a respectable family or a few friends can enjoy themselves in a decent way.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Electric toothbrush",
+      "Drill",
+      "Power tool",
+      "Electric shaver, electric razor",
+      "Tools"
+    ],
+    "detections": [
+      {
+        "label": "Electric toothbrush",
+        "score": 0.2411
+      },
+      {
+        "label": "Drill",
+        "score": 0.1809
+      },
+      {
+        "label": "Power tool",
+        "score": 0.151
+      },
+      {
+        "label": "Electric shaver, electric razor",
+        "score": 0.1375
+      },
+      {
+        "label": "Tools",
+        "score": 0.1355
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0071733857815464335,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

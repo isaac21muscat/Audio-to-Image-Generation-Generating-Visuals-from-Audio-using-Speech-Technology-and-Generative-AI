@@ -1,0 +1,12 @@
+{
+  "source_file": "908-157963-0012_23229_blues.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Thunder",
+    "Thunderstorm"
+  ]
+}

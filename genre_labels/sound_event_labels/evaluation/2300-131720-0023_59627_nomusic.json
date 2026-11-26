@@ -1,0 +1,37 @@
+{
+  "source_file": "2300-131720-0023_59627_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Wood",
+      "score": 0.1998
+    },
+    {
+      "label": "Tools",
+      "score": 0.1271
+    },
+    {
+      "label": "Sawing",
+      "score": 0.1227
+    },
+    {
+      "label": "Rub",
+      "score": 0.1081
+    }
+  ],
+  "keywords": [
+    "Wood",
+    "Tools",
+    "Sawing",
+    "Rub"
+  ],
+  "reference": [
+    "Door",
+    "Mechanical fan",
+    "Mechanisms",
+    "Slam",
+    "Sliding door"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0006_426333_hiphop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.1687
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Wild animals"
+  ]
+}

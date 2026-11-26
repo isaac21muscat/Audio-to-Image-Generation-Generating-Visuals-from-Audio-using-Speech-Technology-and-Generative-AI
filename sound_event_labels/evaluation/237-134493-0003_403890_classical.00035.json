@@ -1,0 +1,36 @@
+{
+  "source_file": "237-134493-0003_403890_classical.00035.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Bird",
+      "score": 0.4774
+    },
+    {
+      "label": "Chirp, tweet",
+      "score": 0.316
+    },
+    {
+      "label": "Bird vocalization, bird call, bird song",
+      "score": 0.3083
+    },
+    {
+      "label": "Squawk",
+      "score": 0.2892
+    }
+  ],
+  "keywords": [
+    "Bird",
+    "Chirp, tweet",
+    "Bird vocalization, bird call, bird song",
+    "Squawk"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Walk, footsteps",
+    "Wild animals"
+  ]
+}

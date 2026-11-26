@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0019_106240_rock.00076.wav",
+  "model": "Whisper base",
+  "transcription": "Most of the drainage of the glacier vanishes once, and the porous rocks to appear in springs in the distant valley, and it is only in time of flood, at the channel carries much water. Then there are several fine falls in the gorge, 600 feet or more in height.",
+  "combined_file": "3000-15664-0019_106240_rock.00076.wav",
+  "condition": "evaluation",
+  "reference": "MOST OF THE DRAINAGE OF THE GLACIER VANISHES AT ONCE IN THE POROUS ROCKS TO REAPPEAR IN SPRINGS IN THE DISTANT VALLEY AND IT IS ONLY IN TIME OF FLOOD THAT THE CHANNEL CARRIES MUCH WATER THEN THERE ARE SEVERAL FINE FALLS IN THE GORGE SIX HUNDRED FEET OR MORE IN HEIGHT",
+  "wer": 0.0784313725490196,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 51,
+  "utterance_id": "3000-15664-0019",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

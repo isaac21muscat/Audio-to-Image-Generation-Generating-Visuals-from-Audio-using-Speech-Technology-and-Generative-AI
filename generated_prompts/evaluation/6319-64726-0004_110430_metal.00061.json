@@ -1,0 +1,14 @@
+{
+  "source_file": "6319-64726-0004_110430_metal.00061.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval princess stands in a small, dimly lit chamber at the top of a tower, surrounded by stone walls and a single, spinning wheel.",
+  "word_count": 25,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

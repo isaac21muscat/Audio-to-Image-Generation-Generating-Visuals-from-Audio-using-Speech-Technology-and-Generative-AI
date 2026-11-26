@@ -1,0 +1,14 @@
+{
+  "source_file": "5338-24615-0005_1043_hiphop.00026.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A broad, tree-lined avenue with a double row of ancient horse chestnut trees, their branches arched over the road, lined with a vehicle and a motorcycle.",
+  "word_count": 26,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

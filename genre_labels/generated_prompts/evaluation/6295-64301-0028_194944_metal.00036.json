@@ -1,0 +1,14 @@
+{
+  "source_file": "6295-64301-0028_194944_metal.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit room with a piano and a violin, a hooting owl perched on a nearby windowsill, and a man sitting on the piano bench, his head in his hands, amidst a faintly lit, metal-inspired soundscape.",
+  "word_count": 37,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

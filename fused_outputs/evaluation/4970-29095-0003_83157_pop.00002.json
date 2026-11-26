@@ -1,0 +1,56 @@
+{
+  "source_file": "4970-29095-0003_83157_pop.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I hope he told the elders that Father and I are responsible for piano, and that, much of the loves music, he is never in the room when it is played.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Stream",
+      "Trickle, dribble"
+    ],
+    "detections": [
+      {
+        "label": "Stream",
+        "score": 0.3759
+      },
+      {
+        "label": "Trickle, dribble",
+        "score": 0.1112
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42684654394785565,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.44770684838294983,
+    "entropy": 2.338567696261217,
+    "all_scores": {
+      "rock": 0.44770684838294983,
+      "pop": 0.23340152204036713,
+      "country": 0.10193811357021332,
+      "disco": 0.07295450568199158,
+      "metal": 0.05269802361726761,
+      "classical": 0.04566807672381401,
+      "jazz": 0.01703035645186901,
+      "blues": 0.011853567324578762,
+      "reggae": 0.00981205329298973,
+      "hiphop": 0.006936986930668354
+    }
+  }
+}

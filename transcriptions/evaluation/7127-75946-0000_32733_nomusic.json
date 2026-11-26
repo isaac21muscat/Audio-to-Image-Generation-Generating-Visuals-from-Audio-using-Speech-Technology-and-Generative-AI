@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0000_32733_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "At the conclusion of the banquet, which was served at five o'clock, the king entered his cabinet, where his tailors were awaiting him for the purpose of trying on the celebrated costume representing spring, which was the result of so much imagination and had cost so many efforts of thought to the designers and ornament workers of the court.",
+  "combined_file": "7127-75946-0000_32733_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "AT THE CONCLUSION OF THE BANQUET WHICH WAS SERVED AT FIVE O'CLOCK THE KING ENTERED HIS CABINET WHERE HIS TAILORS WERE AWAITING HIM FOR THE PURPOSE OF TRYING ON THE CELEBRATED COSTUME REPRESENTING SPRING WHICH WAS THE RESULT OF SO MUCH IMAGINATION AND HAD COST SO MANY EFFORTS OF THOUGHT TO THE DESIGNERS AND ORNAMENT WORKERS OF THE COURT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 59,
+  "reference_words": 59,
+  "utterance_id": "7127-75946-0000",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

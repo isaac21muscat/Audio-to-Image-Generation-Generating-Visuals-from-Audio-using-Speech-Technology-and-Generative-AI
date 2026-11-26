@@ -1,0 +1,54 @@
+{
+  "source_file": "4970-29093-0011_328758_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Oh, very well, said Gringo, turning away with a shade of contempt. You'll find, if you are going into literature and newspaper work, that you can't afford a conscience like that.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Smoke detector, smoke alarm",
+        "score": 0.276
+      },
+      {
+        "label": "Alarm",
+        "score": 0.1979
+      },
+      {
+        "label": "Alarm clock",
+        "score": 0.121
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1109
+      }
+    ],
+    "keywords": [
+      "Smoke detector, smoke alarm",
+      "Alarm",
+      "Alarm clock",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.14051666607459387,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

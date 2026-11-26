@@ -1,0 +1,30 @@
+{
+  "source_file": "2961-960-0013_185951_pop.00059.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.3399
+    },
+    {
+      "label": "Car",
+      "score": 0.2448
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Aircraft",
+    "Animal",
+    "Bark",
+    "Dog",
+    "Domestic animals, pets",
+    "Engine",
+    "Fixed-wing aircraft, airplane",
+    "Vehicle"
+  ]
+}

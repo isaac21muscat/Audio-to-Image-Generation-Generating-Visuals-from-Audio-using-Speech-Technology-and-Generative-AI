@@ -1,0 +1,23 @@
+{
+  "source_file": "174-168635-0010_366751_blues.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Typewriter",
+      "score": 0.2758
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1594
+    }
+  ],
+  "keywords": [
+    "Typewriter",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Scissors"
+  ]
+}

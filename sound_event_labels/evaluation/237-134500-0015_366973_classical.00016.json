@@ -1,0 +1,23 @@
+{
+  "source_file": "237-134500-0015_366973_classical.00016.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crack",
+      "score": 0.3314
+    },
+    {
+      "label": "Camera",
+      "score": 0.1279
+    }
+  ],
+  "keywords": [
+    "Crack",
+    "Camera"
+  ],
+  "reference": [
+    "Tearing"
+  ]
+}

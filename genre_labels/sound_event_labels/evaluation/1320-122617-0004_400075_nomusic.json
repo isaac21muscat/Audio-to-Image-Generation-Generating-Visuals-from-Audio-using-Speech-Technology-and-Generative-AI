@@ -1,0 +1,56 @@
+{
+  "source_file": "1320-122617-0004_400075_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Hiss",
+      "score": 0.3448
+    },
+    {
+      "label": "Train",
+      "score": 0.2464
+    },
+    {
+      "label": "Snake",
+      "score": 0.2153
+    },
+    {
+      "label": "Rail transport",
+      "score": 0.2065
+    },
+    {
+      "label": "Railroad car, train wagon",
+      "score": 0.1549
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.1492
+    },
+    {
+      "label": "Steam",
+      "score": 0.1447
+    },
+    {
+      "label": "Breathing",
+      "score": 0.1132
+    }
+  ],
+  "keywords": [
+    "Hiss",
+    "Train",
+    "Snake",
+    "Rail transport",
+    "Railroad car, train wagon",
+    "Vehicle",
+    "Steam",
+    "Breathing"
+  ],
+  "reference": [
+    "Hiss",
+    "Rail transport",
+    "Train",
+    "Vehicle"
+  ]
+}

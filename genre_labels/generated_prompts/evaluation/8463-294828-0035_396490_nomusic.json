@@ -1,0 +1,14 @@
+{
+  "source_file": "8463-294828-0035_396490_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty forest with a lone frog perched on a moss-covered rock, its throat open in a deep, earthy croak, amidst a tranquil, ancient landscape with twisted trees and a hint of forgotten expedition in the air.",
+  "word_count": 38,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

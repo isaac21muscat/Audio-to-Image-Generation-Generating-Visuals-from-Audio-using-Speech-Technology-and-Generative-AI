@@ -1,0 +1,20 @@
+{
+  "source_file": "5694-64038-0017_181936_metal.00030.wav",
+  "model": "Whisper base",
+  "transcription": "However, pulse the beat and leap and how every heart could draw with emotions of joy, which seemed nearly akin to heaven when we received the glad intelligence of our onward march toward the land of promise and of our loved ones.",
+  "combined_file": "5694-64038-0017_181936_metal.00030.wav",
+  "condition": "evaluation",
+  "reference": "HOW EVERY PULSE DID BEAT AND LEAP AND HOW EVERY HEART DID THROB WITH EMOTIONS OF JOY WHICH SEEMED NEARLY AKIN TO HEAVEN WHEN WE RECEIVED THE GLAD INTELLIGENCE OF OUR ONWARD MARCH TOWARD THE LAND OF PROMISE AND OF OUR LOVED ONES",
+  "wer": 0.11627906976744186,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 43,
+  "utterance_id": "5694-64038-0017",
+  "speaker_id": "5694",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

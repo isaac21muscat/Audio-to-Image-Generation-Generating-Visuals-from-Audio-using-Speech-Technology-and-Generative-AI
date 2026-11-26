@@ -1,0 +1,70 @@
+{
+  "source_file": "8455-210777-0022_58014_disco.00090.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Of what Mrs. Neverven had gone through in providing birds, beasts, and fishes, not to talk of tarts and jellies for the dinner of that day, no one but myself can have any idea. But it must be admitted that she accomplished her task with thorough success.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Police car (siren)",
+        "score": 0.6784
+      },
+      {
+        "label": "Emergency vehicle",
+        "score": 0.4106
+      },
+      {
+        "label": "Siren",
+        "score": 0.3522
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.1592
+      },
+      {
+        "label": "Ambulance (siren)",
+        "score": 0.1008
+      }
+    ],
+    "keywords": [
+      "Police car (siren)",
+      "Emergency vehicle",
+      "Siren",
+      "Vehicle",
+      "Ambulance (siren)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5273203551769257,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3683781921863556,
+    "entropy": 2.6842877250009116,
+    "all_scores": {
+      "rock": 0.3683781921863556,
+      "country": 0.20695152878761292,
+      "blues": 0.0936189815402031,
+      "reggae": 0.09055489301681519,
+      "disco": 0.08888404071331024,
+      "classical": 0.04569112882018089,
+      "hiphop": 0.04160855710506439,
+      "metal": 0.028804093599319458,
+      "pop": 0.027966462075710297,
+      "jazz": 0.007542094681411982
+    }
+  }
+}

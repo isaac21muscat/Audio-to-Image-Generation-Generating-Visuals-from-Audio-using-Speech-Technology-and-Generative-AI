@@ -1,0 +1,20 @@
+{
+  "source_file": "5895-34622-0009.flac",
+  "model": "Whisper base",
+  "transcription": "Unknown people had worked upon his face. He, on the other hand, had worked on his mind. And behind this well-executed mask, he had placed all that he could have thought.",
+  "combined_file": "5895-34622-0009_194926_disco.00010.wav",
+  "condition": "clean",
+  "reference": "UNKNOWN PEOPLE HAD WORKED UPON HIS FACE HE ON THE OTHER HAND HAD WORKED ON HIS MIND AND BEHIND THIS WELL EXECUTED MASK HE HAD PLACED ALL THAT HE COULD OF THOUGHT",
+  "wer": 0.03125,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 32,
+  "utterance_id": "5895-34622-0009",
+  "speaker_id": "5895",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

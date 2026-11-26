@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0011_124533_jazz.00094.wav",
+  "model": "Whisper base",
+  "transcription": "They are beyond all other works that I know existent, dependent for their effect on low subdued tones. Their favorite choice in time of day being either dawn or twilight, and even their brightest sunsets produced chiefly out of gray paper.",
+  "combined_file": "1188-133604-0011_124533_jazz.00094.wav",
+  "condition": "evaluation",
+  "reference": "THEY ARE BEYOND ALL OTHER WORKS THAT I KNOW EXISTING DEPENDENT FOR THEIR EFFECT ON LOW SUBDUED TONES THEIR FAVORITE CHOICE IN TIME OF DAY BEING EITHER DAWN OR TWILIGHT AND EVEN THEIR BRIGHTEST SUNSETS PRODUCED CHIEFLY OUT OF GRAY PAPER",
+  "wer": 0.024390243902439025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 41,
+  "utterance_id": "1188-133604-0011",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

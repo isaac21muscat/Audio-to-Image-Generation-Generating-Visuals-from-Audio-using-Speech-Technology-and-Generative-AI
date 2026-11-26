@@ -1,0 +1,46 @@
+{
+  "combined_file": "1272-135031-0002_50335_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "1272-135031-0002.flac",
+    "ground_truth_transcription": "I HAVE REMAINED A PRISONER ONLY BECAUSE I WISHED TO BE ONE AND WITH THIS HE STEPPED FORWARD AND BURST THE STOUT CHAINS AS EASILY AS IF THEY HAD BEEN THREADS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "50335.wav",
+    "ground_truth_labels": [
+      "Gull_and_seagull",
+      "Chirp_and_tweet",
+      "Bird",
+      "Wild_animals",
+      "Animal",
+      "Bird_vocalization_and_bird_call_and_bird_song"
+    ],
+    "ground_truth_mids": [
+      "/m/01dwxx",
+      "/m/07pggtn",
+      "/m/015p6",
+      "/m/01280g",
+      "/m/0jbk",
+      "/m/020bb7"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 11.475,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 14.879,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

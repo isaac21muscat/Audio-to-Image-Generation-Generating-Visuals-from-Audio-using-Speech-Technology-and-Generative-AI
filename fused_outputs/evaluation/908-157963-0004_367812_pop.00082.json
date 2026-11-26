@@ -1,0 +1,61 @@
+{
+  "source_file": "908-157963-0004_367812_pop.00082.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Thel is like a watery bone and like a parking clown Like a reflection in a glass like shadows in the water like dreams of infants like a smile upon an infant's face",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Hair dryer",
+      "Waterfall",
+      "Stream"
+    ],
+    "detections": [
+      {
+        "label": "Hair dryer",
+        "score": 0.3475
+      },
+      {
+        "label": "Waterfall",
+        "score": 0.2569
+      },
+      {
+        "label": "Stream",
+        "score": 0.1282
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5087278783321381,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.7582337856292725,
+    "entropy": 1.3768652530974153,
+    "all_scores": {
+      "metal": 0.7582337856292725,
+      "classical": 0.10194722563028336,
+      "rock": 0.0622851736843586,
+      "country": 0.021158982068300247,
+      "hiphop": 0.014436029829084873,
+      "blues": 0.014406600967049599,
+      "pop": 0.009034129790961742,
+      "jazz": 0.008767956867814064,
+      "disco": 0.00690452428534627,
+      "reggae": 0.0028255318757146597
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3575-170457-0041.flac",
+  "model": "Whisper base",
+  "transcription": "She was gone out into the village on some errand when, as she was descending the steep street her foot slipped on the ice and she fell. He was dark and no one saw her mischance, till after a time her groans attracted the attention of a passerby.",
+  "combined_file": "3575-170457-0041_49328_metal.00072.wav",
+  "condition": "clean",
+  "reference": "SHE WAS GONE OUT INTO THE VILLAGE ON SOME ERRAND WHEN AS SHE WAS DESCENDING THE STEEP STREET HER FOOT SLIPPED ON THE ICE AND SHE FELL IT WAS DARK AND NO ONE SAW HER MISCHANCE TILL AFTER A TIME HER GROANS ATTRACTED THE ATTENTION OF A PASSER BY",
+  "wer": 0.061224489795918366,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 49,
+  "utterance_id": "3575-170457-0041",
+  "speaker_id": "3575",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

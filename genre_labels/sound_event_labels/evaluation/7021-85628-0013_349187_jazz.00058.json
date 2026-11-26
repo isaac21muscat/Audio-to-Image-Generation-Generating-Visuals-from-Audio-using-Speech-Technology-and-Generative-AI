@@ -1,0 +1,25 @@
+{
+  "source_file": "7021-85628-0013_349187_jazz.00058.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Telephone bell ringing",
+      "score": 0.3489
+    },
+    {
+      "label": "Telephone",
+      "score": 0.151
+    }
+  ],
+  "keywords": [
+    "Telephone bell ringing",
+    "Telephone"
+  ],
+  "reference": [
+    "Alarm",
+    "Ringtone",
+    "Telephone"
+  ]
+}

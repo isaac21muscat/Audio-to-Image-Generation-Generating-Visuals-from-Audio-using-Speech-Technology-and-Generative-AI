@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0036_235775_classical.00035.wav",
+  "model": "Whisper base",
+  "transcription": "His wife said him with the fatifiland, regardless of consequences, his children revolved about him with tireless curiosity and wonder. His neighbors slopped into a plot, advised and admire. Everyone treated him with respect most grateful to his feelings. He was an object of interest, and with every hour his importance increased. So that by night he felt like a commander in chief and bore himself accordingly.",
+  "combined_file": "3853-163249-0036_235775_classical.00035.wav",
+  "condition": "evaluation",
+  "reference": "HIS WIFE FED HIM WITH THE FAT OF THE LAND REGARDLESS OF CONSEQUENCES HIS CHILDREN REVOLVED ABOUT HIM WITH TIRELESS CURIOSITY AND WONDER HIS NEIGHBORS FLOCKED IN TO APPLAUD ADVISE AND ADMIRE EVERY ONE TREATED HIM WITH A RESPECT MOST GRATEFUL TO HIS FEELINGS HE WAS AN OBJECT OF INTEREST AND WITH EVERY HOUR HIS IMPORTANCE INCREASED SO THAT BY NIGHT HE FELT LIKE A COMMANDER IN CHIEF AND BORE HIMSELF ACCORDINGLY",
+  "wer": 0.18055555555555555,
+  "substitutions": 8,
+  "deletions": 5,
+  "insertions": 0,
+  "hits": 59,
+  "reference_words": 72,
+  "utterance_id": "3853-163249-0036",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

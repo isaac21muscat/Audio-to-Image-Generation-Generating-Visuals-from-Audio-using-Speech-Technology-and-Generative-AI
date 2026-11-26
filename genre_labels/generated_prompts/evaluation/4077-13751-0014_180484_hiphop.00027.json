@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13751-0014_180484_hiphop.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person is eating, with a crunchy texture, near a river, in a rural landscape with a city in the distance, surrounded by people.",
+  "word_count": 24,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

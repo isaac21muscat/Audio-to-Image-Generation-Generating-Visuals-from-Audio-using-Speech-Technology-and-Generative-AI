@@ -1,0 +1,28 @@
+{
+  "source_file": "5639-40744-0004_94227_jazz.00055.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frying (food)",
+      "score": 0.8898
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.6729
+    },
+    {
+      "label": "Stir",
+      "score": 0.1839
+    }
+  ],
+  "keywords": [
+    "Frying (food)",
+    "Sizzle",
+    "Stir"
+  ],
+  "reference": [
+    "Frying (food)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134691-0021_325952_country.00085.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene seaside scene unfolds, with children playing near a diving stone and breakwater, amidst a tranquil atmosphere, with a distant horse in the background, set against a clear blue sky with fluffy white clouds.",
+  "word_count": 35,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

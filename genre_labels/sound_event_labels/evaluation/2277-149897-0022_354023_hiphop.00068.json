@@ -1,0 +1,36 @@
+{
+  "source_file": "2277-149897-0022_354023_hiphop.00068.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunder",
+      "score": 0.5215
+    },
+    {
+      "label": "Skateboard",
+      "score": 0.5096
+    },
+    {
+      "label": "Thunderstorm",
+      "score": 0.4004
+    },
+    {
+      "label": "Rain",
+      "score": 0.1424
+    }
+  ],
+  "keywords": [
+    "Thunder",
+    "Skateboard",
+    "Thunderstorm",
+    "Rain"
+  ],
+  "reference": [
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Water"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "4992-41806-0000.flac",
+  "model": "Whisper base",
+  "transcription": "Nadi Harmon tried the kitchen pump secretly several times during the evening for the water head to run uphill all the way from the well to the kitchen sink and he believed this to be a continual miracle that might give out at any moment.",
+  "combined_file": "4992-41806-0000_179045_pop.00059.wav",
+  "condition": "clean",
+  "reference": "NATTY HARMON TRIED THE KITCHEN PUMP SECRETLY SEVERAL TIMES DURING THE EVENING FOR THE WATER HAD TO RUN UP HILL ALL THE WAY FROM THE WELL TO THE KITCHEN SINK AND HE BELIEVED THIS TO BE A CONTINUAL MIRACLE THAT MIGHT GIVE OUT AT ANY MOMENT",
+  "wer": 0.08695652173913043,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 46,
+  "utterance_id": "4992-41806-0000",
+  "speaker_id": "4992",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-161169-0004_190462_metal.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit cave entrance with a sloping floor, a narrow path ahead, and a skateboard leaning against the wall in the distance, under a metal music concert scene with a crowd in the background.",
+  "word_count": 35,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

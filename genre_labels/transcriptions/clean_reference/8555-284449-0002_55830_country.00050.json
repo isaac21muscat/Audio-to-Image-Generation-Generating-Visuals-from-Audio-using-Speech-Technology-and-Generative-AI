@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-284449-0002.flac",
+  "model": "Whisper base",
+  "transcription": "At the head of the pinkies were Gipgis Isle and button bright, who had the parrot on his shoulder, and they were supported by Captain Coralie and Captain Tintint and Rosalie the Witch.",
+  "combined_file": "8555-284449-0002_55830_country.00050.wav",
+  "condition": "clean",
+  "reference": "AT THE HEAD OF THE PINKIES WERE GHIP GHISIZZLE AND BUTTON BRIGHT WHO HAD THE PARROT ON HIS SHOULDER AND THEY WERE SUPPORTED BY CAPTAIN CORALIE AND CAPTAIN TINTINT AND ROSALIE THE WITCH",
+  "wer": 0.06060606060606061,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 33,
+  "utterance_id": "8555-284449-0002",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

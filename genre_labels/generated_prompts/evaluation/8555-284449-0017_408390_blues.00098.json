@@ -1,0 +1,14 @@
+{
+  "source_file": "8555-284449-0017_408390_blues.00098.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A throne room in a grand, ornate building, with a princess standing at the far end, surrounded by a group of laughing blues musicians, one of whom is playing a guitar.",
+  "word_count": 31,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

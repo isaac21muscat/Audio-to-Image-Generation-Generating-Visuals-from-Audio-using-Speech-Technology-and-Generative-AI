@@ -1,0 +1,43 @@
+{
+  "source_file": "8463-294828-0038_82318_rock.00094.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Thousands of hanker chips were waving above these tightly packed masses, failing the Abraham Lincoln until it reached the waters of the Hudson River at the tip of the long peninsula that forms New York City.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4683583279450734,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5497809052467346,
+    "entropy": 2.059426229810065,
+    "all_scores": {
+      "rock": 0.5497809052467346,
+      "country": 0.22663284838199615,
+      "disco": 0.04762120917439461,
+      "blues": 0.04702897369861603,
+      "reggae": 0.043635182082653046,
+      "metal": 0.027065608650445938,
+      "pop": 0.02612261101603508,
+      "hiphop": 0.01562512293457985,
+      "classical": 0.009662937372922897,
+      "jazz": 0.00682460330426693
+    }
+  }
+}

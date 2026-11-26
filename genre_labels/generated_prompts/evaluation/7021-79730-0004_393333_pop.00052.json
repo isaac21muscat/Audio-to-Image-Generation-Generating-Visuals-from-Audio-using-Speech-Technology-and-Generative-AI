@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-79730-0004_393333_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A smiling woman stands in a doorway, with a doorbell and a door behind her, set against a subtle background of a hip-hop influenced urban scene, with a cityscape or a street visible through the door.",
+  "word_count": 36,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

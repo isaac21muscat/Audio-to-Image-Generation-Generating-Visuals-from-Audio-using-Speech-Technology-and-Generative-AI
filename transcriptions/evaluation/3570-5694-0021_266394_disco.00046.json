@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5694-0021_266394_disco.00046.wav",
+  "model": "Whisper base",
+  "transcription": "Whenever, as in these cases, the menial servicing question has to do directly with the primary leisure employments of fighting and hunting. It easily acquires a reflected honorific character.",
+  "combined_file": "3570-5694-0021_266394_disco.00046.wav",
+  "condition": "evaluation",
+  "reference": "WHENEVER AS IN THESE CASES THE MENIAL SERVICE IN QUESTION HAS TO DO DIRECTLY WITH THE PRIMARY LEISURE EMPLOYMENTS OF FIGHTING AND HUNTING IT EASILY ACQUIRES A REFLECTED HONORIFIC CHARACTER",
+  "wer": 0.06666666666666667,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 30,
+  "utterance_id": "3570-5694-0021",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

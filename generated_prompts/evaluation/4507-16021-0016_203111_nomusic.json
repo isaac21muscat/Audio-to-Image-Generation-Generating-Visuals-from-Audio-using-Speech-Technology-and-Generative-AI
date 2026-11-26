@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0016_203111_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a small room, surrounded by scissors and other objects, with a faint clicking sound in the background, amidst a dimly lit, possibly cluttered space.",
+  "word_count": 28,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

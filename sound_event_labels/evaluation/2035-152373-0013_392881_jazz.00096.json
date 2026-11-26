@@ -1,0 +1,33 @@
+{
+  "source_file": "2035-152373-0013_392881_jazz.00096.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Car alarm",
+      "score": 0.3223
+    },
+    {
+      "label": "Siren",
+      "score": 0.1771
+    },
+    {
+      "label": "Police car (siren)",
+      "score": 0.1267
+    }
+  ],
+  "keywords": [
+    "Car alarm",
+    "Siren",
+    "Police car (siren)"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Crackle",
+    "Motor vehicle (road)",
+    "Siren",
+    "Vehicle"
+  ]
+}

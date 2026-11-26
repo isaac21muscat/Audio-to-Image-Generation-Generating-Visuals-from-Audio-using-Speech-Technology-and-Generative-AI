@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122617-0013.flac",
+  "model": "Whisper base",
+  "transcription": "delivered in a strong tone of ascent. Announced the gratification the savage would receive and witnessing such an exhibition of weakness in an enemy so long-hated and so much feared.",
+  "combined_file": "1320-122617-0013_156637_country.00060.wav",
+  "condition": "clean",
+  "reference": "DELIVERED IN A STRONG TONE OF ASSENT ANNOUNCED THE GRATIFICATION THE SAVAGE WOULD RECEIVE IN WITNESSING SUCH AN EXHIBITION OF WEAKNESS IN AN ENEMY SO LONG HATED AND SO MUCH FEARED",
+  "wer": 0.06451612903225806,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "1320-122617-0013",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

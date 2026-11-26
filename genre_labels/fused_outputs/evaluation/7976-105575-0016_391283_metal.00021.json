@@ -1,0 +1,50 @@
+{
+  "source_file": "7976-105575-0016_391283_metal.00021.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Once in a night I slipped away from the Biverwack and hurried to the old Tishamingo Hotel to see a lieutenant of my company who had been shot for the breath.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sizzle",
+        "score": 0.1354
+      }
+    ],
+    "keywords": [
+      "Sizzle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44540202617645264,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.46756285429000854,
+    "entropy": 1.9511095071204736,
+    "all_scores": {
+      "metal": 0.46756285429000854,
+      "hiphop": 0.3691442608833313,
+      "rock": 0.03166699409484863,
+      "classical": 0.024676654487848282,
+      "blues": 0.023752670735120773,
+      "jazz": 0.020752575248479843,
+      "disco": 0.019327595829963684,
+      "reggae": 0.01522797904908657,
+      "country": 0.014308693818747997,
+      "pop": 0.013579592108726501
+    }
+  }
+}

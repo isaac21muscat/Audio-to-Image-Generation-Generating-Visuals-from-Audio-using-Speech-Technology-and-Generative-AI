@@ -1,0 +1,511 @@
+{
+  "final_run": {
+    "headline": {
+      "model": "CNN14 (PANNs, pretrained AudioSet)",
+      "confidence_threshold": 0.1,
+      "top_k": 10,
+      "non_event_labels_excluded": true,
+      "files_evaluated": 1000,
+      "files_without_reference": 0,
+      "micro": {
+        "precision": 0.3489156626506024,
+        "recall": 0.2517385257301808,
+        "f1": 0.292466168450818,
+        "tp": 724,
+        "fp": 1351,
+        "fn": 2152
+      },
+      "macro": {
+        "precision": 0.24053970441645214,
+        "recall": 0.13534151992131305,
+        "f1": 0.15112563789028222
+      },
+      "samples": {
+        "precision": 0.2678357142857143,
+        "recall": 0.26130505050505054,
+        "f1": 0.23408511997977943
+      },
+      "hierarchy_aware": {
+        "ancestor_expanded": {
+          "micro": {
+            "precision": 0.3700564971751412,
+            "recall": 0.36439499304589706,
+            "f1": 0.3672039243167484,
+            "tp": 1048,
+            "fp": 1784,
+            "fn": 1828
+          },
+          "macro": {
+            "precision": 0.2289578625289091,
+            "recall": 0.15886930242178246,
+            "f1": 0.16527671883648315
+          },
+          "samples": {
+            "precision": 0.2970227716727717,
+            "recall": 0.36288701298701304,
+            "f1": 0.2936879596839349
+          }
+        },
+        "leaf_only": {
+          "micro": {
+            "precision": 0.19951807228915663,
+            "recall": 0.25666460012399256,
+            "f1": 0.22451193058568328,
+            "tp": 414,
+            "fp": 1661,
+            "fn": 1199
+          },
+          "macro": {
+            "precision": 0.18386154314835368,
+            "recall": 0.12279237841998931,
+            "f1": 0.12559365074157697
+          },
+          "samples": {
+            "precision": 0.1684079365079365,
+            "recall": 0.28755000000000003,
+            "f1": 0.190675468975469
+          }
+        }
+      }
+    },
+    "per_file": {
+      "clips": 1000,
+      "mean_predicted_labels": 2.075,
+      "mean_reference_labels": 2.876,
+      "clips_with_no_prediction": 218,
+      "clips_at_top_k_limit": 0,
+      "clips_with_at_least_one_correct": 447,
+      "predicted_labels_per_clip": {
+        "0": 218,
+        "1": 220,
+        "2": 196,
+        "3": 168,
+        "4": 97,
+        "5": 58,
+        "6": 28,
+        "7": 9,
+        "8": 4,
+        "9": 2
+      }
+    },
+    "labels_in_references_or_predictions": 283,
+    "top_correct_tp": [
+      {
+        "label": "Vehicle",
+        "precision": 0.632,
+        "recall": 0.568,
+        "f1": 0.598,
+        "tp": 79,
+        "fp": 46,
+        "fn": 60
+      },
+      {
+        "label": "Animal",
+        "precision": 0.494,
+        "recall": 0.285,
+        "f1": 0.361,
+        "tp": 39,
+        "fp": 40,
+        "fn": 98
+      },
+      {
+        "label": "Domestic animals, pets",
+        "precision": 0.629,
+        "recall": 0.524,
+        "f1": 0.571,
+        "tp": 22,
+        "fp": 13,
+        "fn": 20
+      },
+      {
+        "label": "Car",
+        "precision": 0.305,
+        "recall": 0.34,
+        "f1": 0.321,
+        "tp": 18,
+        "fp": 41,
+        "fn": 35
+      },
+      {
+        "label": "Liquid",
+        "precision": 0.72,
+        "recall": 0.383,
+        "f1": 0.5,
+        "tp": 18,
+        "fp": 7,
+        "fn": 29
+      },
+      {
+        "label": "Bird",
+        "precision": 0.8,
+        "recall": 0.235,
+        "f1": 0.364,
+        "tp": 16,
+        "fp": 4,
+        "fn": 52
+      },
+      {
+        "label": "Cat",
+        "precision": 0.762,
+        "recall": 0.696,
+        "f1": 0.727,
+        "tp": 16,
+        "fp": 5,
+        "fn": 7
+      },
+      {
+        "label": "Chink, clink",
+        "precision": 0.421,
+        "recall": 0.615,
+        "f1": 0.5,
+        "tp": 16,
+        "fp": 22,
+        "fn": 10
+      },
+      {
+        "label": "Rain",
+        "precision": 0.789,
+        "recall": 0.405,
+        "f1": 0.536,
+        "tp": 15,
+        "fp": 4,
+        "fn": 22
+      },
+      {
+        "label": "Applause",
+        "precision": 1.0,
+        "recall": 0.778,
+        "f1": 0.875,
+        "tp": 14,
+        "fp": 0,
+        "fn": 4
+      },
+      {
+        "label": "Chirp, tweet",
+        "precision": 0.875,
+        "recall": 0.292,
+        "f1": 0.438,
+        "tp": 14,
+        "fp": 2,
+        "fn": 34
+      },
+      {
+        "label": "Water",
+        "precision": 0.264,
+        "recall": 0.189,
+        "f1": 0.22,
+        "tp": 14,
+        "fp": 39,
+        "fn": 60
+      },
+      {
+        "label": "Gunshot, gunfire",
+        "precision": 0.565,
+        "recall": 0.722,
+        "f1": 0.634,
+        "tp": 13,
+        "fp": 10,
+        "fn": 5
+      },
+      {
+        "label": "Water tap, faucet",
+        "precision": 0.65,
+        "recall": 0.565,
+        "f1": 0.605,
+        "tp": 13,
+        "fp": 7,
+        "fn": 10
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "precision": 0.8,
+        "recall": 0.218,
+        "f1": 0.343,
+        "tp": 12,
+        "fp": 3,
+        "fn": 43
+      }
+    ],
+    "top_false_alarms_fp": [
+      {
+        "label": "Vehicle",
+        "precision": 0.632,
+        "recall": 0.568,
+        "f1": 0.598,
+        "tp": 79,
+        "fp": 46,
+        "fn": 60
+      },
+      {
+        "label": "Car",
+        "precision": 0.305,
+        "recall": 0.34,
+        "f1": 0.321,
+        "tp": 18,
+        "fp": 41,
+        "fn": 35
+      },
+      {
+        "label": "Animal",
+        "precision": 0.494,
+        "recall": 0.285,
+        "f1": 0.361,
+        "tp": 39,
+        "fp": 40,
+        "fn": 98
+      },
+      {
+        "label": "Water",
+        "precision": 0.264,
+        "recall": 0.189,
+        "f1": 0.22,
+        "tp": 14,
+        "fp": 39,
+        "fn": 60
+      },
+      {
+        "label": "Thunk",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 34,
+        "fn": 0
+      },
+      {
+        "label": "Skateboard",
+        "precision": 0.091,
+        "recall": 0.5,
+        "f1": 0.154,
+        "tp": 3,
+        "fp": 30,
+        "fn": 3
+      },
+      {
+        "label": "Sizzle",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 26,
+        "fn": 0
+      },
+      {
+        "label": "Chink, clink",
+        "precision": 0.421,
+        "recall": 0.615,
+        "f1": 0.5,
+        "tp": 16,
+        "fp": 22,
+        "fn": 10
+      },
+      {
+        "label": "Rub",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 20,
+        "fn": 0
+      },
+      {
+        "label": "Machine gun",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 18,
+        "fn": 0
+      },
+      {
+        "label": "Rain on surface",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 18,
+        "fn": 0
+      },
+      {
+        "label": "Breaking",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 15,
+        "fn": 0
+      },
+      {
+        "label": "Crunch",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 14,
+        "fn": 0
+      },
+      {
+        "label": "Frying (food)",
+        "precision": 0.364,
+        "recall": 0.8,
+        "f1": 0.5,
+        "tp": 8,
+        "fp": 14,
+        "fn": 2
+      },
+      {
+        "label": "Coin (dropping)",
+        "precision": 0.48,
+        "recall": 0.8,
+        "f1": 0.6,
+        "tp": 12,
+        "fp": 13,
+        "fn": 3
+      }
+    ],
+    "top_missed_fn": [
+      {
+        "label": "Wild animals",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 6,
+        "fn": 99
+      },
+      {
+        "label": "Animal",
+        "precision": 0.494,
+        "recall": 0.285,
+        "f1": 0.361,
+        "tp": 39,
+        "fp": 40,
+        "fn": 98
+      },
+      {
+        "label": "Motor vehicle (road)",
+        "precision": 1.0,
+        "recall": 0.012,
+        "f1": 0.023,
+        "tp": 1,
+        "fp": 0,
+        "fn": 84
+      },
+      {
+        "label": "Engine",
+        "precision": 0.857,
+        "recall": 0.07,
+        "f1": 0.129,
+        "tp": 6,
+        "fp": 1,
+        "fn": 80
+      },
+      {
+        "label": "Vehicle",
+        "precision": 0.632,
+        "recall": 0.568,
+        "f1": 0.598,
+        "tp": 79,
+        "fp": 46,
+        "fn": 60
+      },
+      {
+        "label": "Water",
+        "precision": 0.264,
+        "recall": 0.189,
+        "f1": 0.22,
+        "tp": 14,
+        "fp": 39,
+        "fn": 60
+      },
+      {
+        "label": "Door",
+        "precision": 0.647,
+        "recall": 0.164,
+        "f1": 0.262,
+        "tp": 11,
+        "fp": 6,
+        "fn": 56
+      },
+      {
+        "label": "Mechanisms",
+        "precision": 0.357,
+        "recall": 0.085,
+        "f1": 0.137,
+        "tp": 5,
+        "fp": 9,
+        "fn": 54
+      },
+      {
+        "label": "Bird",
+        "precision": 0.8,
+        "recall": 0.235,
+        "f1": 0.364,
+        "tp": 16,
+        "fp": 4,
+        "fn": 52
+      },
+      {
+        "label": "Alarm",
+        "precision": 0.778,
+        "recall": 0.13,
+        "f1": 0.222,
+        "tp": 7,
+        "fp": 2,
+        "fn": 47
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "precision": 0.8,
+        "recall": 0.218,
+        "f1": 0.343,
+        "tp": 12,
+        "fp": 3,
+        "fn": 43
+      },
+      {
+        "label": "Chatter",
+        "precision": 1.0,
+        "recall": 0.047,
+        "f1": 0.089,
+        "tp": 2,
+        "fp": 0,
+        "fn": 41
+      },
+      {
+        "label": "Hands",
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 40
+      },
+      {
+        "label": "Car",
+        "precision": 0.305,
+        "recall": 0.34,
+        "f1": 0.321,
+        "tp": 18,
+        "fp": 41,
+        "fn": 35
+      },
+      {
+        "label": "Chirp, tweet",
+        "precision": 0.875,
+        "recall": 0.292,
+        "f1": 0.438,
+        "tp": 14,
+        "fp": 2,
+        "fn": 34
+      }
+    ]
+  },
+  "clean_baseline": {
+    "sound_events_clean_micro_f1": 0.416382252559727,
+    "sound_events_clean_micro_precision": 0.4306949089557785,
+    "sound_events_clean_micro_recall": 0.402990264255911,
+    "sound_events_clean_ancestor_expanded_micro_f1": 0.4877036090705845,
+    "sound_events_clean_leaf_only_micro_f1": 0.3066914498141264
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "8842-302203-0010_390775_country.00052.wav",
+  "model": "Whisper base",
+  "transcription": "And in his speech he laughed and laughed again. Then, while it was his pleasure to remain, I chance to look the way he had drawn near and saw the ladies' Joan in Beatrice. Approach me. This is the other following. One in a second Marvel instantly.",
+  "combined_file": "8842-302203-0010_390775_country.00052.wav",
+  "condition": "evaluation",
+  "reference": "AND IN HIS SPEECH HE LAUGH'D AND LAUGH'D AGAIN THEN WHILE IT WAS HIS PLEASURE TO REMAIN I CHANCED TO LOOK THE WAY HE HAD DRAWN NEAR AND SAW THE LADIES JOAN AND BEATRICE APPROACH ME THIS THE OTHER FOLLOWING ONE AND A SECOND MARVEL INSTANTLY",
+  "wer": 0.16666666666666666,
+  "substitutions": 5,
+  "deletions": 2,
+  "insertions": 1,
+  "hits": 41,
+  "reference_words": 48,
+  "utterance_id": "8842-302203-0010",
+  "speaker_id": "8842",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

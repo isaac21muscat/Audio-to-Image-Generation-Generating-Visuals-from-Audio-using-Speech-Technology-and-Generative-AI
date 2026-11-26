@@ -1,0 +1,23 @@
+{
+  "source_file": "4992-41806-0016_1047_metal.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Smash, crash",
+      "score": 0.2704
+    },
+    {
+      "label": "Whack, thwack",
+      "score": 0.1319
+    }
+  ],
+  "keywords": [
+    "Smash, crash",
+    "Whack, thwack"
+  ],
+  "reference": [
+    "Crackle"
+  ]
+}

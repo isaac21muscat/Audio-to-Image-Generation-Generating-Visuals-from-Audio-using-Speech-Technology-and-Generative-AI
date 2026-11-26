@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134686-0011_383777_hiphop.00068.wav",
+  "model": "Whisper base",
+  "transcription": "On Saturday mornings when the sodality met in the chapel to recite the little office, his place was a cushioned kneeling desk at the right of the altar from which he led his wing of boys through the responses.",
+  "combined_file": "1089-134686-0011_383777_hiphop.00068.wav",
+  "condition": "evaluation",
+  "reference": "ON SATURDAY MORNINGS WHEN THE SODALITY MET IN THE CHAPEL TO RECITE THE LITTLE OFFICE HIS PLACE WAS A CUSHIONED KNEELING DESK AT THE RIGHT OF THE ALTAR FROM WHICH HE LED HIS WING OF BOYS THROUGH THE RESPONSES",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 39,
+  "utterance_id": "1089-134686-0011",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "8297-275154-0001_32309_rock.00004.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Crackle"
+  ]
+}

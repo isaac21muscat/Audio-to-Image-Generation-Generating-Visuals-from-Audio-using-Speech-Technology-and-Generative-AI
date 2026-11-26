@@ -1,0 +1,14 @@
+{
+  "source_file": "174-50561-0010_132821_reggae.00040.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a lady playing a game with children, surrounded by the faint sounds of a rock band in the background.",
+  "word_count": 25,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

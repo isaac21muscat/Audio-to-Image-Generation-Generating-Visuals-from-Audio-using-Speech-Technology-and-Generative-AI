@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0021_330395_metal.00072.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, dimly lit study with a lone figure sits at a desk, surrounded by half-finished paintings and art supplies, as a faint, metal music melody drifts in the background, with a faint, distant cityscape visible through a window.",
+  "word_count": 39,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

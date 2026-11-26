@@ -1,0 +1,40 @@
+{
+  "combined_file": "7729-102255-0015_318203_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "7729-102255-0015.flac",
+    "ground_truth_transcription": "ONE OF HIS MILITIA GENERALS SUGGESTED THAT THE GOVERNOR SHOULD REQUIRE THE OUTLAWS AT LAWRENCE AND ELSEWHERE TO SURRENDER THE SHARPS RIFLES ANOTHER WROTE ASKING HIM TO CALL OUT THE GOVERNMENT TROOPS AT FORT LEAVENWORTH"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "318203.wav",
+    "ground_truth_labels": [
+      "Drill",
+      "Power_tool",
+      "Tools"
+    ],
+    "ground_truth_mids": [
+      "/m/01d380",
+      "/m/0_ksk",
+      "/m/07k1x"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 14.99,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 21.706,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.339
+  }
+}

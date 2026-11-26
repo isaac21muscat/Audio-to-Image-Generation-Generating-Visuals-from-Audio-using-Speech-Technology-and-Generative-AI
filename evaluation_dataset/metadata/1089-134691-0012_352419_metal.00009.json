@@ -1,0 +1,44 @@
+{
+  "combined_file": "1089-134691-0012_352419_metal.00009.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "1089-134691-0012.flac",
+    "ground_truth_transcription": "IT WAS IDLE FOR HIM TO MOVE HIMSELF TO BE GENEROUS TOWARDS THEM TO TELL HIMSELF THAT IF HE EVER CAME TO THEIR GATES STRIPPED OF HIS PRIDE BEATEN AND IN BEGGAR'S WEEDS THAT THEY WOULD BE GENEROUS TOWARDS HIM LOVING HIM AS THEMSELVES"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "352419.wav",
+    "ground_truth_labels": [
+      "Rain",
+      "Water"
+    ],
+    "ground_truth_mids": [
+      "/m/06mb1",
+      "/m/0838f"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00009.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 7
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 15.03,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 13.33,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -4.462
+  }
+}

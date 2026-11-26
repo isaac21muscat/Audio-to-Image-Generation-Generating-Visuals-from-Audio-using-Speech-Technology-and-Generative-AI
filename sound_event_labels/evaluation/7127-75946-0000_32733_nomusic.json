@@ -1,0 +1,33 @@
+{
+  "source_file": "7127-75946-0000_32733_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Snake",
+      "score": 0.6267
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.4088
+    },
+    {
+      "label": "Frying (food)",
+      "score": 0.1913
+    },
+    {
+      "label": "Hiss",
+      "score": 0.126
+    }
+  ],
+  "keywords": [
+    "Snake",
+    "Sizzle",
+    "Frying (food)",
+    "Hiss"
+  ],
+  "reference": [
+    "Water"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "source_file": "8230-279154-0043_158442_hiphop.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Of course, the words this has existed before are a very inadequate translation of what actually happens when we form a judgment of recognition. But that is unavoidable. Words are framed to express a level of thought, which is by no means primitive, and are quite incapable of expressing such an elementary occurrence as a recognition.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Burping, eructation",
+        "score": 0.379
+      },
+      {
+        "label": "Grunt",
+        "score": 0.1116
+      }
+    ],
+    "keywords": [
+      "Burping, eructation",
+      "Grunt"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.35097628831863403,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7875387072563171,
+    "entropy": 1.141610208706972,
+    "all_scores": {
+      "hiphop": 0.7875387072563171,
+      "reggae": 0.13468140363693237,
+      "blues": 0.02590290457010269,
+      "disco": 0.022450080141425133,
+      "rock": 0.007832192815840244,
+      "country": 0.006863029673695564,
+      "metal": 0.005701462738215923,
+      "jazz": 0.004581942223012447,
+      "pop": 0.0028045400977134705,
+      "classical": 0.0016437830636277795
+    }
+  }
+}

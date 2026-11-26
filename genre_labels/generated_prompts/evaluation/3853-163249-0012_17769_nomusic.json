@@ -1,0 +1,14 @@
+{
+  "source_file": "3853-163249-0012_17769_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman in a garden, surrounded by a cityscape, ties roses and X-rays, with a vehicle and an aircraft flying overhead.",
+  "word_count": 21,
+  "clip_tokens": 29,
+  "fits_clip_limit": true
+}

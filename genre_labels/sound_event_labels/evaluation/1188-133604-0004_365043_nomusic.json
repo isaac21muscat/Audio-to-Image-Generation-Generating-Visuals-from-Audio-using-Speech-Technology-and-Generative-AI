@@ -1,0 +1,37 @@
+{
+  "source_file": "1188-133604-0004_365043_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Bird",
+      "score": 0.2748
+    },
+    {
+      "label": "Coo",
+      "score": 0.2588
+    },
+    {
+      "label": "Pigeon, dove",
+      "score": 0.2039
+    },
+    {
+      "label": "Bird vocalization, bird call, bird song",
+      "score": 0.1376
+    }
+  ],
+  "keywords": [
+    "Bird",
+    "Coo",
+    "Pigeon, dove",
+    "Bird vocalization, bird call, bird song"
+  ],
+  "reference": [
+    "Car",
+    "Car passing by",
+    "Engine",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

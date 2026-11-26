@@ -1,0 +1,80 @@
+{
+  "source_file": "908-157963-0021_100265_country.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "lives not alone, nor of itself. Fear not, and I will call. The weak worm from its lowly dead, and thou shall fear its horns.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Train",
+        "score": 0.5618
+      },
+      {
+        "label": "Rail transport",
+        "score": 0.5074
+      },
+      {
+        "label": "Train horn",
+        "score": 0.4661
+      },
+      {
+        "label": "Railroad car, train wagon",
+        "score": 0.4225
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.212
+      },
+      {
+        "label": "Clickety-clack",
+        "score": 0.1821
+      },
+      {
+        "label": "Train whistle",
+        "score": 0.1389
+      }
+    ],
+    "keywords": [
+      "Train",
+      "Rail transport",
+      "Train horn",
+      "Railroad car, train wagon",
+      "Vehicle",
+      "Clickety-clack",
+      "Train whistle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.39197732011477154,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.4791211783885956,
+    "entropy": 2.125880289670791,
+    "all_scores": {
+      "rock": 0.4791211783885956,
+      "metal": 0.21973775327205658,
+      "country": 0.14890991151332855,
+      "classical": 0.08220034837722778,
+      "pop": 0.02580018900334835,
+      "disco": 0.015088790096342564,
+      "blues": 0.011301185004413128,
+      "hiphop": 0.008141272701323032,
+      "reggae": 0.005506252869963646,
+      "jazz": 0.00419309688732028
+    }
+  }
+}

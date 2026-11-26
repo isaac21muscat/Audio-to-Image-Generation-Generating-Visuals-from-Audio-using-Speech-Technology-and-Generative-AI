@@ -1,0 +1,20 @@
+{
+  "source_file": "908-157963-0011_413042_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "which thou dost scat your on every little blade of grass that springs, revives the milked cow and tames the fire-breathing steed.",
+  "combined_file": "908-157963-0011_413042_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "WHICH THOU DOST SCATTER ON EVERY LITTLE BLADE OF GRASS THAT SPRINGS REVIVES THE MILKED COW AND TAMES THE FIRE BREATHING STEED",
+  "wer": 0.09090909090909091,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 21,
+  "reference_words": 22,
+  "utterance_id": "908-157963-0011",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

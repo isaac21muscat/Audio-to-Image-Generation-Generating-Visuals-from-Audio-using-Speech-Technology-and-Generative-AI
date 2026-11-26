@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153947-0010.flac",
+  "model": "Whisper base",
+  "transcription": "I see for my second preface that I took the book to Miss Eur's Chapman and Hall, May 1, 1871, and on their rejection of it under the advice of one who has attained the highest rank among living writers, I let it sleep till I took it to Mr. Trubner early in 1872.",
+  "combined_file": "2412-153947-0010_350619_country.00039.wav",
+  "condition": "clean",
+  "reference": "I SEE FROM MY SECOND PREFACE THAT I TOOK THE BOOK TO MESSRS CHAPMAN AND HALL MAY FIRST EIGHTEEN SEVENTY ONE AND ON THEIR REJECTION OF IT UNDER THE ADVICE OF ONE WHO HAS ATTAINED THE HIGHEST RANK AMONG LIVING WRITERS I LET IT SLEEP TILL I TOOK IT TO MISTER TRUBNER EARLY IN EIGHTEEN SEVENTY TWO",
+  "wer": 0.09433962264150944,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 50,
+  "reference_words": 53,
+  "utterance_id": "2412-153947-0010",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

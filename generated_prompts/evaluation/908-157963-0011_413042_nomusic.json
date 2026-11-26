@@ -1,0 +1,14 @@
+{
+  "source_file": "908-157963-0011_413042_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval knight on horseback, with a cow grazing in the background, stands in a lush green meadow amidst a few scattered blades of grass, with a distant fireworks explosion in the sky.",
+  "word_count": 33,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,46 @@
+{
+  "combined_file": "8224-274381-0014_107842_classical.00051.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8224-274381-0014.flac",
+    "ground_truth_transcription": "BESIDES MEMBERS OF PARLIAMENT WHO WERE EXCLUDED MANY OFFICERS UNWILLING TO SERVE UNDER THE NEW GENERALS THREW UP THEIR COMMISSIONS AND UNWARILY FACILITATED THE PROJECT OF PUTTING THE ARMY ENTIRELY INTO THE HANDS OF THAT FACTION"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "107842.wav",
+    "ground_truth_labels": [
+      "Drill",
+      "Power_tool",
+      "Tools"
+    ],
+    "ground_truth_mids": [
+      "/m/01d380",
+      "/m/0_ksk",
+      "/m/07k1x"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "classical.00051.wav",
+    "ground_truth_genre": "classical",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 17.88,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 26.832,
+    "sfx_looped": true,
+    "music_source_seconds": 29.993,
+    "music_looped": true,
+    "peak_normalisation_db": 0.0
+  }
+}

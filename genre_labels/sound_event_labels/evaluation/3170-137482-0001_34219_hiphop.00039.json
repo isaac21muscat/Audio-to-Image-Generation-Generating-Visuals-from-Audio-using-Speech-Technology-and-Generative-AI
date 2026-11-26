@@ -1,0 +1,13 @@
+{
+  "source_file": "3170-137482-0001_34219_hiphop.00039.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Rail transport",
+    "Subway, metro, underground",
+    "Vehicle"
+  ]
+}

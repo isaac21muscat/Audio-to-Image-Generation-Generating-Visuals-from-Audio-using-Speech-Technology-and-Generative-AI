@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122612-0011_118577_jazz.00094.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene rural landscape with a bird perched on a rock, surrounded by a gentle rivulet, with a distant bit of earth visible in the foreground.",
+  "word_count": 26,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

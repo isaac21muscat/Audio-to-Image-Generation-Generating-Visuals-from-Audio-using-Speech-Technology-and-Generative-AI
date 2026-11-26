@@ -1,0 +1,51 @@
+{
+  "source_file": "1089-134686-0000_25907_rock.00022.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He hoped there would be stew for dinner, turnips and carrots and bruised potatoes and fat and mutton pieces to be ladled out in thick, peppered, floured fat and sauce.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Basketball bounce"
+    ],
+    "detections": [
+      {
+        "label": "Basketball bounce",
+        "score": 0.126
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42761051654815674,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.4678705334663391,
+    "entropy": 2.097780373370098,
+    "all_scores": {
+      "disco": 0.4678705334663391,
+      "hiphop": 0.29329144954681396,
+      "reggae": 0.07547470182180405,
+      "rock": 0.06956186890602112,
+      "metal": 0.04474971815943718,
+      "pop": 0.018063174560666084,
+      "blues": 0.013693171553313732,
+      "country": 0.008548113517463207,
+      "jazz": 0.004475622437894344,
+      "classical": 0.004271583631634712
+    }
+  }
+}

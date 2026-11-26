@@ -1,0 +1,38 @@
+{
+  "source_file": "2277-149874-0000_400346_classical.00028.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gargling",
+      "score": 0.6963
+    },
+    {
+      "label": "Drip",
+      "score": 0.2472
+    },
+    {
+      "label": "Water",
+      "score": 0.1535
+    },
+    {
+      "label": "Bathtub (filling or washing)",
+      "score": 0.1221
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1038
+    }
+  ],
+  "keywords": [
+    "Gargling",
+    "Drip",
+    "Water",
+    "Bathtub (filling or washing)",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Bathtub (filling or washing)"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "source_file": "2803-154328-0004_134909_jazz.00014.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "If it is decreed that we die tomorrow, let us die bravely, like Christian men, ready to appear without pair before the Supreme Judge.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Frying (food)",
+        "score": 0.3685
+      },
+      {
+        "label": "Rain on surface",
+        "score": 0.3076
+      },
+      {
+        "label": "Rain",
+        "score": 0.2247
+      },
+      {
+        "label": "Raindrop",
+        "score": 0.2205
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.2204
+      }
+    ],
+    "keywords": [
+      "Frying (food)",
+      "Rain on surface",
+      "Rain",
+      "Raindrop",
+      "Sizzle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3203198214371999,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.64775550365448,
+    "entropy": 1.9098737521476352,
+    "all_scores": {
+      "hiphop": 0.64775550365448,
+      "jazz": 0.08457107096910477,
+      "metal": 0.08450225740671158,
+      "blues": 0.07189719378948212,
+      "reggae": 0.028805775567889214,
+      "classical": 0.02804061956703663,
+      "disco": 0.017524689435958862,
+      "country": 0.012575085274875164,
+      "rock": 0.012426733039319515,
+      "pop": 0.011900979094207287
+    }
+  }
+}

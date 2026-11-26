@@ -1,0 +1,20 @@
+{
+  "source_file": "1462-170142-0019.flac",
+  "model": "Whisper base",
+  "transcription": "At that word, deception, spoken with such self-contempt, the color flashed back into Hilda's face, as suddenly as if she had been struck by a whiplash.",
+  "combined_file": "1462-170142-0019_408391_nomusic.wav",
+  "condition": "clean",
+  "reference": "AT THAT WORD DECEPTION SPOKEN WITH SUCH SELF CONTEMPT THE COLOR FLASHED BACK INTO HILDA'S FACE AS SUDDENLY AS IF SHE HAD BEEN STRUCK BY A WHIPLASH",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 28,
+  "utterance_id": "1462-170142-0019",
+  "speaker_id": "1462",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

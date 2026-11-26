@@ -1,0 +1,14 @@
+{
+  "source_file": "777-126732-0041_392257_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A vehicle sits on a step outside a kitchen door in an urban setting, surrounded by traffic noise and a car in the distance.",
+  "word_count": 24,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

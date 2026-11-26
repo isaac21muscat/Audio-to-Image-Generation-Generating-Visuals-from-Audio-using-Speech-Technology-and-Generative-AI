@@ -1,0 +1,46 @@
+{
+  "combined_file": "8463-294825-0013_274909_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8463-294825-0013.flac",
+    "ground_truth_transcription": "FOR MANY THEN THIS BOOK HAS BEEN A SOURCE OF FASCINATION SURELY ONE OF THE MOST INFLUENTIAL NOVELS EVER WRITTEN AN INSPIRATION FOR SUCH SCIENTISTS AND DISCOVERERS AS ENGINEER SIMON LAKE OCEANOGRAPHER WILLIAM BEEBE POLAR TRAVELER SIR ERNEST SHACKLETON"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "274909.wav",
+    "ground_truth_labels": [
+      "Keys_jangling",
+      "Engine_starting",
+      "Boat_and_Water_vehicle",
+      "Domestic_sounds_and_home_sounds",
+      "Engine",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/03v3yw",
+      "/t/dd00130",
+      "/m/019jd",
+      "/t/dd00071",
+      "/m/02mk9",
+      "/m/07yv9"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 17.64,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 14.458,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

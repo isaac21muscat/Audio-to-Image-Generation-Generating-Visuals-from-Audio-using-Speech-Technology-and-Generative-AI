@@ -1,0 +1,56 @@
+{
+  "source_file": "777-126732-0057_365711_classical.00028.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Her bare feet, as if poked through the bottom of an unadorned sleeve, Calical sack, button tightly at neck and wrists, felt over the rug for the slippers while she looked upward into her husband's face.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "detections": [
+      {
+        "label": "Camera",
+        "score": 0.8865
+      },
+      {
+        "label": "Single-lens reflex camera",
+        "score": 0.3892
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.6479190786679586,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.36123695969581604,
+    "entropy": 2.522378883054325,
+    "all_scores": {
+      "rock": 0.36123695969581604,
+      "blues": 0.21313722431659698,
+      "country": 0.15158790349960327,
+      "reggae": 0.13059811294078827,
+      "disco": 0.06461269408464432,
+      "hiphop": 0.02410825714468956,
+      "metal": 0.01950380951166153,
+      "classical": 0.013993112370371819,
+      "pop": 0.013015047647058964,
+      "jazz": 0.008206803351640701
+    }
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "length": {
+    "prompts": 1000,
+    "mean_words": 40.584,
+    "max_words": 64,
+    "over_50_words": 77,
+    "mean_clip_tokens": 52.888,
+    "max_clip_tokens": 85,
+    "over_77_tokens": 10,
+    "token_counts_of_overlong_prompts": [
+      78,
+      78,
+      79,
+      80,
+      80,
+      80,
+      81,
+      82,
+      85,
+      85
+    ],
+    "with_line_break": 0,
+    "with_preamble": 0,
+    "enclosed_in_quotes": 0
+  },
+  "llm_input": {
+    "prompts_with_reduced_view": 1000,
+    "music_field": {
+      "genre named in input": 664,
+      "{\"genre\": \"unknown\", \"music\": \"present\"}": 145,
+      "{\"music\": \"none\"}": 191
+    },
+    "views_with_unexpected_fields": 0
+  },
+  "checks": {
+    "prompts_checked": 1000,
+    "rule2_acoustic_wording": 45,
+    "no_music_clips": 191,
+    "rule3_music_mentioned": 10,
+    "uncertain_clips": 145,
+    "uncertain_but_genre_named": 1,
+    "accepted_genre_clips": 664,
+    "accepted_genre_stated": 448,
+    "accepted_genre_stated_wrong": 290,
+    "sound_event_mentions_correct": 351,
+    "sound_event_mentions_spurious": 601,
+    "prompts_with_spurious_event": 406,
+    "flagged_cases_saved_to": "evaluation\\images\\prompt_checks_flagged.csv"
+  },
+  "genre_naming": {
+    "accepted": 664,
+    "accepted_correct": 219,
+    "accepted_wrong": 445,
+    "named_when_correct": 153,
+    "named_when_wrong": 295,
+    "accepted_on_no_music_clips": 8,
+    "named_on_no_music_clips": 5,
+    "named_genre_counts": {
+      "hiphop": 154,
+      "rock": 79,
+      "reggae": 66,
+      "metal": 40,
+      "disco": 36,
+      "country": 36,
+      "blues": 23,
+      "pop": 8,
+      "jazz": 6
+    }
+  },
+  "sound_events_overall": {
+    "detections": 2075,
+    "spurious_detections": 1351,
+    "spurious_share": 0.6510843373493976
+  },
+  "flagged": {
+    "music mentioned despite no_music": {
+      "count": 10,
+      "examples": [
+        {
+          "file": "1221-135767-0006_159500_nomusic.wav",
+          "detail": "",
+          "prompt": "A serene forest glade with a mother bird perched on a branch, surrounded by lush greenery and vibrant wildflowers, as she sings a sweet melody with her chick by her side."
+        },
+        {
+          "file": "1919-142785-0011_31615_nomusic.wav",
+          "detail": "",
+          "prompt": "A serene forest glade with a small clearing, surrounded by lush greenery and tall trees, features a bird perched on a branch, singing with open beak, while another bird flies in the distance, chirping and tweeting."
+        },
+        {
+          "file": "2086-149220-0010_14614_nomusic.wav",
+          "detail": "",
+          "prompt": "A serene landscape with a pond or lake in the background, featuring a duck swimming in the water, surrounded by trees and a few birds perched on branches, singing a chorus of chirps, tweets, and quacks."
+        },
+        {
+          "file": "422-122949-0025_340170_nomusic.wav",
+          "detail": "",
+          "prompt": "A serene landscape with a distant road, a lone car passing by in the distance, its sleek silhouette fading into the horizon, amidst a tranquil atmosphere with no discernible music."
+        },
+        {
+          "file": "5338-24640-0008_135447_nomusic.wav",
+          "detail": "",
+          "prompt": "A group of people stand in a vast, open field amidst a rainy day, surrounded by rustling leaves and strong gusts of wind, with no music playing."
+        },
+        {
+          "file": "5338-24640-0009_372871_nomusic.wav",
+          "detail": "",
+          "prompt": "A person stands in a rural landscape, surrounded by rolling hills and trees, with a doorbell ringing in the distance. In the background, a colorful ice cream truck drives down a winding road, its melody fading into the air."
+        },
+        {
+          "file": "5683-32879-0002_427893_nomusic.wav",
+          "detail": "",
+          "prompt": "A woman, Rachel, stands in a doorway, extending her hand in welcome, with a pale smile on her face, amidst a serene garden setting, surrounded by lush greenery and a few birds perched on nearby branches, singing sweet melodies."
+        },
+        {
+          "file": "6319-64726-0019_219627_nomusic.wav",
+          "detail": "",
+          "prompt": "A grand almener stands in a castle chapel, marrying royal lovers, as a violinist and a hoboist play old music on their instruments. In the background, a person breaks a glass, and a door or a glass hits something else, producing a metallic ding."
+        },
+        {
+          "file": "8230-279154-0001_412507_nomusic.wav",
+          "detail": "",
+          "prompt": "A person sits in a quiet room, surrounded by books and a desk, with a faintly visible glass of liquid on the table, as a nearby person discreetly burps, with a subtle, empty space beside them where music would be if it were playing."
+        },
+        {
+          "file": "8555-284449-0000_265044_nomusic.wav",
+          "detail": "",
+          "prompt": "A palace stands before a gathering of blue-clad figures, with a cat, a bill, and a trot nearby. A girl queen watches from within, as a trumpeter plays a blast of notes, and a drummer beats out a rhythm, accompanied by the clashing of cymbals. A person knocks at the palace door."
+        }
+      ]
+    },
+    "acoustic wording (rule 2)": {
+      "count": 45,
+      "examples": [
+        {
+          "file": "1089-134686-0012_34261_disco.00010.wav",
+          "detail": "echoing, sound",
+          "prompt": "A serene, elderly woman sits in a dimly lit, ornate chapel, her frail face illuminated by a soft, ethereal glow. In the background, a skateboarder glides effortlessly across a concrete courtyard, the sound of wheels on pavement echoing through the air."
+        },
+        {
+          "file": "1089-134686-0024_233513_nomusic.wav",
+          "detail": "sound",
+          "prompt": "A dimly lit, ornate altar with a consecrated host at its center, surrounded by a few scattered dishes, pots, and pans, with a small puddle of liquid on the floor nearby, and a dripping sound source, possibly a faucet, in the background."
+        },
+        {
+          "file": "1272-135031-0001_325943_nomusic.wav",
+          "detail": "sound",
+          "prompt": "A room with a dragon, a person named polychrome beside it, and a zipper sound coming from a person wearing clothing, with a nearby figure making a farting sound."
+        },
+        {
+          "file": "1272-141231-0010_403541_country.00060.wav",
+          "detail": "echo",
+          "prompt": "A dimly lit, empty office with rows of cubicles, each with a dark door. A person sits at a desk in one cubicle, and another in a nearby one. A door slams shut, and a person walks away from a nearby cubicle, leaving a faint echo of a \"Thunk\" behind."
+        },
+        {
+          "file": "1284-134647-0007_174628_metal.00021.wav",
+          "detail": "echoes",
+          "prompt": "A dimly lit, ancient temple in the Midia, with a large, imposing stone statue of a serpent in the foreground, its mouth open in a menacing hiss. In the background, a 400-year-old, ornate wooden pulpit stands, with a bishop in a long, flowing robe standing at the lectern, while a drill echoes in the distance."
+        },
+        {
+          "file": "174-84280-0015_367178_nomusic.wav",
+          "detail": "echo",
+          "prompt": "A woman stands in a dimly lit, ornate hallway, surrounded by faded portraits and dusty chandeliers. She sits on a worn, velvet sofa, her face etched with sorrow. Footsteps echo from a nearby corridor, a man's steady pace."
+        }
+      ],
+      "most_common": {
+        "sound": 17,
+        "echoing": 10,
+        "sounds": 9,
+        "echoes": 5,
+        "echo": 4,
+        "listen": 1,
+        "listens": 1,
+        "audible": 1
+      }
+    },
+    "genre named despite uncertain": {
+      "count": 1,
+      "examples": [
+        {
+          "file": "1995-1826-0001_207778_jazz.00093.wav",
+          "detail": "jazz",
+          "prompt": "A dimly lit, humid swamp scene unfolds, with a snake coiled in the foreground, its forked tongue hissing. In the background, a cityscape of Charleston or New Orleans looms, with a jazz band playing an energetic tune, the musicians' faces obscured by the darkness."
+        }
+      ]
+    },
+    "incorrect genre stated in prompt": {
+      "count": 290,
+      "examples": [
+        {
+          "file": "1089-134686-0000_25907_rock.00022.wav",
+          "detail": "stated disco, true rock",
+          "prompt": "A dimly lit kitchen with a warm, golden glow, a large pot simmering on the stovetop. A dog sits by the window, a basketball bounces in the corner. A disco ball spins above the room, casting a kaleidoscope of colors."
+        },
+        {
+          "file": "1089-134686-0020_399302_jazz.00096.wav",
+          "detail": "stated blues, true jazz",
+          "prompt": "A wealthy old man sits in a dimly lit study, surrounded by stacks of gold coins and a grand piano plays a melancholic blues tune in the background."
+        },
+        {
+          "file": "1089-134686-0022_326109_classical.00016.wav",
+          "detail": "stated hiphop, true classical",
+          "prompt": "A serene landscape with a meek figure standing in a lush, green meadow, surrounded by a wooden fence with a sawing machine in the distance, and a wooden object being rubbed in the foreground, with a hip-hop music playlist playing in the background."
+        },
+        {
+          "file": "1089-134686-0023_77527_disco.00010.wav",
+          "detail": "stated hiphop, true disco",
+          "prompt": "A person stands in a bathroom, pouring water from a faucet into a toilet bowl, which is filling with liquid. A toilet flushes in the background. A hip-hop music playlist plays in the room, with a speaker or radio visible in the corner."
+        },
+        {
+          "file": "1089-134691-0008_181896_blues.00036.wav",
+          "detail": "stated country, true blues",
+          "prompt": "A lone figure stands on a windswept beach, gazing out at a procession of people walking by in pairs, their faces weathered and worn. In the distance, a vehicle speeds by, and a runner dashes across the shore, while a country tune plays softly in the background."
+        },
+        {
+          "file": "1188-133604-0000_209526_blues.00082.wav",
+          "detail": "stated rock, true blues",
+          "prompt": "A skateboarder glides on a concrete path, surrounded by a cityscape, with a rock band performing in the background, their energetic crowd cheering and waving their arms."
+        }
+      ]
+    },
+    "spurious sound event in prompt": {
+      "count": 601,
+      "examples": [
+        {
+          "file": "1089-134686-0000_25907_rock.00022.wav",
+          "detail": "Basketball bounce",
+          "prompt": "A dimly lit kitchen with a warm, golden glow, a large pot simmering on the stovetop. A dog sits by the window, a basketball bounces in the corner. A disco ball spins above the room, casting a kaleidoscope of colors."
+        },
+        {
+          "file": "1089-134686-0009_361117_rock.00017.wav",
+          "detail": "Croak",
+          "prompt": "A serene pond scene: a frog sits on a lily pad, its throat open in a deep, resonant croak. In the background, a gentle melody plays, its source a lone musician with an instrument, lost in the peaceful atmosphere."
+        },
+        {
+          "file": "1089-134686-0023_77527_disco.00010.wav",
+          "detail": "Toilet flush",
+          "prompt": "A person stands in a bathroom, pouring water from a faucet into a toilet bowl, which is filling with liquid. A toilet flushes in the background. A hip-hop music playlist plays in the room, with a speaker or radio visible in the corner."
+        },
+        {
+          "file": "1089-134686-0023_77527_disco.00010.wav",
+          "detail": "Water",
+          "prompt": "A person stands in a bathroom, pouring water from a faucet into a toilet bowl, which is filling with liquid. A toilet flushes in the background. A hip-hop music playlist plays in the room, with a speaker or radio visible in the corner."
+        },
+        {
+          "file": "1089-134686-0024_233513_nomusic.wav",
+          "detail": "Dishes, pots, and pans",
+          "prompt": "A dimly lit, ornate altar with a consecrated host at its center, surrounded by a few scattered dishes, pots, and pans, with a small puddle of liquid on the floor nearby, and a dripping sound source, possibly a faucet, in the background."
+        },
+        {
+          "file": "1089-134686-0024_233513_nomusic.wav",
+          "detail": "Liquid",
+          "prompt": "A dimly lit, ornate altar with a consecrated host at its center, surrounded by a few scattered dishes, pots, and pans, with a small puddle of liquid on the floor nearby, and a dripping sound source, possibly a faucet, in the background."
+        }
+      ],
+      "most_common": {
+        "Vehicle": 36,
+        "Water": 35,
+        "Car": 32,
+        "Machine gun": 12,
+        "Typewriter": 11,
+        "Single-lens reflex camera": 11,
+        "Raindrop": 10,
+        "Sheep": 10,
+        "Camera": 9,
+        "Drill": 9,
+        "Dog": 9,
+        "Thunk": 9,
+        "Ratchet": 8,
+        "pawl": 8,
+        "Power tool": 8
+      }
+    }
+  }
+}

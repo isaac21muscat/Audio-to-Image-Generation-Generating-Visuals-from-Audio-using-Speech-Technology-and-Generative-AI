@@ -1,0 +1,14 @@
+{
+  "source_file": "2086-149214-0004_211667_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lone house stands on a street in a bustling urban landscape, surrounded by the sounds of a revving engine, accelerating vehicle, and the hum of city life, with a vehicle parked nearby.",
+  "word_count": 33,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

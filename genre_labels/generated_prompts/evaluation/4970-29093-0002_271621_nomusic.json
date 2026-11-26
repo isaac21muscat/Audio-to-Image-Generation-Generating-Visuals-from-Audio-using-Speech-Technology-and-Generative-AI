@@ -1,0 +1,14 @@
+{
+  "source_file": "4970-29093-0002_271621_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits in a quiet, possibly empty, room, with a book or papers in front of him, as he reads or writes.",
+  "word_count": 23,
+  "clip_tokens": 30,
+  "fits_clip_limit": true
+}

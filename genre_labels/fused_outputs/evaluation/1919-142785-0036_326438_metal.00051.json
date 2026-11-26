@@ -1,0 +1,43 @@
+{
+  "source_file": "1919-142785-0036_326438_metal.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Various dishes are frequently ornamented and garnished with its graceful leaves and these are sometimes boiled in soups, although it is more usually confined in English cookery to the macro sauce as here given.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44487982988357544,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8607881665229797,
+    "entropy": 0.970033807847974,
+    "all_scores": {
+      "hiphop": 0.8607881665229797,
+      "metal": 0.04427455738186836,
+      "reggae": 0.02629980444908142,
+      "disco": 0.01939554698765278,
+      "blues": 0.013928580097854137,
+      "rock": 0.010030915960669518,
+      "jazz": 0.008166961371898651,
+      "country": 0.006754592526704073,
+      "pop": 0.005802387837320566,
+      "classical": 0.0045584202744066715
+    }
+  }
+}

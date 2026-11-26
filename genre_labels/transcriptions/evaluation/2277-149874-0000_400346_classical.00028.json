@@ -1,0 +1,20 @@
+{
+  "source_file": "2277-149874-0000_400346_classical.00028.wav",
+  "model": "Whisper base",
+  "transcription": "Minnes Flat, as the one floor resident apartments were then being called, was in a part of West Van Juren Street inhabited by families of laborers and clerks. Men who had come and were still coming, with the rush of population pouring in at the rate of 50,000 a year.",
+  "combined_file": "2277-149874-0000_400346_classical.00028.wav",
+  "condition": "evaluation",
+  "reference": "MINNIE'S FLAT AS THE ONE FLOOR RESIDENT APARTMENTS WERE THEN BEING CALLED WAS IN A PART OF WEST VAN BUREN STREET INHABITED BY FAMILIES OF LABOURERS AND CLERKS MEN WHO HAD COME AND WERE STILL COMING WITH THE RUSH OF POPULATION POURING IN AT THE RATE OF FIFTY THOUSAND A YEAR",
+  "wer": 0.058823529411764705,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 48,
+  "reference_words": 51,
+  "utterance_id": "2277-149874-0000",
+  "speaker_id": "2277",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

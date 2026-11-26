@@ -1,0 +1,56 @@
+{
+  "source_file": "2428-83699-0000_185045_disco.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I imagine there were several kinds of old-fashioned Christmas's, but it could hardly be worse than a chop at my chambers, or horror or horrors at the club, where my cousin Lucy's notion of what she calls the festive season.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Coin (dropping)",
+      "Cash register"
+    ],
+    "detections": [
+      {
+        "label": "Coin (dropping)",
+        "score": 0.3984
+      },
+      {
+        "label": "Cash register",
+        "score": 0.1457
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3785400688648224,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5159050822257996,
+    "entropy": 1.9259456493913178,
+    "all_scores": {
+      "hiphop": 0.5159050822257996,
+      "disco": 0.2119455635547638,
+      "reggae": 0.18713825941085815,
+      "rock": 0.033707719296216965,
+      "blues": 0.01596013270318508,
+      "pop": 0.009779767133295536,
+      "metal": 0.009702103212475777,
+      "country": 0.00954461470246315,
+      "jazz": 0.004002956673502922,
+      "classical": 0.0023137503303587437
+    }
+  }
+}

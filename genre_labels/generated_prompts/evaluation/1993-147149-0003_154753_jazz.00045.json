@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0003_154753_jazz.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a room with a wooden board, a door, and power windows, surrounded by a subtle jazz atmosphere with a hint of a thunk sound.",
+  "word_count": 28,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

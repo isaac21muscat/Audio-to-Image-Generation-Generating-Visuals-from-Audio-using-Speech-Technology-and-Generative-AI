@@ -1,0 +1,43 @@
+{
+  "source_file": "3575-170457-0026_195581_blues.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "P.S. Pricer excuse me for writing to you second time. I could not help writing. Partly to tell you how thankful I am for your kindness. And partly to let you know that your advice shall not be wasted. However, sorefully and reluctantly it may be at first followed. C.B.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5027977923552195,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.44249406456947327,
+    "entropy": 2.4707906741962504,
+    "all_scores": {
+      "hiphop": 0.44249406456947327,
+      "metal": 0.14067146182060242,
+      "rock": 0.1289130598306656,
+      "disco": 0.1114189475774765,
+      "reggae": 0.05677688494324684,
+      "country": 0.04951271787285805,
+      "blues": 0.045187387615442276,
+      "pop": 0.015308191999793053,
+      "classical": 0.00520867295563221,
+      "jazz": 0.004508601035922766
+    }
+  }
+}

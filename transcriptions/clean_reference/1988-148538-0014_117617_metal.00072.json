@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-148538-0014.flac",
+  "model": "Whisper base",
+  "transcription": "When an aristocracy carries on the public affairs, its national pride naturally assumes this reserved, indifferent, and haughty form, which is imitated by all the other classes of the nation.",
+  "combined_file": "1988-148538-0014_117617_metal.00072.wav",
+  "condition": "clean",
+  "reference": "WHEN AN ARISTOCRACY CARRIES ON THE PUBLIC AFFAIRS ITS NATIONAL PRIDE NATURALLY ASSUMES THIS RESERVED INDIFFERENT AND HAUGHTY FORM WHICH IS IMITATED BY ALL THE OTHER CLASSES OF THE NATION",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 30,
+  "utterance_id": "1988-148538-0014",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

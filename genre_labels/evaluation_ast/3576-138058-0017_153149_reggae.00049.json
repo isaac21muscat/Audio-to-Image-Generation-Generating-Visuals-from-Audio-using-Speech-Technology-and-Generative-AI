@@ -1,0 +1,32 @@
+{
+  "source_file": "3576-138058-0017_153149_reggae.00049.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "uncertain",
+  "music_presence": 0.40719491243362427,
+  "music_detected": true,
+  "top_genre": null,
+  "raw_top_genre": "jazz",
+  "confidence": 0.37361462025472486,
+  "entropy": 2.6399134566436455,
+  "all_scores": {
+    "jazz": 0.37361462025472486,
+    "country": 0.16689697376332657,
+    "blues": 0.16031417156212838,
+    "pop": 0.12509768694125556,
+    "rock": 0.04590159202092447,
+    "reggae": 0.0303404671847764,
+    "hiphop": 0.02790268397414668,
+    "metal": 0.02556955506943321,
+    "classical": 0.02497821917020273,
+    "disco": 0.019384030059081375
+  },
+  "true_is_music": true,
+  "true_genre": "reggae"
+}

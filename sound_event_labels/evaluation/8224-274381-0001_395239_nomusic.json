@@ -1,0 +1,24 @@
+{
+  "source_file": "8224-274381-0001_395239_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Typing",
+      "score": 0.8948
+    },
+    {
+      "label": "Computer keyboard",
+      "score": 0.8298
+    }
+  ],
+  "keywords": [
+    "Typing",
+    "Computer keyboard"
+  ],
+  "reference": [
+    "Computer keyboard",
+    "Typing"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "source_file": "3853-163249-0014_98936_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "David was sober enough now and went about his work with a grim set to his lips and to spark in his eyes that made the three women look at one another pale with unspoken apprehension.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thump, thud",
+        "score": 0.3338
+      },
+      {
+        "label": "Bouncing",
+        "score": 0.1802
+      },
+      {
+        "label": "Thunk",
+        "score": 0.1749
+      },
+      {
+        "label": "Knock",
+        "score": 0.1139
+      },
+      {
+        "label": "Slam",
+        "score": 0.1124
+      },
+      {
+        "label": "Tap",
+        "score": 0.111
+      }
+    ],
+    "keywords": [
+      "Thump, thud",
+      "Bouncing",
+      "Thunk",
+      "Knock",
+      "Slam",
+      "Tap"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.060955055678884186,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source_file": "8224-274381-0012_382634_classical.00000.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Hiss",
+      "score": 0.1943
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.1777
+    },
+    {
+      "label": "Steam",
+      "score": 0.1237
+    },
+    {
+      "label": "Snake",
+      "score": 0.1111
+    }
+  ],
+  "keywords": [
+    "Hiss",
+    "Sizzle",
+    "Steam",
+    "Snake"
+  ],
+  "reference": [
+    "Hiss"
+  ]
+}

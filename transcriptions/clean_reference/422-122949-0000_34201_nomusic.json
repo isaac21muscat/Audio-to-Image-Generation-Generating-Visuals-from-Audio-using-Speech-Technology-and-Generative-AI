@@ -1,0 +1,20 @@
+{
+  "source_file": "422-122949-0000.flac",
+  "model": "Whisper base",
+  "transcription": "Every elevation of the type man has hitherto been the work of an aristocratic society, and so it will always be, a society believing in a long scale of gradations of rank and differences of worth among human beings, and requiring slavery in some form or other.",
+  "combined_file": "422-122949-0000_34201_nomusic.wav",
+  "condition": "clean",
+  "reference": "EVERY ELEVATION OF THE TYPE MAN HAS HITHERTO BEEN THE WORK OF AN ARISTOCRATIC SOCIETY AND SO IT WILL ALWAYS BE A SOCIETY BELIEVING IN A LONG SCALE OF GRADATIONS OF RANK AND DIFFERENCES OF WORTH AMONG HUMAN BEINGS AND REQUIRING SLAVERY IN SOME FORM OR OTHER",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 47,
+  "utterance_id": "422-122949-0000",
+  "speaker_id": "422",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

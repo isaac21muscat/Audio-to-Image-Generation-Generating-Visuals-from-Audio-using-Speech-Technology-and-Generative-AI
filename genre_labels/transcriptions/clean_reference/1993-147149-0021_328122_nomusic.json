@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147149-0021.flac",
+  "model": "Whisper base",
+  "transcription": "He remained upstairs until after the early dawn showed Mary that she need have no fear of going home through the deserted and quiet streets to try and get a little sleep before work hour.",
+  "combined_file": "1993-147149-0021_328122_nomusic.wav",
+  "condition": "clean",
+  "reference": "HE REMAINED UP STAIRS UNTIL AFTER THE EARLY DAWN SHOWED MARY THAT SHE NEED HAVE NO FEAR OF GOING HOME THROUGH THE DESERTED AND QUIET STREETS TO TRY AND GET A LITTLE SLEEP BEFORE WORK HOUR",
+  "wer": 0.05555555555555555,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "1993-147149-0021",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

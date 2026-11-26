@@ -1,0 +1,19 @@
+{
+  "source_file": "2412-153954-0009_318829_classical.00028.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Snicker",
+      "score": 0.1218
+    }
+  ],
+  "keywords": [
+    "Snicker"
+  ],
+  "reference": [
+    "Chuckle, chortle",
+    "Laughter"
+  ]
+}

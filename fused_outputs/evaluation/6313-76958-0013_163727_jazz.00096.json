@@ -1,0 +1,61 @@
+{
+  "source_file": "6313-76958-0013_163727_jazz.00096.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The horses of the octane saved those that were on night duty and two or three others that had developed a habit of straining had been turned to loops early in the evening for animals on the trail or seldom to take down.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Livestock, farm animals, working animals",
+      "Moo",
+      "Cattle, bovinae"
+    ],
+    "detections": [
+      {
+        "label": "Livestock, farm animals, working animals",
+        "score": 0.353
+      },
+      {
+        "label": "Moo",
+        "score": 0.2365
+      },
+      {
+        "label": "Cattle, bovinae",
+        "score": 0.2207
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.34330259760220844,
+    "music_detected": true,
+    "top_genre": "jazz",
+    "raw_top_genre": "jazz",
+    "confidence": 0.911746621131897,
+    "entropy": 0.6608976577082566,
+    "all_scores": {
+      "jazz": 0.911746621131897,
+      "blues": 0.03057895600795746,
+      "classical": 0.018693696707487106,
+      "reggae": 0.012592257931828499,
+      "hiphop": 0.00997745431959629,
+      "pop": 0.0066062575206160545,
+      "country": 0.0034112234134227037,
+      "disco": 0.0025021852925419807,
+      "rock": 0.0022645643912255764,
+      "metal": 0.0016268518520519137
+    }
+  }
+}

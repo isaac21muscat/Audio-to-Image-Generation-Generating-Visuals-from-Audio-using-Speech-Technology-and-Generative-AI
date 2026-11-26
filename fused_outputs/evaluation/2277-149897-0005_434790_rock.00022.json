@@ -1,0 +1,44 @@
+{
+  "source_file": "2277-149897-0005_434790_rock.00022.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was with great opposition after two or three hours of the most urgent mental affirmation in trial. That at last he got a envelope placed in as the recessed amount and slowly sealed it up.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.43294890721638996,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3709960877895355,
+    "entropy": 2.331840998110022,
+    "all_scores": {
+      "rock": 0.3709960877895355,
+      "pop": 0.22297734022140503,
+      "disco": 0.22058488428592682,
+      "country": 0.10323944687843323,
+      "reggae": 0.024281179532408714,
+      "classical": 0.0182176623493433,
+      "metal": 0.012386648915708065,
+      "hiphop": 0.00935598649084568,
+      "blues": 0.009096324443817139,
+      "jazz": 0.008864431641995907
+    }
+  }
+}

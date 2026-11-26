@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0043_366738_pop.00088.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a kitchen, whisking an egg in a large mixing bowl, surrounded by a wooden table, a window, and a few kitchen utensils and ingredients, including a sugar bowl, a butter dish, and a bag of flour.",
+  "word_count": 40,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

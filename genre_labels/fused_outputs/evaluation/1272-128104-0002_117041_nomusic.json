@@ -1,0 +1,49 @@
+{
+  "source_file": "1272-128104-0002_117041_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He tells us that at this festive season of the year, with Christmas and roast beef looming before us, Simmelies drawn from eating and its results occur most readily to the mind.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Alarm clock",
+        "score": 0.5289
+      },
+      {
+        "label": "Alarm",
+        "score": 0.3634
+      },
+      {
+        "label": "Telephone bell ringing",
+        "score": 0.2357
+      }
+    ],
+    "keywords": [
+      "Alarm clock",
+      "Alarm",
+      "Telephone bell ringing"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.011961249945064386,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-134647-0002.flac",
+  "model": "Whisper base",
+  "transcription": "But this inestimable privilege was soon violated with the knowledge of truth, the emperor imbibed the maxims of persecution, and the sects which descended from the Catholic Church were afflicted and oppressed by the triumph of Christianity.",
+  "combined_file": "1284-134647-0002_185631_jazz.00045.wav",
+  "condition": "clean",
+  "reference": "BUT THIS INESTIMABLE PRIVILEGE WAS SOON VIOLATED WITH THE KNOWLEDGE OF TRUTH THE EMPEROR IMBIBED THE MAXIMS OF PERSECUTION AND THE SECTS WHICH DISSENTED FROM THE CATHOLIC CHURCH WERE AFFLICTED AND OPPRESSED BY THE TRIUMPH OF CHRISTIANITY",
+  "wer": 0.02702702702702703,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 37,
+  "utterance_id": "1284-134647-0002",
+  "speaker_id": "1284",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

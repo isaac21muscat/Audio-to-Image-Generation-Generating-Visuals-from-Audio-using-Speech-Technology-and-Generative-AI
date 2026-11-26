@@ -1,0 +1,12 @@
+{
+  "source_file": "1320-122617-0035_164033_metal.00063.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Alarm",
+    "Telephone"
+  ]
+}

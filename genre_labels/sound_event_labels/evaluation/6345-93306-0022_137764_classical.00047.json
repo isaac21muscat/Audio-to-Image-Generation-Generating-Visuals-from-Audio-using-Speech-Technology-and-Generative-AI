@@ -1,0 +1,49 @@
+{
+  "source_file": "6345-93306-0022_137764_classical.00047.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Duck",
+      "score": 0.3639
+    },
+    {
+      "label": "Honk",
+      "score": 0.326
+    },
+    {
+      "label": "Goose",
+      "score": 0.2783
+    },
+    {
+      "label": "Quack",
+      "score": 0.2418
+    },
+    {
+      "label": "Fowl",
+      "score": 0.2406
+    },
+    {
+      "label": "Animal",
+      "score": 0.1244
+    }
+  ],
+  "keywords": [
+    "Duck",
+    "Honk",
+    "Goose",
+    "Quack",
+    "Fowl",
+    "Animal"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Fowl",
+    "Livestock, farm animals, working animals",
+    "Wild animals"
+  ]
+}

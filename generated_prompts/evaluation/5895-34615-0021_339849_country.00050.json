@@ -1,0 +1,14 @@
+{
+  "source_file": "5895-34615-0021_339849_country.00050.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a room, surrounded by a single-lens reflex camera and a camera, with a book or text in their hand, set against a neutral background.",
+  "word_count": 28,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

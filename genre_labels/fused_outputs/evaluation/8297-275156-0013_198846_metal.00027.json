@@ -1,0 +1,55 @@
+{
+  "source_file": "8297-275156-0013_198846_metal.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But it might perhaps be excusable to infer that the marriage had not yet been decided on, and that the captain's proposals were still waiting for patterns for flight.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2964
+      },
+      {
+        "label": "Car",
+        "score": 0.1913
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48817060391108197,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.4055619537830353,
+    "entropy": 2.2847610693964375,
+    "all_scores": {
+      "metal": 0.4055619537830353,
+      "rock": 0.2961645722389221,
+      "country": 0.10790009051561356,
+      "blues": 0.09077566117048264,
+      "hiphop": 0.027985788881778717,
+      "classical": 0.0233401358127594,
+      "disco": 0.016981936991214752,
+      "pop": 0.012667781673371792,
+      "reggae": 0.010644846595823765,
+      "jazz": 0.007977179251611233
+    }
+  }
+}

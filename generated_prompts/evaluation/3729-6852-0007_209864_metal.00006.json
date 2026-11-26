@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0007_209864_metal.00006.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman, likely in her 60s, stands on a dimly lit stage, surrounded by a minimalist backdrop, with a hint of a comedy club atmosphere. In the foreground, a spotlight shines on her, and her mouth is open in a loud yell.",
+  "word_count": 42,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

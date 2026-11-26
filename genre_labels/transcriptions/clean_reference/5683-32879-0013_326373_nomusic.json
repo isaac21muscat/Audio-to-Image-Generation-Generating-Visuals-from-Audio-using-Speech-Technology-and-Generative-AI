@@ -1,0 +1,20 @@
+{
+  "source_file": "5683-32879-0013.flac",
+  "model": "Whisper base",
+  "transcription": "Chelford had a note from Mr. Wilder this morning, another note, his coming delayed, and something of his having to see some person who was abroad continued Dorcas after a little pause.",
+  "combined_file": "5683-32879-0013_326373_nomusic.wav",
+  "condition": "clean",
+  "reference": "CHELFORD HAD A NOTE FROM MISTER WYLDER THIS MORNING ANOTHER NOTE HIS COMING DELAYED AND SOMETHING OF HIS HAVING TO SEE SOME PERSON WHO IS ABROAD CONTINUED DORCAS AFTER A LITTLE PAUSE",
+  "wer": 0.0625,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 32,
+  "utterance_id": "5683-32879-0013",
+  "speaker_id": "5683",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2428-83705-0026_381944_jazz.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a plain environment, speaking to an unseen audience. Nearby, a sheep bleats, a baby cries, and a goat grazes in the distance.",
+  "word_count": 26,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

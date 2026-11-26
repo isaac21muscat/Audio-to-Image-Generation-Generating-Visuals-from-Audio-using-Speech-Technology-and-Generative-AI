@@ -1,0 +1,56 @@
+{
+  "source_file": "61-70970-0004_44774_hiphop.00068.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But take it whilst I live and wear monthly shades shield in the days when my eyes can be rejoiced by so brave a sight For you will never disgrace our Dutch and I warrant me",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2037
+      },
+      {
+        "label": "Car",
+        "score": 0.153
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4522900382677714,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.49257978796958923,
+    "entropy": 1.8784241529303096,
+    "all_scores": {
+      "rock": 0.49257978796958923,
+      "country": 0.3543996214866638,
+      "disco": 0.03406878560781479,
+      "blues": 0.026386193931102753,
+      "reggae": 0.024215683341026306,
+      "pop": 0.02156410925090313,
+      "metal": 0.01710718311369419,
+      "hiphop": 0.015592825599014759,
+      "classical": 0.011156709864735603,
+      "jazz": 0.0029292351100593805
+    }
+  }
+}

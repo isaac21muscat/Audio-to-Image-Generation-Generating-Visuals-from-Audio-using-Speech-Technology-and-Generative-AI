@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28240-0021.flac",
+  "model": "Whisper base",
+  "transcription": "Before starting, it was indispensable that the engine of the Dobrinas should be repaired. To sail under Canvas only would, in contrary wins and rough seas, be both tedious and difficult.",
+  "combined_file": "5105-28240-0021_191117_country.00060.wav",
+  "condition": "clean",
+  "reference": "BEFORE STARTING IT WAS INDISPENSABLE THAT THE ENGINE OF THE DOBRYNA SHOULD BE REPAIRED TO SAIL UNDER CANVAS ONLY WOULD IN CONTRARY WINDS AND ROUGH SEAS BE BOTH TEDIOUS AND DIFFICULT",
+  "wer": 0.06451612903225806,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "5105-28240-0021",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

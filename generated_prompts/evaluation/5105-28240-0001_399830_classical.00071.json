@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28240-0001_399830_classical.00071.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene coastal landscape with a distant ship on the horizon, its top mast visible above the waves. In the foreground, a person stands with their fingers snapping in a lively, rhythmic motion, surrounded by a subtle, atmospheric glow.",
+  "word_count": 39,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

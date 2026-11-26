@@ -1,0 +1,14 @@
+{
+  "source_file": "2035-152373-0011_321594_rock.00078.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A barren rock landscape with a monastic village, featuring a rowboat on a serene lake, surrounded by a vehicle and a splash of water in the distance, set against a backdrop of a misty, atmospheric sky.",
+  "word_count": 36,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

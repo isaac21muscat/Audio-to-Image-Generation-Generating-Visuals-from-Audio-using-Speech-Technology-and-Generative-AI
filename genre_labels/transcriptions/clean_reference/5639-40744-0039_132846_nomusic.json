@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0039.flac",
+  "model": "Whisper base",
+  "transcription": "When she came to her senses and blushing to find herself in Rudolfo's arms, would have disengaged herself. No, Senora, he said. That must not be, strive not to withdraw from the arms of him who holds you in his soul.",
+  "combined_file": "5639-40744-0039_132846_nomusic.wav",
+  "condition": "clean",
+  "reference": "WHEN SHE CAME TO HER SENSES AND BLUSHING TO FIND HERSELF IN RODOLFO'S ARMS WOULD HAVE DISENGAGED HERSELF NO SENORA HE SAID THAT MUST NOT BE STRIVE NOT TO WITHDRAW FROM THE ARMS OF HIM WHO HOLDS YOU IN HIS SOUL",
+  "wer": 0.023809523809523808,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 42,
+  "utterance_id": "5639-40744-0039",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

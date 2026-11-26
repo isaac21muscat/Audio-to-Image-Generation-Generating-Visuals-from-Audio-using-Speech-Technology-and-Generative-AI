@@ -1,0 +1,29 @@
+{
+  "source_file": "Test Clip 1.wav",
+  "prompt_source": "llm",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "llm_input": {
+    "speech": "The distratched doctor approached with the indifference of a man accustomed to spend half his time amongst the dead, he then lifted the sheep which was placed over the face and just unclayed to the lips.",
+    "sound_events": [
+      "Train",
+      "Vehicle",
+      "Rail transport",
+      "Railroad car, train wagon",
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, abandoned railway platform, with a lone figure, a doctor, standing over a sheep-covered corpse, amidst a distant train and skateboard sounds, under a faintly lit, atmospheric sky, with a rock band performing in the background.",
+  "word_count": 38,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,23 @@
+{
+  "source_file": "7176-88083-0007_48189_country.00060.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.5691
+    },
+    {
+      "label": "Rattle",
+      "score": 0.5479
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)",
+    "Rattle"
+  ],
+  "reference": [
+    "Keys jangling"
+  ]
+}

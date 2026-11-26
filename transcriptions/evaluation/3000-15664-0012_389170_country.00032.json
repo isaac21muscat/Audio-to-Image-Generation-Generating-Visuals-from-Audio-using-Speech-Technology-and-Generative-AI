@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0012_389170_country.00032.wav",
+  "model": "Whisper base",
+  "transcription": "Then the shunning of the wet leaves is delightful, and the steamy fragrance and the burst of bird song from the multitude of thrushes and and fences and warblers that have nests in the shopper out.",
+  "combined_file": "3000-15664-0012_389170_country.00032.wav",
+  "condition": "evaluation",
+  "reference": "THEN THE SHINING OF THE WET LEAVES IS DELIGHTFUL AND THE STEAMY FRAGRANCE AND THE BURST OF BIRD SONG FROM A MULTITUDE OF THRUSHES AND FINCHES AND WARBLERS THAT HAVE NESTS IN THE CHAPARRAL",
+  "wer": 0.17647058823529413,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 30,
+  "reference_words": 34,
+  "utterance_id": "3000-15664-0012",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

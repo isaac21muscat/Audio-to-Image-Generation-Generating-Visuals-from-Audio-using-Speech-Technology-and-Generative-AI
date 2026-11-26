@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-284437-0020.flac",
+  "model": "Whisper base",
+  "transcription": "Therefore, I am a mere agent to direct the laws, which are the will of the people, and I'm only a public servant obliged constantly to guard the welfare of my subjects.",
+  "combined_file": "5338-284437-0020_144115_metal.00036.wav",
+  "condition": "clean",
+  "reference": "THEREFORE I AM A MERE AGENT TO DIRECT THE LAWS WHICH ARE THE WILL OF THE PEOPLE AND AM ONLY A PUBLIC SERVANT OBLIGED CONSTANTLY TO GUARD THE WELFARE OF MY SUBJECTS",
+  "wer": 0.03125,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "5338-284437-0020",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

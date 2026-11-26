@@ -1,0 +1,65 @@
+{
+  "source_file": "237-134493-0003_403890_classical.00035.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "From the graveyard gate, one can count, the dozen galley painted farmhouses. The gilded weather veins on the big red barns wink at each other across the green and brown and yellow fields.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Bird",
+        "score": 0.4774
+      },
+      {
+        "label": "Chirp, tweet",
+        "score": 0.316
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.3083
+      },
+      {
+        "label": "Squawk",
+        "score": 0.2892
+      }
+    ],
+    "keywords": [
+      "Bird",
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Squawk"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.39138736327489215,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.7800323963165283,
+    "entropy": 1.3121758037714613,
+    "all_scores": {
+      "blues": 0.7800323963165283,
+      "reggae": 0.07357872277498245,
+      "country": 0.05414007976651192,
+      "hiphop": 0.034306567162275314,
+      "rock": 0.023274054750800133,
+      "jazz": 0.017908265814185143,
+      "disco": 0.005896087270230055,
+      "metal": 0.005485978443175554,
+      "pop": 0.00296972063370049,
+      "classical": 0.002408095169812441
+    }
+  }
+}

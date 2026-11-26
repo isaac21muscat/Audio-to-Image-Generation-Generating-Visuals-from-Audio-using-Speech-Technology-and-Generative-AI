@@ -1,0 +1,60 @@
+{
+  "source_file": "5895-34622-0022_365372_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "This opening looked for all the world like a mouth of hell. In the words of the itinerant Puritan preachers, who turned away from it with horror.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Animal",
+      "Grunt",
+      "Domestic animals, pets",
+      "Dog",
+      "Oink"
+    ],
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.488
+      },
+      {
+        "label": "Grunt",
+        "score": 0.3228
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.1835
+      },
+      {
+        "label": "Dog",
+        "score": 0.1343
+      },
+      {
+        "label": "Oink",
+        "score": 0.1288
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005756867351010442,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2086-149220-0011_353086_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The distinguishing mark of the hymns was a crest of lamentably scanty growth in these latter days, but so oddly and wickedly analogous to Hebsit's turbine that Phoebe, to the poignant distress of her conscience but inevitably, was led to fancy a general resemblance but tricks these follow in biped and her respectable relative.",
+  "combined_file": "2086-149220-0011_353086_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE DISTINGUISHING MARK OF THE HENS WAS A CREST OF LAMENTABLY SCANTY GROWTH IN THESE LATTER DAYS BUT SO ODDLY AND WICKEDLY ANALOGOUS TO HEPZIBAH'S TURBAN THAT PHOEBE TO THE POIGNANT DISTRESS OF HER CONSCIENCE BUT INEVITABLY WAS LED TO FANCY A GENERAL RESEMBLANCE BETWIXT THESE FORLORN BIPEDS AND HER RESPECTABLE RELATIVE",
+  "wer": 0.1509433962264151,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 47,
+  "reference_words": 53,
+  "utterance_id": "2086-149220-0011",
+  "speaker_id": "2086",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

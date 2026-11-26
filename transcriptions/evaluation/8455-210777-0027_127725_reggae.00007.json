@@ -1,0 +1,20 @@
+{
+  "source_file": "8455-210777-0027_127725_reggae.00007.wav",
+  "model": "Whisper base",
+  "transcription": "When this captain should have taken himself and his vessel back to England, I would retire to a small farm, which I possessed at the furthest side of the island, and there in seclusion would I end my days.",
+  "combined_file": "8455-210777-0027_127725_reggae.00007.wav",
+  "condition": "evaluation",
+  "reference": "WHEN THIS CAPTAIN SHOULD HAVE TAKEN HIMSELF AND HIS VESSEL BACK TO ENGLAND I WOULD RETIRE TO A SMALL FARM WHICH I POSSESSED AT THE FARTHEST SIDE OF THE ISLAND AND THERE IN SECLUSION WOULD I END MY DAYS",
+  "wer": 0.02564102564102564,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 39,
+  "utterance_id": "8455-210777-0027",
+  "speaker_id": "8455",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

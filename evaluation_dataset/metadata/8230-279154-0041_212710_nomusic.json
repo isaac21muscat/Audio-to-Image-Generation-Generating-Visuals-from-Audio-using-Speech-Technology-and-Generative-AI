@@ -1,0 +1,38 @@
+{
+  "combined_file": "8230-279154-0041_212710_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8230-279154-0041.flac",
+    "ground_truth_transcription": "THE DEFINITION OF MY EXPERIENCE IS DIFFICULT BROADLY SPEAKING IT IS EVERYTHING THAT IS CONNECTED WITH WHAT I AM EXPERIENCING NOW BY CERTAIN LINKS OF WHICH THE VARIOUS FORMS OF MEMORY ARE AMONG THE MOST IMPORTANT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "212710.wav",
+    "ground_truth_labels": [
+      "Screaming",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/03qc9zr",
+      "/m/09l8g"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 14.945,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 3.417,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -1.546
+  }
+}

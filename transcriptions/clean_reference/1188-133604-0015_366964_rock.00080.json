@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0015.flac",
+  "model": "Whisper base",
+  "transcription": "The law of that school is that everything shall be seen clearly, or at least only in such mist or faintness as shall be delightful. And I have no doubt that the best introduction to it would be the elementary practice of painting every study on a golden ground.",
+  "combined_file": "1188-133604-0015_366964_rock.00080.wav",
+  "condition": "clean",
+  "reference": "THE LAW OF THAT SCHOOL IS THAT EVERYTHING SHALL BE SEEN CLEARLY OR AT LEAST ONLY IN SUCH MIST OR FAINTNESS AS SHALL BE DELIGHTFUL AND I HAVE NO DOUBT THAT THE BEST INTRODUCTION TO IT WOULD BE THE ELEMENTARY PRACTICE OF PAINTING EVERY STUDY ON A GOLDEN GROUND",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 49,
+  "utterance_id": "1188-133604-0015",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,71 @@
+{
+  "source_file": "6930-75918-0001_120017_metal.00014.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The English forwarded to the French baskets of flowers of which they had made a plentiful provision to greet the arrival of the young princess. The French in return invited the English to a supper, which was to be given the next day.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cat",
+      "Domestic animals, pets",
+      "Meow",
+      "Animal",
+      "Caterwaul"
+    ],
+    "detections": [
+      {
+        "label": "Cat",
+        "score": 0.9351
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.9175
+      },
+      {
+        "label": "Meow",
+        "score": 0.906
+      },
+      {
+        "label": "Animal",
+        "score": 0.8953
+      },
+      {
+        "label": "Caterwaul",
+        "score": 0.5191
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5036974747975668,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.7138595581054688,
+    "entropy": 1.436179283510549,
+    "all_scores": {
+      "country": 0.7138595581054688,
+      "rock": 0.16604439914226532,
+      "blues": 0.050718192011117935,
+      "classical": 0.019328217953443527,
+      "metal": 0.01864350214600563,
+      "pop": 0.013188958168029785,
+      "hiphop": 0.0056847333908081055,
+      "reggae": 0.005016494542360306,
+      "disco": 0.003921444993466139,
+      "jazz": 0.0035944986157119274
+    }
+  }
+}

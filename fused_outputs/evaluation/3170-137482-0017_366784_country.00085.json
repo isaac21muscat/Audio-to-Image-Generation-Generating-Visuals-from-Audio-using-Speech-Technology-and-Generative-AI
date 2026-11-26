@@ -1,0 +1,66 @@
+{
+  "source_file": "3170-137482-0017_366784_country.00085.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It went on to say that the two men who had carried her off had taken her to such a place where they had an hour later Been met by the other six and that they had all repaired to the two swords where they had spent an hour in drinking",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cat",
+      "Animal",
+      "Meow",
+      "Domestic animals, pets"
+    ],
+    "detections": [
+      {
+        "label": "Cat",
+        "score": 0.2241
+      },
+      {
+        "label": "Animal",
+        "score": 0.1917
+      },
+      {
+        "label": "Meow",
+        "score": 0.1432
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.1265
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4222048719724019,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.41654378175735474,
+    "entropy": 2.226426505584844,
+    "all_scores": {
+      "country": 0.41654378175735474,
+      "blues": 0.2867290675640106,
+      "rock": 0.13891415297985077,
+      "reggae": 0.053954530507326126,
+      "hiphop": 0.05285365879535675,
+      "metal": 0.012508420273661613,
+      "disco": 0.012137786485254765,
+      "classical": 0.009054308757185936,
+      "pop": 0.008942537009716034,
+      "jazz": 0.008361736312508583
+    }
+  }
+}

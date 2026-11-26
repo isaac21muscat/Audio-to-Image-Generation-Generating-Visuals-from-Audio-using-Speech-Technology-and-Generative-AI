@@ -1,0 +1,14 @@
+{
+  "source_file": "2094-142345-0038_51058_rock.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a quiet house, surrounded by a camera, scissors, and a tick on a windowsill. A child, likely little toddy, cries in the background, while a gentle blues melody plays softly in the distance.",
+  "word_count": 37,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

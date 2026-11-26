@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0002_268148_jazz.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval-style cave entrance, with a woman in a traditional country dress dancing and riding a large, loud bird, set against a misty, atmospheric backdrop, with a hint of a grand, ornate building in the distance.",
+  "word_count": 36,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

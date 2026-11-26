@@ -1,0 +1,70 @@
+{
+  "source_file": "1993-147149-0021_328122_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He remained upstairs until after the early dawn showed Mary that she need have no fear of going home through the deserted and quiet streets to try and get a little sleep before work out.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Engine starting",
+      "Engine",
+      "Vehicle",
+      "Medium engine (mid frequency)",
+      "Idling",
+      "Car",
+      "Engine knocking"
+    ],
+    "detections": [
+      {
+        "label": "Engine starting",
+        "score": 0.8387
+      },
+      {
+        "label": "Engine",
+        "score": 0.7125
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.7102
+      },
+      {
+        "label": "Medium engine (mid frequency)",
+        "score": 0.2991
+      },
+      {
+        "label": "Idling",
+        "score": 0.2484
+      },
+      {
+        "label": "Car",
+        "score": 0.2229
+      },
+      {
+        "label": "Engine knocking",
+        "score": 0.148
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.008059094194322824,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

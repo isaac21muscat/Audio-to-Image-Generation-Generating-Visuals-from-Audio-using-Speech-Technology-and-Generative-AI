@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0021_328122_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A deserted street scene at early dawn, with a parked car idling in the distance, its engine purring softly, a vehicle nearby, and a person standing on the sidewalk, looking up at a house.",
+  "word_count": 34,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

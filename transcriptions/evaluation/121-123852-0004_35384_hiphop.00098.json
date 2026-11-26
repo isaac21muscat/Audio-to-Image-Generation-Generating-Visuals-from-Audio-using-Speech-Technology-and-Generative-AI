@@ -1,0 +1,20 @@
+{
+  "source_file": "121-123852-0004_35384_hiphop.00098.wav",
+  "model": "Whisper base",
+  "transcription": "My heart doth plead that thou in him doth lie. A closet never pierced with crystal eyes. But the defendant doth that plea denied, and says in him thy fair appearance lies.",
+  "combined_file": "121-123852-0004_35384_hiphop.00098.wav",
+  "condition": "evaluation",
+  "reference": "MY HEART DOTH PLEAD THAT THOU IN HIM DOST LIE A CLOSET NEVER PIERC'D WITH CRYSTAL EYES BUT THE DEFENDANT DOTH THAT PLEA DENY AND SAYS IN HIM THY FAIR APPEARANCE LIES",
+  "wer": 0.12121212121212122,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 33,
+  "utterance_id": "121-123852-0004",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

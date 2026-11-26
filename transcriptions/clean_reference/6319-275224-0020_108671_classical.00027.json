@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0020.flac",
+  "model": "Whisper base",
+  "transcription": "I am not thinking about the garden, Mama,\" replied the young girl, without lifting up her face. We can plant new flowers and tie up even some of these afresh.",
+  "combined_file": "6319-275224-0020_108671_classical.00027.wav",
+  "condition": "clean",
+  "reference": "I AM NOT THINKING ABOUT THE GARDEN MAMMA REPLIED THE YOUNG GIRL WITHOUT LIFTING UP HER FACE WE CAN PLANT NEW FLOWERS AND TIE UP EVEN SOME OF THESE AFRESH",
+  "wer": 0.03333333333333333,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 30,
+  "utterance_id": "6319-275224-0020",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

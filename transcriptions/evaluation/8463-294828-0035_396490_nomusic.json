@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294828-0035_396490_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "And so, if I had been delayed by a quarter of an hour or even less, the forget would have gone without me, and I would have missed out on this unearthly, extraordinary and inconceivable expedition, whose true story might well meet with some skepticism.",
+  "combined_file": "8463-294828-0035_396490_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "AND SO IF I'D BEEN DELAYED BY A QUARTER OF AN HOUR OR EVEN LESS THE FRIGATE WOULD HAVE GONE WITHOUT ME AND I WOULD HAVE MISSED OUT ON THIS UNEARTHLY EXTRAORDINARY AND INCONCEIVABLE EXPEDITION WHOSE TRUE STORY MIGHT WELL MEET WITH SOME SKEPTICISM",
+  "wer": 0.022222222222222223,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 45,
+  "utterance_id": "8463-294828-0035",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

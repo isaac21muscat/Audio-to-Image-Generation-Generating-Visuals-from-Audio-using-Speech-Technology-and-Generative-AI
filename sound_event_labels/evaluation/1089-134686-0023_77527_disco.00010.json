@@ -1,0 +1,44 @@
+{
+  "source_file": "1089-134686-0023_77527_disco.00010.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Water",
+      "score": 0.3356
+    },
+    {
+      "label": "Pour",
+      "score": 0.2948
+    },
+    {
+      "label": "Liquid",
+      "score": 0.2786
+    },
+    {
+      "label": "Trickle, dribble",
+      "score": 0.2209
+    },
+    {
+      "label": "Toilet flush",
+      "score": 0.1573
+    },
+    {
+      "label": "Fill (with liquid)",
+      "score": 0.1126
+    }
+  ],
+  "keywords": [
+    "Water",
+    "Pour",
+    "Liquid",
+    "Trickle, dribble",
+    "Toilet flush",
+    "Fill (with liquid)"
+  ],
+  "reference": [
+    "Fill (with liquid)",
+    "Liquid"
+  ]
+}

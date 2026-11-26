@@ -1,0 +1,28 @@
+{
+  "source_file": "6295-64301-0028_194944_metal.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Hoot",
+      "score": 0.745
+    },
+    {
+      "label": "Owl",
+      "score": 0.7379
+    }
+  ],
+  "keywords": [
+    "Hoot",
+    "Owl"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Walk, footsteps",
+    "Wild animals"
+  ]
+}

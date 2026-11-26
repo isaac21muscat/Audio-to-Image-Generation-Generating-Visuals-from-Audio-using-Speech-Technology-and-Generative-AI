@@ -1,0 +1,39 @@
+{
+  "source_file": "4077-13754-0010_108466_blues.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Water",
+      "score": 0.4549
+    },
+    {
+      "label": "Sink (filling or washing)",
+      "score": 0.2256
+    },
+    {
+      "label": "Water tap, faucet",
+      "score": 0.2198
+    },
+    {
+      "label": "Pour",
+      "score": 0.1334
+    },
+    {
+      "label": "Liquid",
+      "score": 0.1214
+    }
+  ],
+  "keywords": [
+    "Water",
+    "Sink (filling or washing)",
+    "Water tap, faucet",
+    "Pour",
+    "Liquid"
+  ],
+  "reference": [
+    "Sink (filling or washing)",
+    "Water tap, faucet"
+  ]
+}

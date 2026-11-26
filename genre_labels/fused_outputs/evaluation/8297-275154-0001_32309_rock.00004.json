@@ -1,0 +1,43 @@
+{
+  "source_file": "8297-275154-0001_32309_rock.00004.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The sailing master announced that he had orders to take the vessel back to her port, with no other explanation than that the cruise was over.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48474029699961346,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.6399019956588745,
+    "entropy": 1.8187882910230562,
+    "all_scores": {
+      "blues": 0.6399019956588745,
+      "reggae": 0.13110020756721497,
+      "hiphop": 0.07840900868177414,
+      "country": 0.06971943378448486,
+      "rock": 0.036637723445892334,
+      "disco": 0.01596708409488201,
+      "jazz": 0.01060408540070057,
+      "metal": 0.010432488285005093,
+      "pop": 0.004682236351072788,
+      "classical": 0.0025458517484366894
+    }
+  }
+}

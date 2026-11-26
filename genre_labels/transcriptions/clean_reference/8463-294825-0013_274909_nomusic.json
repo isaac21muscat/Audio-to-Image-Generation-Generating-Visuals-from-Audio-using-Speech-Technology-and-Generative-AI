@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294825-0013.flac",
+  "model": "Whisper base",
+  "transcription": "For many then, this book has been a source of fascination, surely one of the most influential novels ever written, an inspiration for such scientists and discoverers as Engineer Simon Lake, Oceanographer William BB, Polar Travelers, or Ernest Shackleton.",
+  "combined_file": "8463-294825-0013_274909_nomusic.wav",
+  "condition": "clean",
+  "reference": "FOR MANY THEN THIS BOOK HAS BEEN A SOURCE OF FASCINATION SURELY ONE OF THE MOST INFLUENTIAL NOVELS EVER WRITTEN AN INSPIRATION FOR SUCH SCIENTISTS AND DISCOVERERS AS ENGINEER SIMON LAKE OCEANOGRAPHER WILLIAM BEEBE POLAR TRAVELER SIR ERNEST SHACKLETON",
+  "wer": 0.07692307692307693,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 39,
+  "utterance_id": "8463-294825-0013",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1462-170138-0011.flac",
+  "model": "Whisper base",
+  "transcription": "After her dance, she withdrew from the dialogue and retreated to the ditch wall back of Philly's burrow, where she sat singing the rising of the moon and making a wreath of prim roses for her donkey.",
+  "combined_file": "1462-170138-0011_196672_country.00038.wav",
+  "condition": "clean",
+  "reference": "AFTER HER DANCE SHE WITHDREW FROM THE DIALOGUE AND RETREATED TO THE DITCH WALL BACK OF PHILLY'S BURROW WHERE SHE SAT SINGING THE RISING OF THE MOON AND MAKING A WREATH OF PRIMROSES FOR HER DONKEY",
+  "wer": 0.05405405405405406,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 36,
+  "reference_words": 37,
+  "utterance_id": "1462-170138-0011",
+  "speaker_id": "1462",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

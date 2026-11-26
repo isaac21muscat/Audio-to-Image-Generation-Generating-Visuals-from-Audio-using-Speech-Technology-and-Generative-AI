@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0021_25713_jazz.00013.wav",
+  "model": "Whisper base",
+  "transcription": "The street conductors were of the overhead pole line construction. And were installed by the construction company that had been organized by Edison to build and equip central stations.",
+  "combined_file": "2300-131720-0021_25713_jazz.00013.wav",
+  "condition": "evaluation",
+  "reference": "THE STREET CONDUCTORS WERE OF THE OVERHEAD POLE LINE CONSTRUCTION AND WERE INSTALLED BY THE CONSTRUCTION COMPANY THAT HAD BEEN ORGANIZED BY EDISON TO BUILD AND EQUIP CENTRAL STATIONS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "2300-131720-0021",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

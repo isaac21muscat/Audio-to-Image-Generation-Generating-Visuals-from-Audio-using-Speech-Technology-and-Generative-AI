@@ -1,0 +1,25 @@
+{
+  "source_file": "7021-79730-0004_393333_pop.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Doorbell",
+      "score": 0.5922
+    },
+    {
+      "label": "Ding-dong",
+      "score": 0.2313
+    }
+  ],
+  "keywords": [
+    "Doorbell",
+    "Ding-dong"
+  ],
+  "reference": [
+    "Alarm",
+    "Door",
+    "Doorbell"
+  ]
+}

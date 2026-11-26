@@ -1,0 +1,27 @@
+{
+  "source_file": "3853-163249-0005_19858_rock.00072.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.432
+    },
+    {
+      "label": "Car",
+      "score": 0.329
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Door",
+    "Rail transport",
+    "Sliding door",
+    "Subway, metro, underground",
+    "Vehicle"
+  ]
+}

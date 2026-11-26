@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28240-0009_366980_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sailboat on calm waters, with a car driving by on a nearby shore, and a person nearby with keys jangling in their hand.",
+  "word_count": 24,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

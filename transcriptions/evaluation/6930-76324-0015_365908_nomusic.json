@@ -1,0 +1,20 @@
+{
+  "source_file": "6930-76324-0015_365908_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Smuggling the house-cleaning paraphernalia into the cellar window unobserved that afternoon proved no easy task for Cynthia had added a whisk broom and dust pan to the outfit.",
+  "combined_file": "6930-76324-0015_365908_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "SMUGGLING THE HOUSE CLEANING PARAPHERNALIA INTO THE CELLAR WINDOW UNOBSERVED THAT AFTERNOON PROVED NO EASY TASK FOR CYNTHIA HAD ADDED A WHISK BROOM AND DUST PAN TO THE OUTFIT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "6930-76324-0015",
+  "speaker_id": "6930",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

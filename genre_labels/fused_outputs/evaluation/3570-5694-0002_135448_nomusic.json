@@ -1,0 +1,49 @@
+{
+  "source_file": "3570-5694-0002_135448_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Such consumption at tolls through the women is merely incidental to their work. It is a means to their continued labor and not a consumption directed to their own comfort and fullness of life.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Mechanisms",
+        "score": 0.264
+      },
+      {
+        "label": "Ratchet, pawl",
+        "score": 0.1486
+      },
+      {
+        "label": "Gears",
+        "score": 0.1469
+      }
+    ],
+    "keywords": [
+      "Mechanisms",
+      "Ratchet, pawl",
+      "Gears"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.00536616425961256,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

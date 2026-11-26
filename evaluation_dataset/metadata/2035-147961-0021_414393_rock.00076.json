@@ -1,0 +1,50 @@
+{
+  "combined_file": "2035-147961-0021_414393_rock.00076.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2035-147961-0021.flac",
+    "ground_truth_transcription": "SOMETHING HAPPENED TO THE HINDMOST SLEDGE THE DRIVER LOST CONTROL HE WAS PROBABLY VERY DRUNK THE HORSES LEFT THE ROAD THE SLEDGE WAS CAUGHT IN A CLUMP OF TREES AND OVERTURNED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "414393.wav",
+    "ground_truth_labels": [
+      "Raindrop",
+      "Thunder",
+      "Rain",
+      "Water",
+      "Thunderstorm"
+    ],
+    "ground_truth_mids": [
+      "/m/07r10fb",
+      "/m/0ngt1",
+      "/m/06mb1",
+      "/m/0838f",
+      "/m/0jb2l"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00076.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 4
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.895,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 14.32,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.679
+  }
+}

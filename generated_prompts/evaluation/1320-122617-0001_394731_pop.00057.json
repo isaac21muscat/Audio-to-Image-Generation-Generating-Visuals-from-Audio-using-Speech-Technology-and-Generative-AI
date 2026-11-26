@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122617-0001_394731_pop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A figure sits in a camp, surrounded by a watchful and suspicious atmosphere, with a vehicle and a mouse nearby, set against a backdrop of an urban or manmade environment, with a person in the distance, under a hiphop-inspired sky.",
+  "word_count": 40,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

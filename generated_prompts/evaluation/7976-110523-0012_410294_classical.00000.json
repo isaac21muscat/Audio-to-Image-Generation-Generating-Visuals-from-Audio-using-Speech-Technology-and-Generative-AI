@@ -1,0 +1,14 @@
+{
+  "source_file": "7976-110523-0012_410294_classical.00000.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dark, mystical forest scene unfolds: a wicked old witch stands amidst twisted trees, a breadhouse looming in the background, as a faint, eerie rock concert plays in the distance, with a lone figure in the shadows, shrouded in mystery.",
+  "word_count": 40,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

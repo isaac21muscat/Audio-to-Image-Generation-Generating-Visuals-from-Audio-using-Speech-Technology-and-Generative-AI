@@ -1,0 +1,44 @@
+{
+  "combined_file": "3915-57461-0012_254973_disco.00037.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "3915-57461-0012.flac",
+    "ground_truth_transcription": "FORTUNE FAVOURING HIS SPECULATIONS HE BEGAN TO AMASS GREAT WEALTH AND LIVED AT HIS EASE DENYING HIMSELF NOTHING AND IN COURSE OF TIME HE MARRIED A WIFE WHO BORE HIM A CHILD"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "254973.wav",
+    "ground_truth_labels": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "ground_truth_mids": [
+      "/m/01m4t",
+      "/t/dd00077"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "disco.00037.wav",
+    "ground_truth_genre": "disco",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.77,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 7.901,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.078
+  }
+}

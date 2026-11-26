@@ -1,0 +1,14 @@
+{
+  "source_file": "121-123852-0002_146873_classical.00028.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A classical-style musician stands on a distant earth, with a coughing person in the background, near a throat clearing sound source, set against a rural landscape with a faint country music influence.",
+  "word_count": 32,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

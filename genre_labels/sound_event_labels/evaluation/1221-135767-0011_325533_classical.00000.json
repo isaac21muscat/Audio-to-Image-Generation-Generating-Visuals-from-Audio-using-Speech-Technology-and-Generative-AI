@@ -1,0 +1,18 @@
+{
+  "source_file": "1221-135767-0011_325533_classical.00000.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crack",
+      "score": 0.1249
+    }
+  ],
+  "keywords": [
+    "Crack"
+  ],
+  "reference": [
+    "Tearing"
+  ]
+}

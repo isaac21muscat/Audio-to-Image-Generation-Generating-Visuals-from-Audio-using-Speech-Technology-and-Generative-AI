@@ -1,0 +1,20 @@
+{
+  "source_file": "422-122949-0012.flac",
+  "model": "Whisper base",
+  "transcription": "Variations, whether they be deviations into the higher, finer, and rarer, or deteriorations and monstrosities, appear suddenly on the scene in the greatest exuberance and splendor. The individual dares to be individual and attach himself.",
+  "combined_file": "422-122949-0012_321868_metal.00036.wav",
+  "condition": "clean",
+  "reference": "VARIATIONS WHETHER THEY BE DEVIATIONS INTO THE HIGHER FINER AND RARER OR DETERIORATIONS AND MONSTROSITIES APPEAR SUDDENLY ON THE SCENE IN THE GREATEST EXUBERANCE AND SPLENDOUR THE INDIVIDUAL DARES TO BE INDIVIDUAL AND DETACH HIMSELF",
+  "wer": 0.02857142857142857,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 35,
+  "utterance_id": "422-122949-0012",
+  "speaker_id": "422",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

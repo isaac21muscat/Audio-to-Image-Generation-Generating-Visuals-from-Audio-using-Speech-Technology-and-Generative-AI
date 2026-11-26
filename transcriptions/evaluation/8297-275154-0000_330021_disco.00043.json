@@ -1,0 +1,20 @@
+{
+  "source_file": "8297-275154-0000_330021_disco.00043.wav",
+  "model": "Whisper base",
+  "transcription": "Not having heard from Captain Benedict for some little time, Randall thought it desirable in Sydney's interest to make inquiries at his club.",
+  "combined_file": "8297-275154-0000_330021_disco.00043.wav",
+  "condition": "evaluation",
+  "reference": "NOT HAVING HEARD FROM CAPTAIN BENNYDECK FOR SOME LITTLE TIME RANDAL THOUGHT IT DESIRABLE IN SYDNEY'S INTERESTS TO MAKE INQUIRIES AT HIS CLUB",
+  "wer": 0.125,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 24,
+  "utterance_id": "8297-275154-0000",
+  "speaker_id": "8297",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

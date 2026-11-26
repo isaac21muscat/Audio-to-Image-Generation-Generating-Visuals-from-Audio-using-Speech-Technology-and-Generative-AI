@@ -1,0 +1,55 @@
+{
+  "source_file": "1188-133604-0024_26478_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Nothing will be more precious to you, I think, in the practical study of art than the conviction, which will force itself on you more and more every hour, of the way all things are bound together little and great, in spirit and in matter.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Rub",
+      "Filing (rasp)",
+      "Cutlery, silverware",
+      "Dishes, pots, and pans"
+    ],
+    "detections": [
+      {
+        "label": "Rub",
+        "score": 0.2332
+      },
+      {
+        "label": "Filing (rasp)",
+        "score": 0.1658
+      },
+      {
+        "label": "Cutlery, silverware",
+        "score": 0.1592
+      },
+      {
+        "label": "Dishes, pots, and pans",
+        "score": 0.1232
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005138492444530129,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

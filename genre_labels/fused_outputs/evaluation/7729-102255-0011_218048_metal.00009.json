@@ -1,0 +1,65 @@
+{
+  "source_file": "7729-102255-0011_218048_metal.00009.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The present chapters can only touch upon the more sailing at movements of the Civil War in Kansas, which happily are not sanguinary. If, however, the individual and more isolated cases of bloodshed could be described, they would show a startling aggregate of barbarity and loss of life for opinions safe.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Frog",
+        "score": 0.2862
+      },
+      {
+        "label": "Animal",
+        "score": 0.2714
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.1968
+      },
+      {
+        "label": "Croak",
+        "score": 0.1675
+      }
+    ],
+    "keywords": [
+      "Frog",
+      "Animal",
+      "Wild animals",
+      "Croak"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.40920809904734295,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.2760842442512512,
+    "entropy": 2.7587685967320965,
+    "all_scores": {
+      "rock": 0.2760842442512512,
+      "metal": 0.22818703949451447,
+      "country": 0.15964530408382416,
+      "classical": 0.10802128165960312,
+      "blues": 0.07901670783758163,
+      "hiphop": 0.07724704593420029,
+      "reggae": 0.02133266255259514,
+      "disco": 0.018443718552589417,
+      "jazz": 0.016987187787890434,
+      "pop": 0.015034845098853111
+    }
+  }
+}

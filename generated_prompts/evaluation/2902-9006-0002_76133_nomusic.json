@@ -1,0 +1,14 @@
+{
+  "source_file": "2902-9006-0002_76133_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a lone goose in flight, set against a clear blue sky with a few wispy clouds, amidst a tranquil body of water with a small wooden dock in the distance.",
+  "word_count": 34,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

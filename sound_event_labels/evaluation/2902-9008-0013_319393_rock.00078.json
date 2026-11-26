@@ -1,0 +1,27 @@
+{
+  "source_file": "2902-9008-0013_319393_rock.00078.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2014
+    },
+    {
+      "label": "Car",
+      "score": 0.1937
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Car",
+    "Engine",
+    "Motor vehicle (road)",
+    "Race car, auto racing",
+    "Vehicle"
+  ]
+}

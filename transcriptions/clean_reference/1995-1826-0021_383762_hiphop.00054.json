@@ -1,0 +1,20 @@
+{
+  "source_file": "1995-1826-0021.flac",
+  "model": "Whisper base",
+  "transcription": "Don't know, well of all things in Woodley commented Miss Taylor, literally born in cotton, and oh well, as much as to ask, what's the use? She turned again to go.",
+  "combined_file": "1995-1826-0021_383762_hiphop.00054.wav",
+  "condition": "clean",
+  "reference": "DON'T KNOW WELL OF ALL THINGS INWARDLY COMMENTED MISS TAYLOR LITERALLY BORN IN COTTON AND OH WELL AS MUCH AS TO ASK WHAT'S THE USE SHE TURNED AGAIN TO GO",
+  "wer": 0.0625,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 31,
+  "reference_words": 32,
+  "utterance_id": "1995-1826-0021",
+  "speaker_id": "1995",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

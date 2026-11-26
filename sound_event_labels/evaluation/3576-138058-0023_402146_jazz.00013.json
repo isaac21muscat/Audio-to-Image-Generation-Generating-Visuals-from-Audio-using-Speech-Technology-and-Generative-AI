@@ -1,0 +1,18 @@
+{
+  "source_file": "3576-138058-0023_402146_jazz.00013.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.1632
+    }
+  ],
+  "keywords": [
+    "Thunk"
+  ],
+  "reference": [
+    "Sigh"
+  ]
+}

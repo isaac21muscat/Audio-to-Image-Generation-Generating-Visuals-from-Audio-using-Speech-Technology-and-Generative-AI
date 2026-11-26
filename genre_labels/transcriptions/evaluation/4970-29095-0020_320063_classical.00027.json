@@ -1,0 +1,20 @@
+{
+  "source_file": "4970-29095-0020_320063_classical.00027.wav",
+  "model": "Whisper base",
+  "transcription": "There certainly was no end to it, and even Ruth was Philadelphia enough to believe that a street ought not to have any end, or architectural point on which the weary eye could rest.",
+  "combined_file": "4970-29095-0020_320063_classical.00027.wav",
+  "condition": "evaluation",
+  "reference": "THERE CERTAINLY WAS NO END TO IT AND EVEN RUTH WAS PHILADELPHIAN ENOUGH TO BELIEVE THAT A STREET OUGHT NOT TO HAVE ANY END OR ARCHITECTURAL POINT UPON WHICH THE WEARY EYE COULD REST",
+  "wer": 0.058823529411764705,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "4970-29095-0020",
+  "speaker_id": "4970",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

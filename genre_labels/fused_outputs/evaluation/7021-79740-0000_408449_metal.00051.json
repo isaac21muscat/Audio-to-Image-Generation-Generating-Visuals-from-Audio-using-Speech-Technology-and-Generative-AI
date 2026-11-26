@@ -1,0 +1,43 @@
+{
+  "source_file": "7021-79740-0000_408449_metal.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "To such person, these indirect modes of training children in habit of subordination to their will or rather of yielding to their influence are especially useful.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5032415191332499,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5501573085784912,
+    "entropy": 1.7249001774895814,
+    "all_scores": {
+      "hiphop": 0.5501573085784912,
+      "metal": 0.32928115129470825,
+      "disco": 0.022565461695194244,
+      "blues": 0.018213381990790367,
+      "classical": 0.01639091782271862,
+      "rock": 0.01616067998111248,
+      "reggae": 0.015187729150056839,
+      "jazz": 0.013112221844494343,
+      "pop": 0.01053966861218214,
+      "country": 0.008391480892896652
+    }
+  }
+}

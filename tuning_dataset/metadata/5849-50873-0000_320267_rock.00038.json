@@ -1,0 +1,44 @@
+{
+  "combined_file": "5849-50873-0000_320267_rock.00038.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "5849-50873-0000.flac",
+    "ground_truth_transcription": "CAPTAIN BULL THE COMMANDER OF A SMALL GARRISON AT SAYBROOK PERMITTED HIM TO LAND BUT WHEN THE GOVERNOR BEGAN TO READ HIS COMMISSION BULL ORDERED HIM TO BE SILENT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "320267.wav",
+    "ground_truth_labels": [
+      "Splash_and_splatter",
+      "Liquid"
+    ],
+    "ground_truth_mids": [
+      "/m/07rrlb6",
+      "/m/04k94"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "rock.00038.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.92,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.348,
+    "sfx_looped": true,
+    "music_source_seconds": 29.996,
+    "music_looped": true,
+    "peak_normalisation_db": 0.0
+  }
+}

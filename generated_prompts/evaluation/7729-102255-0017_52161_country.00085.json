@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0017_52161_country.00085.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sheriff stands in a rustic, open landscape with a distant, rugged mountain range, surrounded by a few trees and a dirt road. In the foreground, a wild animal, possibly a deer or a coyote, grazes peacefully.",
+  "word_count": 37,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

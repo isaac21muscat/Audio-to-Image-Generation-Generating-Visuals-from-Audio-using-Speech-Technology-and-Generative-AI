@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153954-0014.flac",
+  "model": "Whisper base",
+  "transcription": "In about four hours of walking from the time we started and after passing two or three more villages, we came upon a considerable town and my guides made many attempts to make me understand something. But I gathered no inkling of their meaning, except that I need be under no apprehension of danger.",
+  "combined_file": "2412-153954-0014_427008_blues.00036.wav",
+  "condition": "clean",
+  "reference": "IN ABOUT FOUR HOURS OF WALKING FROM THE TIME WE STARTED AND AFTER PASSING TWO OR THREE MORE VILLAGES WE CAME UPON A CONSIDERABLE TOWN AND MY GUIDES MADE MANY ATTEMPTS TO MAKE ME UNDERSTAND SOMETHING BUT I GATHERED NO INKLING OF THEIR MEANING EXCEPT THAT I NEED BE UNDER NO APPREHENSION OF DANGER",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 54,
+  "reference_words": 54,
+  "utterance_id": "2412-153954-0014",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

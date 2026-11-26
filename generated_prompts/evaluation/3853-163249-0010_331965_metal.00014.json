@@ -1,0 +1,14 @@
+{
+  "source_file": "3853-163249-0010_331965_metal.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval knight stands proudly, sword in hand, with a nearby chest or pouch open, as coins clink and keys jingle in the background, set against a backdrop of a rocky, possibly mountainous landscape.",
+  "word_count": 34,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1995-1836-0005_390285_rock.00080.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a dimly lit, possibly old-fashioned, classroom, surrounded by wooden desks and a blackboard, with a faintly visible cityscape or countryside outside the window.",
+  "word_count": 27,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

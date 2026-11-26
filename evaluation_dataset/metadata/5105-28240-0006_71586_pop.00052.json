@@ -1,0 +1,46 @@
+{
+  "combined_file": "5105-28240-0006_71586_pop.00052.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5105-28240-0006.flac",
+    "ground_truth_transcription": "THE WIND BEING ADVERSE THE DOBRYNA DID NOT MAKE VERY RAPID PROGRESS BUT AS THE WEATHER IN SPITE OF A FEW CLOUDS REMAINED CALM AND THE SEA WAS QUITE SMOOTH SHE WAS ENABLED TO HOLD A STEADY COURSE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "71586.wav",
+    "ground_truth_labels": [
+      "Packing_tape_and_duct_tape",
+      "Tearing",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/05mxj0q",
+      "/m/07qcx4z",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "pop.00052.wav",
+    "ground_truth_genre": "pop",
+    "reuse_index": 5
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.88,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.949,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -5.634
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "121-127105-0035_212956_metal.00072.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She promised to do this, and she mentioned to me that when for a moment, disburdened, delighted, he held her hand, thanking her for the sacrifice. She already felt rewarded.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.47048307458559674,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "blues",
+    "confidence": 0.41101357340812683,
+    "entropy": 2.5585413113758944,
+    "all_scores": {
+      "blues": 0.41101357340812683,
+      "hiphop": 0.20338842272758484,
+      "reggae": 0.0978301614522934,
+      "metal": 0.07188482582569122,
+      "country": 0.06855464726686478,
+      "rock": 0.06665659695863724,
+      "jazz": 0.03585699200630188,
+      "disco": 0.024643616750836372,
+      "pop": 0.01133914478123188,
+      "classical": 0.008831932209432125
+    }
+  }
+}

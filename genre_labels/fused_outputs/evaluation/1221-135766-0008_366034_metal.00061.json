@@ -1,0 +1,43 @@
+{
+  "source_file": "1221-135766-0008_366034_metal.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Mindful, however, of her own errors and misfortunes. She early sought to impose a tender but strict control over the infant immortality that was committed to her charge.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43494851390520733,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5416650772094727,
+    "entropy": 1.9149980430325841,
+    "all_scores": {
+      "hiphop": 0.5416650772094727,
+      "reggae": 0.18992097675800323,
+      "disco": 0.17999474704265594,
+      "rock": 0.02560923993587494,
+      "metal": 0.018479039892554283,
+      "pop": 0.015922563150525093,
+      "jazz": 0.010163506492972374,
+      "blues": 0.010059214197099209,
+      "country": 0.005210093688219786,
+      "classical": 0.002975666429847479
+    }
+  }
+}

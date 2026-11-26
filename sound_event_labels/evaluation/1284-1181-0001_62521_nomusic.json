@@ -1,0 +1,37 @@
+{
+  "source_file": "1284-1181-0001_62521_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sink (filling or washing)",
+      "score": 0.4964
+    },
+    {
+      "label": "Water",
+      "score": 0.4875
+    },
+    {
+      "label": "Water tap, faucet",
+      "score": 0.4836
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1206
+    }
+  ],
+  "keywords": [
+    "Sink (filling or washing)",
+    "Water",
+    "Water tap, faucet",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Bathtub (filling or washing)",
+    "Liquid",
+    "Pour",
+    "Trickle, dribble",
+    "Water tap, faucet"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "7127-75947-0040_50451_blues.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest scene with a deer and a fox, set amidst a tranquil landscape with a single-lens reflex camera in the distance, under a blues-inspired sky.",
+  "word_count": 27,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

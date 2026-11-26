@@ -1,0 +1,44 @@
+{
+  "combined_file": "2902-9008-0000_161326_metal.00036.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2902-9008-0000.flac",
+    "ground_truth_transcription": "THE PLACE SEEMED FRAGRANT WITH ALL THE RICHES OF GREEK THOUGHT AND SONG SINCE THE DAYS WHEN PTOLEMY PHILADELPHUS WALKED THERE WITH EUCLID AND THEOCRITUS CALLIMACHUS AND LYCOPHRON"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "161326.wav",
+    "ground_truth_labels": [
+      "Finger_snapping",
+      "Hands"
+    ],
+    "ground_truth_mids": [
+      "/m/025_jnm",
+      "/m/0k65p"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00036.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 5
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.72,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 7.349,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -0.299
+  }
+}

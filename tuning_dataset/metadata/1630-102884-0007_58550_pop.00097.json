@@ -1,0 +1,54 @@
+{
+  "combined_file": "1630-102884-0007_58550_pop.00097.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "1630-102884-0007.flac",
+    "ground_truth_transcription": "THE GREAT EPIC OF THE SOUL OF OUR PEOPLE THE MAHABHARATA GIVES US A WONDERFUL VISION OF AN OVERFLOWING LIFE FULL OF THE FREEDOM OF INQUIRY AND EXPERIMENT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "58550.wav",
+    "ground_truth_labels": [
+      "Chatter",
+      "Car_passing_by",
+      "Alarm",
+      "Car",
+      "Human_group_actions",
+      "Motor_vehicle_(road)",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/07rkbfh",
+      "/t/dd00134",
+      "/m/07pp_mv",
+      "/m/0k4j",
+      "/t/dd00012",
+      "/m/012f08",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "pop.00097.wav",
+    "ground_truth_genre": "pop",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 12.75,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 10.867,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

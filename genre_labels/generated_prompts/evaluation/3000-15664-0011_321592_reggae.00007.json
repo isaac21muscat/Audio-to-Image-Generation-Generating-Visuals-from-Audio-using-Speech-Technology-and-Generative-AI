@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0011_321592_reggae.00007.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene mountain landscape with 12-fetched trees, their branches forming a natural canopy, sheltering from the rain. A person pours water from a container, with a trickle and a small pool of water nearby.",
+  "word_count": 34,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

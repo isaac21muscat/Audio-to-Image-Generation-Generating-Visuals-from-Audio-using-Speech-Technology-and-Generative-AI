@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135766-0000_194993_metal.00061.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.2253
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Liquid",
+    "Splash, splatter",
+    "Walk, footsteps"
+  ]
+}

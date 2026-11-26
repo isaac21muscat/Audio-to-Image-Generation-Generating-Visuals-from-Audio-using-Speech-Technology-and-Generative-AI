@@ -1,0 +1,50 @@
+{
+  "source_file": "4446-2271-0016_250840_reggae.00058.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He was beginning to feel, with keen interest in the slender, barefoot doggy goons who slipped hand and out of the play, singing like someone winding through a hilly field.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.1106
+      }
+    ],
+    "keywords": [
+      "Animal"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.45929040511449176,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8233349323272705,
+    "entropy": 1.024171166072561,
+    "all_scores": {
+      "hiphop": 0.8233349323272705,
+      "reggae": 0.10373036563396454,
+      "disco": 0.024512095376849174,
+      "jazz": 0.01881263591349125,
+      "blues": 0.01369933970272541,
+      "metal": 0.005146297160536051,
+      "rock": 0.0037562688812613487,
+      "pop": 0.0030898754484951496,
+      "classical": 0.002097454620525241,
+      "country": 0.0018208512337878346
+    }
+  }
+}

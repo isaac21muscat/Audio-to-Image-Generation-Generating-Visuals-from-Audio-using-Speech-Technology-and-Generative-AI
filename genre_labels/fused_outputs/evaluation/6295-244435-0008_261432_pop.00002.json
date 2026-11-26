@@ -1,0 +1,55 @@
+{
+  "source_file": "6295-244435-0008_261432_pop.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The great state of Virginia, mother of presidents, went out of the Union at last. At North Carolina, Tennessee and Arkansas followed her, but Maryland, Kentucky and Missouri still hung in the balance.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chop",
+        "score": 0.2108
+      },
+      {
+        "label": "Squish",
+        "score": 0.1562
+      }
+    ],
+    "keywords": [
+      "Chop",
+      "Squish"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.45688467224438983,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.42117422819137573,
+    "entropy": 2.0194402851237307,
+    "all_scores": {
+      "hiphop": 0.42117422819137573,
+      "reggae": 0.36780846118927,
+      "blues": 0.07755988091230392,
+      "disco": 0.066432423889637,
+      "rock": 0.022578299045562744,
+      "country": 0.01749197393655777,
+      "metal": 0.009532908909022808,
+      "jazz": 0.007760452572256327,
+      "pop": 0.0066259149461984634,
+      "classical": 0.0030355139169842005
+    }
+  }
+}

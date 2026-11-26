@@ -1,0 +1,18 @@
+{
+  "source_file": "6345-93306-0023_425208_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Burping, eructation",
+      "score": 0.6101
+    }
+  ],
+  "keywords": [
+    "Burping, eructation"
+  ],
+  "reference": [
+    "Burping, eructation"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source_file": "8463-287645-0007_208718_jazz.00055.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "genre",
+  "music_presence": 0.42385387420654297,
+  "music_detected": true,
+  "top_genre": "jazz",
+  "raw_top_genre": "jazz",
+  "confidence": 0.7328518724866002,
+  "entropy": 1.1855629275299604,
+  "all_scores": {
+    "jazz": 0.7328518724866002,
+    "classical": 0.19823991887273357,
+    "blues": 0.03490077978149166,
+    "country": 0.022773281049265046,
+    "pop": 0.0026304572146765765,
+    "rock": 0.0025304334719852906,
+    "metal": 0.002161518685654638,
+    "hiphop": 0.001611826032761961,
+    "reggae": 0.0011988441588770989,
+    "disco": 0.0011010682459540089
+  },
+  "true_is_music": true,
+  "true_genre": "jazz"
+}

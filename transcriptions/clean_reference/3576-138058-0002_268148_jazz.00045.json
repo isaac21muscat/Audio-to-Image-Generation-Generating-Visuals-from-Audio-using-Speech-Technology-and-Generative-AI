@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0002.flac",
+  "model": "Whisper base",
+  "transcription": "At one moment it seemed to him that he was in the cave of Maltesinos, and Saul D'Alsania transformed into a country wench, skipping and mounting upon her she asks, again that the words of the sage Merlin were sounding in his ears, setting forth the conditions to be observed, and the exertions to be made for the disenchantment of D'Alsania.",
+  "combined_file": "3576-138058-0002_268148_jazz.00045.wav",
+  "condition": "clean",
+  "reference": "AT ONE MOMENT IT SEEMED TO HIM THAT HE WAS IN THE CAVE OF MONTESINOS AND SAW DULCINEA TRANSFORMED INTO A COUNTRY WENCH SKIPPING AND MOUNTING UPON HER SHE ASS AGAIN THAT THE WORDS OF THE SAGE MERLIN WERE SOUNDING IN HIS EARS SETTING FORTH THE CONDITIONS TO BE OBSERVED AND THE EXERTIONS TO BE MADE FOR THE DISENCHANTMENT OF DULCINEA",
+  "wer": 0.11475409836065574,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 56,
+  "reference_words": 61,
+  "utterance_id": "3576-138058-0002",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

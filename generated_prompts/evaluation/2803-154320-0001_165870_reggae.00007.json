@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-154320-0001_165870_reggae.00007.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit galley on a ship, with a sailor, John Mangles, standing at a wooden counter, pouring water from a jug, while a sizzling frying pan containing food sits on a nearby stove, with a dog sitting nearby.",
+  "word_count": 39,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "6295-64301-0022_326458_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Test thou yet to learn that the love of the human is love, is divine, is but a lower form of the part of the love of God.",
+  "combined_file": "6295-64301-0022_326458_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "HAST THOU YET TO LEARN THAT THE LOVE OF THE HUMAN IS LOVE IS DIVINE IS BUT A LOWER FORM OF A PART OF THE LOVE OF GOD",
+  "wer": 0.07142857142857142,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 28,
+  "utterance_id": "6295-64301-0022",
+  "speaker_id": "6295",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

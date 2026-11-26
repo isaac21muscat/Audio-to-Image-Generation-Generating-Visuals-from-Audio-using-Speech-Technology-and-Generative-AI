@@ -1,0 +1,42 @@
+{
+  "combined_file": "8224-274384-0010_343098_reggae.00060.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8224-274384-0010.flac",
+    "ground_truth_transcription": "BEFORE THE SETTLEMENT OF TERMS THE ADMINISTRATION MUST BE POSSESSED ENTIRELY BY THE PARLIAMENTS OF BOTH KINGDOMS AND HOW INCOMPATIBLE THAT SCHEME WITH THE LIBERTY OF THE KING IS EASILY IMAGINED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "343098.wav",
+    "ground_truth_labels": [
+      "Tearing"
+    ],
+    "ground_truth_mids": [
+      "/m/07qcx4z"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "reggae.00060.wav",
+    "ground_truth_genre": "reggae",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 14.6,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.796,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

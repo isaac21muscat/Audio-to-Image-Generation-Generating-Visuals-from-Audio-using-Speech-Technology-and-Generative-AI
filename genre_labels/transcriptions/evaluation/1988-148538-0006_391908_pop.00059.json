@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-148538-0006_391908_pop.00059.wav",
+  "model": "Whisper base",
+  "transcription": "In aristocracies, every man has one soul object which he unceasingly pursues. But amongst democratic nations, the existence of man is more complex. The same mind will almost always embrace several objects at the same time, and these objects are frequently wholly foreign to each other. As it cannot know them all well, the mind is readily satisfied with imperfect notions of each.",
+  "combined_file": "1988-148538-0006_391908_pop.00059.wav",
+  "condition": "evaluation",
+  "reference": "IN ARISTOCRACIES EVERY MAN HAS ONE SOLE OBJECT WHICH HE UNCEASINGLY PURSUES BUT AMONGST DEMOCRATIC NATIONS THE EXISTENCE OF MAN IS MORE COMPLEX THE SAME MIND WILL ALMOST ALWAYS EMBRACE SEVERAL OBJECTS AT THE SAME TIME AND THESE OBJECTS ARE FREQUENTLY WHOLLY FOREIGN TO EACH OTHER AS IT CANNOT KNOW THEM ALL WELL THE MIND IS READILY SATISFIED WITH IMPERFECT NOTIONS OF EACH",
+  "wer": 0.015873015873015872,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 62,
+  "reference_words": 63,
+  "utterance_id": "1988-148538-0006",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

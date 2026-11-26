@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-93306-0022_137764_classical.00047.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a serene outdoor setting, her hand extended to a man who holds it gently. A duck and a goose waddle in the background, amidst a tranquil lake with a few trees and a sunny sky.",
+  "word_count": 39,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

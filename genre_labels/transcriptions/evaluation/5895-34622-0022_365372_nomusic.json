@@ -1,0 +1,20 @@
+{
+  "source_file": "5895-34622-0022_365372_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "This opening looked for all the world like a mouth of hell. In the words of the itinerant Puritan preachers, who turned away from it with horror.",
+  "combined_file": "5895-34622-0022_365372_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THIS OPENING LOOKED FOR ALL THE WORLD LIKE A MOUTH OF HELL IN THE WORDS OF THE ITINERANT PURITAN PREACHERS WHO TURNED AWAY FROM IT WITH HORROR",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 27,
+  "utterance_id": "5895-34622-0022",
+  "speaker_id": "5895",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

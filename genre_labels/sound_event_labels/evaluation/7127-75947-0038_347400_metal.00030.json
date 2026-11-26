@@ -1,0 +1,13 @@
+{
+  "source_file": "7127-75947-0038_347400_metal.00030.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Alarm",
+    "Door",
+    "Doorbell"
+  ]
+}

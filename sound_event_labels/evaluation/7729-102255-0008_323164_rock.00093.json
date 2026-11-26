@@ -1,0 +1,19 @@
+{
+  "source_file": "7729-102255-0008_323164_rock.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.1623
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)"
+  ],
+  "reference": [
+    "Coin (dropping)",
+    "Wood"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "source_file": "6930-76324-0015_365908_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Knock",
+      "score": 0.8128
+    },
+    {
+      "label": "Thunk",
+      "score": 0.263
+    },
+    {
+      "label": "Door",
+      "score": 0.1651
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.147
+    }
+  ],
+  "keywords": [
+    "Knock",
+    "Thunk",
+    "Door",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Door",
+    "Knock",
+    "Rattle"
+  ]
+}

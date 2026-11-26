@@ -1,0 +1,14 @@
+{
+  "source_file": "5142-36600-0001_40807_jazz.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, atmospheric landscape with a thunderstorm brewing in the background, featuring a lone figure standing amidst a gentle rain, with raindrops falling from the sky.",
+  "word_count": 27,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

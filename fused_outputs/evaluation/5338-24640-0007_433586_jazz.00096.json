@@ -1,0 +1,56 @@
+{
+  "source_file": "5338-24640-0007_433586_jazz.00096.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He had neither sympathy with my innocence nor with my wretchedness, and the petrifying accuracy with which he attended to every form of civility, while he tortured me by his questions, his suspicion, and his inferences, was as tormenting as the racks of the inquisition.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Power windows, electric windows",
+      "Thunk"
+    ],
+    "detections": [
+      {
+        "label": "Power windows, electric windows",
+        "score": 0.3447
+      },
+      {
+        "label": "Thunk",
+        "score": 0.3249
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4865097900231679,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "jazz",
+    "confidence": 0.39007365703582764,
+    "entropy": 2.130726361849006,
+    "all_scores": {
+      "jazz": 0.39007365703582764,
+      "reggae": 0.31491371989250183,
+      "hiphop": 0.15843701362609863,
+      "blues": 0.07905522733926773,
+      "disco": 0.023521119728684425,
+      "pop": 0.013874297961592674,
+      "classical": 0.006373360753059387,
+      "country": 0.005479126237332821,
+      "rock": 0.005413286853581667,
+      "metal": 0.002859185915440321
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "2803-154328-0020_427125_jazz.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Electric toothbrush",
+      "score": 0.2966
+    },
+    {
+      "label": "Power tool",
+      "score": 0.2498
+    },
+    {
+      "label": "Tools",
+      "score": 0.2327
+    },
+    {
+      "label": "Drill",
+      "score": 0.1566
+    },
+    {
+      "label": "Rub",
+      "score": 0.1223
+    },
+    {
+      "label": "Wood",
+      "score": 0.1207
+    }
+  ],
+  "keywords": [
+    "Electric toothbrush",
+    "Power tool",
+    "Tools",
+    "Drill",
+    "Rub",
+    "Wood"
+  ],
+  "reference": [
+    "Bathtub (filling or washing)",
+    "Water tap, faucet"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "combined_file": "3853-163249-0012_17769_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3853-163249-0012.flac",
+    "ground_truth_transcription": "THEN THEY WENT BACK TO THEIR WORK LITTLE DREAMING AS THEY TIED ROSES AND TWINED SMILAX WREATHS HOW NEAR THAT OTHER CHANCE WAS HOW SOON THEY WERE TO BE CALLED UPON TO KEEP THEIR PROMISE AND HOW WELL EACH WAS TO PERFORM THE PART GIVEN THEM IN LIFE AND DEATH"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "17769.wav",
+    "ground_truth_labels": [
+      "Mechanisms"
+    ],
+    "ground_truth_mids": [
+      "/t/dd00077"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 14.77,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 19.811,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

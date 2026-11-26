@@ -1,0 +1,14 @@
+{
+  "source_file": "1988-148538-0000_26792_reggae.00040.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A reggae-inspired scene unfolds on a tropical beach, with a distant vehicle driving by on a winding road, set against a vibrant blue sky with fluffy white clouds.",
+  "word_count": 28,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

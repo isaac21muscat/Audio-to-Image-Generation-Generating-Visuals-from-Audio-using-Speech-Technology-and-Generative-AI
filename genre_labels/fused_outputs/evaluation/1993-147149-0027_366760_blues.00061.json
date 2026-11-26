@@ -1,0 +1,43 @@
+{
+  "source_file": "1993-147149-0027_366760_blues.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "There was something of keen, practical shrewdness about her, which contrasted very bewitchingly with the simple, foolish, unworthy ideas she had picked up from the romances which Miss Simmons, young ladies, were in the habit of recommending to each other. Yes.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3605711857477824,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4658914804458618,
+    "entropy": 2.29055326819385,
+    "all_scores": {
+      "hiphop": 0.4658914804458618,
+      "reggae": 0.21298760175704956,
+      "disco": 0.1397418975830078,
+      "blues": 0.056961193680763245,
+      "pop": 0.0297812782227993,
+      "rock": 0.029461054131388664,
+      "jazz": 0.02845076099038124,
+      "metal": 0.021347934380173683,
+      "country": 0.011956064961850643,
+      "classical": 0.0034208688884973526
+    }
+  }
+}

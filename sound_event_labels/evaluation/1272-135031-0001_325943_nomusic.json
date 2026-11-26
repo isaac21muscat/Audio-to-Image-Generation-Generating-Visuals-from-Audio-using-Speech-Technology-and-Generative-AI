@@ -1,0 +1,23 @@
+{
+  "source_file": "1272-135031-0001_325943_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Zipper (clothing)",
+      "score": 0.9838
+    },
+    {
+      "label": "Fart",
+      "score": 0.2615
+    }
+  ],
+  "keywords": [
+    "Zipper (clothing)",
+    "Fart"
+  ],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "source_file": "2961-960-0019_371042_rock.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He could write in one style, but not in another. The Greek language had not as yet been fashioned by any poet or philosopher to describe physical phenomena.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Oink",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Oink",
+        "score": 0.2133
+      },
+      {
+        "label": "Animal",
+        "score": 0.1319
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.45114144682884216,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.6278247833251953,
+    "entropy": 1.9757400860391823,
+    "all_scores": {
+      "rock": 0.6278247833251953,
+      "country": 0.1034519150853157,
+      "classical": 0.0782824233174324,
+      "disco": 0.05231805518269539,
+      "metal": 0.04961950331926346,
+      "pop": 0.04024546965956688,
+      "blues": 0.016286257654428482,
+      "reggae": 0.015833383426070213,
+      "jazz": 0.008694341406226158,
+      "hiphop": 0.007443873677402735
+    }
+  }
+}

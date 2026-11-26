@@ -1,0 +1,44 @@
+{
+  "source_file": "5536-43358-0005_117089_pop.00074.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "That solitary communion with the unseen, which was the highest expression of our religious life, is partly described in the word Bambaday, literally mysterious healing, which has been variously translated, fasting and dreaming.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5086177289485931,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.3566262423992157,
+    "entropy": 2.513486162770629,
+    "all_scores": {
+      "disco": 0.3566262423992157,
+      "rock": 0.2074381709098816,
+      "reggae": 0.15743035078048706,
+      "hiphop": 0.14741969108581543,
+      "country": 0.041300222277641296,
+      "blues": 0.028443027287721634,
+      "metal": 0.025423282757401466,
+      "pop": 0.025194643065333366,
+      "classical": 0.006099064368754625,
+      "jazz": 0.004625242203474045
+    }
+  }
+}

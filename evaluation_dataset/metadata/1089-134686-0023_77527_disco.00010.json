@@ -1,0 +1,44 @@
+{
+  "combined_file": "1089-134686-0023_77527_disco.00010.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "1089-134686-0023.flac",
+    "ground_truth_transcription": "WHY WAS THE SACRAMENT OF THE EUCHARIST INSTITUTED UNDER THE TWO SPECIES OF BREAD AND WINE IF JESUS CHRIST BE PRESENT BODY AND BLOOD SOUL AND DIVINITY IN THE BREAD ALONE AND IN THE WINE ALONE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "77527.wav",
+    "ground_truth_labels": [
+      "Fill_(with_liquid)",
+      "Liquid"
+    ],
+    "ground_truth_mids": [
+      "/m/07p7b8y",
+      "/m/04k94"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "disco.00010.wav",
+    "ground_truth_genre": "disco",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.275,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 6.105,
+    "sfx_looped": true,
+    "music_source_seconds": 30.012,
+    "music_looped": false,
+    "peak_normalisation_db": -2.956
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_file": "3536-8226-0023_325685_disco.00090.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Camera",
+      "score": 0.8215
+    },
+    {
+      "label": "Single-lens reflex camera",
+      "score": 0.4647
+    }
+  ],
+  "keywords": [
+    "Camera",
+    "Single-lens reflex camera"
+  ],
+  "reference": [
+    "Crushing"
+  ]
+}

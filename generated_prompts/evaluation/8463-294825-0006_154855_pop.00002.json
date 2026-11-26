@@ -1,0 +1,14 @@
+{
+  "source_file": "8463-294825-0006_154855_pop.00002.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A skateboarder stands on a beach, with a reggae-inspired background, as a person in a diving suit and a submarine are mentioned in the background.",
+  "word_count": 25,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

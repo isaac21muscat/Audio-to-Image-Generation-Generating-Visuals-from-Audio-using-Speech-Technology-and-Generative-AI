@@ -1,0 +1,48 @@
+{
+  "combined_file": "1585-157660-0010_94650_hiphop.00049.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "1585-157660-0010.flac",
+    "ground_truth_transcription": "WILLIAM TO THE GREAT AMAZEMENT OF THE DEALER FLUNG A GUINEA IN THE CENTER POT WHICH WAS IMMEDIATELY TAPPED BY JACK WHILE THE OTHERS LOOKED ON IN SILENT EXPECTATION"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "94650.wav",
+    "ground_truth_labels": [
+      "Rattle",
+      "Drawer_open_or_close",
+      "Wood",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/07qn4z3",
+      "/m/0fqfqc",
+      "/m/083vt",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00049.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.74,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 16.347,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -6.271
+  }
+}

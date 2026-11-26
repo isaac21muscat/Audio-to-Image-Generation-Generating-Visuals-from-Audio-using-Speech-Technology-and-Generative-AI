@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-284447-0010.flac",
+  "model": "Whisper base",
+  "transcription": "Control yourselves in my dears. Reply the Boolaroo. The worst punishment I know how to inflict on anyone this prisoner is about to suffer. You will see a very pretty patching my royal daughters.",
+  "combined_file": "8555-284447-0010_101355_country.00032.wav",
+  "condition": "clean",
+  "reference": "CONTROL YOURSELVES MY DEARS REPLIED THE BOOLOOROO THE WORST PUNISHMENT I KNOW HOW TO INFLICT ON ANYONE THIS PRISONER IS ABOUT TO SUFFER YOU'LL SEE A VERY PRETTY PATCHING MY ROYAL DAUGHTERS",
+  "wer": 0.09090909090909091,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 31,
+  "reference_words": 33,
+  "utterance_id": "8555-284447-0010",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "5536-43358-0013_253880_disco.00043.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape unfolds with a sun shining down, a patient Earth mother in the background, and a man standing amidst a spray of water and a faint hiss in the air, set against a backdrop of a rocky landscape with a distant disco-inspired cityscape.",
+  "word_count": 45,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

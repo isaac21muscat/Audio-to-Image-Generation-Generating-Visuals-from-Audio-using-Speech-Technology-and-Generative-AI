@@ -1,0 +1,33 @@
+{
+  "source_file": "7729-102255-0011_218048_metal.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frog",
+      "score": 0.2862
+    },
+    {
+      "label": "Animal",
+      "score": 0.2714
+    },
+    {
+      "label": "Wild animals",
+      "score": 0.1968
+    },
+    {
+      "label": "Croak",
+      "score": 0.1675
+    }
+  ],
+  "keywords": [
+    "Frog",
+    "Animal",
+    "Wild animals",
+    "Croak"
+  ],
+  "reference": [
+    "Burping, eructation"
+  ]
+}

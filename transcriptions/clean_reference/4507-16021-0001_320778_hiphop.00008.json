@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0001.flac",
+  "model": "Whisper base",
+  "transcription": "It engenders a whole world, La Pégre, for which red theft, and a hell, La Pégrene, for which red hunger.",
+  "combined_file": "4507-16021-0001_320778_hiphop.00008.wav",
+  "condition": "clean",
+  "reference": "IT ENGENDERS A WHOLE WORLD LA PEGRE FOR WHICH READ THEFT AND A HELL LA PEGRENNE FOR WHICH READ HUNGER",
+  "wer": 0.15,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 17,
+  "reference_words": 20,
+  "utterance_id": "4507-16021-0001",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

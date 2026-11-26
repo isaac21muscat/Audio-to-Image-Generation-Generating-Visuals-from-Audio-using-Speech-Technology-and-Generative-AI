@@ -1,0 +1,50 @@
+{
+  "combined_file": "7850-73752-0003_396270_hiphop.00093.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "7850-73752-0003.flac",
+    "ground_truth_transcription": "THIS VIOLENT AND TRIUMPHANT REVOLUTION IN HIS PROSPECTS AND HIS FORTUNES WAS HARDLY YET COMPLETELY COMPREHENDED BY OUR FRIEND FERDINAND ARMINE AND WHEN HE HAD LEFT A NOTE FOR THE GENEROUS MIRABEL WHOSE SLUMBERS HE WOULD NOT DISTURB AT THIS EARLY HOUR EVEN WITH GOOD NEWS HE STROLLED ALONG UP CHARLES STREET AND TO THE PARK IN ONE OF THOSE WILD AND JOYOUS REVERIES IN WHICH WE BROOD OVER COMING BLISS AND CREATE A THOUSAND GLORIOUS CONSEQUENCES"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "396270.wav",
+    "ground_truth_labels": [
+      "Shatter",
+      "Fire",
+      "Boom",
+      "Glass",
+      "Explosion"
+    ],
+    "ground_truth_mids": [
+      "/m/07rn7sz",
+      "/m/02_41",
+      "/m/07qqyl4",
+      "/m/039jq",
+      "/m/014zdl"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00093.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 28.945,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 6.071,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -2.385
+  }
+}

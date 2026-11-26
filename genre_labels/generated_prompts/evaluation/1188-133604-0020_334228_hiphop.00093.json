@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0020_334228_hiphop.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a serene, possibly natural setting, with a subtle, hiphop-inspired atmosphere. In the background, a faint outline of a cityscape or urban environment is barely visible.",
+  "word_count": 29,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

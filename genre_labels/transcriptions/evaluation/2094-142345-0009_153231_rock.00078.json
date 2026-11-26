@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0009_153231_rock.00078.wav",
+  "model": "Whisper base",
+  "transcription": "For the great barn doors are thrown wide open and men are busy there mending the harness under the superintendents of Mr. Gobey the would-ah otherwise Sadler who entertains them with the latest trestle ston gossip",
+  "combined_file": "2094-142345-0009_153231_rock.00078.wav",
+  "condition": "evaluation",
+  "reference": "FOR THE GREAT BARN DOORS ARE THROWN WIDE OPEN AND MEN ARE BUSY THERE MENDING THE HARNESS UNDER THE SUPERINTENDENCE OF MISTER GOBY THE WHITTAW OTHERWISE SADDLER WHO ENTERTAINS THEM WITH THE LATEST TREDDLESTON GOSSIP",
+  "wer": 0.2,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 30,
+  "reference_words": 35,
+  "utterance_id": "2094-142345-0009",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

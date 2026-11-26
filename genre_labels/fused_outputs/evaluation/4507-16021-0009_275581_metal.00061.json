@@ -1,0 +1,60 @@
+{
+  "source_file": "4507-16021-0009_275581_metal.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When it is a question of holding a room, a goal, a society, since when has it been considered wrong to go too far? To go to the bottom.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Breaking",
+        "score": 0.4156
+      },
+      {
+        "label": "Chink, clink",
+        "score": 0.2521
+      },
+      {
+        "label": "Shatter",
+        "score": 0.1649
+      }
+    ],
+    "keywords": [
+      "Breaking",
+      "Chink, clink",
+      "Shatter"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4266115128993988,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6920701861381531,
+    "entropy": 1.6619638877578513,
+    "all_scores": {
+      "hiphop": 0.6920701861381531,
+      "metal": 0.10963114351034164,
+      "disco": 0.07328733056783676,
+      "reggae": 0.05411503091454506,
+      "rock": 0.024261509999632835,
+      "blues": 0.01354855764657259,
+      "jazz": 0.011498345993459225,
+      "pop": 0.0099920853972435,
+      "classical": 0.006353715434670448,
+      "country": 0.00524203572422266
+    }
+  }
+}

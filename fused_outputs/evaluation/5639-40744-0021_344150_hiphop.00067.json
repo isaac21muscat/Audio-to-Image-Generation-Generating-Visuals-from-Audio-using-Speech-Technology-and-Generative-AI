@@ -1,0 +1,56 @@
+{
+  "source_file": "5639-40744-0021_344150_hiphop.00067.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She meanwhile passed her life with her parents in the strictest retirement, never letting herself be seen, but shunning every eye-elested should read her misfortune in her face.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Skateboard",
+      "Chop"
+    ],
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.4342
+      },
+      {
+        "label": "Chop",
+        "score": 0.1438
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.34348583221435547,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8011060953140259,
+    "entropy": 1.0455630426605624,
+    "all_scores": {
+      "hiphop": 0.8011060953140259,
+      "reggae": 0.1397911161184311,
+      "disco": 0.02038908377289772,
+      "blues": 0.015041136182844639,
+      "jazz": 0.006092412862926722,
+      "rock": 0.0048808748833835125,
+      "metal": 0.004313870798796415,
+      "country": 0.003773957723751664,
+      "pop": 0.002741992473602295,
+      "classical": 0.0018694938626140356
+    }
+  }
+}

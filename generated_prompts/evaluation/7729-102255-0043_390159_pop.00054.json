@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0043_390159_pop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A historic figure stands in a 19th-century landscape, with a cityscape of Kansas City in the background, amidst a hazy atmosphere with a faint urban glow.",
+  "word_count": 26,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0016_188042_reggae.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Wild animals"
+  ]
+}

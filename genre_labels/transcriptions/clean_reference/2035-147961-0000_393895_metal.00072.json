@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-147961-0000.flac",
+  "model": "Whisper base",
+  "transcription": "Peter told his troubles to Mr. Shimera. He was unable to meet a note which fell due on the 1st of November, had to pay an exorbitant bonus on renewing it, and to give a mortgage on his pigs and horses and even his milk cow.",
+  "combined_file": "2035-147961-0000_393895_metal.00072.wav",
+  "condition": "clean",
+  "reference": "PETER TOLD HIS TROUBLES TO MISTER SHIMERDA HE WAS UNABLE TO MEET A NOTE WHICH FELL DUE ON THE FIRST OF NOVEMBER HAD TO PAY AN EXORBITANT BONUS ON RENEWING IT AND TO GIVE A MORTGAGE ON HIS PIGS AND HORSES AND EVEN HIS MILK COW",
+  "wer": 0.021739130434782608,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 46,
+  "utterance_id": "2035-147961-0000",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

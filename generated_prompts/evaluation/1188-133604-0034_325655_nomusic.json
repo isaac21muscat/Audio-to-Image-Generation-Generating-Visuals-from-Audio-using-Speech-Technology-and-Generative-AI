@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0034_325655_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval scholar sits at a desk in a dimly lit, ornate study, surrounded by ancient tomes and a toothbrush lies nearby, while a hand holds a cloth, ready to rub a surface.",
+  "word_count": 33,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

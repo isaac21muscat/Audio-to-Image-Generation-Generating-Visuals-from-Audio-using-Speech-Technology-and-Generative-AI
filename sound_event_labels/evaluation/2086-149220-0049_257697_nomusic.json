@@ -1,0 +1,33 @@
+{
+  "source_file": "2086-149220-0049_257697_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chopping (food)",
+      "score": 0.2275
+    },
+    {
+      "label": "Tearing",
+      "score": 0.1993
+    },
+    {
+      "label": "Walk, footsteps",
+      "score": 0.1905
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1404
+    }
+  ],
+  "keywords": [
+    "Chopping (food)",
+    "Tearing",
+    "Walk, footsteps",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Run"
+  ]
+}

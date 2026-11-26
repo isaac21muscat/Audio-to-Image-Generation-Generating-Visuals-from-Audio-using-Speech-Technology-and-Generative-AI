@@ -1,0 +1,45 @@
+{
+  "source_file": "5338-284437-0009_401302_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She was a beautiful girl of about 17 years of age. Not fat like all the rest of the pinkies, but slender and well formed according to our own ideas of beauty.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chopping (food)",
+      "Writing"
+    ],
+    "detections": [
+      {
+        "label": "Chopping (food)",
+        "score": 0.7179
+      },
+      {
+        "label": "Writing",
+        "score": 0.432
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0062002345609168215,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

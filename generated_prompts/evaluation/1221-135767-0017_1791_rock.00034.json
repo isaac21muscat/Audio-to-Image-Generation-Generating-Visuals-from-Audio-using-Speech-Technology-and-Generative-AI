@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135767-0017_1791_rock.00034.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval-style tavern scene: a large pewter tankard stands on a table, next to a rooster, with a fowl in the background, amidst a warm, dimly lit atmosphere.",
+  "word_count": 28,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

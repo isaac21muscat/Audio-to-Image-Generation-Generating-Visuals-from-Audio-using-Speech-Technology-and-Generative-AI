@@ -1,0 +1,20 @@
+{
+  "source_file": "121-127105-0031_166921_classical.00027.wav",
+  "model": "Whisper base",
+  "transcription": "She was young, untried, nervous. It was a vision of serious duties and little company of really great loneliness.",
+  "combined_file": "121-127105-0031_166921_classical.00027.wav",
+  "condition": "evaluation",
+  "reference": "SHE WAS YOUNG UNTRIED NERVOUS IT WAS A VISION OF SERIOUS DUTIES AND LITTLE COMPANY OF REALLY GREAT LONELINESS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 19,
+  "reference_words": 19,
+  "utterance_id": "121-127105-0031",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

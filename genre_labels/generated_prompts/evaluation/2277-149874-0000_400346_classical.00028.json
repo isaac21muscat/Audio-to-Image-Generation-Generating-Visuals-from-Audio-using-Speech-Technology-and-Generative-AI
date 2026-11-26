@@ -1,0 +1,14 @@
+{
+  "source_file": "2277-149874-0000_400346_classical.00028.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a small, dimly lit bathroom, gargling in the bathtub, surrounded by the sounds of dripping water and a faint, energetic rock song playing in the background.",
+  "word_count": 30,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,43 @@
+{
+  "source_file": "3729-6852-0006_152806_metal.00036.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Sylvia did not think that her good conduct was a merit. For she knew that she was virtuous only because her self-love compelled her to be so, and she never exhibited any pride or assumed any superiority towards her theatrical sisters. Although satisfied to shine by their talent or their beauty, they cared little about rendering themselves conspicuous by their virtue.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48362255096435547,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8435693383216858,
+    "entropy": 0.9773916061007338,
+    "all_scores": {
+      "hiphop": 0.8435693383216858,
+      "reggae": 0.08049275726079941,
+      "blues": 0.027476992458105087,
+      "disco": 0.01347152329981327,
+      "jazz": 0.012858112342655659,
+      "metal": 0.006714218761771917,
+      "country": 0.005269375164061785,
+      "rock": 0.0049886018969118595,
+      "pop": 0.0028683377895504236,
+      "classical": 0.0022907692473381758
+    }
+  }
+}

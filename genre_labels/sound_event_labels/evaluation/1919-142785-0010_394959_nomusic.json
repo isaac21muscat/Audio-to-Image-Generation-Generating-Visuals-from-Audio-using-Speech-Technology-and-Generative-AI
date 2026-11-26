@@ -1,0 +1,36 @@
+{
+  "source_file": "1919-142785-0010_394959_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunder",
+      "score": 0.7386
+    },
+    {
+      "label": "Thunderstorm",
+      "score": 0.5691
+    },
+    {
+      "label": "Rain",
+      "score": 0.38
+    },
+    {
+      "label": "Rain on surface",
+      "score": 0.1329
+    }
+  ],
+  "keywords": [
+    "Thunder",
+    "Thunderstorm",
+    "Rain",
+    "Rain on surface"
+  ],
+  "reference": [
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Water"
+  ]
+}

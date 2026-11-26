@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0031.flac",
+  "model": "Whisper base",
+  "transcription": "Associated with this simple form of apparatus were various ingenious details and refinements to secure regularity of operation, freedom from inaccuracy, and immunity from such tampering as would permit theftive current or damage.",
+  "combined_file": "2300-131720-0031_72577_hiphop.00039.wav",
+  "condition": "clean",
+  "reference": "ASSOCIATED WITH THIS SIMPLE FORM OF APPARATUS WERE VARIOUS INGENIOUS DETAILS AND REFINEMENTS TO SECURE REGULARITY OF OPERATION FREEDOM FROM INACCURACY AND IMMUNITY FROM SUCH TAMPERING AS WOULD PERMIT THEFT OF CURRENT OR DAMAGE",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "2300-131720-0031",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

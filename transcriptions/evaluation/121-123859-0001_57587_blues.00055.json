@@ -1,0 +1,20 @@
+{
+  "source_file": "121-123859-0001_57587_blues.00055.wav",
+  "model": "Whisper base",
+  "transcription": "Oh, Tis the first, Tis flattery in my scene, And my great mind most kingly drinks it up. Mine I well knows what with his gust is green, And to his pallet-doth prepare the cup. If it be poisoned, Tis the lesser sin, That mine I loves it, and doth first begin.",
+  "combined_file": "121-123859-0001_57587_blues.00055.wav",
+  "condition": "evaluation",
+  "reference": "O TIS THE FIRST TIS FLATTERY IN MY SEEING AND MY GREAT MIND MOST KINGLY DRINKS IT UP MINE EYE WELL KNOWS WHAT WITH HIS GUST IS GREEING AND TO HIS PALATE DOTH PREPARE THE CUP IF IT BE POISON'D TIS THE LESSER SIN THAT MINE EYE LOVES IT AND DOTH FIRST BEGIN",
+  "wer": 0.12962962962962962,
+  "substitutions": 6,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 54,
+  "utterance_id": "121-123859-0001",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

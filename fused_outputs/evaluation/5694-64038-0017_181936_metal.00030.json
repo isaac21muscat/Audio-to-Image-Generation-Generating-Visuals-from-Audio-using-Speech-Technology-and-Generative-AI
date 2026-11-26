@@ -1,0 +1,56 @@
+{
+  "source_file": "5694-64038-0017_181936_metal.00030.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "However, pulse the beat and leap and how every heart could draw with emotions of joy, which seemed nearly akin to heaven when we received the glad intelligence of our onward march toward the land of promise and of our loved ones.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Tick-tock",
+      "Tick"
+    ],
+    "detections": [
+      {
+        "label": "Tick-tock",
+        "score": 0.1583
+      },
+      {
+        "label": "Tick",
+        "score": 0.1396
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.47131718198458356,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.6407639980316162,
+    "entropy": 1.5860184967319733,
+    "all_scores": {
+      "country": 0.6407639980316162,
+      "rock": 0.18390627205371857,
+      "blues": 0.12611053884029388,
+      "reggae": 0.010514487512409687,
+      "pop": 0.008205553516745567,
+      "metal": 0.007969027385115623,
+      "classical": 0.007547837682068348,
+      "hiphop": 0.006317238323390484,
+      "disco": 0.0053339689038693905,
+      "jazz": 0.0033310370054095984
+    }
+  }
+}

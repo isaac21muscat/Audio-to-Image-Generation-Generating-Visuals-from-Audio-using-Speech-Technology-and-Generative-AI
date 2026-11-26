@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28240-0006_71586_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sailboat, the Dobrina, navigates a calm sea with a few clouds in the sky, set against a backdrop of a small, enclosed room with a crunchy, crinkling sound emanating from within.",
+  "word_count": 32,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

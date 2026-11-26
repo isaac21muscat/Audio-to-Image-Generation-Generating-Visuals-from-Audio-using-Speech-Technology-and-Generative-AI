@@ -1,0 +1,61 @@
+{
+  "source_file": "4970-29095-0018_70938_rock.00017.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Ruth asked the enthusiasts if they would like to live in such a sounding mausoleum with its great halls and echoing rooms and no comfortable place in it for the accommodation of anybody.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Police car (siren)",
+      "Siren",
+      "Emergency vehicle"
+    ],
+    "detections": [
+      {
+        "label": "Police car (siren)",
+        "score": 0.4156
+      },
+      {
+        "label": "Siren",
+        "score": 0.2582
+      },
+      {
+        "label": "Emergency vehicle",
+        "score": 0.2477
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.515035351117452,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3397074043750763,
+    "entropy": 2.232978098145952,
+    "all_scores": {
+      "rock": 0.3397074043750763,
+      "pop": 0.29045072197914124,
+      "disco": 0.2297896146774292,
+      "country": 0.0728917121887207,
+      "metal": 0.019142230972647667,
+      "classical": 0.017852475866675377,
+      "reggae": 0.012312750332057476,
+      "hiphop": 0.006684248801320791,
+      "blues": 0.006068747490644455,
+      "jazz": 0.005100127309560776
+    }
+  }
+}

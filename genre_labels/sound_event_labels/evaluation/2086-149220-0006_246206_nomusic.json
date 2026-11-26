@@ -1,0 +1,23 @@
+{
+  "source_file": "2086-149220-0006_246206_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crunch",
+      "score": 0.1349
+    },
+    {
+      "label": "Biting",
+      "score": 0.1019
+    }
+  ],
+  "keywords": [
+    "Crunch",
+    "Biting"
+  ],
+  "reference": [
+    "Chewing, mastication"
+  ]
+}

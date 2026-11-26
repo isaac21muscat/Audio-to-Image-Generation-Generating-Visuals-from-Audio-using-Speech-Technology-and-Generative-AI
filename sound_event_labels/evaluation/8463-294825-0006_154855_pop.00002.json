@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294825-0006_154855_pop.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.1882
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Skateboard",
+    "Squeak",
+    "Vehicle"
+  ]
+}

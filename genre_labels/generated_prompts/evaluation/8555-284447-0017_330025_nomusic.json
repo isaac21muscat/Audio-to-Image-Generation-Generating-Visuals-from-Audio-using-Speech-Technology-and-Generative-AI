@@ -1,0 +1,14 @@
+{
+  "source_file": "8555-284447-0017_330025_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small, dimly lit room with a sink in the center, partially filled with water, and a water tap nearby, with a drip sound coming from the sink.",
+  "word_count": 28,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

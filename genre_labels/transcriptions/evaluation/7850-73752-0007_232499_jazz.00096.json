@@ -1,0 +1,20 @@
+{
+  "source_file": "7850-73752-0007_232499_jazz.00096.wav",
+  "model": "Whisper base",
+  "transcription": "How many incidents, how many characters, how many feelings flitted over his memory, of what sweet and bitter experience that he not chewed could?",
+  "combined_file": "7850-73752-0007_232499_jazz.00096.wav",
+  "condition": "evaluation",
+  "reference": "HOW MANY INCIDENTS HOW MANY CHARACTERS HOW MANY FEELINGS FLITTED OVER HIS MEMORY OF WHAT SWEET AND BITTER EXPERIENCE DID HE NOT CHEW THE CUD",
+  "wer": 0.16,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 25,
+  "utterance_id": "7850-73752-0007",
+  "speaker_id": "7850",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

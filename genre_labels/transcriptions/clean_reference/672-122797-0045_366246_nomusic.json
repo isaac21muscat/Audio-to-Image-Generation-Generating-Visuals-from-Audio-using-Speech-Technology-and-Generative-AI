@@ -1,0 +1,20 @@
+{
+  "source_file": "672-122797-0045.flac",
+  "model": "Whisper base",
+  "transcription": "Time enough had he too for his reflections for days and nights passed on, and nobody came up. And when it last somebody did come, it was only to put some great trunks in a corner out of the way.",
+  "combined_file": "672-122797-0045_366246_nomusic.wav",
+  "condition": "clean",
+  "reference": "TIME ENOUGH HAD HE TOO FOR HIS REFLECTIONS FOR DAYS AND NIGHTS PASSED ON AND NOBODY CAME UP AND WHEN AT LAST SOMEBODY DID COME IT WAS ONLY TO PUT SOME GREAT TRUNKS IN A CORNER OUT OF THE WAY",
+  "wer": 0.025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 40,
+  "utterance_id": "672-122797-0045",
+  "speaker_id": "672",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

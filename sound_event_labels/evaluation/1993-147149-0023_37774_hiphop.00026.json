@@ -1,0 +1,35 @@
+{
+  "source_file": "1993-147149-0023_37774_hiphop.00026.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunder",
+      "score": 0.1869
+    },
+    {
+      "label": "Thunderstorm",
+      "score": 0.1309
+    },
+    {
+      "label": "Skateboard",
+      "score": 0.1304
+    },
+    {
+      "label": "Burst, pop",
+      "score": 0.1072
+    }
+  ],
+  "keywords": [
+    "Thunder",
+    "Thunderstorm",
+    "Skateboard",
+    "Burst, pop"
+  ],
+  "reference": [
+    "Thunder",
+    "Thunderstorm",
+    "Wind"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "5895-34622-0022_365372_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, hellish mouth, with a distant dog standing at the edge, its ears perked up, amidst a desolate, rocky landscape.",
+  "word_count": 22,
+  "clip_tokens": 34,
+  "fits_clip_limit": true
+}

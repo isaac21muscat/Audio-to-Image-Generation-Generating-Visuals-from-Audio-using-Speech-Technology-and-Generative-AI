@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0008_107032_hiphop.00039.wav",
+  "model": "Whisper base",
+  "transcription": "Yet strange to say there are days even here somewhat Bill looking when the mountain seems uncommunicative sending out no appreciable",
+  "combined_file": "3000-15664-0008_107032_hiphop.00039.wav",
+  "condition": "evaluation",
+  "reference": "YET STRANGE TO SAY THERE ARE DAYS EVEN HERE SOMEWHAT DULL LOOKING WHEN THE MOUNTAIN SEEMS UNCOMMUNICATIVE SENDING OUT NO APPRECIABLE INVITATION AS IF NOT AT HOME",
+  "wer": 0.25925925925925924,
+  "substitutions": 1,
+  "deletions": 6,
+  "insertions": 0,
+  "hits": 20,
+  "reference_words": 27,
+  "utterance_id": "3000-15664-0008",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

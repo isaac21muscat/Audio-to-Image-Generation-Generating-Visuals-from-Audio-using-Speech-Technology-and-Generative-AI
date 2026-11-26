@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0039.flac",
+  "model": "Whisper base",
+  "transcription": "They believe that through me they possessed the Philosopher's Stone, the Universal Panacea, the intercourse with all the elementary, heavenly, and infernal spirits. And they had no doubt whatever that, thanks to my sublime science, they could find out the secrets of every government in Europe.",
+  "combined_file": "3170-137482-0039_107623_rock.00042.wav",
+  "condition": "clean",
+  "reference": "THEY BELIEVED THAT THROUGH ME THEY POSSESSED THE PHILOSOPHER'S STONE THE UNIVERSAL PANACEA THE INTERCOURSE WITH ALL THE ELEMENTARY HEAVENLY AND INFERNAL SPIRITS THEY HAD NO DOUBT WHATEVER THAT THANKS TO MY SUBLIME SCIENCE THEY COULD FIND OUT THE SECRETS OF EVERY GOVERNMENT IN EUROPE",
+  "wer": 0.043478260869565216,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 45,
+  "reference_words": 46,
+  "utterance_id": "3170-137482-0039",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

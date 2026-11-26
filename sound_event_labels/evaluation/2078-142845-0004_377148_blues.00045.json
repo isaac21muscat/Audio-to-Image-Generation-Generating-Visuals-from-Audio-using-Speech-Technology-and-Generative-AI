@@ -1,0 +1,29 @@
+{
+  "source_file": "2078-142845-0004_377148_blues.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2363
+    },
+    {
+      "label": "Car",
+      "score": 0.2098
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Accelerating, revving, vroom",
+    "Car",
+    "Car passing by",
+    "Engine",
+    "Motor vehicle (road)",
+    "Race car, auto racing",
+    "Vehicle"
+  ]
+}

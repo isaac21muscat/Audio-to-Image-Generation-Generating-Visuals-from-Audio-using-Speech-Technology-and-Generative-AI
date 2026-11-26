@@ -1,0 +1,14 @@
+{
+  "source_file": "1284-1180-0017_406839_classical.00071.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A cozy room with a roaring blue fireplace, four bubbling kettles, and a person clapping in the background, surrounded by a warm, dimly lit atmosphere with a hint of a rock concert.",
+  "word_count": 32,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

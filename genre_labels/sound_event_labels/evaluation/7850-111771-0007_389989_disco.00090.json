@@ -1,0 +1,34 @@
+{
+  "source_file": "7850-111771-0007_389989_disco.00090.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frying (food)",
+      "score": 0.3165
+    },
+    {
+      "label": "Water",
+      "score": 0.2511
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.1796
+    },
+    {
+      "label": "Sink (filling or washing)",
+      "score": 0.1009
+    }
+  ],
+  "keywords": [
+    "Frying (food)",
+    "Water",
+    "Sizzle",
+    "Sink (filling or washing)"
+  ],
+  "reference": [
+    "Bathtub (filling or washing)",
+    "Water tap, faucet"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "4446-2271-0004_81555_blues.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A pink-cheeked, finger-scratching child sits on a complex, handsome face, amidst a cityscape with a vehicle driving by in the distance, under a hazy sky with a hip-hop influenced atmosphere.",
+  "word_count": 30,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

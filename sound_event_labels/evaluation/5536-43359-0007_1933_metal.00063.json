@@ -1,0 +1,13 @@
+{
+  "source_file": "5536-43359-0007_1933_metal.00063.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Rail transport",
+    "Subway, metro, underground",
+    "Vehicle"
+  ]
+}

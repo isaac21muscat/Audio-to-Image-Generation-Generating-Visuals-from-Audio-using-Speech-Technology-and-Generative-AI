@@ -1,0 +1,55 @@
+{
+  "source_file": "3000-15664-0012_389170_country.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Then the shunning of the wet leaves is delightful, and the steamy fragrance and the burst of bird song from the multitude of thrushes and and fences and warblers that have nests in the shopper out.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.4445
+      },
+      {
+        "label": "Whack, thwack",
+        "score": 0.1543
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Whack, thwack"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4356922209262848,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.2951732873916626,
+    "entropy": 2.6474315030399387,
+    "all_scores": {
+      "hiphop": 0.2951732873916626,
+      "reggae": 0.1881188005208969,
+      "rock": 0.180582195520401,
+      "disco": 0.14033827185630798,
+      "country": 0.09925169497728348,
+      "blues": 0.04610583558678627,
+      "metal": 0.02827506698668003,
+      "pop": 0.014455576427280903,
+      "classical": 0.00436284439638257,
+      "jazz": 0.003336385590955615
+    }
+  }
+}

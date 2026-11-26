@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274381-0012_382634_classical.00000.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A horseback army lines up troops on a battlefield, with infantry and cavalry units, amidst a hissing steam engine, a sizzling snake, and a distant steam sound, set against a backdrop of a rolling landscape.",
+  "word_count": 35,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

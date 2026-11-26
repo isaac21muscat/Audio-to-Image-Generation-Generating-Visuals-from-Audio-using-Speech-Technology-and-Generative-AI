@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-64726-0019.flac",
+  "model": "Whisper base",
+  "transcription": "The violins and hoboys played old but excellent pieces of music, and after supper, to lose no time, the grand almener married the royal lovers and the chapel of the castle.",
+  "combined_file": "6319-64726-0019_219627_nomusic.wav",
+  "condition": "clean",
+  "reference": "THE VIOLINS AND HAUT BOYS PLAYED OLD BUT EXCELLENT PIECES OF MUSIC AND AFTER SUPPER TO LOSE NO TIME THE GRAND ALMONER MARRIED THE ROYAL LOVERS IN THE CHAPEL OF THE CASTLE",
+  "wer": 0.125,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 32,
+  "utterance_id": "6319-64726-0019",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

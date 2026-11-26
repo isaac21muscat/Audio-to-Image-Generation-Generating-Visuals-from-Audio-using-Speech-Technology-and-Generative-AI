@@ -1,0 +1,20 @@
+{
+  "source_file": "4970-29093-0010_235605_metal.00030.wav",
+  "model": "Whisper base",
+  "transcription": "He had no friend wise enough to tell him to step into the doorkin convention in an in session. Make a sketch of the men and women on the platform and take it to the editor of the daily grapevine and see what he could get a line for it.",
+  "combined_file": "4970-29093-0010_235605_metal.00030.wav",
+  "condition": "evaluation",
+  "reference": "HE HAD NO FRIEND WISE ENOUGH TO TELL HIM TO STEP INTO THE DORKING CONVENTION THEN IN SESSION MAKE A SKETCH OF THE MEN AND WOMEN ON THE PLATFORM AND TAKE IT TO THE EDITOR OF THE DAILY GRAPEVINE AND SEE WHAT HE COULD GET A LINE FOR IT",
+  "wer": 0.061224489795918366,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 47,
+  "reference_words": 49,
+  "utterance_id": "4970-29093-0010",
+  "speaker_id": "4970",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

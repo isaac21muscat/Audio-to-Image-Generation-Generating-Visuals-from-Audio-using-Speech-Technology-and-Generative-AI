@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0021.flac",
+  "model": "Whisper base",
+  "transcription": "Regaining the low ground at the base of the mountain and holding on in your grand orbit, you pass through a belt of Juniper Woods called the Seaters, to Sheeprock at the foot of the Shasta Pass.",
+  "combined_file": "3000-15664-0021_171973_blues.00082.wav",
+  "condition": "clean",
+  "reference": "REGAINING THE LOW GROUND AT THE BASE OF THE MOUNTAIN AND HOLDING ON IN YOUR GRAND ORBIT YOU PASS THROUGH A BELT OF JUNIPER WOODS CALLED THE CEDARS TO SHEEP ROCK AT THE FOOT OF THE SHASTA PASS",
+  "wer": 0.07894736842105263,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 38,
+  "utterance_id": "3000-15664-0021",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

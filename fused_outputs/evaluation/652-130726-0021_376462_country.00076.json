@@ -1,0 +1,61 @@
+{
+  "source_file": "652-130726-0021_376462_country.00076.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One can almost imagine himself in one of the famous lraths' scullers of old Heidelberg. Not at the Schloss, of course. For here you cannot look down on the visor as it flows beneath the windows of the great winech through the hill.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Breaking",
+      "Chink, clink",
+      "Coin (dropping)"
+    ],
+    "detections": [
+      {
+        "label": "Breaking",
+        "score": 0.2641
+      },
+      {
+        "label": "Chink, clink",
+        "score": 0.1903
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.1362
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.40563832720120746,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "blues",
+    "confidence": 0.3329295814037323,
+    "entropy": 2.474731402087989,
+    "all_scores": {
+      "blues": 0.3329295814037323,
+      "country": 0.23525157570838928,
+      "reggae": 0.1715867966413498,
+      "rock": 0.11212831735610962,
+      "hiphop": 0.09384448826313019,
+      "disco": 0.019352447241544724,
+      "metal": 0.015222739428281784,
+      "pop": 0.007417838554829359,
+      "jazz": 0.0062301005236804485,
+      "classical": 0.006036111619323492
+    }
+  }
+}

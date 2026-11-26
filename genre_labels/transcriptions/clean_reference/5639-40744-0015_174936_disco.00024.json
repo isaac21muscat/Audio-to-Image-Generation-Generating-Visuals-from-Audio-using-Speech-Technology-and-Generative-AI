@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0015.flac",
+  "model": "Whisper base",
+  "transcription": "This person was ridolfo, although he had gone to look for his friends had changed his mind in that respect. Not thinking it advisable to acquaint them, but what had passed between him and the girl.",
+  "combined_file": "5639-40744-0015_174936_disco.00024.wav",
+  "condition": "clean",
+  "reference": "THIS PERSON WAS RODOLFO WHO THOUGH HE HAD GONE TO LOOK FOR HIS FRIENDS HAD CHANGED HIS MIND IN THAT RESPECT NOT THINKING IT ADVISABLE TO ACQUAINT THEM WITH WHAT HAD PASSED BETWEEN HIM AND THE GIRL",
+  "wer": 0.10810810810810811,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 37,
+  "utterance_id": "5639-40744-0015",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

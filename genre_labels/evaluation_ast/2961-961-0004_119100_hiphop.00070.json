@@ -1,0 +1,32 @@
+{
+  "source_file": "2961-961-0004_119100_hiphop.00070.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "uncertain",
+  "music_presence": 0.45342186093330383,
+  "music_detected": true,
+  "top_genre": null,
+  "raw_top_genre": "hiphop",
+  "confidence": 0.27060275973985654,
+  "entropy": 2.8147505644391786,
+  "all_scores": {
+    "hiphop": 0.27060275973985654,
+    "reggae": 0.22582102421432518,
+    "pop": 0.13179700655476745,
+    "jazz": 0.11161199252327048,
+    "blues": 0.09356270170078236,
+    "disco": 0.07998281182644007,
+    "rock": 0.031626987218413526,
+    "country": 0.024680773192893614,
+    "classical": 0.020320698744047808,
+    "metal": 0.009993244285202992
+  },
+  "true_is_music": true,
+  "true_genre": "hiphop"
+}

@@ -1,0 +1,30 @@
+{
+  "source_file": "652-130726-0021_376462_country.00076.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Breaking",
+      "score": 0.2641
+    },
+    {
+      "label": "Chink, clink",
+      "score": 0.1903
+    },
+    {
+      "label": "Coin (dropping)",
+      "score": 0.1362
+    }
+  ],
+  "keywords": [
+    "Breaking",
+    "Chink, clink",
+    "Coin (dropping)"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Glass",
+    "Shatter"
+  ]
+}

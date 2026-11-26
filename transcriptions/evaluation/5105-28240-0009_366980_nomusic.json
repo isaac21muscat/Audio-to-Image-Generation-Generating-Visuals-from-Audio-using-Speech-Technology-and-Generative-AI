@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28240-0009_366980_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "slightly changing her course, she first struck her main sale, and in order to facilitate the movements of her helmsman, soon carried nothing but her two top sales, Brigantine and Jib.",
+  "combined_file": "5105-28240-0009_366980_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "SLIGHTLY CHANGING HER COURSE SHE FIRST STRUCK HER MAINSAIL AND IN ORDER TO FACILITATE THE MOVEMENTS OF HER HELMSMAN SOON CARRIED NOTHING BUT HER TWO TOPSAILS BRIGANTINE AND JIB",
+  "wer": 0.13793103448275862,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 27,
+  "reference_words": 29,
+  "utterance_id": "5105-28240-0009",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

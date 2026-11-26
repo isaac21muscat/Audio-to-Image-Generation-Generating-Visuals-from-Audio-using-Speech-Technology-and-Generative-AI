@@ -1,0 +1,51 @@
+{
+  "source_file": "6241-66616-0009_235180_hiphop.00025.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "While the other hand was an Indian in appearance from his moccasins to the crown of his head, Swarthy, Sinui, and Agile as a Lynx, and with every instinct in him frying for the life of the wild.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Shatter"
+    ],
+    "detections": [
+      {
+        "label": "Shatter",
+        "score": 0.4126
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.32088257869084674,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8858739733695984,
+    "entropy": 0.8201745799292328,
+    "all_scores": {
+      "hiphop": 0.8858739733695984,
+      "reggae": 0.042036332190036774,
+      "blues": 0.018992414698004723,
+      "metal": 0.012560207396745682,
+      "disco": 0.012450606562197208,
+      "jazz": 0.010491783730685711,
+      "country": 0.005197164136916399,
+      "rock": 0.004982461221516132,
+      "pop": 0.0038822325877845287,
+      "classical": 0.0035328532103449106
+    }
+  }
+}

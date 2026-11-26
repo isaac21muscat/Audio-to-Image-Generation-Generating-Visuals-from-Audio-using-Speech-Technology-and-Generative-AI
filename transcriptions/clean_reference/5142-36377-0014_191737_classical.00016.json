@@ -1,0 +1,20 @@
+{
+  "source_file": "5142-36377-0014.flac",
+  "model": "Whisper base",
+  "transcription": "A pretty girl, and so far as I could judge by appearances, a good girl too. Describing her generally, I may say that she had a small head, well carried, and well-set on her shoulders. Bright gray eyes that looked at you honestly and meant what they looked. A trim, slight little figure. Too slight for our English notions of beauty. A strong American accent. And a rare thing in America. A pleasantly toned voice, which made the accent agreeable to English years.",
+  "combined_file": "5142-36377-0014_191737_classical.00016.wav",
+  "condition": "clean",
+  "reference": "A PRETTY GIRL AND SO FAR AS I COULD JUDGE BY APPEARANCES A GOOD GIRL TOO DESCRIBING HER GENERALLY I MAY SAY THAT SHE HAD A SMALL HEAD WELL CARRIED AND WELL SET ON HER SHOULDERS BRIGHT GRAY EYES THAT LOOKED AT YOU HONESTLY AND MEANT WHAT THEY LOOKED A TRIM SLIGHT LITTLE FIGURE TOO SLIGHT FOR OUR ENGLISH NOTIONS OF BEAUTY A STRONG AMERICAN ACCENT AND A RARE THING IN AMERICA A PLEASANTLY TONED VOICE WHICH MADE THE ACCENT AGREEABLE TO ENGLISH EARS",
+  "wer": 0.011904761904761904,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 83,
+  "reference_words": 84,
+  "utterance_id": "5142-36377-0014",
+  "speaker_id": "5142",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

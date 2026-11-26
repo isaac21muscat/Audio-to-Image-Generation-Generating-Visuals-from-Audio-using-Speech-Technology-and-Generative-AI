@@ -1,0 +1,44 @@
+{
+  "source_file": "2803-161169-0010_344887_hiphop.00008.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "From when I was a little girl, we always had laws that would lay you in an open fireplace And so did many other people and Cole was just coming into use to you",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.38692081967989606,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.6243314146995544,
+    "entropy": 1.9260981734989029,
+    "all_scores": {
+      "rock": 0.6243314146995544,
+      "country": 0.1164063885807991,
+      "metal": 0.09930187463760376,
+      "disco": 0.05398781597614288,
+      "blues": 0.041548483073711395,
+      "pop": 0.02209494076669216,
+      "hiphop": 0.015104339458048344,
+      "reggae": 0.014116198755800724,
+      "classical": 0.010158699005842209,
+      "jazz": 0.0029498483054339886
+    }
+  }
+}

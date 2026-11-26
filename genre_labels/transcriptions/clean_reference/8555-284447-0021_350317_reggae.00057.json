@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-284447-0021.flac",
+  "model": "Whisper base",
+  "transcription": "Then they sped in great haste for the door, and the goat gave a final but that sent the row of royal ladies all diving into the corridor in another tangle, whereupon they shrieked in a manner that terrified everyone within sound of their voices.",
+  "combined_file": "8555-284447-0021_350317_reggae.00057.wav",
+  "condition": "clean",
+  "reference": "THEN THEY SPED IN GREAT HASTE FOR THE DOOR AND THE GOAT GAVE A FINAL BUTT THAT SENT THE ROW OF ROYAL LADIES ALL DIVING INTO THE CORRIDOR IN ANOTHER TANGLE WHEREUPON THEY SHRIEKED IN A MANNER THAT TERRIFIED EVERYONE WITHIN SOUND OF THEIR VOICES",
+  "wer": 0.022222222222222223,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 45,
+  "utterance_id": "8555-284447-0021",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

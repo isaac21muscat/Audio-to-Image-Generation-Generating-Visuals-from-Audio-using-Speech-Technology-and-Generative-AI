@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0000_119958_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman, Sylvia, stands in a warm, inviting dining room, surrounded by relatives, with a doorbell ringing in the background, its brass surface gleaming in the soft light.",
+  "word_count": 28,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

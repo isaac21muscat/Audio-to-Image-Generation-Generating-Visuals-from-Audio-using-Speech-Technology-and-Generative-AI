@@ -1,0 +1,28 @@
+{
+  "source_file": "1919-142785-0049_97737_country.00060.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frog",
+      "score": 0.194
+    },
+    {
+      "label": "Oink",
+      "score": 0.1374
+    },
+    {
+      "label": "Croak",
+      "score": 0.1264
+    }
+  ],
+  "keywords": [
+    "Frog",
+    "Oink",
+    "Croak"
+  ],
+  "reference": [
+    "Fart"
+  ]
+}

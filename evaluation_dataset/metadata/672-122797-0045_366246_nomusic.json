@@ -1,0 +1,44 @@
+{
+  "combined_file": "672-122797-0045_366246_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "672-122797-0045.flac",
+    "ground_truth_transcription": "TIME ENOUGH HAD HE TOO FOR HIS REFLECTIONS FOR DAYS AND NIGHTS PASSED ON AND NOBODY CAME UP AND WHEN AT LAST SOMEBODY DID COME IT WAS ONLY TO PUT SOME GREAT TRUNKS IN A CORNER OUT OF THE WAY"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "366246.wav",
+    "ground_truth_labels": [
+      "Raindrop",
+      "Drip",
+      "Rain",
+      "Water",
+      "Liquid"
+    ],
+    "ground_truth_mids": [
+      "/m/07r10fb",
+      "/m/07r5v4s",
+      "/m/06mb1",
+      "/m/0838f",
+      "/m/04k94"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 13.96,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 17.007,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -3.185
+  }
+}

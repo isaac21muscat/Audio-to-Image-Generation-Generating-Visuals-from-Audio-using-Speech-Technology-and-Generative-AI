@@ -1,0 +1,14 @@
+{
+  "source_file": "7127-75947-0000_220049_hiphop.00067.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits with his arms hanging listlessly by his side, his head bewildered, and his bright intelligent eyes dimmed, in a dimly lit room with a faintly visible background.",
+  "word_count": 30,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

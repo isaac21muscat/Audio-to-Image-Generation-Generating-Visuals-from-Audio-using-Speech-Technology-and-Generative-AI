@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274381-0013_58548_blues.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A historic military camp scene unfolds, with a vehicle and a car parked in the distance, amidst a rugged landscape. In the foreground, a lone figure stands, reading from a parchment.",
+  "word_count": 31,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

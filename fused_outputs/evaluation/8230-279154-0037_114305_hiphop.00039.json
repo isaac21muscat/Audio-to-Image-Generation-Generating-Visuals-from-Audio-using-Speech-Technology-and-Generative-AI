@@ -1,0 +1,51 @@
+{
+  "source_file": "8230-279154-0037_114305_hiphop.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Recognition in this sense does not necessarily involve more than a habit of association. The kind of object we are seeing at the moment is associated with the word cat or with an auditory image occurring. Or whatever other characteristic we may happen to recognize in the cat of the moment.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Skateboard"
+    ],
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.243
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4234875539938609,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7695724368095398,
+    "entropy": 1.2134284521752459,
+    "all_scores": {
+      "hiphop": 0.7695724368095398,
+      "reggae": 0.1460333615541458,
+      "disco": 0.02859766222536564,
+      "blues": 0.020645935088396072,
+      "rock": 0.010184196755290031,
+      "country": 0.007931781932711601,
+      "metal": 0.00664233323186636,
+      "jazz": 0.0045970710925757885,
+      "pop": 0.003642219351604581,
+      "classical": 0.0021530375815927982
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3752-4944-0068_426323_rock.00017.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, industrial workshop with a ratchet, pawl, and gears on a workbench, a bicycle leaning against a wall, and a bucket of water nearby, with a faint, metal music concert in the background.",
+  "word_count": 35,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

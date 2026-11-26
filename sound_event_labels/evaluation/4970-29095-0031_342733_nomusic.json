@@ -1,0 +1,29 @@
+{
+  "source_file": "4970-29095-0031_342733_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cricket",
+      "score": 0.329
+    },
+    {
+      "label": "Insect",
+      "score": 0.2275
+    }
+  ],
+  "keywords": [
+    "Cricket",
+    "Insect"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Cricket",
+    "Frog",
+    "Insect",
+    "Wild animals"
+  ]
+}

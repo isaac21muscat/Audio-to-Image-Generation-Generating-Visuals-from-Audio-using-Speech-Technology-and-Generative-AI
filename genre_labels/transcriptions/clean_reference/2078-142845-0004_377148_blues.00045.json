@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0004.flac",
+  "model": "Whisper base",
+  "transcription": "Mode, put the flower into a large earthenware bowl or deep pan, then with a strong metal or wooden spoon hollow out the middle, but do not clear it entirely away from the bottom of the pan, as in that case the sponge or leaven as it was formerly termed would stick to it, which it ought not to do.",
+  "combined_file": "2078-142845-0004_377148_blues.00045.wav",
+  "condition": "clean",
+  "reference": "MODE PUT THE FLOUR INTO A LARGE EARTHENWARE BOWL OR DEEP PAN THEN WITH A STRONG METAL OR WOODEN SPOON HOLLOW OUT THE MIDDLE BUT DO NOT CLEAR IT ENTIRELY AWAY FROM THE BOTTOM OF THE PAN AS IN THAT CASE THE SPONGE OR LEAVEN AS IT WAS FORMERLY TERMED WOULD STICK TO IT WHICH IT OUGHT NOT TO DO",
+  "wer": 0.016666666666666666,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 59,
+  "reference_words": 60,
+  "utterance_id": "2078-142845-0004",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

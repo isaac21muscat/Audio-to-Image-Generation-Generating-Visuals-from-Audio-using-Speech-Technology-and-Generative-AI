@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0014.flac",
+  "model": "Whisper base",
+  "transcription": "Don Quixote was on foot with his horse unbridled and his lance leaning against a tree, and in short, completely defenseless. He thought at best, therefore, to fold his arms and bow his head and reserve himself for a more favorable occasion and opportunity.",
+  "combined_file": "3576-138058-0014_1931_rock.00042.wav",
+  "condition": "clean",
+  "reference": "DON QUIXOTE WAS ON FOOT WITH HIS HORSE UNBRIDLED AND HIS LANCE LEANING AGAINST A TREE AND IN SHORT COMPLETELY DEFENCELESS HE THOUGHT IT BEST THEREFORE TO FOLD HIS ARMS AND BOW HIS HEAD AND RESERVE HIMSELF FOR A MORE FAVOURABLE OCCASION AND OPPORTUNITY",
+  "wer": 0.022727272727272728,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 44,
+  "utterance_id": "3576-138058-0014",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

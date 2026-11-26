@@ -1,0 +1,19 @@
+{
+  "source_file": "7729-102255-0006_25281_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gasp",
+      "score": 0.1173
+    }
+  ],
+  "keywords": [
+    "Gasp"
+  ],
+  "reference": [
+    "Crowd",
+    "Laughter"
+  ]
+}

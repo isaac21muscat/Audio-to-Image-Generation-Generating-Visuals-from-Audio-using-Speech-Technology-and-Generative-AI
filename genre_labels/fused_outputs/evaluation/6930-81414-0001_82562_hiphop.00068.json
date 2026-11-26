@@ -1,0 +1,50 @@
+{
+  "source_file": "6930-81414-0001_82562_hiphop.00068.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I heard a noise behind. I turned and saw a cafer, his black eyes shining. Wall in his hand held a gleaming knife. He lifted it above his head as if to strike, but I had the strength of ten men and I hurled him from me.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Pour",
+        "score": 0.3386
+      }
+    ],
+    "keywords": [
+      "Pour"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.47199297944704693,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.809556782245636,
+    "entropy": 1.225409284747774,
+    "all_scores": {
+      "hiphop": 0.809556782245636,
+      "reggae": 0.055705469101667404,
+      "disco": 0.034624066203832626,
+      "blues": 0.027070173993706703,
+      "rock": 0.022850656881928444,
+      "metal": 0.01921856589615345,
+      "country": 0.018906330689787865,
+      "pop": 0.005519652273505926,
+      "jazz": 0.003960904199630022,
+      "classical": 0.002587288850918412
+    }
+  }
+}

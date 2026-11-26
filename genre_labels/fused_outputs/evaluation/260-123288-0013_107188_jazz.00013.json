@@ -1,0 +1,70 @@
+{
+  "source_file": "260-123288-0013_107188_jazz.00013.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The piled up vapors contenced in the water and the air put in the violent action to supply the vacuum left by the condensation of the mist rouses itself into a whirlwind.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cat",
+        "score": 0.8101
+      },
+      {
+        "label": "Animal",
+        "score": 0.7926
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.788
+      },
+      {
+        "label": "Meow",
+        "score": 0.633
+      },
+      {
+        "label": "Caterwaul",
+        "score": 0.368
+      }
+    ],
+    "keywords": [
+      "Cat",
+      "Animal",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5082809726397196,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.47293952107429504,
+    "entropy": 1.8644407700474002,
+    "all_scores": {
+      "country": 0.47293952107429504,
+      "blues": 0.30805739760398865,
+      "rock": 0.15827247500419617,
+      "classical": 0.014326449483633041,
+      "reggae": 0.013552218675613403,
+      "jazz": 0.0074929590336978436,
+      "metal": 0.007482258602976799,
+      "pop": 0.007053165230900049,
+      "hiphop": 0.006276395637542009,
+      "disco": 0.00454720389097929
+    }
+  }
+}

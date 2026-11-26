@@ -1,0 +1,20 @@
+{
+  "source_file": "5895-34615-0012.flac",
+  "model": "Whisper base",
+  "transcription": "The Manikians believed the Absolute Occasionally gives way, and that God Himself sometimes abdicates for a time. So also of the will.",
+  "combined_file": "5895-34615-0012_163419_reggae.00049.wav",
+  "condition": "clean",
+  "reference": "THE MANICHAEANS BELIEVED THE ABSOLUTE OCCASIONALLY GIVES WAY AND THAT GOD HIMSELF SOMETIMES ABDICATES FOR A TIME SO ALSO OF THE WILL",
+  "wer": 0.045454545454545456,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 22,
+  "utterance_id": "5895-34615-0012",
+  "speaker_id": "5895",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

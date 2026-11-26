@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0027_60755_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a small room, surrounded by trees, with a misty landscape in the distance. A telephone is on a table, with a dial tone and a busy signal. A radio plays softly in the background.",
+  "word_count": 38,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

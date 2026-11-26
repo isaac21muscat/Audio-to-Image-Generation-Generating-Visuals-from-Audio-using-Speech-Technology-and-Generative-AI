@@ -1,0 +1,43 @@
+{
+  "source_file": "6319-64726-0000_395593_disco.00043.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When at last the Queen gave birth to a daughter, the King was so overjoyed that he gave a great christening piece, a like of which had never before been known.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4185571571191152,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6358357071876526,
+    "entropy": 1.630569206844999,
+    "all_scores": {
+      "hiphop": 0.6358357071876526,
+      "reggae": 0.2029258906841278,
+      "disco": 0.09622544050216675,
+      "blues": 0.019079500809311867,
+      "jazz": 0.013075791299343109,
+      "rock": 0.011962042190134525,
+      "pop": 0.0074872965924441814,
+      "metal": 0.006667161826044321,
+      "country": 0.004248453304171562,
+      "classical": 0.0024927183985710144
+    }
+  }
+}

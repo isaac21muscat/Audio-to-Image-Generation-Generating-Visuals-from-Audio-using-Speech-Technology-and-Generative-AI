@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0016.flac",
+  "model": "Whisper base",
+  "transcription": "He saw that his choirs, for so they called those who followed that trade, were about to rifle San Chopanza, but he ordered them to desist and was at once obeyed. So the girdle escaped.",
+  "combined_file": "3576-138058-0016_407577_hiphop.00027.wav",
+  "condition": "clean",
+  "reference": "HE SAW THAT HIS SQUIRES FOR SO THEY CALL THOSE WHO FOLLOW THAT TRADE WERE ABOUT TO RIFLE SANCHO PANZA BUT HE ORDERED THEM TO DESIST AND WAS AT ONCE OBEYED SO THE GIRDLE ESCAPED",
+  "wer": 0.14285714285714285,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 35,
+  "utterance_id": "3576-138058-0016",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "8842-302196-0000.flac",
+  "model": "Whisper base",
+  "transcription": "He translated it in early age, chiefly between 1845 and 1849, a great number of poems by the Italians contemporary with Dante or preceding him, and, among other things, he made a version of the whole Vittanova, prose and verse.",
+  "combined_file": "8842-302196-0000_403217_blues.00002.wav",
+  "condition": "clean",
+  "reference": "HE TRANSLATED AT AN EARLY AGE CHIEFLY BETWEEN EIGHTEEN FORTY FIVE AND EIGHTEEN FORTY NINE A GREAT NUMBER OF POEMS BY THE ITALIANS CONTEMPORARY WITH DANTE OR PRECEDING HIM AND AMONG OTHER THINGS HE MADE A VERSION OF THE WHOLE VITA NUOVA PROSE AND VERSE",
+  "wer": 0.0975609756097561,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 41,
+  "utterance_id": "8842-302196-0000",
+  "speaker_id": "8842",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

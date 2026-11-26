@@ -1,0 +1,44 @@
+{
+  "source_file": "2086-149220-0006_246206_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "This was a fountain set round with a rim of old Malky's stones and paved in its bed with what appeared to be a sort of mosaic work of variously colored pebbles.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Crunch",
+        "score": 0.1349
+      },
+      {
+        "label": "Biting",
+        "score": 0.1019
+      }
+    ],
+    "keywords": [
+      "Crunch",
+      "Biting"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.008075677944968144,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

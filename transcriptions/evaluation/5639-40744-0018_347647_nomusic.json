@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0018_347647_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "That would be very well, my child, replied a father. If your plan were not liable to be frustrated by ordinary cunning, but no doubt this image had been already missed by its owner, and he will have set it down for certain that it was taken out of the room by the person he locked up there.",
+  "combined_file": "5639-40744-0018_347647_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THAT WOULD BE VERY WELL MY CHILD REPLIED HER FATHER IF YOUR PLAN WERE NOT LIABLE TO BE FRUSTRATED BY ORDINARY CUNNING BUT NO DOUBT THIS IMAGE HAS BEEN ALREADY MISSED BY ITS OWNER AND HE WILL HAVE SET IT DOWN FOR CERTAIN THAT IT WAS TAKEN OUT OF THE ROOM BY THE PERSON HE LOCKED UP THERE",
+  "wer": 0.034482758620689655,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 56,
+  "reference_words": 58,
+  "utterance_id": "5639-40744-0018",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

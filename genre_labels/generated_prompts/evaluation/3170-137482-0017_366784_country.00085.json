@@ -1,0 +1,14 @@
+{
+  "source_file": "3170-137482-0017_366784_country.00085.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic two-sword tavern setting with a lone cat sitting on a wooden table, surrounded by empty mugs and a faintly visible wooden floor.",
+  "word_count": 26,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "422-122949-0006_96147_rock.00080.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ancient library with worn, leather-bound tomes and a single, ornate chair sits in the center of a dimly lit room. A figure sits in the chair, surrounded by flickering candles, with a book open on a nearby pedestal.",
+  "word_count": 41,
+  "clip_tokens": 57,
+  "fits_clip_limit": true
+}

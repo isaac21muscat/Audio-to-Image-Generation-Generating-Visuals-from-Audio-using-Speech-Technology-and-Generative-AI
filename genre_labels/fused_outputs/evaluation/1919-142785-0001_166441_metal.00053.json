@@ -1,0 +1,60 @@
+{
+  "source_file": "1919-142785-0001_166441_metal.00053.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Long pepper. This is the produce of a different plant and that which produces the black. It consists of half-frike flourheads of what naturalists call pepper longum and chaba.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Toilet flush",
+        "score": 0.78
+      },
+      {
+        "label": "Water",
+        "score": 0.2978
+      },
+      {
+        "label": "Gargling",
+        "score": 0.1203
+      }
+    ],
+    "keywords": [
+      "Toilet flush",
+      "Water",
+      "Gargling"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.41494230429331463,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7290323376655579,
+    "entropy": 1.4433426381270815,
+    "all_scores": {
+      "hiphop": 0.7290323376655579,
+      "metal": 0.15087328851222992,
+      "disco": 0.03065841645002365,
+      "rock": 0.02212557941675186,
+      "reggae": 0.021986857056617737,
+      "blues": 0.01629180833697319,
+      "country": 0.009437506087124348,
+      "pop": 0.007201479282230139,
+      "jazz": 0.006380102131515741,
+      "classical": 0.006012517958879471
+    }
+  }
+}

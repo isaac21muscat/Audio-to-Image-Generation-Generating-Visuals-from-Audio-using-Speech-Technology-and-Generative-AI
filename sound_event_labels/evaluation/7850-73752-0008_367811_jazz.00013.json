@@ -1,0 +1,51 @@
+{
+  "source_file": "7850-73752-0008_367811_jazz.00013.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Steam whistle",
+      "score": 0.2499
+    },
+    {
+      "label": "Train",
+      "score": 0.1905
+    },
+    {
+      "label": "Rail transport",
+      "score": 0.1693
+    },
+    {
+      "label": "Railroad car, train wagon",
+      "score": 0.1258
+    },
+    {
+      "label": "Train whistle",
+      "score": 0.1198
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.1098
+    },
+    {
+      "label": "Train horn",
+      "score": 0.1026
+    }
+  ],
+  "keywords": [
+    "Steam whistle",
+    "Train",
+    "Rail transport",
+    "Railroad car, train wagon",
+    "Train whistle",
+    "Vehicle",
+    "Train horn"
+  ],
+  "reference": [
+    "Rail transport",
+    "Train",
+    "Vehicle",
+    "Wind"
+  ]
+}

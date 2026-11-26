@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134493-0003_403890_classical.00035.wav",
+  "model": "Whisper base",
+  "transcription": "From the graveyard gate, one can count, the dozen galley painted farmhouses. The gilded weather veins on the big red barns wink at each other across the green and brown and yellow fields.",
+  "combined_file": "237-134493-0003_403890_classical.00035.wav",
+  "condition": "evaluation",
+  "reference": "FROM THE GRAVEYARD GATE ONE CAN COUNT A DOZEN GAYLY PAINTED FARMHOUSES THE GILDED WEATHER VANES ON THE BIG RED BARNS WINK AT EACH OTHER ACROSS THE GREEN AND BROWN AND YELLOW FIELDS",
+  "wer": 0.09090909090909091,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 33,
+  "utterance_id": "237-134493-0003",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

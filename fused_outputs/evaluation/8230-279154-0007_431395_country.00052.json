@@ -1,0 +1,71 @@
+{
+  "source_file": "8230-279154-0007_431395_country.00052.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Habit is a concept involving the occurrence of similar events at different times. If the behavior is still confident that there is such a phenomenon as habit, that can only be because he trusts his members when it assures him that there have been other times.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Pour",
+      "Water",
+      "Frying (food)",
+      "Stream",
+      "Rain on surface"
+    ],
+    "detections": [
+      {
+        "label": "Pour",
+        "score": 0.2016
+      },
+      {
+        "label": "Water",
+        "score": 0.174
+      },
+      {
+        "label": "Frying (food)",
+        "score": 0.1159
+      },
+      {
+        "label": "Stream",
+        "score": 0.1082
+      },
+      {
+        "label": "Rain on surface",
+        "score": 0.1018
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.34316455324490863,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.5057820081710815,
+    "entropy": 1.7751961683558046,
+    "all_scores": {
+      "metal": 0.5057820081710815,
+      "hiphop": 0.3672177195549011,
+      "disco": 0.026281189173460007,
+      "rock": 0.021222438663244247,
+      "classical": 0.018625076860189438,
+      "blues": 0.017371149733662605,
+      "jazz": 0.013473345898091793,
+      "pop": 0.012068572454154491,
+      "reggae": 0.010092188604176044,
+      "country": 0.007866382598876953
+    }
+  }
+}

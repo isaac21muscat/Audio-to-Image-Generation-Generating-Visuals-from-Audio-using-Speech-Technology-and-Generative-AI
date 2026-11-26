@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147149-0022.flac",
+  "model": "Whisper base",
+  "transcription": "So leaving kind messages to George and Jane Wilson, and hesitating whether she might dare to send a few kind words to Jim, and deciding that she had better not. She stepped out into the bright morning light, so fresh a contrast to the darkened room where death had been.",
+  "combined_file": "1993-147149-0022_192659_pop.00009.wav",
+  "condition": "clean",
+  "reference": "SO LEAVING KIND MESSAGES TO GEORGE AND JANE WILSON AND HESITATING WHETHER SHE MIGHT DARE TO SEND A FEW KIND WORDS TO JEM AND DECIDING THAT SHE HAD BETTER NOT SHE STEPPED OUT INTO THE BRIGHT MORNING LIGHT SO FRESH A CONTRAST TO THE DARKENED ROOM WHERE DEATH HAD BEEN",
+  "wer": 0.02,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 50,
+  "utterance_id": "1993-147149-0022",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

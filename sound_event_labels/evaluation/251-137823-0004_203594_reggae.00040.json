@@ -1,0 +1,28 @@
+{
+  "source_file": "251-137823-0004_203594_reggae.00040.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Groan",
+      "score": 0.4257
+    },
+    {
+      "label": "Screaming",
+      "score": 0.1426
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1094
+    }
+  ],
+  "keywords": [
+    "Groan",
+    "Screaming",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Screaming"
+  ]
+}

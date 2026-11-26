@@ -1,0 +1,50 @@
+{
+  "source_file": "8297-275154-0000_330021_disco.00043.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Not having heard from Captain Benedict for some little time, Randall thought it desirable in Sydney's interest to make inquiries at his club.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.5091
+      }
+    ],
+    "keywords": [
+      "Skateboard"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48502396543820697,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.45939716696739197,
+    "entropy": 2.096480886731468,
+    "all_scores": {
+      "disco": 0.45939716696739197,
+      "rock": 0.3228245675563812,
+      "metal": 0.05234073847532272,
+      "reggae": 0.051435261964797974,
+      "pop": 0.03675960376858711,
+      "hiphop": 0.03350725397467613,
+      "country": 0.022922279313206673,
+      "blues": 0.01010036375373602,
+      "classical": 0.006818906404078007,
+      "jazz": 0.0038937751669436693
+    }
+  }
+}

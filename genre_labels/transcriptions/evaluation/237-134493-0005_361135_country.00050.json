@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134493-0005_361135_country.00050.wav",
+  "model": "Whisper base",
+  "transcription": "He was a splendid figure of a boy, tall and straight as a young pine tree, with a handsome head and stormy grey eyes deeply set under a serious brown.",
+  "combined_file": "237-134493-0005_361135_country.00050.wav",
+  "condition": "evaluation",
+  "reference": "HE WAS A SPLENDID FIGURE OF A BOY TALL AND STRAIGHT AS A YOUNG PINE TREE WITH A HANDSOME HEAD AND STORMY GRAY EYES DEEPLY SET UNDER A SERIOUS BROW",
+  "wer": 0.03333333333333333,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 30,
+  "utterance_id": "237-134493-0005",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

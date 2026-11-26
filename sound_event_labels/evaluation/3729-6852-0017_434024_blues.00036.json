@@ -1,0 +1,32 @@
+{
+  "source_file": "3729-6852-0017_434024_blues.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chirp, tweet",
+      "score": 0.4701
+    },
+    {
+      "label": "Bird vocalization, bird call, bird song",
+      "score": 0.4297
+    },
+    {
+      "label": "Bird",
+      "score": 0.3623
+    }
+  ],
+  "keywords": [
+    "Chirp, tweet",
+    "Bird vocalization, bird call, bird song",
+    "Bird"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Wild animals"
+  ]
+}

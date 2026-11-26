@@ -1,0 +1,49 @@
+{
+  "source_file": "2300-131720-0018_85685_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He soon foresaw that still greater economy would be necessary for commercial success, not alone for the larger territory opening, but for the compact district of large cities.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.7716
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.7122
+      },
+      {
+        "label": "Water",
+        "score": 0.6903
+      }
+    ],
+    "keywords": [
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Water"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.004539506432289879,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

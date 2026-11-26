@@ -1,0 +1,55 @@
+{
+  "source_file": "3576-138058-0016_407577_hiphop.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He saw that his choirs, or so they called those who followed that trade, were about to rifle San Chopinza, but he ordered them to desist and was at once obeyed, so the girl escaped.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Run",
+        "score": 0.1516
+      },
+      {
+        "label": "Skateboard",
+        "score": 0.1081
+      }
+    ],
+    "keywords": [
+      "Run",
+      "Skateboard"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.49476925532023114,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8942656517028809,
+    "entropy": 0.7575460313030342,
+    "all_scores": {
+      "hiphop": 0.8942656517028809,
+      "disco": 0.04032790660858154,
+      "reggae": 0.02364269085228443,
+      "metal": 0.012924989685416222,
+      "pop": 0.009274478070437908,
+      "rock": 0.005356684327125549,
+      "jazz": 0.0051715318113565445,
+      "blues": 0.003810534719377756,
+      "classical": 0.0028242687694728374,
+      "country": 0.0024012753274291754
+    }
+  }
+}

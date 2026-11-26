@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0024_84966_country.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic room with a wooden door, a jingling set of keys, and a rattle on a nearby table, set against a backdrop of a warm, earthy tone, with a faint, hazy atmosphere evoking a sense of nostalgia.",
+  "word_count": 40,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

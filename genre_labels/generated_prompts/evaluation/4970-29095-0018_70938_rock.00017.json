@@ -1,0 +1,14 @@
+{
+  "source_file": "4970-29095-0018_70938_rock.00017.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A grand, echoing hall with a police car parked outside, its siren blaring in the distance, as a figure stands in the doorway, speaking to a group of enthusiasts.",
+  "word_count": 29,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

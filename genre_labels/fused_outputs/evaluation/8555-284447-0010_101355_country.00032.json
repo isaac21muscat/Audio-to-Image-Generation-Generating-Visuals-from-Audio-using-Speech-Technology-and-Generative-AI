@@ -1,0 +1,55 @@
+{
+  "source_file": "8555-284447-0010_101355_country.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Control yourself to my dears. Reply the delay. The worst punishment I know how to inflict on any enemy disperse is about to suffer. You will see a very pretty patch in my royal daughters.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Buzzer",
+        "score": 0.1875
+      },
+      {
+        "label": "Car alarm",
+        "score": 0.1528
+      }
+    ],
+    "keywords": [
+      "Buzzer",
+      "Car alarm"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43060211340586346,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5512245297431946,
+    "entropy": 2.0381681123361335,
+    "all_scores": {
+      "rock": 0.5512245297431946,
+      "country": 0.22383680939674377,
+      "disco": 0.06804189085960388,
+      "metal": 0.04110851511359215,
+      "pop": 0.03495023772120476,
+      "blues": 0.02708277851343155,
+      "reggae": 0.024777788668870926,
+      "hiphop": 0.017748139798641205,
+      "classical": 0.00795793067663908,
+      "jazz": 0.0032713429536670446
+    }
+  }
+}

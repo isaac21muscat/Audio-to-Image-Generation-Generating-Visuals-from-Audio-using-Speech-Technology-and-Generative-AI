@@ -1,0 +1,14 @@
+{
+  "source_file": "652-130726-0021_376462_country.00076.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval-style wine cellar, with a large wooden barrel in the center, surrounded by stone walls and wooden beams, a small coin lies on the stone floor, a person in a traditional outfit stands near the barrel, breaking a bottle with a loud crash.",
+  "word_count": 44,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

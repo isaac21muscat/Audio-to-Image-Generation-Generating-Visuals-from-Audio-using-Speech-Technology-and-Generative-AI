@@ -1,0 +1,26 @@
+{
+  "source_file": "2428-83699-0018_378353_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Keys jangling",
+      "score": 0.4956
+    },
+    {
+      "label": "Rattle",
+      "score": 0.1043
+    }
+  ],
+  "keywords": [
+    "Keys jangling",
+    "Rattle"
+  ],
+  "reference": [
+    "Bicycle",
+    "Mechanisms",
+    "Squeak",
+    "Vehicle"
+  ]
+}

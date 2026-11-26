@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0025.flac",
+  "model": "Whisper base",
+  "transcription": "When they are quite hot, divide them lengthwise into three. Put some thin flakes of good butter between the slices, press the rolls together, and put them in the oven for a minute or two. But not longer, or the butter would oil. Take them out of the oven, spread the butter equally over, divide the rolls in half, and put them on to a very hot, clean dish, and send them instantly to table.",
+  "combined_file": "2078-142845-0025_245891_rock.00042.wav",
+  "condition": "clean",
+  "reference": "WHEN THEY ARE QUITE HOT DIVIDE THEM LENGTHWISE INTO THREE PUT SOME THIN FLAKES OF GOOD BUTTER BETWEEN THE SLICES PRESS THE ROLLS TOGETHER AND PUT THEM IN THE OVEN FOR A MINUTE OR TWO BUT NOT LONGER OR THE BUTTER WOULD OIL TAKE THEM OUT OF THE OVEN SPREAD THE BUTTER EQUALLY OVER DIVIDE THE ROLLS IN HALF AND PUT THEM ON TO A VERY HOT CLEAN DISH AND SEND THEM INSTANTLY TO TABLE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 75,
+  "reference_words": 75,
+  "utterance_id": "2078-142845-0025",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

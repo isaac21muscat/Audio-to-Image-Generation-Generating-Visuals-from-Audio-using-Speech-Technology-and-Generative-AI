@@ -1,0 +1,46 @@
+{
+  "combined_file": "3853-163249-0047_415296_disco.00081.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3853-163249-0047.flac",
+    "ground_truth_transcription": "DAVID CAUGHT THE EXALTATION AND GAVE NO FURTHER THOUGHT TO ANY THING BUT THE DUTY OF THE HOUR FINDING HIMSELF STRONGER AND BRAVER FOR THAT LONG LOOK INTO THE ILLUMINATED FACE OF THE WOMAN HE LOVED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "415296.wav",
+    "ground_truth_labels": [
+      "Car",
+      "Motor_vehicle_(road)",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/0k4j",
+      "/m/012f08",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "disco.00081.wav",
+    "ground_truth_genre": "disco",
+    "reuse_index": 7
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.935,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 5.695,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

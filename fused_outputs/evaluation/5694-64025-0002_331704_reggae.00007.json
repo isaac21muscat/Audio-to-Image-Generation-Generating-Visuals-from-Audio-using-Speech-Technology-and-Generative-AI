@@ -1,0 +1,66 @@
+{
+  "source_file": "5694-64025-0002_331704_reggae.00007.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I did not pretend to tell of what command distinguished itself of heroes of blood and wounds of shrieks and groans of brilliant charges and cannon capture this summer.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Bicycle",
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears"
+    ],
+    "detections": [
+      {
+        "label": "Bicycle",
+        "score": 0.3066
+      },
+      {
+        "label": "Ratchet, pawl",
+        "score": 0.1681
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.1327
+      },
+      {
+        "label": "Gears",
+        "score": 0.1295
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4072655936082204,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5643561482429504,
+    "entropy": 1.8171213163345918,
+    "all_scores": {
+      "hiphop": 0.5643561482429504,
+      "reggae": 0.22851869463920593,
+      "blues": 0.13116304576396942,
+      "jazz": 0.020506588742136955,
+      "disco": 0.016796408221125603,
+      "metal": 0.011742849834263325,
+      "country": 0.00984436646103859,
+      "rock": 0.008985213004052639,
+      "classical": 0.004238467197865248,
+      "pop": 0.0038481156807392836
+    }
+  }
+}

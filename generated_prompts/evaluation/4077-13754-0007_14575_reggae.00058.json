@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13754-0007_14575_reggae.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a serene, natural setting, surrounded by lush greenery, with a subtle reggae rhythm playing in the background. A telephone is nearby, with a person's hand resting on the receiver.",
+  "word_count": 33,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,29 @@
+{
+  "source_file": "6241-66616-0008_378204_blues.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.3737
+    },
+    {
+      "label": "Artillery fire",
+      "score": 0.1677
+    },
+    {
+      "label": "Fusillade",
+      "score": 0.1276
+    }
+  ],
+  "keywords": [
+    "Gunshot, gunfire",
+    "Artillery fire",
+    "Fusillade"
+  ],
+  "reference": [
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

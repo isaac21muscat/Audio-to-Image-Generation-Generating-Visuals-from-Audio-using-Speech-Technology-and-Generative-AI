@@ -1,0 +1,43 @@
+﻿# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environment (recreate with: pip install -r requirements.txt)
+venv/
+.venv/
+
+# Source corpora (LibriSpeech, FSD50K, GTZAN): download separately
+source_datasets/
+
+# Model weights (downloaded automatically by the libraries)
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Archives
+*.zip
+*.z0*
+
+# Audio (rebuild with dataset_builder.py; the source licences do not allow redistribution)
+*.wav
+*.flac
+*.mp3
+!input_audio_files/*.wav
+
+# Folders no longer used by the pipeline
+Unused Files/
+mood_labels/
+genre_classifications/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+Add-Content .gitignore "`n# Generated images (about 3 GB): shared separately, see README`ngenerated_images/"
+# Generated images (about 3 GB): shared separately, see README
+generated_images/

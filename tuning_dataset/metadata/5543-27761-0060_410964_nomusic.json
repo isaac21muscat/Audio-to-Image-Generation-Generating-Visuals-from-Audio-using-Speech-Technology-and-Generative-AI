@@ -1,0 +1,38 @@
+{
+  "combined_file": "5543-27761-0060_410964_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "5543-27761-0060.flac",
+    "ground_truth_transcription": "WHEN LELECHKA WAS STILL QUITE SMALL AND HAD LEARNED TO DISTINGUISH BETWEEN HER MOTHER AND HER NURSE SHE SOMETIMES SITTING IN HER NURSE'S ARMS MADE A SUDDEN ROGUISH GRIMACE AND HID HER LAUGHING FACE IN THE NURSE'S SHOULDER"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "410964.wav",
+    "ground_truth_labels": [
+      "Cough",
+      "Respiratory_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/01b_21",
+      "/m/09hlz4"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 13.605,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 1.68,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "8230-279154-0043_158442_hiphop.00039.wav",
+  "model": "Whisper base",
+  "transcription": "Of course, the words this has existed before are a very inadequate translation of what actually happens when we form a judgment of recognition. But that is unavoidable. Words are framed to express a level of thought, which is by no means primitive, and are quite incapable of expressing such an elementary occurrence as a recognition.",
+  "combined_file": "8230-279154-0043_158442_hiphop.00039.wav",
+  "condition": "evaluation",
+  "reference": "OF COURSE THE WORDS THIS HAS EXISTED BEFORE ARE A VERY INADEQUATE TRANSLATION OF WHAT ACTUALLY HAPPENS WHEN WE FORM A JUDGMENT OF RECOGNITION BUT THAT IS UNAVOIDABLE WORDS ARE FRAMED TO EXPRESS A LEVEL OF THOUGHT WHICH IS BY NO MEANS PRIMITIVE AND ARE QUITE INCAPABLE OF EXPRESSING SUCH AN ELEMENTARY OCCURRENCE AS RECOGNITION",
+  "wer": 0.01818181818181818,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 55,
+  "reference_words": 55,
+  "utterance_id": "8230-279154-0043",
+  "speaker_id": "8230",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

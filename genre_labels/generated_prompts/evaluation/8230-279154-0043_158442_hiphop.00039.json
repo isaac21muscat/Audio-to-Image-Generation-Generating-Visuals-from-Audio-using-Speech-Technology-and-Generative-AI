@@ -1,0 +1,14 @@
+{
+  "source_file": "8230-279154-0043_158442_hiphop.00039.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A bespectacled individual sits in a dimly lit room, surrounded by books and papers, with a faintly visible burp and a grunt emanating from the background, set against a backdrop of a hiphop-inspired cityscape at dusk.",
+  "word_count": 36,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

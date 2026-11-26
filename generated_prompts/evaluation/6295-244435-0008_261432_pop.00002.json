@@ -1,0 +1,14 @@
+{
+  "source_file": "6295-244435-0008_261432_pop.00002.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A historic figure stands in a lush, green landscape, with a wooden chopping block and a large, squished object in the foreground, set against a warm, sunny sky with a few wispy clouds.",
+  "word_count": 33,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0009_31548_rock.00080.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned funeral parlor with a coffin at the center, surrounded by mourners in Victorian attire, including a woman in a long, black dress, and a man in a top hat, with a faintly visible \"Thunk\" sound wave emanating from a nearby casket, set against a backdrop of a rock music-inspired cityscape at dusk.",
+  "word_count": 56,
+  "clip_tokens": 79,
+  "fits_clip_limit": false
+}

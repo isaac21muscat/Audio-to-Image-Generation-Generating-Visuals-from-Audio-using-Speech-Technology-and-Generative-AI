@@ -1,0 +1,60 @@
+{
+  "source_file": "4507-16021-0001_320778_hiphop.00008.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It engenders a whole world, love, take for which red theft and be held, love, I'll take grin for which red hunger.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Fart",
+        "score": 0.7247
+      },
+      {
+        "label": "Crack",
+        "score": 0.5641
+      },
+      {
+        "label": "Crunch",
+        "score": 0.3832
+      }
+    ],
+    "keywords": [
+      "Fart",
+      "Crack",
+      "Crunch"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4418166975180308,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.9076721668243408,
+    "entropy": 0.6857688531516751,
+    "all_scores": {
+      "hiphop": 0.9076721668243408,
+      "reggae": 0.03474193811416626,
+      "disco": 0.016145460307598114,
+      "metal": 0.015305336564779282,
+      "jazz": 0.00695422850549221,
+      "blues": 0.006222281605005264,
+      "rock": 0.004325768444687128,
+      "pop": 0.003482136642560363,
+      "classical": 0.002822968875989318,
+      "country": 0.002327755792066455
+    }
+  }
+}

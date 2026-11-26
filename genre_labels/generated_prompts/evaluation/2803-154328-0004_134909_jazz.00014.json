@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-154328-0004_134909_jazz.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A Christian man stands in a rainy outdoor setting, with a sizzling frying pan nearby, amidst a hip-hop influenced soundscape.",
+  "word_count": 20,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

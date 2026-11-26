@@ -1,0 +1,20 @@
+{
+  "source_file": "6345-93306-0025_159761_pop.00074.wav",
+  "model": "Whisper base",
+  "transcription": "It was plain that his castanet girl, his mother and sister took a pleasure in crediting her daily with some fresh and unpleasant instrument. Could have had neither taste, money, nor honesty to such a point as this.",
+  "combined_file": "6345-93306-0025_159761_pop.00074.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS PLAIN THAT HIS CASTANET GIRL HIS MOTHER AND SISTER TOOK A PLEASURE IN CREDITING HER DAILY WITH SOME FRESH AND UNPLEASING INSTRUMENT COULD HAVE HAD NEITHER TASTE MONEY NOR HONESTY TO SUCH A POINT AS THIS",
+  "wer": 0.02631578947368421,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 38,
+  "utterance_id": "6345-93306-0025",
+  "speaker_id": "6345",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

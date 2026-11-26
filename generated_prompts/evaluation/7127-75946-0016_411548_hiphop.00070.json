@@ -1,0 +1,14 @@
+{
+  "source_file": "7127-75946-0016_411548_hiphop.00070.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person in a quadrille, surrounded by blooming flowers and trees, stands in a lush green meadow under a clear blue sky with fluffy white clouds.",
+  "word_count": 26,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

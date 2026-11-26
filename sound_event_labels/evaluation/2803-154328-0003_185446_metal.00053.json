@@ -1,0 +1,23 @@
+{
+  "source_file": "2803-154328-0003_185446_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sizzle",
+      "score": 0.5352
+    },
+    {
+      "label": "Frying (food)",
+      "score": 0.2913
+    }
+  ],
+  "keywords": [
+    "Sizzle",
+    "Frying (food)"
+  ],
+  "reference": [
+    "Frying (food)"
+  ]
+}

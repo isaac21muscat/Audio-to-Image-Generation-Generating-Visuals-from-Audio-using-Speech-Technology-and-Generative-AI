@@ -1,0 +1,44 @@
+{
+  "combined_file": "4992-41797-0009_45907_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "4992-41797-0009.flac",
+    "ground_truth_transcription": "HENRY LORD WITH THE DEGREE OF PH D TO HIS CREDIT HAD BEEN PROFESSOR OF ZOOLOGY AT A NEW ENGLAND COLLEGE BUT HAD RESIGNED HIS POST IN ORDER TO WRITE A SERIES OF SCIENTIFIC TEXT BOOKS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "45907.wav",
+    "ground_truth_labels": [
+      "Crowd",
+      "Human_group_actions",
+      "Laughter",
+      "Shout",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/03qtwd",
+      "/t/dd00012",
+      "/m/01j3sz",
+      "/m/07p6fty",
+      "/m/09l8g"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 13.195,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.388,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

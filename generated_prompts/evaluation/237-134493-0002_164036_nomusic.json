@@ -1,0 +1,14 @@
+{
+  "source_file": "237-134493-0002_164036_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit Norwegian graveyard overlooks a vast checkerboard of wheat and corn fields, with a telephone standing in one square, its bell ringing in the distance.",
+  "word_count": 27,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

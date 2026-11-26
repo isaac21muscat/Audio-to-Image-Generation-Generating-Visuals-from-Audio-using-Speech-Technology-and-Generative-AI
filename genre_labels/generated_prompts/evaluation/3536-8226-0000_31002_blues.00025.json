@@ -1,0 +1,14 @@
+{
+  "source_file": "3536-8226-0000_31002_blues.00025.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a small room, surrounded by the faint echoes of a distant disco party, with a hint of a giggle and a gentle laughter lingering in the air.",
+  "word_count": 31,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122612-0012_35115_classical.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest scene unfolds: a spring surrounded by scattered deer offels and trees bearing signs of horse browsing, with a distant figure standing near a wooden trunk, amidst a subtle, atmospheric presence of a hiphop music performance.",
+  "word_count": 38,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

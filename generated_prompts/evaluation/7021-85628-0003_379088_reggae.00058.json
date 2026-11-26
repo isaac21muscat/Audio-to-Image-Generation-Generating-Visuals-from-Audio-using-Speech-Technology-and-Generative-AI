@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-85628-0003_379088_reggae.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man stands in a dimly lit room, holding a worn knife with a cracked handle, as a reggae tune plays in the background, with a coin lying on a nearby table.",
+  "word_count": 32,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

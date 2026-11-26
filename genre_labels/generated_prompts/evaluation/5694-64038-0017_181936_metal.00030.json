@@ -1,0 +1,14 @@
+{
+  "source_file": "5694-64038-0017_181936_metal.00030.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape unfolds with a gentle clock striking the hour, its rhythmic tick echoing through the air, as a lone figure, inspired by the words of a heartfelt speech, walks towards a distant horizon, set against a backdrop of rolling hills and a clear blue sky.",
+  "word_count": 47,
+  "clip_tokens": 57,
+  "fits_clip_limit": true
+}

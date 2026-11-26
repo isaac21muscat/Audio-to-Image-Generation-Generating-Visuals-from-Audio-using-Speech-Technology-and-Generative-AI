@@ -1,0 +1,14 @@
+{
+  "source_file": "2086-149220-0000_238016_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a small, fenced enclosure and nearby houses, surrounded by a gentle stream, with a vehicle passing by on a distant road, amidst a light rain shower with raindrops on the ground and a faint sound of waves in the background, set against a backdrop of a rock music-inspired scene.",
+  "word_count": 53,
+  "clip_tokens": 65,
+  "fits_clip_limit": true
+}

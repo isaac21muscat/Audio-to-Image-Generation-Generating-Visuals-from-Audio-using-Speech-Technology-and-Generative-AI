@@ -1,0 +1,29 @@
+{
+  "source_file": "3081-166546-0022_192532_hiphop.00034.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Hiss",
+      "score": 0.1215
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.1181
+    },
+    {
+      "label": "Steam",
+      "score": 0.1075
+    }
+  ],
+  "keywords": [
+    "Hiss",
+    "Sizzle",
+    "Steam"
+  ],
+  "reference": [
+    "Sink (filling or washing)",
+    "Water tap, faucet"
+  ]
+}

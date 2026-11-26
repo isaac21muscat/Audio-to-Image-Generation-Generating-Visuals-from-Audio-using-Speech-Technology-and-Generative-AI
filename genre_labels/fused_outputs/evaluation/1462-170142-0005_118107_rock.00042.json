@@ -1,0 +1,55 @@
+{
+  "source_file": "1462-170142-0005_118107_rock.00042.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She called his name on the threshold, but in her swift flight across the room, she felt a change in him and caught herself up so deftly that he could not tell just when she did it.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Telephone bell ringing",
+        "score": 0.8086
+      },
+      {
+        "label": "Telephone",
+        "score": 0.1821
+      }
+    ],
+    "keywords": [
+      "Telephone bell ringing",
+      "Telephone"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4866611262162526,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7046242356300354,
+    "entropy": 1.4274189163125697,
+    "all_scores": {
+      "hiphop": 0.7046242356300354,
+      "reggae": 0.1808878779411316,
+      "blues": 0.04201732203364372,
+      "disco": 0.036471519619226456,
+      "jazz": 0.010908849537372589,
+      "rock": 0.008321840316057205,
+      "metal": 0.0059664249420166016,
+      "country": 0.0053387596271932125,
+      "pop": 0.0037592484150081873,
+      "classical": 0.0017038681544363499
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "source_file": "1221-135766-0001_114521_blues.00061.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rain on surface",
+      "score": 0.6052
+    },
+    {
+      "label": "Rain",
+      "score": 0.5021
+    },
+    {
+      "label": "Raindrop",
+      "score": 0.3247
+    }
+  ],
+  "keywords": [
+    "Rain on surface",
+    "Rain",
+    "Raindrop"
+  ],
+  "reference": [
+    "Rain",
+    "Raindrop",
+    "Water"
+  ]
+}

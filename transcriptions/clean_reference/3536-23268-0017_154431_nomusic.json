@@ -1,0 +1,20 @@
+{
+  "source_file": "3536-23268-0017.flac",
+  "model": "Whisper base",
+  "transcription": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance, which evinced the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand.",
+  "combined_file": "3536-23268-0017_154431_nomusic.wav",
+  "condition": "clean",
+  "reference": "AT THE USUAL HOUR MISTER DORRIFORTH AND HIS WARD WERE SUMMONED TO TEA HE ENTERED WITH A COUNTENANCE WHICH EVINCED THE REMAINS OF ANGER HIS EYE GAVE TESTIMONY OF HIS ABSENT THOUGHTS AND THOUGH HE TOOK UP A PAMPHLET AFFECTING TO READ IT WAS PLAIN TO DISCERN THAT HE SCARCELY KNEW HE HELD IT IN HIS HAND",
+  "wer": 0.05263157894736842,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 54,
+  "reference_words": 57,
+  "utterance_id": "3536-23268-0017",
+  "speaker_id": "3536",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

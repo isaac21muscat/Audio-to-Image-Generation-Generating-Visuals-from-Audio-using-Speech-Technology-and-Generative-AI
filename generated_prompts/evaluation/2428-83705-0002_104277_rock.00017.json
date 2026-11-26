@@ -1,0 +1,14 @@
+{
+  "source_file": "2428-83705-0002_104277_rock.00017.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a room, speaking into a microphone, with a single-lens reflex camera on a nearby table.",
+  "word_count": 19,
+  "clip_tokens": 26,
+  "fits_clip_limit": true
+}

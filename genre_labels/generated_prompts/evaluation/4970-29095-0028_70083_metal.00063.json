@@ -1,0 +1,14 @@
+{
+  "source_file": "4970-29095-0028_70083_metal.00063.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged, desert landscape unfolds under a vast, open sky, with a lone vehicle driving down a dusty road in the distance, set against a backdrop of rocky outcroppings and sparse, desert vegetation.",
+  "word_count": 33,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

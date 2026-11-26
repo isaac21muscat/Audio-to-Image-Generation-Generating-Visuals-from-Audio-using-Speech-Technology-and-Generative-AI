@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274384-0001_154465_rock.00017.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A Scottish general stands guard in a dimly lit, ornate room, surrounded by a faintly visible guard, with a distant, rugged landscape visible through a window in the background, set against a warm, earthy tone.",
+  "word_count": 35,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

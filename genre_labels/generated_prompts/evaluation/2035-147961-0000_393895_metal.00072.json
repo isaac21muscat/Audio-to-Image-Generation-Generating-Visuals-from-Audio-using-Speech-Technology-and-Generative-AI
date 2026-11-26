@@ -1,0 +1,14 @@
+{
+  "source_file": "2035-147961-0000_393895_metal.00072.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic farmhouse setting with a worried-looking man, Peter, standing in the doorway, surrounded by a horse, a cow, and a mortgage document, with a faintly visible cityscape in the background.",
+  "word_count": 33,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

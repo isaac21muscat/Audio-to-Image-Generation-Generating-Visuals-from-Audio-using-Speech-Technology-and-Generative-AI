@@ -1,0 +1,14 @@
+{
+  "source_file": "8555-284447-0006_256575_classical.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "In a grand, ornate room with a raised platform at the head, a king and queen sit on elegant throne chairs, while six princesses occupy smaller but richly opposed chairs. Nearby, a person is chopping food on a wooden cutting board.",
+  "word_count": 41,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "5536-43359-0001_15552_jazz.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene woman sits in a peaceful, natural setting, surrounded by lush greenery, with a gentle, blues-inspired melody playing softly in the background, evoking a sense of calm and brotherhood with nature.",
+  "word_count": 32,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

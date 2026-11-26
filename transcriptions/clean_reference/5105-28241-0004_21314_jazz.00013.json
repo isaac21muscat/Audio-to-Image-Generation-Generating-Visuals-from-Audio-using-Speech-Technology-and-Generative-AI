@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28241-0004.flac",
+  "model": "Whisper base",
+  "transcription": "Although only a moderate breeze was blowing, the sea was rough. A circumstance to be accounted for only by the diminution in the force of the Earth's attraction, rendering the liquid particle so buoyant, that by the mere effect of oscillation they were carried to a height that was quite unprecedented.",
+  "combined_file": "5105-28241-0004_21314_jazz.00013.wav",
+  "condition": "clean",
+  "reference": "ALTHOUGH ONLY A MODERATE BREEZE WAS BLOWING THE SEA WAS ROUGH A CIRCUMSTANCE TO BE ACCOUNTED FOR ONLY BY THE DIMINUTION IN THE FORCE OF THE EARTH'S ATTRACTION RENDERING THE LIQUID PARTICLES SO BUOYANT THAT BY THE MERE EFFECT OF OSCILLATION THEY WERE CARRIED TO A HEIGHT THAT WAS QUITE UNPRECEDENTED",
+  "wer": 0.019230769230769232,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 51,
+  "reference_words": 52,
+  "utterance_id": "5105-28241-0004",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

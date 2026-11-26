@@ -1,0 +1,20 @@
+{
+  "source_file": "3536-23268-0000_407359_blues.00051.wav",
+  "model": "Whisper base",
+  "transcription": "Sir Edward, not wholly discouraged by the denial with which Doraphorth had with delicacy acquainted him, still hoped for a kind perception, and was so often at the house of Mrs. Horton that Lord Frederick's jealousy was excited, and the tortures he suffered in consequence convinced him beyond a doubt of the sincerity of his affection.",
+  "combined_file": "3536-23268-0000_407359_blues.00051.wav",
+  "condition": "evaluation",
+  "reference": "SIR EDWARD NOT WHOLLY DISCOURAGED BY THE DENIAL WITH WHICH DORRIFORTH HAD WITH DELICACY ACQUAINTED HIM STILL HOPED FOR A KIND RECEPTION AND WAS SO OFTEN AT THE HOUSE OF MISSUS HORTON THAT LORD FREDERICK'S JEALOUSY WAS EXCITED AND THE TORTURES HE SUFFERED IN CONSEQUENCE CONVINCED HIM BEYOND A DOUBT OF THE SINCERITY OF HIS AFFECTION",
+  "wer": 0.03508771929824561,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 55,
+  "reference_words": 57,
+  "utterance_id": "3536-23268-0000",
+  "speaker_id": "3536",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

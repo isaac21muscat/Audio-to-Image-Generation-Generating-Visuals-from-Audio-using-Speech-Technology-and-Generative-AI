@@ -1,0 +1,23 @@
+{
+  "source_file": "7176-92135-0000_328053_classical.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Zipper (clothing)",
+      "score": 0.3067
+    },
+    {
+      "label": "Rub",
+      "score": 0.2258
+    }
+  ],
+  "keywords": [
+    "Zipper (clothing)",
+    "Rub"
+  ],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

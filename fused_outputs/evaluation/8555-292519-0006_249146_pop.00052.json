@@ -1,0 +1,61 @@
+{
+  "source_file": "8555-292519-0006_249146_pop.00052.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The pleasant graveyard of Mount Soul with sentimental cypress trees and flowers is filled. Then I am a stroll and meditation at my ease.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Sewing machine",
+      "Pigeon, dove",
+      "Machine gun"
+    ],
+    "detections": [
+      {
+        "label": "Sewing machine",
+        "score": 0.2851
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.131
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.1239
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3895742992560069,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6403214335441589,
+    "entropy": 1.7050359987413235,
+    "all_scores": {
+      "hiphop": 0.6403214335441589,
+      "metal": 0.1925162971019745,
+      "disco": 0.07718158513307571,
+      "pop": 0.024645822122693062,
+      "rock": 0.016669312492012978,
+      "reggae": 0.013757607899606228,
+      "jazz": 0.012899997644126415,
+      "classical": 0.010304149240255356,
+      "blues": 0.007398567628115416,
+      "country": 0.004305179230868816
+    }
+  }
+}

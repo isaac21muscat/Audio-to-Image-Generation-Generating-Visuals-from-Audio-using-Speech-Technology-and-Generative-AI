@@ -1,0 +1,50 @@
+{
+  "source_file": "5338-24640-0006_130875_classical.00016.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Mr. Morton then made a careful memorandum of the various particulars of Waverleys interview with Donald B. Lee and the other circumstances which he had communicated.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Inside, small room",
+        "score": 0.1584
+      }
+    ],
+    "keywords": [
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.396949181954066,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.19272665679454803,
+    "entropy": 3.010085494462237,
+    "all_scores": {
+      "disco": 0.19272665679454803,
+      "reggae": 0.18490590155124664,
+      "hiphop": 0.13036572933197021,
+      "rock": 0.12743836641311646,
+      "pop": 0.1118084043264389,
+      "country": 0.09089503437280655,
+      "blues": 0.08924160897731781,
+      "jazz": 0.050496697425842285,
+      "metal": 0.012317214161157608,
+      "classical": 0.00980447605252266
+    }
+  }
+}

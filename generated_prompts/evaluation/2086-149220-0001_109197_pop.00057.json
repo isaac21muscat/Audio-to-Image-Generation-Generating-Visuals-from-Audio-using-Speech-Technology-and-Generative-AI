@@ -1,0 +1,14 @@
+{
+  "source_file": "2086-149220-0001_109197_pop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene garden scene with a white double rose bush, a pear tree, and three damson trees, set against a house, with a subtle splash of water in the foreground.",
+  "word_count": 30,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

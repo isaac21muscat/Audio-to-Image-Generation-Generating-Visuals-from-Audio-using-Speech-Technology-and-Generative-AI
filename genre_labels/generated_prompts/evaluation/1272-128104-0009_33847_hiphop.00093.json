@@ -1,0 +1,14 @@
+{
+  "source_file": "1272-128104-0009_33847_hiphop.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ornate room with a large, intricately carved wooden chair at its center, a grandiose chandelier hanging from the ceiling, and a faintly visible, suited figure standing beside the chair, with a subtle, hiphop-inspired background.",
+  "word_count": 37,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

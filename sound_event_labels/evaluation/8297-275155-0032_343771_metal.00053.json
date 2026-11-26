@@ -1,0 +1,34 @@
+{
+  "source_file": "8297-275155-0032_343771_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Drill",
+      "score": 0.2868
+    },
+    {
+      "label": "Tools",
+      "score": 0.1929
+    },
+    {
+      "label": "Power tool",
+      "score": 0.1269
+    },
+    {
+      "label": "Screaming",
+      "score": 0.1094
+    }
+  ],
+  "keywords": [
+    "Drill",
+    "Tools",
+    "Power tool",
+    "Screaming"
+  ],
+  "reference": [
+    "Hands",
+    "Screaming"
+  ]
+}

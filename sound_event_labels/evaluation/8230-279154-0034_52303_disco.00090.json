@@ -1,0 +1,27 @@
+{
+  "source_file": "8230-279154-0034_52303_disco.00090.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.3556
+    },
+    {
+      "label": "Car",
+      "score": 0.2079
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Engine",
+    "Idling",
+    "Motor vehicle (road)",
+    "Truck",
+    "Vehicle"
+  ]
+}

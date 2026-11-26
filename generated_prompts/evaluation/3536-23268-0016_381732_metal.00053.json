@@ -1,0 +1,14 @@
+{
+  "source_file": "3536-23268-0016_381732_metal.00053.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a chamber, surrounded by opulent furnishings, with a domesticated dog by her side, its tail wagging gently.",
+  "word_count": 21,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,64 @@
+{
+  "source_file": "260-123288-0005_88458_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "From time to time a fleecey tucked up miss, with yet some gleaming light left upon it, props down upon the dense floor of gray and loses itself in the opaque and impenetrable mass.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Mechanisms",
+        "score": 0.6667
+      },
+      {
+        "label": "Ratchet, pawl",
+        "score": 0.5763
+      },
+      {
+        "label": "Gears",
+        "score": 0.4674
+      },
+      {
+        "label": "Rub",
+        "score": 0.185
+      },
+      {
+        "label": "Pulleys",
+        "score": 0.183
+      },
+      {
+        "label": "Filing (rasp)",
+        "score": 0.1549
+      }
+    ],
+    "keywords": [
+      "Mechanisms",
+      "Ratchet, pawl",
+      "Gears",
+      "Rub",
+      "Pulleys",
+      "Filing (rasp)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.019499346303443115,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

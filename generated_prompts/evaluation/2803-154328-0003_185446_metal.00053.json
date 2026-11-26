@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-154328-0003_185446_metal.00053.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, industrial setting with a band on stage, surrounded by a crowd of people sleeping, with a sizzling frying pan and a dog nearby, under a metal music concert atmosphere.",
+  "word_count": 32,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

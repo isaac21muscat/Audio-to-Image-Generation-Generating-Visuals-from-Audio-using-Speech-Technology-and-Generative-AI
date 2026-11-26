@@ -1,0 +1,18 @@
+{
+  "source_file": "1221-135767-0016_367179_blues.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.3082
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Drawer open or close"
+  ]
+}

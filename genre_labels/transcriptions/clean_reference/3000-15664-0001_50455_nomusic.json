@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0001.flac",
+  "model": "Whisper base",
+  "transcription": "Arctic beauty and desolation, with their blessings and dangers, all may be found here to test the endurance and skill of adventurous climbers. But far better than climbing the mountain is going around its warm, fertile base, enjoying its bounties like a bee circling around a bank of flowers.",
+  "combined_file": "3000-15664-0001_50455_nomusic.wav",
+  "condition": "clean",
+  "reference": "ARCTIC BEAUTY AND DESOLATION WITH THEIR BLESSINGS AND DANGERS ALL MAY BE FOUND HERE TO TEST THE ENDURANCE AND SKILL OF ADVENTUROUS CLIMBERS BUT FAR BETTER THAN CLIMBING THE MOUNTAIN IS GOING AROUND ITS WARM FERTILE BASE ENJOYING ITS BOUNTIES LIKE A BEE CIRCLING AROUND A BANK OF FLOWERS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 49,
+  "utterance_id": "3000-15664-0001",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

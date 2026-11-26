@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-960-0008_426898_blues.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned library with worn wooden shelves, a single spotlight shining on a dusty book, and a pig in the foreground, looking up at the book with interest.",
+  "word_count": 30,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

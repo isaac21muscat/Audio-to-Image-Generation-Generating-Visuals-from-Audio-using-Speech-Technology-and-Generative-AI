@@ -1,0 +1,39 @@
+{
+  "source_file": "3853-163249-0049_19874_rock.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sizzle",
+      "score": 0.2724
+    },
+    {
+      "label": "Frying (food)",
+      "score": 0.2646
+    },
+    {
+      "label": "Electric shaver, electric razor",
+      "score": 0.1507
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1245
+    },
+    {
+      "label": "Electric toothbrush",
+      "score": 0.1008
+    }
+  ],
+  "keywords": [
+    "Sizzle",
+    "Frying (food)",
+    "Electric shaver, electric razor",
+    "Inside, small room",
+    "Electric toothbrush"
+  ],
+  "reference": [
+    "Bathtub (filling or washing)",
+    "Water tap, faucet"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "source_file": "3000-15664-0041_370889_jazz.00055.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2536
+    },
+    {
+      "label": "Car",
+      "score": 0.1393
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Engine"
+  ]
+}

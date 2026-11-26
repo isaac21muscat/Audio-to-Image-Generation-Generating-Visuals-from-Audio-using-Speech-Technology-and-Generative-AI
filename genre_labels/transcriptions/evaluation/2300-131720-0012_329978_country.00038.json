@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0012_329978_country.00038.wav",
+  "model": "Whisper base",
+  "transcription": "Edison was intolerant of sham and chubby, and nothing would satisfy him that could not stand cross-examination by microscope, test tube, and galvanon.",
+  "combined_file": "2300-131720-0012_329978_country.00038.wav",
+  "condition": "evaluation",
+  "reference": "EDISON WAS INTOLERANT OF SHAM AND SHODDY AND NOTHING WOULD SATISFY HIM THAT COULD NOT STAND CROSS EXAMINATION BY MICROSCOPE TEST TUBE AND GALVANOMETER",
+  "wer": 0.08333333333333333,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 22,
+  "reference_words": 24,
+  "utterance_id": "2300-131720-0012",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

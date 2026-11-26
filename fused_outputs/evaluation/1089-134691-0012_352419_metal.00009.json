@@ -1,0 +1,71 @@
+{
+  "source_file": "1089-134691-0012_352419_metal.00009.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was idle for him to move himself to be generous towards them to tell himself that if he ever came to their gates Stripped of his pride beaten and in beggar's weeds that they would be generous towards him loving him as themselves",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Rain",
+      "Rain on surface",
+      "Pigeon, dove",
+      "Bird",
+      "Raindrop"
+    ],
+    "detections": [
+      {
+        "label": "Rain",
+        "score": 0.2071
+      },
+      {
+        "label": "Rain on surface",
+        "score": 0.1984
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.1591
+      },
+      {
+        "label": "Bird",
+        "score": 0.1315
+      },
+      {
+        "label": "Raindrop",
+        "score": 0.1196
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.43115853269894916,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "metal",
+    "confidence": 0.3664853572845459,
+    "entropy": 2.5411456907242287,
+    "all_scores": {
+      "metal": 0.3664853572845459,
+      "country": 0.19836056232452393,
+      "rock": 0.14617839455604553,
+      "hiphop": 0.1146220788359642,
+      "blues": 0.09726852923631668,
+      "classical": 0.025418803095817566,
+      "pop": 0.015298274345695972,
+      "disco": 0.014429429545998573,
+      "reggae": 0.01402084156870842,
+      "jazz": 0.007917721755802631
+    }
+  }
+}

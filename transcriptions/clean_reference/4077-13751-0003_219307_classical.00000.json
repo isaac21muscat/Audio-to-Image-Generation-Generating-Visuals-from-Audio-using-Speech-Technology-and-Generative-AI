@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0003.flac",
+  "model": "Whisper base",
+  "transcription": "In place have a single hamlet, in the smallest corner of which the members could have congregated. There now are about 70 stakes of Zion and about 700 organized wards, each ward and stake with its full complement of officers and priesthood organizations.",
+  "combined_file": "4077-13751-0003_219307_classical.00000.wav",
+  "condition": "clean",
+  "reference": "IN PLACE OF A SINGLE HAMLET IN THE SMALLEST CORNER OF WHICH THE MEMBERS COULD HAVE CONGREGATED THERE NOW ARE ABOUT SEVENTY STAKES OF ZION AND ABOUT SEVEN HUNDRED ORGANIZED WARDS EACH WARD AND STAKE WITH ITS FULL COMPLEMENT OF OFFICERS AND PRIESTHOOD ORGANIZATIONS",
+  "wer": 0.023255813953488372,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 43,
+  "utterance_id": "4077-13751-0003",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

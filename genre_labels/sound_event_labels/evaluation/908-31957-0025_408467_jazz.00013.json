@@ -1,0 +1,16 @@
+{
+  "source_file": "908-31957-0025_408467_jazz.00013.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Thump, thud",
+    "Wild animals"
+  ]
+}

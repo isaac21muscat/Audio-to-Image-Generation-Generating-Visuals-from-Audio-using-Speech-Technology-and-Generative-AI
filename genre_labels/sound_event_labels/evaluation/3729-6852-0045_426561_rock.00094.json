@@ -1,0 +1,33 @@
+{
+  "source_file": "3729-6852-0045_426561_rock.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.4848
+    },
+    {
+      "label": "Car",
+      "score": 0.3425
+    },
+    {
+      "label": "Race car, auto racing",
+      "score": 0.153
+    },
+    {
+      "label": "Tire squeal",
+      "score": 0.135
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car",
+    "Race car, auto racing",
+    "Tire squeal"
+  ],
+  "reference": [
+    "Engine"
+  ]
+}

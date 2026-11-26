@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0026_388272_country.00052.wav",
+  "model": "Whisper base",
+  "transcription": "When the music by its bursts of melody carried away these illustrious dancers, when the simple, untudored pantomime of that period only the more natural on account of the very indifferent acting of the August actors had reached its culminating point of triumph, the theater shook with tumultuous applause.",
+  "combined_file": "7127-75946-0026_388272_country.00052.wav",
+  "condition": "evaluation",
+  "reference": "WHEN THE MUSIC BY ITS BURSTS OF MELODY CARRIED AWAY THESE ILLUSTRIOUS DANCERS WHEN THE SIMPLE UNTUTORED PANTOMIME OF THAT PERIOD ONLY THE MORE NATURAL ON ACCOUNT OF THE VERY INDIFFERENT ACTING OF THE AUGUST ACTORS HAD REACHED ITS CULMINATING POINT OF TRIUMPH THE THEATER SHOOK WITH TUMULTUOUS APPLAUSE",
+  "wer": 0.02040816326530612,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 48,
+  "reference_words": 49,
+  "utterance_id": "7127-75946-0026",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

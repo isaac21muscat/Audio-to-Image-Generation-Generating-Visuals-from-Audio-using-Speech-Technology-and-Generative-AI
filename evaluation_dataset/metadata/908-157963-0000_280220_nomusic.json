@@ -1,0 +1,44 @@
+{
+  "combined_file": "908-157963-0000_280220_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "908-157963-0000.flac",
+    "ground_truth_transcription": "TO FADE AWAY LIKE MORNING BEAUTY FROM HER MORTAL DAY DOWN BY THE RIVER OF ADONA HER SOFT VOICE IS HEARD AND THUS HER GENTLE LAMENTATION FALLS LIKE MORNING DEW"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "280220.wav",
+    "ground_truth_labels": [
+      "Chatter",
+      "Water",
+      "Splash_and_splatter",
+      "Human_group_actions",
+      "Liquid"
+    ],
+    "ground_truth_mids": [
+      "/m/07rkbfh",
+      "/m/0838f",
+      "/m/07rrlb6",
+      "/t/dd00012",
+      "/m/04k94"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 12.62,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 7.733,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -1.222
+  }
+}

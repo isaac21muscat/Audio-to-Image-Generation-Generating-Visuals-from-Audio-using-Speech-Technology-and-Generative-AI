@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-161169-0014_215174_metal.00009.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty forest with a small pond, where a green frog sits on a lily pad, surrounded by water lilies, amidst a tranquil, misty atmosphere, with a distant, rugged mountain range in the background, under a grey, overcast sky.",
+  "word_count": 40,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

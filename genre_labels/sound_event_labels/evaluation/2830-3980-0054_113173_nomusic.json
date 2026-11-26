@@ -1,0 +1,18 @@
+{
+  "source_file": "2830-3980-0054_113173_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Whale vocalization",
+      "score": 0.1296
+    }
+  ],
+  "keywords": [
+    "Whale vocalization"
+  ],
+  "reference": [
+    "Wind"
+  ]
+}

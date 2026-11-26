@@ -1,0 +1,23 @@
+{
+  "source_file": "1919-142785-0008_94213_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Beep, bleep",
+      "score": 0.2042
+    },
+    {
+      "label": "Telephone dialing, DTMF",
+      "score": 0.1026
+    }
+  ],
+  "keywords": [
+    "Beep, bleep",
+    "Telephone dialing, DTMF"
+  ],
+  "reference": [
+    "Microwave oven"
+  ]
+}

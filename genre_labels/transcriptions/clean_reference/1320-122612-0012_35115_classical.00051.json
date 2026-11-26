@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122612-0012.flac",
+  "model": "Whisper base",
+  "transcription": "Extinguished brands were lying around a spring. The offels of a deer were scattered about the place, and the trees bore evident marks of having been browsed by the horses.",
+  "combined_file": "1320-122612-0012_35115_classical.00051.wav",
+  "condition": "clean",
+  "reference": "EXTINGUISHED BRANDS WERE LYING AROUND A SPRING THE OFFALS OF A DEER WERE SCATTERED ABOUT THE PLACE AND THE TREES BORE EVIDENT MARKS OF HAVING BEEN BROWSED BY THE HORSES",
+  "wer": 0.03333333333333333,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 30,
+  "utterance_id": "1320-122612-0012",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,51 @@
+{
+  "source_file": "2086-149220-0048_113175_pop.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1264
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4181232452392578,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.4377729892730713,
+    "entropy": 1.7988411515756704,
+    "all_scores": {
+      "country": 0.4377729892730713,
+      "rock": 0.43083155155181885,
+      "blues": 0.027844255790114403,
+      "disco": 0.027674978598952293,
+      "pop": 0.01997942104935646,
+      "reggae": 0.017971495166420937,
+      "metal": 0.013076012954115868,
+      "hiphop": 0.010957859456539154,
+      "classical": 0.010700446553528309,
+      "jazz": 0.003190820338204503
+    }
+  }
+}

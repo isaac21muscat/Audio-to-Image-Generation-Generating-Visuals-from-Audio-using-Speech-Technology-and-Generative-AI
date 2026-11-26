@@ -1,0 +1,51 @@
+{
+  "source_file": "2300-131720-0022_213982_rock.00080.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Meanwhile, he had called upon me to make a report of the three-wire system known in England as the Hopkinson, both Dr. John Hopkinson and Mr. Edison being independent and veners at practically the same time.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Coin (dropping)"
+    ],
+    "detections": [
+      {
+        "label": "Coin (dropping)",
+        "score": 0.833
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.46032501260439557,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6569338440895081,
+    "entropy": 1.682031992867355,
+    "all_scores": {
+      "hiphop": 0.6569338440895081,
+      "reggae": 0.14990362524986267,
+      "blues": 0.09920185804367065,
+      "disco": 0.03881145268678665,
+      "rock": 0.016288064420223236,
+      "metal": 0.012431609444320202,
+      "country": 0.011387565173208714,
+      "jazz": 0.008833690546452999,
+      "pop": 0.0037241638638079166,
+      "classical": 0.0024841080885380507
+    }
+  }
+}

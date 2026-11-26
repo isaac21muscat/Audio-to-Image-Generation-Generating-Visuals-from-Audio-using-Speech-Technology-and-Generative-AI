@@ -1,0 +1,25 @@
+{
+  "source_file": "3536-23268-0001_339940_metal.00063.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Slosh",
+      "score": 0.1527
+    },
+    {
+      "label": "Skateboard",
+      "score": 0.1211
+    }
+  ],
+  "keywords": [
+    "Slosh",
+    "Skateboard"
+  ],
+  "reference": [
+    "Crackle",
+    "Fire",
+    "Whoosh, swoosh, swish"
+  ]
+}

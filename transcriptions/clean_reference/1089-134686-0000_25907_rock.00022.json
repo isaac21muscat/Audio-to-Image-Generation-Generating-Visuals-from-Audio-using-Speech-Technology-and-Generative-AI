@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134686-0000.flac",
+  "model": "Whisper base",
+  "transcription": "He hoped there would be stew for dinner, turnips and carrots and bruised potatoes and fat mutton pieces to be ladled out in thick, peppered flour-fatten sauce.",
+  "combined_file": "1089-134686-0000_25907_rock.00022.wav",
+  "condition": "clean",
+  "reference": "HE HOPED THERE WOULD BE STEW FOR DINNER TURNIPS AND CARROTS AND BRUISED POTATOES AND FAT MUTTON PIECES TO BE LADLED OUT IN THICK PEPPERED FLOUR FATTENED SAUCE",
+  "wer": 0.03571428571428571,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 28,
+  "utterance_id": "1089-134686-0000",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

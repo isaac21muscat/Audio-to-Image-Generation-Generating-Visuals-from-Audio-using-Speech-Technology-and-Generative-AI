@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-152373-0012.flac",
+  "model": "Whisper base",
+  "transcription": "Now every missionary that ever went out from Ayona had taught that to reduce Christians to slavery was wholly inconsistent with the belief in the doctrines of the gospel.",
+  "combined_file": "2035-152373-0012_416960_metal.00024.wav",
+  "condition": "clean",
+  "reference": "NOW EVERY MISSIONARY THAT EVER WENT OUT FROM IONA HAD TAUGHT THAT TO REDUCE CHRISTIANS TO SLAVERY WAS WHOLLY INCONSISTENT WITH A BELIEF IN THE DOCTRINES OF THE GOSPEL",
+  "wer": 0.06896551724137931,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 29,
+  "utterance_id": "2035-152373-0012",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

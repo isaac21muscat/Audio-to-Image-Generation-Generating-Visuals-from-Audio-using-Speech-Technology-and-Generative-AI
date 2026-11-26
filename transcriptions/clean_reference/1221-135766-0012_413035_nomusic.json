@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135766-0012.flac",
+  "model": "Whisper base",
+  "transcription": "Brooding over all these matters, the mother felt like one who has evoked a spirit, but by some irregularity in the process of conjuration has failed to win the master word that should control this new and incomprehensible intelligence.",
+  "combined_file": "1221-135766-0012_413035_nomusic.wav",
+  "condition": "clean",
+  "reference": "BROODING OVER ALL THESE MATTERS THE MOTHER FELT LIKE ONE WHO HAS EVOKED A SPIRIT BUT BY SOME IRREGULARITY IN THE PROCESS OF CONJURATION HAS FAILED TO WIN THE MASTER WORD THAT SHOULD CONTROL THIS NEW AND INCOMPREHENSIBLE INTELLIGENCE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 39,
+  "utterance_id": "1221-135766-0012",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

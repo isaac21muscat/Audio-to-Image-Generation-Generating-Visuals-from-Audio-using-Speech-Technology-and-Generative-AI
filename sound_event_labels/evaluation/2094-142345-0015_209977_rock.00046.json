@@ -1,0 +1,18 @@
+{
+  "source_file": "2094-142345-0015_209977_rock.00046.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Animal",
+      "score": 0.1117
+    }
+  ],
+  "keywords": [
+    "Animal"
+  ],
+  "reference": [
+    "Alarm"
+  ]
+}

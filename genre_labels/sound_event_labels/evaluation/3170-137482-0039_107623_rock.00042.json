@@ -1,0 +1,23 @@
+{
+  "source_file": "3170-137482-0039_107623_rock.00042.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thump, thud",
+      "score": 0.2671
+    },
+    {
+      "label": "Tap",
+      "score": 0.2207
+    }
+  ],
+  "keywords": [
+    "Thump, thud",
+    "Tap"
+  ],
+  "reference": [
+    "Run"
+  ]
+}

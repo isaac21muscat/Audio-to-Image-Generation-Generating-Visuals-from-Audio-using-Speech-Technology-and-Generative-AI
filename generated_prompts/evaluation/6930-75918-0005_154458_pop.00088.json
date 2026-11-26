@@ -1,0 +1,14 @@
+{
+  "source_file": "6930-75918-0005_154458_pop.00088.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ornate tent interior with a lavish, velvet-draped partition, features a seated figure, The Count, with his face buried in his hands, surrounded by the faint, atmospheric glow of a distant cityscape at dusk.",
+  "word_count": 36,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

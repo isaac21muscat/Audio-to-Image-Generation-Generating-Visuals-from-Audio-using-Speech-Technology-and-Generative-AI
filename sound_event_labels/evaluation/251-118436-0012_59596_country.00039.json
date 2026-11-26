@@ -1,0 +1,14 @@
+{
+  "source_file": "251-118436-0012_59596_country.00039.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Drill",
+    "Power tool",
+    "Thump, thud",
+    "Tools"
+  ]
+}

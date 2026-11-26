@@ -1,0 +1,28 @@
+{
+  "source_file": "3536-23268-0020_360908_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tearing",
+      "score": 0.3868
+    },
+    {
+      "label": "Coin (dropping)",
+      "score": 0.1745
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1536
+    }
+  ],
+  "keywords": [
+    "Tearing",
+    "Coin (dropping)",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Coin (dropping)"
+  ]
+}

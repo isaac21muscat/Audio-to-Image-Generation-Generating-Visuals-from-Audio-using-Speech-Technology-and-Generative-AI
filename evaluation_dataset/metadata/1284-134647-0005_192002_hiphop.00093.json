@@ -1,0 +1,56 @@
+{
+  "combined_file": "1284-134647-0005_192002_hiphop.00093.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "1284-134647-0005.flac",
+    "ground_truth_transcription": "THEY ASSERTED WITH CONFIDENCE AND ALMOST WITH EXULTATION THAT THE APOSTOLICAL SUCCESSION WAS INTERRUPTED THAT ALL THE BISHOPS OF EUROPE AND ASIA WERE INFECTED BY THE CONTAGION OF GUILT AND SCHISM AND THAT THE PREROGATIVES OF THE CATHOLIC CHURCH WERE CONFINED TO THE CHOSEN PORTION OF THE AFRICAN BELIEVERS WHO ALONE HAD PRESERVED INVIOLATE THE INTEGRITY OF THEIR FAITH AND DISCIPLINE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "192002.wav",
+    "ground_truth_labels": [
+      "Applause",
+      "Chatter",
+      "Cheering",
+      "Clapping",
+      "Shout",
+      "Human_group_actions",
+      "Human_voice",
+      "Hands"
+    ],
+    "ground_truth_mids": [
+      "/m/028ght",
+      "/m/07rkbfh",
+      "/m/053hz1",
+      "/m/0l15bq",
+      "/m/07p6fty",
+      "/t/dd00012",
+      "/m/09l8g",
+      "/m/0k65p"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00093.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 2
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 23.335,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 16.861,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "source_file": "4507-16021-0031_403573_blues.00025.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.7387
+    },
+    {
+      "label": "Jackhammer",
+      "score": 0.3899
+    },
+    {
+      "label": "Rattle",
+      "score": 0.1969
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)",
+    "Jackhammer",
+    "Rattle"
+  ],
+  "reference": [
+    "Coin (dropping)",
+    "Wood"
+  ]
+}

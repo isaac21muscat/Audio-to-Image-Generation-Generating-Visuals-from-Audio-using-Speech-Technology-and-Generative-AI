@@ -1,0 +1,20 @@
+{
+  "source_file": "2086-149214-0002.flac",
+  "model": "Whisper base",
+  "transcription": "The author has considered it hardly worth his while therefore, relentlessly to impale the story with its moral as with an iron rod, or rather as by sticking a pen through a butterfly. Thus it wants the priving of life and causing it to stiffen in an ungainly and unnatural attitude.",
+  "combined_file": "2086-149214-0002_405407_pop.00009.wav",
+  "condition": "clean",
+  "reference": "THE AUTHOR HAS CONSIDERED IT HARDLY WORTH HIS WHILE THEREFORE RELENTLESSLY TO IMPALE THE STORY WITH ITS MORAL AS WITH AN IRON ROD OR RATHER AS BY STICKING A PIN THROUGH A BUTTERFLY THUS AT ONCE DEPRIVING IT OF LIFE AND CAUSING IT TO STIFFEN IN AN UNGAINLY AND UNNATURAL ATTITUDE",
+  "wer": 0.09803921568627451,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 51,
+  "utterance_id": "2086-149214-0002",
+  "speaker_id": "2086",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

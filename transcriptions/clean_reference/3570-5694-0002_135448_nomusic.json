@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5694-0002.flac",
+  "model": "Whisper base",
+  "transcription": "Such consumption as false to the women is merely incidental to their work. It is a means to their continued labour and not a consumption directed to their own comfort and fullness of life.",
+  "combined_file": "3570-5694-0002_135448_nomusic.wav",
+  "condition": "clean",
+  "reference": "SUCH CONSUMPTION AS FALLS TO THE WOMEN IS MERELY INCIDENTAL TO THEIR WORK IT IS A MEANS TO THEIR CONTINUED LABOUR AND NOT A CONSUMPTION DIRECTED TO THEIR OWN COMFORT AND FULNESS OF LIFE",
+  "wer": 0.058823529411764705,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "3570-5694-0002",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3081-166546-0051_350324_classical.00016.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit lobby with a chair by an opening, a person sitting, and a typewriter on a nearby table, with a faint disco dance floor in the background.",
+  "word_count": 29,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

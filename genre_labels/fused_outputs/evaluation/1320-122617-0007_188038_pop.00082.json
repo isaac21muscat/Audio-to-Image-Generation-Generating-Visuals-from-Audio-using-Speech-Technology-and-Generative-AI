@@ -1,0 +1,55 @@
+{
+  "source_file": "1320-122617-0007_188038_pop.00082.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Come, come, returned Hawkeye, uncacing his honest countenance, the better to assure the wavering confidence of his companion. You may see a skin which, if it be not as white as one of the gentle ones, has no tinge of red to it that the winds of the heaven and the sun have not bestowed. Now, let us to business.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Run",
+        "score": 0.3485
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.11
+      }
+    ],
+    "keywords": [
+      "Run",
+      "Outside, urban or manmade"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5592174033323923,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4206400215625763,
+    "entropy": 2.1279432197752888,
+    "all_scores": {
+      "hiphop": 0.4206400215625763,
+      "blues": 0.3163556456565857,
+      "reggae": 0.13355912268161774,
+      "country": 0.05259118601679802,
+      "rock": 0.02315451391041279,
+      "jazz": 0.016501225531101227,
+      "disco": 0.01590883359313011,
+      "metal": 0.012668518349528313,
+      "pop": 0.0053316764533519745,
+      "classical": 0.0032892460003495216
+    }
+  }
+}

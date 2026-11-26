@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134691-0021.flac",
+  "model": "Whisper base",
+  "transcription": "Their diving stone, poised on its rude supports and rocking under their plunges, and the rough fume stones of the sloping breakwater over which they scrambled in their horse play, with cold wet luster.",
+  "combined_file": "1089-134691-0021_325952_country.00085.wav",
+  "condition": "clean",
+  "reference": "THEIR DIVING STONE POISED ON ITS RUDE SUPPORTS AND ROCKING UNDER THEIR PLUNGES AND THE ROUGH HEWN STONES OF THE SLOPING BREAKWATER OVER WHICH THEY SCRAMBLED IN THEIR HORSEPLAY GLEAMED WITH COLD WET LUSTRE",
+  "wer": 0.08823529411764706,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 34,
+  "utterance_id": "1089-134691-0021",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

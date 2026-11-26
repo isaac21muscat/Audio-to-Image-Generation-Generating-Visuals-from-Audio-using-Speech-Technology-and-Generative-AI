@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0015_366964_rock.00080.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty landscape with a lone figure standing on a golden ground, surrounded by faint, delightful brushstrokes of a painter's study, with a distant, unseen animal roaming in the background.",
+  "word_count": 31,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

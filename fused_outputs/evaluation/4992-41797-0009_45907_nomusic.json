@@ -1,0 +1,50 @@
+{
+  "source_file": "4992-41797-0009_45907_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Henry Lord with a degree of PhD to his credit had been professor of zoology at a New England college but had resigned his post in order to write a series of scientific textbooks.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Fowl",
+      "Goose",
+      "Honk"
+    ],
+    "detections": [
+      {
+        "label": "Fowl",
+        "score": 0.4889
+      },
+      {
+        "label": "Goose",
+        "score": 0.4011
+      },
+      {
+        "label": "Honk",
+        "score": 0.3953
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005717770118887226,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

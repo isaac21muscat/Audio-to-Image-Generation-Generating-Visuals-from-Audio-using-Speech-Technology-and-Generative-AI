@@ -1,0 +1,44 @@
+{
+  "source_file": "1089-134686-0018_235689_metal.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was strange too that he found an arid pleasure in following up to the end the rigid lines of the doctrines of the church and penetrating into obscure silences only to hear and feel the more deeply his own condemnation.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4889000554879506,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6133244037628174,
+    "entropy": 1.8417344941490783,
+    "all_scores": {
+      "metal": 0.6133244037628174,
+      "hiphop": 0.2117738425731659,
+      "blues": 0.04117977246642113,
+      "rock": 0.03436556085944176,
+      "country": 0.02582094632089138,
+      "classical": 0.024085288867354393,
+      "disco": 0.015509265474975109,
+      "pop": 0.012138421647250652,
+      "jazz": 0.010931587778031826,
+      "reggae": 0.010870869271457195
+    }
+  }
+}

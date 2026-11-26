@@ -1,0 +1,14 @@
+{
+  "source_file": "3536-8226-0004_336425_rock.00095.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Chink, clink",
+    "Glass",
+    "Shatter",
+    "Thump, thud"
+  ]
+}

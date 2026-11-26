@@ -1,0 +1,66 @@
+{
+  "source_file": "3536-23268-0016_381732_metal.00053.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Miss Woodley O'Veadeon pleased that down, and though her thoughts and heart were in the chamber of her friend, she never marked by one impertinent word or by one line of her face that restraints she suffered.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Animal",
+      "Bow-wow",
+      "Dog",
+      "Domestic animals, pets"
+    ],
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.2009
+      },
+      {
+        "label": "Bow-wow",
+        "score": 0.1786
+      },
+      {
+        "label": "Dog",
+        "score": 0.1762
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.1144
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.40669484933217365,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.2854986786842346,
+    "entropy": 2.841528810690411,
+    "all_scores": {
+      "hiphop": 0.2854986786842346,
+      "jazz": 0.2667219340801239,
+      "blues": 0.09211044013500214,
+      "metal": 0.06983133405447006,
+      "rock": 0.06439109146595001,
+      "pop": 0.06303524971008301,
+      "reggae": 0.056506142020225525,
+      "country": 0.0435616634786129,
+      "disco": 0.03718063607811928,
+      "classical": 0.021162888035178185
+    }
+  }
+}

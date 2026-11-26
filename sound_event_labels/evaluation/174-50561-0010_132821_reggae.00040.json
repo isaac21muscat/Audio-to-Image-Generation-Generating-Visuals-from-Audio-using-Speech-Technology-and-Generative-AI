@@ -1,0 +1,19 @@
+{
+  "source_file": "174-50561-0010_132821_reggae.00040.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Inside, small room",
+      "score": 0.1008
+    }
+  ],
+  "keywords": [
+    "Inside, small room"
+  ],
+  "reference": [
+    "Cupboard open or close",
+    "Squeak"
+  ]
+}

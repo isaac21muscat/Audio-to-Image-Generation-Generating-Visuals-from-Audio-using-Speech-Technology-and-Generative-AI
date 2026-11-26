@@ -1,0 +1,1001 @@
+file,precision,recall,f1,tp,fp,fn,reference,predicted
+1089-134686-0000_25907_rock.00022.wav,0.0,0.0,0.0,0,1,7,"Car; Car passing by; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle; Wind",Basketball bounce
+1089-134686-0009_361117_rock.00017.wav,0.5,0.3333,0.4,1,1,2,Animal; Frog; Wild animals,Croak; Frog
+1089-134686-0011_383777_hiphop.00068.wav,0.8,1.0,0.8889,4,1,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+1089-134686-0012_34261_disco.00010.wav,0.0,0.0,0.0,0,1,3,Door; Knock; Wood,Skateboard
+1089-134686-0018_235689_metal.00051.wav,0.0,0.0,0.0,0,0,1,"Thump, thud",
+1089-134686-0020_399302_jazz.00096.wav,0.0,0.0,0.0,0,0,3,Breathing; Crack; Hands,
+1089-134686-0022_326109_classical.00016.wav,0.3333,0.5,0.4,1,2,1,Sawing; Tools,Rub; Sawing; Wood
+1089-134686-0023_77527_disco.00010.wav,0.3333,1.0,0.5,2,4,0,Fill (with liquid); Liquid,"Fill (with liquid); Liquid; Pour; Toilet flush; Trickle, dribble; Water"
+1089-134686-0024_233513_nomusic.wav,0.0,0.0,0.0,0,4,2,Breathing; Hands,"Dishes, pots, and pans; Drip; Liquid; Pour"
+1089-134691-0002_21416_blues.00061.wav,0.5,0.5,0.5,1,1,1,Explosion; Fireworks,Firecracker; Fireworks
+1089-134691-0008_181896_blues.00036.wav,0.0,0.0,0.0,0,2,2,Rain; Water,Run; Vehicle
+1089-134691-0011_370298_jazz.00013.wav,0.6667,1.0,0.8,2,1,0,"Cutlery, silverware; Dishes, pots, and pans","Chink, clink; Cutlery, silverware; Dishes, pots, and pans"
+1089-134691-0012_352419_metal.00009.wav,0.2,0.5,0.2857,1,4,1,Rain; Water,"Bird; Pigeon, dove; Rain; Rain on surface; Raindrop"
+1089-134691-0013_344335_nomusic.wav,0.5,1.0,0.6667,1,1,0,"Burping, eructation","Burping, eructation; Clicking"
+1089-134691-0017_235524_nomusic.wav,0.0,0.0,0.0,0,1,2,"Squeak; Walk, footsteps",Chopping (food)
+1089-134691-0021_325952_country.00085.wav,0.0,0.0,0.0,0,0,3,Door; Slam; Sliding door,
+1188-133604-0000_209526_blues.00082.wav,0.0,0.0,0.0,0,1,2,Mechanisms; Printer,Skateboard
+1188-133604-0002_319399_country.00038.wav,0.0,0.0,0.0,0,2,2,"Explosion; Gunshot, gunfire",Cap gun; Whip
+1188-133604-0003_336792_hiphop.00067.wav,0.0,0.0,0.0,0,1,3,Crackle; Door; Fire,Skateboard
+1188-133604-0004_365043_nomusic.wav,0.0,0.0,0.0,0,4,5,Car; Car passing by; Engine; Motor vehicle (road); Vehicle,"Bird; Bird vocalization, bird call, bird song; Coo; Pigeon, dove"
+1188-133604-0008_345853_disco.00010.wav,0.75,0.6,0.6667,3,1,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Squawk"
+1188-133604-0009_214989_rock.00005.wav,0.0,0.0,0.0,0,1,7,Applause; Chatter; Cheering; Clapping; Crowd; Hands; Screaming,Basketball bounce
+1188-133604-0011_124533_jazz.00094.wav,0.25,0.5,0.3333,1,3,1,Sawing; Tools,Filing (rasp); Rub; Sawing; Wood
+1188-133604-0012_210901_country.00050.wav,0.0,0.0,0.0,0,1,3,"Boom; Explosion; Gunshot, gunfire","Burst, pop"
+1188-133604-0015_366964_rock.00080.wav,0.0,0.0,0.0,0,1,2,Engine; Mechanisms,Animal
+1188-133604-0016_408742_nomusic.wav,0.6667,1.0,0.8,2,1,0,Giggle; Laughter,Baby laughter; Giggle; Laughter
+1188-133604-0018_418542_nomusic.wav,0.0,0.0,0.0,0,1,2,Skateboard; Vehicle,Machine gun
+1188-133604-0019_383895_nomusic.wav,0.0,0.0,0.0,0,2,1,Fart,Clicking; Computer keyboard
+1188-133604-0020_334228_hiphop.00093.wav,0.0,0.0,0.0,0,0,1,"Thump, thud",
+1188-133604-0021_330395_metal.00072.wav,0.0,0.0,0.0,0,0,2,Door; Slam,
+1188-133604-0023_154788_rock.00004.wav,1.0,0.6667,0.8,4,0,2,"Gurgling; Liquid; Pour; Toilet flush; Trickle, dribble; Water",Liquid; Pour; Toilet flush; Water
+1188-133604-0024_26478_nomusic.wav,0.5,1.0,0.6667,2,2,0,"Cutlery, silverware; Dishes, pots, and pans","Cutlery, silverware; Dishes, pots, and pans; Filing (rasp); Rub"
+1188-133604-0026_159462_country.00085.wav,0.3333,0.5,0.4,1,2,1,Glass; Shatter,"Breaking; Chink, clink; Shatter"
+1188-133604-0027_60755_nomusic.wav,0.2,0.5,0.2857,1,4,1,Alarm; Telephone,"Busy signal; Dial tone; Radio; Telephone; Telephone dialing, DTMF"
+1188-133604-0028_377083_nomusic.wav,0.0,0.0,0.0,0,1,2,Mechanisms; Printer,Cash register
+1188-133604-0034_325655_nomusic.wav,0.0,0.0,0.0,0,2,1,Rattle,Rub; Toothbrush
+1188-133604-0037_372595_rock.00094.wav,0.0,0.0,0.0,0,3,6,"Animal; Bird; Bird vocalization, bird call, bird song; Buzz; Insect; Wild animals","Bee, wasp, etc.; Blender; Vehicle"
+1188-133604-0041_202498_nomusic.wav,1.0,0.1667,0.2857,1,0,5,Applause; Cheering; Clapping; Crowd; Hands; Shout,Applause
+1188-133604-0044_411933_blues.00007.wav,0.3333,1.0,0.5,1,2,0,Frying (food),Frying (food); Sizzle; Stir
+121-123852-0000_364343_reggae.00040.wav,0.0,0.0,0.0,0,1,3,Clock; Mechanisms; Tick-tock,Tick
+121-123852-0002_146873_classical.00028.wav,0.5,1.0,0.6667,1,1,0,Cough,Cough; Throat clearing
+121-123852-0003_317533_nomusic.wav,0.75,0.4286,0.5455,3,1,4,"Alarm; Car; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle; Vehicle horn, car horn, honking","Car; Toot; Vehicle; Vehicle horn, car horn, honking"
+121-123852-0004_35384_hiphop.00098.wav,0.0,0.0,0.0,0,0,9,"Aircraft; Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Engine; Fixed-wing aircraft, airplane; Vehicle; Wild animals",
+121-123859-0000_167201_pop.00057.wav,1.0,1.0,1.0,4,0,0,"Animal; Cat; Domestic animals, pets; Purr","Animal; Cat; Domestic animals, pets; Purr"
+121-123859-0001_57587_blues.00055.wav,1.0,0.25,0.4,1,0,3,Applause; Clapping; Hands; Shout,Applause
+121-123859-0003_350679_disco.00046.wav,0.0,0.0,0.0,0,0,1,Laughter,
+121-127105-0023_336754_nomusic.wav,0.0,0.0,0.0,0,4,4,Car; Car passing by; Motor vehicle (road); Vehicle,"Ocean; Waves, surf; Wind; Wind noise (microphone)"
+121-127105-0024_219004_hiphop.00025.wav,0.0,0.0,0.0,0,1,1,"Whoosh, swoosh, swish",Crowd
+121-127105-0027_153578_nomusic.wav,1.0,0.5714,0.7273,4,0,3,"Accelerating, revving, vroom; Engine; Engine starting; Idling; Motor vehicle (road); Motorcycle; Vehicle",Engine; Engine starting; Motorcycle; Vehicle
+121-127105-0031_166921_classical.00027.wav,0.0,0.0,0.0,0,1,3,Fire; Hiss; Tick,Typewriter
+121-127105-0035_212956_metal.00072.wav,0.0,0.0,0.0,0,0,2,Door; Slam,
+1221-135766-0000_194993_metal.00061.wav,0.0,0.0,0.0,0,1,3,"Liquid; Splash, splatter; Walk, footsteps",Skateboard
+1221-135766-0001_114521_blues.00061.wav,0.6667,0.6667,0.6667,2,1,1,Rain; Raindrop; Water,Rain; Rain on surface; Raindrop
+1221-135766-0003_352380_disco.00090.wav,0.0,0.0,0.0,0,0,2,Door; Slam,
+1221-135766-0006_329784_pop.00057.wav,0.0,0.0,0.0,0,0,1,Scissors,
+1221-135766-0008_366034_metal.00061.wav,0.0,0.0,0.0,0,0,1,Rattle,
+1221-135766-0009_54187_nomusic.wav,0.5,0.2,0.2857,1,1,4,"Alarm; Car; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking","Buzzer; Vehicle horn, car horn, honking"
+1221-135766-0011_407671_rock.00095.wav,0.0,0.0,0.0,0,0,4,"Animal; Cat; Domestic animals, pets; Meow",
+1221-135766-0012_413035_nomusic.wav,0.0,0.0,0.0,0,2,2,Crack; Wood,Camera; Single-lens reflex camera
+1221-135767-0000_327056_nomusic.wav,0.8333,0.8333,0.8333,5,1,1,Car; Engine; Engine starting; Idling; Motor vehicle (road); Vehicle,Car; Engine; Engine starting; Idling; Medium engine (mid frequency); Vehicle
+1221-135767-0001_215572_classical.00000.wav,0.3333,1.0,0.5,1,2,0,"Burping, eructation","Burping, eructation; Grunt; Snoring"
+1221-135767-0003_36957_reggae.00011.wav,0.0,0.0,0.0,0,4,1,Fart,"Creak; Gears; Mechanisms; Ratchet, pawl"
+1221-135767-0004_328814_rock.00005.wav,0.3333,1.0,0.5,1,2,0,Screaming,Screaming; Whoop; Yell
+1221-135767-0006_159500_nomusic.wav,1.0,0.6,0.75,3,0,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+1221-135767-0007_81179_metal.00009.wav,0.5,0.2857,0.3636,2,2,5,Alarm; Engine; Hiss; Idling; Motor vehicle (road); Truck; Vehicle,"Ice cream truck, ice cream van; Reversing beeps; Truck; Vehicle"
+1221-135767-0009_380209_country.00052.wav,0.3333,1.0,0.5,2,4,0,Sawing; Tools,Drill; Power tool; Rub; Sawing; Tools; Wood
+1221-135767-0011_325533_classical.00000.wav,0.0,0.0,0.0,0,1,1,Tearing,Crack
+1221-135767-0012_83486_rock.00004.wav,0.5,0.6,0.5455,3,3,2,"Accelerating, revving, vroom; Engine; Motor vehicle (road); Motorcycle; Vehicle","Accelerating, revving, vroom; Car; Motorcycle; Race car, auto racing; Tire squeal; Vehicle"
+1221-135767-0013_366586_disco.00081.wav,0.2,0.5,0.2857,1,4,1,Frying (food); Liquid,"Frying (food); Sink (filling or washing); Stir; Water; Water tap, faucet"
+1221-135767-0016_367179_blues.00051.wav,0.0,0.0,0.0,0,1,1,Drawer open or close,Skateboard
+1221-135767-0017_1791_rock.00034.wav,0.0,0.0,0.0,0,2,1,Laughter,"Chicken, rooster; Fowl"
+1221-135767-0018_46722_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,Clock; Mechanisms; Tick-tock,Clock; Tick; Tick-tock
+1221-135767-0021_338694_pop.00052.wav,0.0,0.0,0.0,0,1,2,Glass; Shatter,Cap gun
+1221-135767-0022_188817_metal.00072.wav,0.0,0.0,0.0,0,0,4,"Animal; Dog; Domestic animals, pets; Growling",
+1221-135767-0023_366855_disco.00081.wav,0.6667,0.5,0.5714,2,1,2,"Animal; Cat; Domestic animals, pets; Meow","Animal; Dog; Domestic animals, pets"
+1272-128104-0002_117041_nomusic.wav,0.3333,1.0,0.5,1,2,0,Alarm,Alarm; Alarm clock; Telephone bell ringing
+1272-128104-0004_185226_disco.00090.wav,0.0,0.0,0.0,0,0,1,Fart,
+1272-128104-0009_33847_hiphop.00093.wav,0.0,0.0,0.0,0,0,3,"Hammer; Thump, thud; Tools",
+1272-128104-0011_403889_hiphop.00039.wav,0.25,0.25,0.25,1,3,3,"Animal; Bird; Walk, footsteps; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Squawk"
+1272-135031-0000_81554_rock.00022.wav,0.0,0.0,0.0,0,0,4,Engine; Rail transport; Train; Vehicle,
+1272-135031-0001_325943_nomusic.wav,0.5,1.0,0.6667,1,1,0,Zipper (clothing),Fart; Zipper (clothing)
+1272-135031-0024_383788_jazz.00094.wav,0.0,0.0,0.0,0,0,1,Sneeze,
+1272-141231-0002_26188_pop.00054.wav,0.0,0.0,0.0,0,0,3,Door; Knock; Rattle,
+1272-141231-0010_403541_country.00060.wav,0.0,0.0,0.0,0,2,1,Drawer open or close,Door; Thunk
+1284-1180-0008_240276_pop.00059.wav,0.5,1.0,0.6667,1,1,0,Cough,Cough; Throat clearing
+1284-1180-0017_406839_classical.00071.wav,1.0,0.3333,0.5,1,0,2,Clapping; Hands; Tap,Clapping
+1284-1180-0018_118522_disco.00081.wav,0.8,1.0,0.8889,4,1,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+1284-1180-0030_37240_nomusic.wav,0.5,1.0,0.6667,2,2,0,Giggle; Laughter,"Chuckle, chortle; Giggle; Laughter; Snicker"
+1284-1181-0001_62521_nomusic.wav,0.3333,0.2,0.25,1,2,4,"Bathtub (filling or washing); Liquid; Pour; Trickle, dribble; Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+1284-1181-0006_154777_metal.00024.wav,0.0,0.0,0.0,0,0,1,Zipper (clothing),
+1284-1181-0013_255977_reggae.00049.wav,0.5,0.3333,0.4,1,1,2,Aircraft; Chatter; Vehicle,Car; Vehicle
+1284-134647-0001_244985_reggae.00060.wav,0.0,0.0,0.0,0,0,2,Hammer; Tools,
+1284-134647-0002_185631_jazz.00045.wav,0.6667,0.5,0.5714,2,1,2,Alarm; Chatter; Ringtone; Telephone,Ringtone; Telephone; Telephone bell ringing
+1284-134647-0004_94218_hiphop.00067.wav,0.0,0.0,0.0,0,5,1,Engine,"Car; Race car, auto racing; Skidding; Tire squeal; Vehicle"
+1284-134647-0005_192002_hiphop.00093.wav,1.0,0.1667,0.2857,1,0,5,Applause; Chatter; Cheering; Clapping; Hands; Shout,Applause
+1284-134647-0006_109074_hiphop.00098.wav,0.3333,0.25,0.2857,1,2,3,"Chatter; Rail transport; Subway, metro, underground; Vehicle",Car; Skateboard; Vehicle
+1284-134647-0007_174628_metal.00021.wav,0.3333,0.5,0.4,1,2,1,Hiss; Water,Drill; Hiss; Snake
+1320-122612-0000_186767_hiphop.00026.wav,0.3333,0.5,0.4,1,2,1,Glass; Shatter,"Breaking; Chink, clink; Shatter"
+1320-122612-0010_366070_rock.00032.wav,0.0,0.0,0.0,0,2,2,Scissors; Tearing,Rub; Sanding
+1320-122612-0011_118577_jazz.00094.wav,1.0,0.2143,0.3529,3,0,11,"Alarm; Animal; Bark; Bird; Bird vocalization, bird call, bird song; Car; Chirp, tweet; Dog; Domestic animals, pets; Motor vehicle (road); Traffic noise, roadway noise; Vehicle; Vehicle horn, car horn, honking; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+1320-122612-0012_35115_classical.00051.wav,0.0,0.0,0.0,0,1,6,"Car; Door; Motor vehicle (road); Slam; Thump, thud; Vehicle",Thunk
+1320-122617-0001_394731_pop.00057.wav,0.0,0.0,0.0,0,3,2,Engine; Squeak,Car; Mouse; Vehicle
+1320-122617-0002_414357_disco.00024.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+1320-122617-0004_400075_nomusic.wav,0.5,1.0,0.6667,4,4,0,Hiss; Rail transport; Train; Vehicle,"Breathing; Hiss; Rail transport; Railroad car, train wagon; Snake; Steam; Train; Vehicle"
+1320-122617-0007_188038_pop.00082.wav,0.0,0.0,0.0,0,1,3,Crackle; Fire; Wind,Run
+1320-122617-0010_23445_country.00038.wav,0.0,0.0,0.0,0,4,1,Rattle,Frying (food); Sizzle; Stir; Tap
+1320-122617-0013_156637_country.00060.wav,1.0,0.1667,0.2857,1,0,5,"Accelerating, revving, vroom; Car; Engine; Motor vehicle (road); Race car, auto racing; Vehicle",Vehicle
+1320-122617-0016_347226_nomusic.wav,0.0,0.0,0.0,0,2,1,Engine,Car; Vehicle
+1320-122617-0028_192104_pop.00074.wav,0.0,0.0,0.0,0,0,2,"Explosion; Gunshot, gunfire",
+1320-122617-0032_144181_blues.00051.wav,0.0,0.0,0.0,0,0,1,Microwave oven,
+1320-122617-0035_164033_metal.00063.wav,0.0,0.0,0.0,0,0,2,Alarm; Telephone,
+1320-122617-0036_118807_rock.00005.wav,0.0,0.0,0.0,0,1,5,"Alarm; Car; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking",Whistle
+1462-170138-0000_424619_jazz.00055.wav,0.0,0.0,0.0,0,0,9,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Engine; Motor vehicle (road); Motorcycle; Vehicle; Wild animals",
+1462-170138-0005_194942_pop.00002.wav,0.0,0.0,0.0,0,1,3,Animal; Bird; Wild animals,Fowl
+1462-170138-0011_196672_country.00038.wav,0.2222,1.0,0.3636,2,7,0,"Animal; Livestock, farm animals, working animals","Animal; Bicycle; Bleat; Electric shaver, electric razor; Goat; Livestock, farm animals, working animals; Rattle; Sheep; Vehicle"
+1462-170138-0024_337623_reggae.00060.wav,0.0,0.0,0.0,0,0,2,Computer keyboard; Typing,
+1462-170142-0005_118107_rock.00042.wav,0.5,0.5,0.5,1,1,1,Alarm; Telephone,Telephone; Telephone bell ringing
+1462-170142-0019_408391_nomusic.wav,0.5,1.0,0.6667,1,1,0,"Crumpling, crinkling","Crumpling, crinkling; Crunch"
+1580-141083-0001_327922_nomusic.wav,1.0,1.0,1.0,1,0,0,Zipper (clothing),Zipper (clothing)
+1580-141083-0029_382736_rock.00032.wav,0.0,0.0,0.0,0,3,6,"Animal; Bark; Dog; Domestic animals, pets; Growling; Wild animals",Bleat; Screaming; Sheep
+1673-143396-0000_124523_rock.00004.wav,0.0,0.0,0.0,0,0,2,Coin (dropping); Rattle,
+1673-143396-0001_33835_nomusic.wav,1.0,0.5,0.6667,1,0,1,Finger snapping; Hands,Finger snapping
+1673-143396-0003_60919_nomusic.wav,0.6,1.0,0.75,3,2,0,"Liquid; Splash, splatter; Water","Drip; Liquid; Slosh; Splash, splatter; Water"
+1673-143396-0004_43122_nomusic.wav,0.5,0.125,0.2,1,1,7,"Aircraft; Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Vehicle; Walk, footsteps; Wild animals",Motorcycle; Vehicle
+1673-143396-0005_135009_classical.00035.wav,0.0,0.0,0.0,0,0,2,Mechanisms; Printer,
+1673-143396-0006_60748_blues.00007.wav,0.0,0.0,0.0,0,4,2,Door; Knock,"Gunshot, gunfire; Machine gun; Tap; Thunk"
+1673-143396-0008_94122_metal.00061.wav,0.0,0.0,0.0,0,0,1,Tick,
+1673-143396-0010_76732_metal.00030.wav,0.0,0.0,0.0,0,2,2,"Microwave oven; Walk, footsteps",Door; Thunk
+1673-143396-0011_167505_blues.00098.wav,0.3333,1.0,0.5,1,2,0,Frying (food),Frying (food); Sizzle; Stir
+1673-143396-0012_69313_metal.00021.wav,0.0,0.0,0.0,0,2,3,Chatter; Door; Sliding door,Car; Vehicle
+1673-143396-0013_110658_nomusic.wav,1.0,1.0,1.0,1,0,0,"Burping, eructation","Burping, eructation"
+1673-143396-0014_319996_classical.00071.wav,0.5,1.0,0.6667,2,2,0,"Mechanisms; Ratchet, pawl","Alarm; Gears; Mechanisms; Ratchet, pawl"
+1673-143396-0016_188042_reggae.00057.wav,0.0,0.0,0.0,0,0,4,"Animal; Bird; Bird vocalization, bird call, bird song; Wild animals",
+1673-143396-0018_424958_nomusic.wav,0.5714,1.0,0.7273,4,3,0,"Animal; Bark; Dog; Domestic animals, pets","Animal; Bark; Bow-wow; Canidae, dogs, wolves; Dog; Domestic animals, pets; Yip"
+1673-143396-0019_49482_metal.00036.wav,0.5,0.1429,0.2222,1,1,6,"Aircraft; Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Vehicle; Wild animals",Car; Vehicle
+1673-143396-0020_359154_disco.00046.wav,0.0,0.0,0.0,0,0,1,"Crying, sobbing",
+1673-143397-0002_192000_nomusic.wav,1.0,0.5,0.6667,1,0,1,Applause; Crowd,Applause
+1673-143397-0003_25590_metal.00006.wav,0.5,0.1667,0.25,1,1,5,Chatter; Engine; Idling; Motor vehicle (road); Truck; Vehicle,Engine knocking; Vehicle
+1673-143397-0004_420015_blues.00025.wav,0.0,0.0,0.0,0,4,1,Screaming,Animal; Bleat; Goat; Sheep
+1673-143397-0010_94756_nomusic.wav,0.0,0.0,0.0,0,1,2,"Dishes, pots, and pans; Frying (food)",Sizzle
+1673-143397-0011_275471_classical.00051.wav,0.0,0.0,0.0,0,1,2,Door; Squeak,Animal
+1673-143397-0019_391293_pop.00054.wav,0.0,0.0,0.0,0,0,2,Shout; Yell,
+174-168635-0002_218846_nomusic.wav,0.6667,0.4,0.5,2,1,3,"Liquid; Pour; Sink (filling or washing); Trickle, dribble; Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+174-168635-0003_338324_metal.00072.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Artillery fire; Gunshot, gunfire; Machine gun"
+174-168635-0004_162804_country.00076.wav,0.25,1.0,0.4,1,3,0,Mechanisms,"Gears; Mechanisms; Pulleys; Ratchet, pawl"
+174-168635-0007_119556_jazz.00064.wav,0.0,0.0,0.0,0,1,2,Mechanisms; Printer,Cash register
+174-168635-0008_155717_disco.00024.wav,0.0,0.0,0.0,0,0,1,Alarm,
+174-168635-0010_366751_blues.00098.wav,0.0,0.0,0.0,0,1,1,Scissors,Typewriter
+174-168635-0018_103073_blues.00051.wav,1.0,0.2,0.3333,1,0,4,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals",Animal
+174-50561-0001_174229_metal.00053.wav,0.0,0.0,0.0,0,1,3,Chatter; Crowd; Laughter,Basketball bounce
+174-50561-0007_406613_country.00052.wav,0.8,1.0,0.8889,4,1,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+174-50561-0008_235506_hiphop.00008.wav,0.0,0.0,0.0,0,0,5,"Alarm; Car; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking",
+174-50561-0010_132821_reggae.00040.wav,0.0,0.0,0.0,0,0,2,Cupboard open or close; Squeak,
+174-50561-0013_360648_nomusic.wav,0.3333,0.3333,0.3333,1,2,2,"Dishes, pots, and pans; Fire; Frying (food)",Frying (food); Sizzle; Stir
+174-50561-0015_410243_pop.00059.wav,0.0,0.0,0.0,0,1,2,Hammer; Tools,Chopping (food)
+174-50561-0016_37928_classical.00000.wav,0.0,0.0,0.0,0,0,3,Rail transport; Train; Vehicle,
+174-84280-0001_23725_rock.00022.wav,0.25,0.25,0.25,1,3,3,"Animal; Chatter; Laughter; Livestock, farm animals, working animals",Animal; Bleat; Goat; Sheep
+174-84280-0002_278186_country.00038.wav,0.0,0.0,0.0,0,0,5,Car; Engine; Idling; Motor vehicle (road); Vehicle,
+174-84280-0013_209656_rock.00093.wav,0.0,0.0,0.0,0,0,2,Door; Slam,
+174-84280-0015_367178_nomusic.wav,1.0,0.1667,0.2857,1,0,5,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Walk, footsteps; Wild animals","Walk, footsteps"
+1919-142785-0001_166441_metal.00053.wav,0.3333,0.125,0.1818,1,2,7,"Alarm; Car; Car passing by; Door; Motor vehicle (road); Toilet flush; Vehicle; Vehicle horn, car horn, honking",Gargling; Toilet flush; Water
+1919-142785-0002_265290_jazz.00055.wav,1.0,0.5,0.6667,1,0,1,Finger snapping; Hands,Finger snapping
+1919-142785-0005_344603_jazz.00064.wav,0.2,1.0,0.3333,1,4,0,Squeak,Animal; Dog; Squeak; Squeal; Zipper (clothing)
+1919-142785-0007_219005_nomusic.wav,0.0,0.0,0.0,0,0,1,"Whoosh, swoosh, swish",
+1919-142785-0008_94213_metal.00053.wav,0.0,0.0,0.0,0,2,1,Microwave oven,"Beep, bleep; Telephone dialing, DTMF"
+1919-142785-0010_394959_nomusic.wav,0.75,0.75,0.75,3,1,1,Rain; Thunder; Thunderstorm; Water,Rain; Rain on surface; Thunder; Thunderstorm
+1919-142785-0011_31615_nomusic.wav,1.0,0.2727,0.4286,3,0,8,"Animal; Bark; Bird; Bird vocalization, bird call, bird song; Chicken, rooster; Chirp, tweet; Dog; Domestic animals, pets; Fowl; Livestock, farm animals, working animals; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+1919-142785-0036_326438_metal.00051.wav,0.0,0.0,0.0,0,0,1,"Chewing, mastication",
+1919-142785-0047_243070_rock.00095.wav,0.0,0.0,0.0,0,0,3,Clock; Mechanisms; Tick-tock,
+1919-142785-0049_97737_country.00060.wav,0.0,0.0,0.0,0,3,1,Fart,Croak; Frog; Oink
+1919-142785-0053_360620_pop.00088.wav,0.0,0.0,0.0,0,1,6,Applause; Chatter; Cheering; Clapping; Crowd; Hands,Run
+1919-142785-0061_346589_rock.00072.wav,0.0,0.0,0.0,0,0,2,Computer keyboard; Typing,
+1988-147956-0000_342658_hiphop.00054.wav,0.0,0.0,0.0,0,0,2,Clapping; Hands,
+1988-147956-0001_60930_reggae.00011.wav,1.0,0.3333,0.5,3,0,6,"Animal; Bird; Bird vocalization, bird call, bird song; Chatter; Chirp, tweet; Cricket; Insect; Walk, footsteps; Wild animals",Animal; Cricket; Insect
+1988-147956-0008_231787_blues.00061.wav,1.0,0.25,0.4,1,0,3,Bicycle; Chatter; Skateboard; Vehicle,Skateboard
+1988-148538-0000_26792_reggae.00040.wav,1.0,0.2,0.3333,1,0,4,"Car; Car passing by; Motor vehicle (road); Traffic noise, roadway noise; Vehicle",Vehicle
+1988-148538-0001_144137_nomusic.wav,0.0,0.0,0.0,0,0,5,"Alarm; Car; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking",
+1988-148538-0004_157835_classical.00035.wav,0.1667,0.2,0.1818,1,5,4,"Breathing; Cough; Gasp; Liquid; Splash, splatter","Fill (with liquid); Liquid; Sink (filling or washing); Toilet flush; Water; Water tap, faucet"
+1988-148538-0005_238561_rock.00046.wav,0.0,0.0,0.0,0,1,1,Alarm,Alarm clock
+1988-148538-0006_391908_pop.00059.wav,0.3333,0.3333,0.3333,1,2,2,Animal; Insect; Wild animals,Cricket; Insect; Snake
+1988-148538-0012_73260_hiphop.00034.wav,0.0,0.0,0.0,0,1,2,Rain; Water,Fusillade
+1988-148538-0014_117617_metal.00072.wav,0.0,0.0,0.0,0,2,2,Explosion; Fireworks,"Gunshot, gunfire; Machine gun"
+1988-148538-0015_187284_nomusic.wav,0.3333,0.5,0.4,1,2,1,Door; Knock,"Gunshot, gunfire; Knock; Machine gun"
+1993-147149-0003_154753_jazz.00045.wav,0.0,0.0,0.0,0,3,3,Car; Motor vehicle (road); Vehicle,"Door; Power windows, electric windows; Thunk"
+1993-147149-0006_100783_country.00039.wav,0.75,0.6,0.6667,3,1,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Mouse"
+1993-147149-0009_154770_nomusic.wav,0.0,0.0,0.0,0,0,2,Alarm; Telephone,
+1993-147149-0018_14828_metal.00024.wav,0.6,0.5,0.5455,3,2,3,"Car; Car passing by; Engine; Motor vehicle (road); Race car, auto racing; Vehicle","Car; Race car, auto racing; Skidding; Tire squeal; Vehicle"
+1993-147149-0021_328122_nomusic.wav,0.7143,0.8333,0.7692,5,2,1,Car; Engine; Engine starting; Idling; Motor vehicle (road); Vehicle,Car; Engine; Engine knocking; Engine starting; Idling; Medium engine (mid frequency); Vehicle
+1993-147149-0022_192659_pop.00009.wav,0.0,0.0,0.0,0,2,2,Explosion; Fireworks,Skateboard; Vehicle
+1993-147149-0023_37774_hiphop.00026.wav,0.5,0.6667,0.5714,2,2,1,Thunder; Thunderstorm; Wind,"Burst, pop; Skateboard; Thunder; Thunderstorm"
+1993-147149-0024_84966_country.00052.wav,0.5,1.0,0.6667,1,1,0,Keys jangling,Keys jangling; Rattle
+1993-147149-0027_366760_blues.00061.wav,0.0,0.0,0.0,0,0,3,Fire; Hiss; Tick,
+1993-147149-0028_264376_disco.00081.wav,1.0,0.2,0.3333,1,0,4,Breathing; Cheering; Crowd; Gasp; Laughter,Crowd
+1993-147149-0029_270271_jazz.00058.wav,0.0,0.0,0.0,0,0,4,"Aircraft; Engine; Fixed-wing aircraft, airplane; Vehicle",
+1993-147964-0005_137743_classical.00071.wav,0.0,0.0,0.0,0,1,1,Run,Thunk
+1993-147964-0010_78435_rock.00094.wav,1.0,0.3333,0.5,1,0,2,Applause; Clapping; Hands,Applause
+1993-147966-0000_76093_nomusic.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Cap gun; Gunshot, gunfire; Machine gun"
+1993-147966-0001_123349_classical.00047.wav,0.5,1.0,0.6667,1,1,0,Alarm,Alarm; Alarm clock
+1995-1826-0001_207778_jazz.00093.wav,0.0,0.0,0.0,0,2,1,Breathing,Hiss; Snake
+1995-1826-0021_383762_hiphop.00054.wav,0.0,0.0,0.0,0,3,1,Crackle,Rain; Rain on surface; Raindrop
+1995-1826-0026_328063_nomusic.wav,0.0,0.0,0.0,0,2,1,Crackle,"Crumpling, crinkling; Tearing"
+1995-1836-0005_390285_rock.00080.wav,0.0,0.0,0.0,0,0,5,Animal; Cricket; Insect; Water; Wild animals,
+1995-1836-0010_365710_rock.00005.wav,0.0,0.0,0.0,0,0,1,Sneeze,
+1995-1837-0014_95812_rock.00093.wav,0.0,0.0,0.0,0,0,2,Boom; Explosion,
+1995-1837-0018_257713_nomusic.wav,0.0,0.0,0.0,0,1,1,"Whoosh, swoosh, swish",Oink
+1995-1837-0023_83641_jazz.00096.wav,0.0,0.0,0.0,0,1,1,Fart,Mosquito
+2035-147961-0000_393895_metal.00072.wav,0.0,0.0,0.0,0,0,4,"Animal; Cat; Domestic animals, pets; Purr",
+2035-147961-0021_414393_rock.00076.wav,0.0,0.0,0.0,0,3,5,Rain; Raindrop; Thunder; Thunderstorm; Water,"Stream; Waterfall; Waves, surf"
+2035-147961-0032_274151_classical.00071.wav,0.8,0.5714,0.6667,4,1,3,"Animal; Cat; Cricket; Domestic animals, pets; Insect; Meow; Wild animals","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+2035-152373-0001_419421_rock.00095.wav,0.0,0.0,0.0,0,0,2,"Chatter; Crying, sobbing",
+2035-152373-0005_250382_hiphop.00025.wav,0.0,0.0,0.0,0,0,6,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Sneeze; Wild animals",
+2035-152373-0007_256679_nomusic.wav,1.0,1.0,1.0,1,0,0,Scissors,Scissors
+2035-152373-0009_288936_classical.00027.wav,0.0,0.0,0.0,0,1,2,Fire; Rattle,Crack
+2035-152373-0011_321594_rock.00078.wav,0.25,0.0833,0.125,1,3,11,"Animal; Bark; Cricket; Dog; Domestic animals, pets; Insect; Liquid; Splash, splatter; Stream; Water; Wild animals; Wind","Boat, Water vehicle; Rowboat, canoe, kayak; Splash, splatter; Vehicle"
+2035-152373-0012_416960_metal.00024.wav,0.0,0.0,0.0,0,1,2,Finger snapping; Hands,Ping
+2035-152373-0013_392881_jazz.00096.wav,0.3333,0.1667,0.2222,1,2,5,Alarm; Car; Crackle; Motor vehicle (road); Siren; Vehicle,Car alarm; Police car (siren); Siren
+2078-142845-0004_377148_blues.00045.wav,1.0,0.2857,0.4444,2,0,5,"Accelerating, revving, vroom; Car; Car passing by; Engine; Motor vehicle (road); Race car, auto racing; Vehicle",Car; Vehicle
+2078-142845-0006_223631_blues.00007.wav,0.0,0.0,0.0,0,0,1,"Whoosh, swoosh, swish",
+2078-142845-0007_408107_pop.00052.wav,0.5,0.5,0.5,1,1,1,Breathing; Cough,Cough; Throat clearing
+2078-142845-0008_338932_nomusic.wav,0.0,0.0,0.0,0,3,1,Crack,"Crumpling, crinkling; Crunch; Tearing"
+2078-142845-0010_59622_country.00052.wav,0.1429,0.3333,0.2,1,6,2,Bus; Motor vehicle (road); Vehicle,"Air brake; Rail transport; Railroad car, train wagon; Subway, metro, underground; Train; Train wheels squealing; Vehicle"
+2078-142845-0012_243012_country.00039.wav,1.0,1.0,1.0,1,0,0,Applause,Applause
+2078-142845-0025_245891_rock.00042.wav,0.0,0.0,0.0,0,4,1,Fart,"Gears; Mechanisms; Pulleys; Ratchet, pawl"
+2078-142845-0028_193675_country.00038.wav,0.0,0.0,0.0,0,0,1,Whispering,
+2078-142845-0031_25274_hiphop.00039.wav,1.0,0.5,0.6667,1,0,1,Cheering; Crowd,Crowd
+2078-142845-0032_207132_blues.00025.wav,1.0,0.6,0.75,3,0,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+2078-142845-0033_341043_pop.00052.wav,0.0,0.0,0.0,0,1,2,Explosion; Fireworks,"Gunshot, gunfire"
+2078-142845-0037_397917_blues.00055.wav,0.0,0.0,0.0,0,0,5,Door; Rattle; Slam; Squeak; Wood,
+2078-142845-0039_55816_nomusic.wav,0.0,0.0,0.0,0,0,2,Drip; Liquid,
+2078-142845-0043_366738_pop.00088.wav,0.0,0.0,0.0,0,0,2,Glass; Shatter,
+2078-142845-0047_376503_rock.00093.wav,0.0,0.0,0.0,0,1,2,Sawing; Tools,Television
+2086-149214-0002_405407_pop.00009.wav,0.0,0.0,0.0,0,0,2,Hiss; Water,
+2086-149214-0004_211667_nomusic.wav,0.8,0.5714,0.6667,4,1,3,"Accelerating, revving, vroom; Engine; Engine starting; Idling; Motor vehicle (road); Motorcycle; Vehicle","Accelerating, revving, vroom; Car; Engine starting; Motorcycle; Vehicle"
+2086-149220-0000_238016_jazz.00055.wav,0.1667,0.5,0.25,1,5,1,Rain; Water,"Car; Rain; Rain on surface; Stream; Vehicle; Waves, surf"
+2086-149220-0001_109197_pop.00057.wav,0.0,0.0,0.0,0,1,4,Car; Motor vehicle (road); Squeak; Vehicle,Slosh
+2086-149220-0006_246206_nomusic.wav,0.0,0.0,0.0,0,2,1,"Chewing, mastication",Biting; Crunch
+2086-149220-0010_14614_nomusic.wav,0.5714,0.8,0.6667,4,3,1,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Duck; Quack; Squawk"
+2086-149220-0011_353086_nomusic.wav,0.25,1.0,0.4,1,3,0,Screaming,Fowl; Laughter; Screaming; Snicker
+2086-149220-0012_180531_reggae.00060.wav,0.5,0.5,0.5,1,1,1,Explosion; Fireworks,Firecracker; Fireworks
+2086-149220-0019_366346_metal.00063.wav,0.0,0.0,0.0,0,0,3,Door; Knock; Rattle,
+2086-149220-0035_49481_nomusic.wav,0.6667,0.5,0.5714,2,1,2,"Aircraft; Motor vehicle (road); Traffic noise, roadway noise; Vehicle",Aircraft; Helicopter; Vehicle
+2086-149220-0041_119452_rock.00078.wav,0.3333,1.0,0.5,1,2,0,Crack,Camera; Crack; Single-lens reflex camera
+2086-149220-0048_113175_pop.00002.wav,0.0,0.0,0.0,0,1,1,Wind,Vehicle
+2086-149220-0049_257697_nomusic.wav,0.0,0.0,0.0,0,3,1,Run,"Chopping (food); Tearing; Walk, footsteps"
+2094-142345-0002_52068_metal.00009.wav,0.0,0.0,0.0,0,0,4,"Liquid; Pour; Toilet flush; Trickle, dribble",
+2094-142345-0009_153231_rock.00078.wav,0.6667,0.6667,0.6667,2,1,1,Door; Slam; Squeak,Door; Slam; Thunk
+2094-142345-0011_262583_reggae.00060.wav,0.0,0.0,0.0,0,0,1,Tearing,
+2094-142345-0012_414515_nomusic.wav,0.4,1.0,0.5714,2,3,0,Explosion; Fireworks,"Artillery fire; Burst, pop; Explosion; Firecracker; Fireworks"
+2094-142345-0014_222763_metal.00027.wav,0.5,0.3333,0.4,2,2,4,"Chink, clink; Door; Glass; Rattle; Slam; Squeak","Breaking; Chink, clink; Glass; Shatter"
+2094-142345-0015_209977_rock.00046.wav,0.0,0.0,0.0,0,1,1,Alarm,Animal
+2094-142345-0030_344151_rock.00017.wav,0.0,0.0,0.0,0,0,1,"Thump, thud",
+2094-142345-0033_351274_country.00050.wav,0.0,0.0,0.0,0,2,2,Boiling; Liquid,Skateboard; Vehicle
+2094-142345-0037_320266_nomusic.wav,0.25,0.5,0.3333,1,3,1,"Liquid; Splash, splatter",Drip; Liquid; Plop; Water
+2094-142345-0038_51058_rock.00093.wav,0.3333,1.0,0.5,1,2,0,Scissors,Camera; Scissors; Tick
+2094-142345-0059_335581_disco.00024.wav,0.0,0.0,0.0,0,0,2,Giggle; Laughter,
+2277-149874-0000_400346_classical.00028.wav,0.25,1.0,0.4,1,3,0,Bathtub (filling or washing),Bathtub (filling or washing); Drip; Gargling; Water
+2277-149896-0032_327914_disco.00024.wav,0.0,0.0,0.0,0,0,3,"Chuckle, chortle; Giggle; Laughter",
+2277-149897-0005_434790_rock.00022.wav,0.0,0.0,0.0,0,0,3,"Chuckle, chortle; Giggle; Laughter",
+2277-149897-0022_354023_hiphop.00068.wav,0.75,0.75,0.75,3,1,1,Rain; Thunder; Thunderstorm; Water,Rain; Skateboard; Thunder; Thunderstorm
+2300-131720-0001_22719_nomusic.wav,0.5,0.2,0.2857,1,1,4,Engine; Motor vehicle (road); Motorcycle; Vehicle; Wind,Train whistle; Vehicle
+2300-131720-0002_96079_pop.00059.wav,0.0,0.0,0.0,0,2,10,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Rain; Raindrop; Thunder; Thunderstorm; Water; Wild animals",Car; Vehicle
+2300-131720-0004_84396_pop.00082.wav,0.0,0.0,0.0,0,4,1,Zipper (clothing),"Animal; Domestic animals, pets; Roaring cats (lions, tigers); Wild animals"
+2300-131720-0007_263458_hiphop.00008.wav,1.0,0.5,0.6667,1,0,1,Aircraft; Vehicle,Vehicle
+2300-131720-0010_275132_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,Clock; Mechanisms; Tick-tock,Clock; Tick; Tick-tock
+2300-131720-0011_339141_blues.00002.wav,0.5,0.3333,0.4,1,1,2,Rail transport; Train; Vehicle,"Boat, Water vehicle; Vehicle"
+2300-131720-0012_329978_country.00038.wav,1.0,0.25,0.4,2,0,6,Alarm; Car; Motor vehicle (road); Rain; Thunder; Thunderstorm; Vehicle; Water,Thunder; Thunderstorm
+2300-131720-0013_1923_nomusic.wav,1.0,0.3333,0.5,1,0,2,Applause; Clapping; Hands,Applause
+2300-131720-0016_340061_disco.00043.wav,0.0,0.0,0.0,0,0,4,"Alarm; Engine; Mechanisms; Walk, footsteps",
+2300-131720-0017_337200_nomusic.wav,0.5,0.25,0.3333,1,1,3,"Animal; Cat; Domestic animals, pets; Purr",Purr; Stomach rumble
+2300-131720-0018_85685_nomusic.wav,1.0,0.75,0.8571,3,0,1,"Gurgling; Sink (filling or washing); Water; Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+2300-131720-0019_407705_hiphop.00034.wav,0.0,0.0,0.0,0,0,1,Breathing,
+2300-131720-0020_201263_hiphop.00093.wav,0.5,0.5,0.5,1,1,1,Door; Slam,Door; Thunk
+2300-131720-0021_25713_jazz.00013.wav,0.0,0.0,0.0,0,5,1,Screaming,"Animal; Croak; Fly, housefly; Frog; Insect"
+2300-131720-0022_213982_rock.00080.wav,1.0,0.5,0.6667,1,0,1,Coin (dropping); Wood,Coin (dropping)
+2300-131720-0023_59627_nomusic.wav,0.0,0.0,0.0,0,4,5,Door; Mechanical fan; Mechanisms; Slam; Sliding door,Rub; Sawing; Tools; Wood
+2300-131720-0026_195582_blues.00045.wav,0.0,0.0,0.0,0,0,1,Cupboard open or close,
+2300-131720-0031_72577_hiphop.00039.wav,1.0,0.4,0.5714,2,0,3,Applause; Chatter; Cheering; Clapping; Hands,Applause; Clapping
+2300-131720-0032_88466_disco.00090.wav,0.0,0.0,0.0,0,3,1,Tools,Engine; Jackhammer; Vehicle
+2300-131720-0033_191144_pop.00082.wav,0.5,0.5,0.5,1,1,1,Cupboard open or close; Squeak,Squawk; Squeak
+2300-131720-0035_181908_hiphop.00067.wav,0.5,1.0,0.6667,1,1,0,"Crumpling, crinkling","Crumpling, crinkling; Crunch"
+237-126133-0000_71581_country.00032.wav,0.0,0.0,0.0,0,1,1,Drawer open or close,Arrow
+237-134493-0002_164036_nomusic.wav,0.5,0.5,0.5,1,1,1,Alarm; Telephone,Telephone; Telephone bell ringing
+237-134493-0003_403890_classical.00035.wav,0.25,0.25,0.25,1,3,3,"Animal; Bird; Walk, footsteps; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Squawk"
+237-134493-0005_361135_country.00050.wav,0.0,0.0,0.0,0,0,1,Sneeze,
+237-134493-0016_205598_country.00032.wav,0.5,0.25,0.3333,1,1,3,"Animal; Bird; Bird vocalization, bird call, bird song; Wild animals","Animal; Domestic animals, pets"
+237-134500-0012_99185_nomusic.wav,0.375,0.4286,0.4,3,5,4,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Dog; Domestic animals, pets; Wild animals","Animal; Bark; Bow-wow; Canidae, dogs, wolves; Dog; Domestic animals, pets; Whimper (dog); Yip"
+237-134500-0015_366973_classical.00016.wav,0.0,0.0,0.0,0,2,1,Tearing,Camera; Crack
+237-134500-0018_385820_country.00032.wav,0.4,0.5,0.4444,2,3,2,"Animal; Chicken, rooster; Fowl; Livestock, farm animals, working animals","Bird; Chicken, rooster; Cluck; Crowing, cock-a-doodle-doo; Fowl"
+2412-153947-0005_182274_blues.00002.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Artillery fire; Fusillade; Gunshot, gunfire"
+2412-153947-0006_243654_country.00085.wav,0.0,0.0,0.0,0,0,5,"Chink, clink; Engine; Glass; Run; Walk, footsteps",
+2412-153947-0008_272237_classical.00028.wav,0.0,0.0,0.0,0,0,3,"Chewing, mastication; Cutlery, silverware; Dishes, pots, and pans",
+2412-153947-0010_350619_country.00039.wav,0.0,0.0,0.0,0,0,2,Giggle; Laughter,
+2412-153947-0011_190031_blues.00045.wav,0.5,0.5,0.5,1,1,1,"Coin (dropping); Dishes, pots, and pans","Chink, clink; Coin (dropping)"
+2412-153947-0014_267547_reggae.00057.wav,0.0,0.0,0.0,0,0,1,"Cutlery, silverware",
+2412-153948-0000_62628_blues.00045.wav,0.0,0.0,0.0,0,0,6,Car; Door; Motor vehicle (road); Slam; Vehicle; Wind,
+2412-153948-0001_414297_hiphop.00034.wav,0.0,0.0,0.0,0,1,4,"Chatter; Dishes, pots, and pans; Frying (food); Glass",Door
+2412-153948-0004_391974_classical.00016.wav,0.0,0.0,0.0,0,1,3,"Ocean; Water; Waves, surf",Vehicle
+2412-153948-0006_170464_nomusic.wav,0.3333,0.4,0.3636,2,4,3,Alarm; Rail transport; Train; Vehicle; Water,"Rail transport; Railroad car, train wagon; Steam whistle; Train; Train horn; Train whistle"
+2412-153954-0004_169139_hiphop.00093.wav,0.0,0.0,0.0,0,0,2,Hammer; Tools,
+2412-153954-0006_143118_blues.00002.wav,0.0,0.0,0.0,0,1,4,Animal; Buzz; Insect; Wild animals,Vehicle
+2412-153954-0009_318829_classical.00028.wav,0.0,0.0,0.0,0,1,2,"Chuckle, chortle; Laughter",Snicker
+2412-153954-0014_427008_blues.00036.wav,0.0,0.0,0.0,0,0,1,"Dishes, pots, and pans",
+2412-153954-0015_2155_hiphop.00057.wav,0.0,0.0,0.0,0,3,2,Hiss; Water,Frying (food); Sizzle; Stir
+2428-83699-0000_185045_disco.00046.wav,0.5,1.0,0.6667,1,1,0,Coin (dropping),Cash register; Coin (dropping)
+2428-83699-0018_378353_nomusic.wav,0.0,0.0,0.0,0,2,4,Bicycle; Mechanisms; Squeak; Vehicle,Keys jangling; Rattle
+2428-83705-0002_104277_rock.00017.wav,0.0,0.0,0.0,0,1,6,Bus; Door; Engine; Motor vehicle (road); Sliding door; Vehicle,Single-lens reflex camera
+2428-83705-0026_381944_jazz.00058.wav,0.0,0.0,0.0,0,5,2,Screaming; Shout,"Animal; Baby cry, infant cry; Bleat; Goat; Sheep"
+2428-83705-0042_365707_reggae.00007.wav,0.0,0.0,0.0,0,0,2,Crackle; Fire,
+251-118436-0012_59596_country.00039.wav,0.0,0.0,0.0,0,0,4,"Drill; Power tool; Thump, thud; Tools",
+251-118436-0019_170960_metal.00053.wav,0.0,0.0,0.0,0,1,1,Cough,Yell
+251-136532-0003_86044_pop.00009.wav,0.5,0.25,0.3333,1,1,3,Bus; Engine; Motor vehicle (road); Vehicle,Car; Vehicle
+251-136532-0017_340899_rock.00022.wav,0.0,0.0,0.0,0,1,1,Crushing,Typewriter
+251-137823-0004_203594_reggae.00040.wav,0.5,1.0,0.6667,1,1,0,Screaming,Groan; Screaming
+251-137823-0019_70883_rock.00076.wav,0.0,0.0,0.0,0,0,1,Tools,
+260-123286-0019_352633_jazz.00093.wav,1.0,0.5,0.6667,2,0,2,Animal; Cricket; Insect; Wild animals,Cricket; Insect
+260-123288-0005_88458_nomusic.wav,0.0,0.0,0.0,0,6,1,"Cutlery, silverware","Filing (rasp); Gears; Mechanisms; Pulleys; Ratchet, pawl; Rub"
+260-123288-0007_412487_nomusic.wav,0.3333,0.5,0.4,1,2,1,Door; Slam,Door; Sliding door; Thunk
+260-123288-0013_107188_jazz.00013.wav,0.8,1.0,0.8889,4,1,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+260-123288-0015_52758_metal.00065.wav,0.0,0.0,0.0,0,0,2,Mechanical fan; Mechanisms,
+260-123288-0024_108443_jazz.00094.wav,0.0,0.0,0.0,0,4,1,Scissors,Animal; Grunt; Pig; Roar
+260-123288-0025_232356_reggae.00007.wav,0.0,0.0,0.0,0,1,2,Skateboard; Vehicle,Animal
+260-123440-0002_340169_classical.00028.wav,0.0,0.0,0.0,0,0,2,Mechanical fan; Mechanisms,
+260-123440-0004_128746_rock.00095.wav,0.25,1.0,0.4,1,3,0,Toilet flush,Liquid; Pour; Toilet flush; Water
+2803-154320-0000_210028_rock.00034.wav,0.0,0.0,0.0,0,1,2,"Sink (filling or washing); Water tap, faucet",Water
+2803-154320-0001_165870_reggae.00007.wav,0.0,0.0,0.0,0,4,1,Crackle,Frying (food); Pour; Sizzle; Water
+2803-154320-0004_56236_rock.00017.wav,0.0,0.0,0.0,0,1,2,Mechanical fan; Mechanisms,Vehicle
+2803-154328-0003_185446_metal.00053.wav,0.5,1.0,0.6667,1,1,0,Frying (food),Frying (food); Sizzle
+2803-154328-0004_134909_jazz.00014.wav,0.2,0.5,0.2857,1,4,1,Rain; Water,Frying (food); Rain; Rain on surface; Raindrop; Sizzle
+2803-154328-0015_23299_reggae.00060.wav,0.25,0.3333,0.2857,1,3,2,"Chink, clink; Cutlery, silverware; Glass","Cutlery, silverware; Dishes, pots, and pans; Sizzle; Stir"
+2803-154328-0018_409102_metal.00027.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+2803-154328-0019_424600_disco.00043.wav,0.0,0.0,0.0,0,1,1,"Walk, footsteps",Chop
+2803-154328-0020_427125_jazz.00045.wav,0.0,0.0,0.0,0,6,2,"Bathtub (filling or washing); Water tap, faucet",Drill; Electric toothbrush; Power tool; Rub; Tools; Wood
+2803-161169-0000_327665_metal.00051.wav,0.0,0.0,0.0,0,1,2,Bicycle; Vehicle,Animal
+2803-161169-0003_191133_blues.00082.wav,0.0,0.0,0.0,0,1,1,Drawer open or close,Chop
+2803-161169-0004_190462_metal.00027.wav,0.0,0.0,0.0,0,1,1,Drawer open or close,Skateboard
+2803-161169-0005_341870_nomusic.wav,0.0,0.0,0.0,0,1,2,Alarm; Telephone,Buzzer
+2803-161169-0007_33564_classical.00051.wav,1.0,0.1667,0.2857,1,0,5,Applause; Chatter; Cheering; Clapping; Hands; Shout,Applause
+2803-161169-0008_327433_pop.00009.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+2803-161169-0009_383732_jazz.00064.wav,0.0,0.0,0.0,0,1,1,Water,Waterfall
+2803-161169-0010_344887_hiphop.00008.wav,0.0,0.0,0.0,0,0,1,Wind,
+2803-161169-0012_94131_classical.00027.wav,0.0,0.0,0.0,0,1,2,"Mechanisms; Ratchet, pawl",Sewing machine
+2803-161169-0014_215174_metal.00009.wav,0.5,0.2,0.2857,1,1,4,Animal; Cricket; Frog; Insect; Wild animals,Croak; Frog
+2803-161169-0015_250122_metal.00006.wav,0.0,0.0,0.0,0,0,1,Run,
+2830-3979-0007_23441_metal.00014.wav,0.0,0.0,0.0,0,1,3,Alarm; Ringtone; Telephone,"Beep, bleep"
+2830-3980-0048_122795_disco.00043.wav,0.0,0.0,0.0,0,3,2,Rain; Water,Car; Run; Vehicle
+2830-3980-0054_113173_nomusic.wav,0.0,0.0,0.0,0,1,1,Wind,Whale vocalization
+2830-3980-0073_327380_jazz.00093.wav,0.0,0.0,0.0,0,0,5,Car; Engine; Engine starting; Motor vehicle (road); Vehicle,
+2902-9006-0001_381275_hiphop.00067.wav,0.3333,0.5,0.4,1,2,1,Giggle; Laughter,"Chuckle, chortle; Laughter; Snicker"
+2902-9006-0002_76133_nomusic.wav,0.3333,0.3333,0.3333,1,2,2,"Animal; Fowl; Livestock, farm animals, working animals",Fowl; Goose; Honk
+2902-9006-0003_221488_reggae.00049.wav,0.0,0.0,0.0,0,1,2,Gurgling; Water,Liquid
+2902-9006-0008_9197_jazz.00014.wav,1.0,0.1429,0.25,1,0,6,"Accelerating, revving, vroom; Engine; Idling; Motor vehicle (road); Motorcycle; Traffic noise, roadway noise; Vehicle",Vehicle
+2902-9006-0013_352386_blues.00007.wav,0.5,0.3333,0.4,1,1,2,Door; Slam; Squeak,Door; Thunk
+2902-9006-0014_17314_nomusic.wav,0.6667,0.4,0.5,2,1,3,"Engine; Motor vehicle (road); Motorcycle; Traffic noise, roadway noise; Vehicle",Car; Motorcycle; Vehicle
+2902-9006-0016_178399_rock.00046.wav,0.0,0.0,0.0,0,5,1,Engine,Blender; Drill; Hair dryer; Power tool; Tools
+2902-9006-0019_325462_country.00076.wav,0.0,0.0,0.0,0,3,2,Giggle; Laughter,"Baby cry, infant cry; Baby laughter; Crying, sobbing"
+2902-9008-0000_161326_metal.00036.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+2902-9008-0001_78562_metal.00014.wav,0.25,0.25,0.25,1,3,3,Alarm; Clock; Mechanisms; Tick-tock,Alarm; Alarm clock; Fire alarm; Telephone bell ringing
+2902-9008-0002_121944_rock.00078.wav,0.25,0.5,0.3333,1,3,1,Rain; Water,Rain; Rain on surface; Stream; Vehicle
+2902-9008-0003_119858_hiphop.00027.wav,0.5,1.0,0.6667,1,1,0,Keys jangling,Coin (dropping); Keys jangling
+2902-9008-0006_252858_rock.00078.wav,0.5,0.5,0.5,1,1,1,"Cutlery, silverware; Dishes, pots, and pans","Chink, clink; Cutlery, silverware"
+2902-9008-0013_319393_rock.00078.wav,1.0,0.4,0.5714,2,0,3,"Car; Engine; Motor vehicle (road); Race car, auto racing; Vehicle",Car; Vehicle
+2902-9008-0014_205091_hiphop.00057.wav,0.0,0.0,0.0,0,2,2,Computer keyboard; Typing,Basketball bounce; Skateboard
+2961-960-0000_17144_jazz.00064.wav,0.0,0.0,0.0,0,0,1,Squeak,
+2961-960-0002_978_reggae.00058.wav,0.3333,0.5,0.4,1,2,1,Glass; Shatter,"Breaking; Chink, clink; Glass"
+2961-960-0003_413824_jazz.00093.wav,0.6667,0.5,0.5714,2,1,2,"Animal; Chicken, rooster; Fowl; Livestock, farm animals, working animals","Animal; Chicken, rooster; Domestic animals, pets"
+2961-960-0006_96030_metal.00063.wav,0.5,0.3333,0.4,1,1,2,"Chink, clink; Cutlery, silverware; Glass","Chink, clink; Coin (dropping)"
+2961-960-0008_426898_blues.00051.wav,0.0,0.0,0.0,0,1,1,"Burping, eructation",Oink
+2961-960-0009_409004_nomusic.wav,0.0,0.0,0.0,0,0,1,Squeak,
+2961-960-0010_393764_nomusic.wav,1.0,0.25,0.4,1,0,3,Car; Engine; Motor vehicle (road); Vehicle,Vehicle
+2961-960-0011_16940_jazz.00058.wav,0.0,0.0,0.0,0,1,4,"Animal; Cat; Domestic animals, pets; Meow",Children playing
+2961-960-0013_185951_pop.00059.wav,0.5,0.125,0.2,1,1,7,"Aircraft; Animal; Bark; Dog; Domestic animals, pets; Engine; Fixed-wing aircraft, airplane; Vehicle",Car; Vehicle
+2961-960-0019_371042_rock.00046.wav,0.0,0.0,0.0,0,2,1,Fart,Animal; Oink
+2961-961-0002_132903_nomusic.wav,0.2857,1.0,0.4444,2,5,0,Fart; Laughter,"Baby laughter; Belly laugh; Chuckle, chortle; Fart; Giggle; Laughter; Snicker"
+2961-961-0004_119100_hiphop.00070.wav,0.0,0.0,0.0,0,2,1,Rattle,Rub; Sanding
+2961-961-0019_280243_pop.00074.wav,0.5,1.0,0.6667,3,3,0,"Liquid; Pour; Trickle, dribble","Drip; Liquid; Pour; Sink (filling or washing); Trickle, dribble; Water"
+2961-961-0022_352813_disco.00010.wav,0.5,0.5,0.5,1,1,1,Aircraft; Vehicle,Helicopter; Vehicle
+3000-15664-0001_50455_nomusic.wav,0.5,0.6,0.5455,3,3,2,Engine; Idling; Motor vehicle (road); Truck; Vehicle,Car; Engine; Engine knocking; Idling; Medium engine (mid frequency); Vehicle
+3000-15664-0008_107032_hiphop.00039.wav,0.0,0.0,0.0,0,2,1,Screaming,Croak; Frog
+3000-15664-0010_389761_hiphop.00025.wav,0.0,0.0,0.0,0,0,3,Rail transport; Train; Vehicle,
+3000-15664-0011_321592_reggae.00007.wav,0.3333,0.5,0.4,1,2,1,Stream; Water,"Pour; Trickle, dribble; Water"
+3000-15664-0012_389170_country.00032.wav,0.0,0.0,0.0,0,2,1,"Whoosh, swoosh, swish","Thunk; Whack, thwack"
+3000-15664-0017_327015_nomusic.wav,0.0,0.0,0.0,0,1,6,"Animal; Bird; Bird vocalization, bird call, bird song; Domestic animals, pets; Squeak; Wild animals",Owl
+3000-15664-0019_106240_rock.00076.wav,0.0,0.0,0.0,0,0,3,"Cutlery, silverware; Dishes, pots, and pans; Thump, thud",
+3000-15664-0020_405358_rock.00094.wav,0.0,0.0,0.0,0,1,7,Alarm; Car; Car passing by; Motor vehicle (road); Siren; Tick; Vehicle,Animal
+3000-15664-0021_171973_blues.00082.wav,0.0,0.0,0.0,0,0,2,Door; Knock,
+3000-15664-0024_233454_nomusic.wav,0.5,1.0,0.6667,1,1,0,Toilet flush,Toilet flush; Water
+3000-15664-0031_157400_hiphop.00008.wav,0.0,0.0,0.0,0,0,3,Aircraft; Engine; Vehicle,
+3000-15664-0032_187334_hiphop.00026.wav,1.0,1.0,1.0,1,0,0,"Burping, eructation","Burping, eructation"
+3000-15664-0033_186395_disco.00081.wav,0.0,0.0,0.0,0,1,5,Engine; Engine starting; Motor vehicle (road); Motorcycle; Vehicle,Sewing machine
+3000-15664-0034_94922_rock.00080.wav,1.0,0.5,0.6667,2,0,2,"Gurgling; Sink (filling or washing); Water; Water tap, faucet",Sink (filling or washing); Water
+3000-15664-0035_366072_reggae.00058.wav,0.0,0.0,0.0,0,0,3,Clock; Mechanisms; Tick-tock,
+3000-15664-0036_387909_classical.00000.wav,1.0,0.5,0.6667,1,0,1,Typewriter; Typing,Typewriter
+3000-15664-0037_244226_rock.00004.wav,1.0,0.75,0.8571,3,0,1,"Animal; Cat; Domestic animals, pets; Purr",Animal; Cat; Purr
+3000-15664-0038_334393_hiphop.00070.wav,0.0,0.0,0.0,0,2,1,Crack,Cap gun; Whip
+3000-15664-0040_59660_jazz.00014.wav,0.0,0.0,0.0,0,3,3,Animal; Insect; Wild animals,Rail transport; Train; Vehicle
+3000-15664-0041_370889_jazz.00055.wav,0.0,0.0,0.0,0,2,1,Engine,Car; Vehicle
+3000-15664-0044_110113_nomusic.wav,0.2,0.5,0.2857,1,4,1,Boom; Explosion,"Artillery fire; Explosion; Fusillade; Gunshot, gunfire; Machine gun"
+3000-15664-0045_268500_blues.00025.wav,0.0,0.0,0.0,0,2,3,Door; Knock; Wood,Tap; Thunk
+3081-166546-0000_393651_nomusic.wav,0.3333,0.3333,0.3333,1,2,2,"Explosion; Gunshot, gunfire; Rattle","Fusillade; Gunshot, gunfire; Machine gun"
+3081-166546-0022_192532_hiphop.00034.wav,0.0,0.0,0.0,0,3,2,"Sink (filling or washing); Water tap, faucet",Hiss; Sizzle; Steam
+3081-166546-0023_39560_country.00039.wav,0.0,0.0,0.0,0,4,2,"Drawer open or close; Thump, thud","Door; Power windows, electric windows; Skateboard; Vehicle"
+3081-166546-0030_402549_reggae.00057.wav,0.0,0.0,0.0,0,1,3,Rain; Raindrop; Water,Sewing machine
+3081-166546-0031_22973_pop.00059.wav,0.8,0.6667,0.7273,4,1,2,"Animal; Bark; Cat; Dog; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+3081-166546-0051_350324_classical.00016.wav,0.0,0.0,0.0,0,2,1,Crackle,Thunk; Typewriter
+3081-166546-0074_243786_metal.00030.wav,0.0,0.0,0.0,0,0,3,Door; Knock; Wood,
+3081-166546-0077_154462_jazz.00093.wav,0.0,0.0,0.0,0,4,5,Animal; Buzz; Engine; Insect; Wild animals,Aircraft; Drill; Helicopter; Power tool
+3081-166546-0085_347152_pop.00002.wav,0.3333,1.0,0.5,1,2,0,Zipper (clothing),Gurgling; Slosh; Zipper (clothing)
+3081-166546-0088_36956_rock.00072.wav,1.0,1.0,1.0,1,0,0,Fart,Fart
+3170-137482-0001_34219_hiphop.00039.wav,0.0,0.0,0.0,0,0,3,"Rail transport; Subway, metro, underground; Vehicle",
+3170-137482-0002_115534_classical.00071.wav,0.5,0.2,0.2857,1,1,4,"Animal; Dishes, pots, and pans; Dog; Domestic animals, pets; Liquid",Liquid; Water
+3170-137482-0003_33852_disco.00046.wav,0.0,0.0,0.0,0,0,1,"Dishes, pots, and pans",
+3170-137482-0007_257437_classical.00051.wav,0.6667,1.0,0.8,2,1,0,"Sink (filling or washing); Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+3170-137482-0010_390240_nomusic.wav,0.0,0.0,0.0,0,5,5,Animal; Buzz; Engine; Insect; Wild animals,"Drill; Electric shaver, electric razor; Electric toothbrush; Power tool; Tools"
+3170-137482-0015_13659_nomusic.wav,0.6667,1.0,0.8,2,1,0,Camera; Mechanisms,Camera; Mechanisms; Typewriter
+3170-137482-0017_366784_country.00085.wav,0.0,0.0,0.0,0,4,1,Breathing,"Animal; Cat; Domestic animals, pets; Meow"
+3170-137482-0022_272174_classical.00047.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+3170-137482-0023_118994_jazz.00045.wav,0.2,0.1,0.1333,1,4,9,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Engine; Motor vehicle (road); Traffic noise, roadway noise; Truck; Vehicle; Wild animals","Car; Car passing by; Race car, auto racing; Tire squeal; Vehicle"
+3170-137482-0027_152594_hiphop.00054.wav,0.0,0.0,0.0,0,0,3,Door; Knock; Slam,
+3170-137482-0031_141196_metal.00061.wav,0.25,1.0,0.4,1,3,0,Laughter,"Chuckle, chortle; Goat; Laughter; Snicker"
+3170-137482-0039_107623_rock.00042.wav,0.0,0.0,0.0,0,2,1,Run,"Tap; Thump, thud"
+3170-137482-0040_392115_nomusic.wav,0.0,0.0,0.0,0,2,2,Finger snapping; Hands,Computer keyboard; Typing
+3170-137482-0042_365374_classical.00071.wav,0.3333,0.5,0.4,1,2,1,Chatter; Run,Animal; Run; Tap
+3170-137482-0043_60906_metal.00021.wav,0.5,0.2857,0.3636,2,2,5,"Animal; Cricket; Insect; Liquid; Splash, splatter; Water; Wild animals","Rowboat, canoe, kayak; Slosh; Splash, splatter; Water"
+3170-137482-0044_102684_rock.00042.wav,0.0,0.0,0.0,0,0,3,Rain; Raindrop; Water,
+3170-137482-0047_178413_rock.00034.wav,0.0,0.0,0.0,0,1,1,Microwave oven,"Power windows, electric windows"
+3536-23268-0000_407359_blues.00051.wav,0.0,0.0,0.0,0,0,7,"Animal; Bird; Bird vocalization, bird call, bird song; Breathing; Chirp, tweet; Sigh; Wild animals",
+3536-23268-0001_339940_metal.00063.wav,0.0,0.0,0.0,0,2,3,"Crackle; Fire; Whoosh, swoosh, swish",Skateboard; Slosh
+3536-23268-0002_170546_disco.00046.wav,0.5,0.5,0.5,1,1,1,Typewriter; Typing,Computer keyboard; Typing
+3536-23268-0011_217804_blues.00098.wav,0.0,0.0,0.0,0,0,2,Mechanisms; Wind,
+3536-23268-0016_381732_metal.00053.wav,0.0,0.0,0.0,0,4,2,Chatter; Zipper (clothing),"Animal; Bow-wow; Dog; Domestic animals, pets"
+3536-23268-0017_154431_nomusic.wav,0.3333,1.0,0.5,1,2,0,Writing,Pant; Scratch; Writing
+3536-23268-0020_360908_nomusic.wav,0.5,1.0,0.6667,1,1,0,Coin (dropping),Coin (dropping); Tearing
+3536-23268-0021_59459_reggae.00007.wav,0.25,1.0,0.4,1,3,0,Laughter,Baby laughter; Belly laugh; Giggle; Laughter
+3536-23268-0027_52239_hiphop.00098.wav,1.0,1.0,1.0,1,0,0,Zipper (clothing),Zipper (clothing)
+3536-8226-0000_31002_blues.00025.wav,0.0,0.0,0.0,0,2,1,Shout,Giggle; Laughter
+3536-8226-0004_336425_rock.00095.wav,0.0,0.0,0.0,0,0,4,"Chink, clink; Glass; Shatter; Thump, thud",
+3536-8226-0005_106020_metal.00036.wav,0.0,0.0,0.0,0,3,1,Bathtub (filling or washing),Frying (food); Sizzle; Water
+3536-8226-0015_42978_metal.00051.wav,0.0,0.0,0.0,0,1,5,Drip; Liquid; Rain; Raindrop; Water,Chopping (food)
+3536-8226-0023_325685_disco.00090.wav,0.0,0.0,0.0,0,2,1,Crushing,Camera; Single-lens reflex camera
+3570-5694-0000_361871_rock.00080.wav,0.0,0.0,0.0,0,2,1,"Chewing, mastication",Camera; Single-lens reflex camera
+3570-5694-0002_135448_nomusic.wav,0.0,0.0,0.0,0,3,2,Door; Rattle,"Gears; Mechanisms; Ratchet, pawl"
+3570-5694-0003_39533_nomusic.wav,0.6,1.0,0.75,3,2,0,Drill; Power tool; Tools,"Drill; Mechanisms; Power tool; Ratchet, pawl; Tools"
+3570-5694-0006_426899_nomusic.wav,0.5,1.0,0.6667,1,1,0,"Burping, eructation","Burping, eructation; Grunt"
+3570-5694-0010_204355_country.00076.wav,0.0,0.0,0.0,0,1,2,Mechanisms; Printer,Thunk
+3570-5694-0011_206142_nomusic.wav,0.0,0.0,0.0,0,3,6,"Drip; Liquid; Pour; Sink (filling or washing); Trickle, dribble; Water tap, faucet",Computer keyboard; Typewriter; Typing
+3570-5694-0014_102422_blues.00055.wav,0.0,0.0,0.0,0,1,1,Tearing,Shatter
+3570-5694-0016_362953_nomusic.wav,1.0,1.0,1.0,4,0,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Domestic animals, pets; Meow"
+3570-5694-0020_272389_nomusic.wav,0.6,0.75,0.6667,3,2,1,"Gurgling; Sink (filling or washing); Water; Water tap, faucet","Frying (food); Sink (filling or washing); Sizzle; Water; Water tap, faucet"
+3570-5694-0021_266394_disco.00046.wav,0.0,0.0,0.0,0,0,4,"Animal; Dog; Domestic animals, pets; Growling",
+3570-5695-0004_204496_reggae.00011.wav,0.0,0.0,0.0,0,1,3,"Chuckle, chortle; Giggle; Laughter",Snicker
+3570-5695-0005_271137_metal.00006.wav,0.0,0.0,0.0,0,0,2,Hammer; Tools,
+3570-5695-0012_175141_disco.00081.wav,0.2,0.5,0.2857,1,4,1,Stream; Water,Rain; Rain on surface; Raindrop; Stream; Waterfall
+3570-5696-0001_251489_rock.00072.wav,1.0,1.0,1.0,1,0,0,Cough,Cough
+3570-5696-0003_148905_nomusic.wav,0.1429,0.3333,0.2,1,6,2,Door; Slam; Squeak,"Animal; Cat; Domestic animals, pets; Door; Meow; Sliding door; Thunk"
+3570-5696-0005_106109_classical.00036.wav,0.0,0.0,0.0,0,2,2,"Mechanisms; Ratchet, pawl",Sewing machine; Thunk
+3575-170457-0008_232868_hiphop.00093.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Fusillade; Gunshot, gunfire; Machine gun"
+3575-170457-0017_25424_blues.00007.wav,0.0,0.0,0.0,0,3,2,Liquid; Pour,Frying (food); Sizzle; Stir
+3575-170457-0024_64073_nomusic.wav,0.3333,1.0,0.5,1,2,0,Alarm,Alarm; Alarm clock; Telephone bell ringing
+3575-170457-0026_195581_blues.00061.wav,0.0,0.0,0.0,0,0,3,Door; Slam; Sliding door,
+3575-170457-0036_236007_hiphop.00068.wav,0.0,0.0,0.0,0,0,1,Scissors,
+3575-170457-0037_336762_hiphop.00068.wav,0.5,0.25,0.3333,1,1,3,Car; Car passing by; Motor vehicle (road); Vehicle,Skateboard; Vehicle
+3575-170457-0038_159779_blues.00055.wav,1.0,0.25,0.4,1,0,3,"Aircraft; Engine; Fixed-wing aircraft, airplane; Vehicle",Vehicle
+3575-170457-0039_176338_nomusic.wav,0.5,0.25,0.3333,2,2,6,"Door; Hiss; Rail transport; Sliding door; Squeak; Subway, metro, underground; Vehicle; Walk, footsteps","Rail transport; Railroad car, train wagon; Train; Vehicle"
+3575-170457-0041_49328_metal.00072.wav,0.2,0.25,0.2222,1,4,3,Engine; Motor vehicle (road); Motorcycle; Vehicle,"Car; Race car, auto racing; Skidding; Tire squeal; Vehicle"
+3575-170457-0042_58198_nomusic.wav,1.0,1.0,1.0,1,0,0,Fart,Fart
+3575-170457-0043_96077_jazz.00093.wav,0.0,0.0,0.0,0,0,7,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Thunder; Thunderstorm; Wild animals",
+3575-170457-0046_404126_nomusic.wav,0.6,1.0,0.75,3,2,0,"Animal; Dog; Domestic animals, pets","Animal; Cat; Dog; Domestic animals, pets; Howl"
+3575-170457-0053_108677_disco.00024.wav,0.3333,1.0,0.5,1,2,0,Toilet flush,Hair dryer; Toilet flush; Water
+3575-170457-0055_154440_hiphop.00057.wav,0.0,0.0,0.0,0,1,3,Door; Microwave oven; Slam,Thunk
+3576-138058-0000_261433_reggae.00049.wav,0.5,0.6667,0.5714,2,2,1,"Drip; Liquid; Splash, splatter",Drip; Liquid; Slosh; Squish
+3576-138058-0001_429401_country.00050.wav,0.0,0.0,0.0,0,1,1,Zipper (clothing),"Chink, clink"
+3576-138058-0002_268148_jazz.00045.wav,0.0,0.0,0.0,0,1,4,Rain; Thunder; Thunderstorm; Water,Foghorn
+3576-138058-0004_168825_nomusic.wav,0.0,0.0,0.0,0,2,1,Alarm,"Beep, bleep; Telephone dialing, DTMF"
+3576-138058-0005_39858_country.00060.wav,0.0,0.0,0.0,0,0,6,"Gurgling; Liquid; Pour; Toilet flush; Trickle, dribble; Water",
+3576-138058-0009_94676_rock.00032.wav,1.0,0.25,0.4,1,0,3,Bus; Engine; Motor vehicle (road); Vehicle,Vehicle
+3576-138058-0010_427182_metal.00009.wav,0.0,0.0,0.0,0,1,2,Breathing; Gasp,Animal
+3576-138058-0011_352012_nomusic.wav,0.5,0.3333,0.4,1,1,2,Animal; Insect; Wild animals,Cricket; Insect
+3576-138058-0014_1931_rock.00042.wav,0.0,0.0,0.0,0,1,3,"Rail transport; Subway, metro, underground; Vehicle",Skateboard
+3576-138058-0016_407577_hiphop.00027.wav,0.5,0.1429,0.2222,1,1,6,"Animal; Bird; Bird vocalization, bird call, bird song; Breathing; Chirp, tweet; Run; Wild animals",Run; Skateboard
+3576-138058-0017_153149_reggae.00049.wav,0.0,0.0,0.0,0,1,2,Crowd; Microwave oven,"Chink, clink"
+3576-138058-0020_323176_classical.00051.wav,0.0,0.0,0.0,0,0,1,Writing,
+3576-138058-0022_365986_nomusic.wav,0.0,0.0,0.0,0,3,2,Tap; Writing,Filing (rasp); Pant; Rub
+3576-138058-0023_402146_jazz.00013.wav,0.0,0.0,0.0,0,1,1,Sigh,Thunk
+3576-138058-0024_325318_classical.00000.wav,0.0,0.0,0.0,0,4,1,Crushing,"Crack; Crumpling, crinkling; Crunch; Rattle"
+3576-138058-0027_340889_metal.00009.wav,0.0,0.0,0.0,0,1,2,Screaming; Shout,Children playing
+3576-138058-0028_413451_metal.00021.wav,1.0,0.6667,0.8,2,0,1,Door; Slam; Sliding door,Door; Sliding door
+3576-138058-0029_218464_pop.00002.wav,0.0,0.0,0.0,0,0,2,"Thump, thud; Whoosh, swoosh, swish",
+3576-138058-0033_342656_hiphop.00093.wav,0.6667,0.2857,0.4,2,1,5,"Alarm; Car; Engine; Idling; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking",Alarm; Car alarm; Vehicle
+3576-138058-0036_231298_metal.00006.wav,0.75,0.75,0.75,3,1,1,Gurgling; Liquid; Pour; Water,"Liquid; Pour; Trickle, dribble; Water"
+3576-138058-0037_235591_nomusic.wav,0.5,0.3333,0.4,1,1,2,Breathing; Gasp; Screaming,"Crying, sobbing; Screaming"
+3576-138058-0039_326102_classical.00027.wav,0.6,1.0,0.75,3,2,0,Drill; Power tool; Tools,Camera; Drill; Power tool; Single-lens reflex camera; Tools
+3729-6852-0000_119958_nomusic.wav,1.0,0.3333,0.5,1,0,2,Alarm; Door; Doorbell,Doorbell
+3729-6852-0001_86324_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,"Chink, clink; Glass; Shatter","Breaking; Chink, clink; Shatter"
+3729-6852-0003_97669_nomusic.wav,0.5,0.5,0.5,1,1,1,Glass; Shatter,"Chink, clink; Glass"
+3729-6852-0004_344218_hiphop.00070.wav,0.0,0.0,0.0,0,3,2,Door; Sliding door,Car; Skateboard; Vehicle
+3729-6852-0005_56759_hiphop.00008.wav,0.0,0.0,0.0,0,0,1,Cough,
+3729-6852-0006_152806_metal.00036.wav,0.0,0.0,0.0,0,0,9,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Motor vehicle (road); Run; Traffic noise, roadway noise; Vehicle; Wild animals",
+3729-6852-0007_209864_metal.00006.wav,0.0,0.0,0.0,0,1,6,Car; Engine; Engine starting; Idling; Motor vehicle (road); Vehicle,Yell
+3729-6852-0009_31548_rock.00080.wav,0.0,0.0,0.0,0,1,2,Door; Slam,Thunk
+3729-6852-0017_434024_blues.00036.wav,1.0,0.6,0.75,3,0,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+3729-6852-0020_394162_nomusic.wav,1.0,0.5,0.6667,1,0,1,Door; Knock,Knock
+3729-6852-0032_72840_rock.00032.wav,1.0,0.1429,0.25,1,0,6,"Applause; Cheering; Clapping; Crowd; Dishes, pots, and pans; Hands; Shout",Applause
+3729-6852-0033_427700_nomusic.wav,0.5,1.0,0.6667,2,2,0,Giggle; Laughter,"Baby laughter; Chuckle, chortle; Giggle; Laughter"
+3729-6852-0034_328763_reggae.00060.wav,0.0,0.0,0.0,0,0,2,Tools; Wood,
+3729-6852-0035_232418_hiphop.00054.wav,0.0,0.0,0.0,0,1,1,Writing,Bouncing
+3729-6852-0040_347407_jazz.00014.wav,0.4,0.4,0.4,2,3,3,"Liquid; Pour; Stream; Trickle, dribble; Water","Drip; Liquid; Sink (filling or washing); Water; Water tap, faucet"
+3729-6852-0041_264450_hiphop.00098.wav,0.25,0.125,0.1667,1,3,7,Animal; Bird; Car; Car passing by; Crow; Motor vehicle (road); Vehicle; Wild animals,Caw; Duck; Quack; Vehicle
+3729-6852-0042_141515_rock.00022.wav,0.0,0.0,0.0,0,2,3,Crushing; Glass; Shatter,"Chink, clink; Coin (dropping)"
+3729-6852-0045_426561_rock.00094.wav,0.0,0.0,0.0,0,4,1,Engine,"Car; Race car, auto racing; Tire squeal; Vehicle"
+3729-6852-0046_172753_rock.00095.wav,0.0,0.0,0.0,0,0,4,"Liquid; Pour; Sink (filling or washing); Trickle, dribble",
+3752-4943-0001_361116_metal.00065.wav,0.0,0.0,0.0,0,0,3,Door; Knock; Wood,
+3752-4943-0004_205658_pop.00054.wav,0.0,0.0,0.0,0,1,4,Door; Slam; Sliding door; Squeak,Vehicle
+3752-4943-0007_351777_nomusic.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Cap gun; Gunshot, gunfire; Machine gun"
+3752-4944-0016_414362_jazz.00064.wav,0.0,0.0,0.0,0,2,3,Animal; Bird; Wild animals,Hoot; Owl
+3752-4944-0020_264523_hiphop.00054.wav,0.3333,1.0,0.5,1,2,0,"Burping, eructation","Animal; Burping, eructation; Snoring"
+3752-4944-0068_426323_rock.00017.wav,0.0,0.0,0.0,0,6,2,"Sink (filling or washing); Water tap, faucet","Bicycle; Gears; Mechanisms; Ratchet, pawl; Tools; Water"
+3752-4944-0069_318670_reggae.00007.wav,0.0,0.0,0.0,0,4,2,Scissors; Tap,Filing (rasp); Rub; Sawing; Wood
+3853-163249-0005_19858_rock.00072.wav,0.5,0.2,0.2857,1,1,4,"Door; Rail transport; Sliding door; Subway, metro, underground; Vehicle",Car; Vehicle
+3853-163249-0010_331965_metal.00014.wav,0.3333,0.3333,0.3333,1,2,2,"Chink, clink; Cutlery, silverware; Glass","Chink, clink; Coin (dropping); Keys jangling"
+3853-163249-0012_17769_nomusic.wav,0.0,0.0,0.0,0,3,1,Mechanisms,"Aircraft; Fixed-wing aircraft, airplane; Vehicle"
+3853-163249-0014_98936_nomusic.wav,0.0,0.0,0.0,0,6,2,Clapping; Hands,"Bouncing; Knock; Slam; Tap; Thump, thud; Thunk"
+3853-163249-0016_192003_country.00076.wav,1.0,1.0,1.0,1,0,0,Applause,Applause
+3853-163249-0017_352631_country.00039.wav,0.6667,0.6667,0.6667,2,1,1,Rail transport; Train; Vehicle,Car; Train; Vehicle
+3853-163249-0018_368798_nomusic.wav,0.2,1.0,0.3333,1,4,0,Laughter,"Baby laughter; Belly laugh; Chuckle, chortle; Laughter; Snicker"
+3853-163249-0036_235775_classical.00035.wav,0.3333,0.1667,0.2222,1,2,5,"Bathtub (filling or washing); Drip; Liquid; Pour; Trickle, dribble; Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+3853-163249-0042_356312_country.00085.wav,0.3333,0.5,0.4,1,2,1,Glass; Shatter,"Breaking; Chink, clink; Shatter"
+3853-163249-0046_403575_blues.00045.wav,0.3333,0.25,0.2857,1,2,3,Alarm; Clock; Mechanisms; Tick-tock,Alarm; Alarm clock; Telephone bell ringing
+3853-163249-0047_415296_disco.00081.wav,0.0,0.0,0.0,0,0,3,Car; Motor vehicle (road); Vehicle,
+3853-163249-0049_19874_rock.00094.wav,0.0,0.0,0.0,0,4,2,"Bathtub (filling or washing); Water tap, faucet","Electric shaver, electric razor; Electric toothbrush; Frying (food); Sizzle"
+3853-163249-0053_428668_nomusic.wav,0.0,0.0,0.0,0,2,2,Shout; Yell,Gasp; Groan
+3853-163249-0054_342952_disco.00090.wav,0.5,0.5,0.5,1,1,1,"Explosion; Gunshot, gunfire","Gunshot, gunfire; Machine gun"
+4077-13751-0003_219307_classical.00000.wav,1.0,1.0,1.0,2,0,0,"Chink, clink; Glass","Chink, clink; Glass"
+4077-13751-0004_78959_rock.00004.wav,0.6667,0.5,0.5714,2,1,2,"Bicycle; Mechanisms; Thump, thud; Vehicle",Bicycle; Car; Vehicle
+4077-13751-0005_232684_pop.00002.wav,0.5,0.5,0.5,1,1,1,Camera; Mechanisms,Camera; Single-lens reflex camera
+4077-13751-0007_99690_blues.00061.wav,0.0,0.0,0.0,0,1,2,Camera; Mechanisms,Typewriter
+4077-13751-0008_119443_nomusic.wav,0.0,0.0,0.0,0,2,5,Animal; Buzz; Engine; Insect; Wild animals,"Electric shaver, electric razor; Electric toothbrush"
+4077-13751-0009_44597_jazz.00058.wav,0.0,0.0,0.0,0,0,1,Fart,
+4077-13751-0011_236292_rock.00022.wav,0.3333,0.5,0.4,1,2,1,Rain; Water,Rain; Rain on surface; Raindrop
+4077-13751-0012_85067_rock.00080.wav,0.0,0.0,0.0,0,0,1,Writing,
+4077-13751-0014_180484_hiphop.00027.wav,0.0,0.0,0.0,0,3,1,Crack,"Biting; Chewing, mastication; Crunch"
+4077-13751-0015_338254_rock.00078.wav,0.0,0.0,0.0,0,0,2,Chatter; Crowd,
+4077-13751-0016_405427_classical.00035.wav,0.0,0.0,0.0,0,2,1,Coin (dropping),Rattle; Typewriter
+4077-13751-0018_274899_reggae.00057.wav,0.0,0.0,0.0,0,1,2,Camera; Mechanisms,Single-lens reflex camera
+4077-13751-0020_353923_pop.00054.wav,0.0,0.0,0.0,0,4,1,Cheering,Animal; Bleat; Goat; Sheep
+4077-13751-0021_197738_reggae.00058.wav,0.0,0.0,0.0,0,1,4,Rain; Thunder; Thunderstorm; Water,"Chink, clink"
+4077-13754-0005_77522_hiphop.00008.wav,0.125,0.5,0.2,1,7,1,Fill (with liquid); Liquid,"Drip; Liquid; Pour; Sink (filling or washing); Toilet flush; Trickle, dribble; Water; Water tap, faucet"
+4077-13754-0007_14575_reggae.00058.wav,0.0,0.0,0.0,0,1,3,Alarm; Ringtone; Telephone,"Telephone dialing, DTMF"
+4077-13754-0008_369070_country.00085.wav,1.0,0.5,0.6667,1,0,1,Glass; Shatter,Shatter
+4077-13754-0010_108466_blues.00098.wav,0.4,1.0,0.5714,2,3,0,"Sink (filling or washing); Water tap, faucet","Liquid; Pour; Sink (filling or washing); Water; Water tap, faucet"
+4077-13754-0011_119558_hiphop.00027.wav,0.0,0.0,0.0,0,0,1,Coin (dropping),
+4077-13754-0012_22269_hiphop.00057.wav,0.25,0.25,0.25,1,3,3,Animal; Buzz; Insect; Wild animals,"Bee, wasp, etc.; Fly, housefly; Insect; Mosquito"
+4077-13754-0013_27133_nomusic.wav,0.0,0.0,0.0,0,2,1,Fart,Frog; Mosquito
+4077-13754-0015_119857_classical.00036.wav,0.0,0.0,0.0,0,5,1,Squeak,"Animal; Bee, wasp, etc.; Fly, housefly; Insect; Mosquito"
+4077-13754-0016_353111_rock.00005.wav,0.0,0.0,0.0,0,5,2,Boiling; Liquid,Pour; Rain; Rain on surface; Raindrop; Run
+422-122949-0000_34201_nomusic.wav,0.75,1.0,0.8571,3,1,0,"Chink, clink; Glass; Shatter","Breaking; Chink, clink; Glass; Shatter"
+422-122949-0001_390241_pop.00088.wav,0.0,0.0,0.0,0,0,2,Scissors; Tap,
+422-122949-0006_96147_rock.00080.wav,0.0,0.0,0.0,0,0,2,"Mechanisms; Ratchet, pawl",
+422-122949-0007_90418_classical.00027.wav,0.0,0.0,0.0,0,4,3,Rail transport; Train; Vehicle,"Animal; Roar; Roaring cats (lions, tigers); Wild animals"
+422-122949-0009_155147_pop.00074.wav,1.0,0.1111,0.2,1,0,8,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Rain; Thunder; Thunderstorm; Water; Wild animals",Thunder
+422-122949-0011_117270_blues.00098.wav,1.0,0.25,0.4,1,0,3,"Aircraft; Engine; Fixed-wing aircraft, airplane; Vehicle",Vehicle
+422-122949-0012_321868_metal.00036.wav,0.0,0.0,0.0,0,1,4,Animal; Buzz; Insect; Wild animals,Yell
+422-122949-0014_110586_hiphop.00025.wav,0.0,0.0,0.0,0,2,1,Sneeze,Animal; Fowl
+422-122949-0018_197224_pop.00074.wav,0.0,0.0,0.0,0,3,3,Alarm; Ringtone; Telephone,"Ding-dong; Doorbell; Jingle, tinkle"
+422-122949-0019_183627_metal.00051.wav,0.0,0.0,0.0,0,0,9,"Aircraft; Animal; Bird; Bird vocalization, bird call, bird song; Chatter; Chirp, tweet; Engine; Vehicle; Wild animals",
+422-122949-0020_378896_nomusic.wav,0.0,0.0,0.0,0,2,2,Scissors; Tearing,"Crumpling, crinkling; Typewriter"
+422-122949-0021_154418_rock.00005.wav,0.0,0.0,0.0,0,0,1,Drawer open or close,
+422-122949-0022_408621_metal.00014.wav,0.0,0.0,0.0,0,0,1,"Crying, sobbing",
+422-122949-0023_153150_jazz.00096.wav,0.0,0.0,0.0,0,2,1,Writing,Toothbrush; Vehicle
+422-122949-0025_340170_nomusic.wav,1.0,0.5,0.6667,3,0,3,"Car; Car passing by; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle",Car; Car passing by; Vehicle
+422-122949-0026_411664_jazz.00045.wav,0.5,0.5,0.5,4,4,4,"Animal; Bark; Car; Car passing by; Dog; Domestic animals, pets; Motor vehicle (road); Vehicle","Animal; Bark; Bow-wow; Canidae, dogs, wolves; Dog; Domestic animals, pets; Whimper (dog); Yip"
+422-122949-0027_234858_rock.00005.wav,0.5,0.5,0.5,1,1,1,Breathing; Cough,Cough; Throat clearing
+422-122949-0032_424692_jazz.00064.wav,1.0,0.1429,0.25,1,0,6,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Crackle; Fire; Wild animals",Animal
+4446-2271-0004_81555_blues.00045.wav,0.5,0.25,0.3333,1,1,3,Engine; Rail transport; Train; Vehicle,Car; Vehicle
+4446-2271-0016_250840_reggae.00058.wav,0.0,0.0,0.0,0,1,1,Zipper (clothing),Animal
+4446-2271-0017_114512_nomusic.wav,0.25,0.5,0.3333,1,3,1,Door; Slam,Door; Knock; Sliding door; Thunk
+4446-2273-0010_204947_rock.00005.wav,0.2,0.5,0.2857,1,4,1,Sawing; Tools,Filing (rasp); Rub; Sanding; Sawing; Wood
+4507-16021-0001_320778_hiphop.00008.wav,0.3333,1.0,0.5,1,2,0,Fart,Crack; Crunch; Fart
+4507-16021-0009_275581_metal.00061.wav,0.3333,0.2,0.25,1,2,4,"Chink, clink; Cutlery, silverware; Door; Glass; Knock","Breaking; Chink, clink; Shatter"
+4507-16021-0010_325944_classical.00047.wav,1.0,1.0,1.0,1,0,0,Writing,Writing
+4507-16021-0013_378689_blues.00025.wav,0.0,0.0,0.0,0,0,3,"Cutlery, silverware; Tap; Wood",
+4507-16021-0016_203111_nomusic.wav,0.5,1.0,0.6667,1,1,0,Scissors,Clicking; Scissors
+4507-16021-0017_109216_hiphop.00025.wav,0.0,0.0,0.0,0,1,1,Alarm,"Ice cream truck, ice cream van"
+4507-16021-0020_385879_reggae.00011.wav,0.5,1.0,0.6667,1,1,0,Fart,"Burping, eructation; Fart"
+4507-16021-0021_327049_pop.00057.wav,0.4,0.4,0.4,2,3,3,"Accelerating, revving, vroom; Car; Engine; Motor vehicle (road); Vehicle","Blender; Car; Race car, auto racing; Tire squeal; Vehicle"
+4507-16021-0023_48235_hiphop.00057.wav,0.0,0.0,0.0,0,0,3,"Chink, clink; Cutlery, silverware; Glass",
+4507-16021-0030_388764_nomusic.wav,0.6667,1.0,0.8,2,1,0,"Sink (filling or washing); Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+4507-16021-0031_403573_blues.00025.wav,0.3333,0.5,0.4,1,2,1,Coin (dropping); Wood,Coin (dropping); Jackhammer; Rattle
+4507-16021-0032_124525_metal.00027.wav,0.0,0.0,0.0,0,3,2,Door; Squeak,"Animal; Dog; Domestic animals, pets"
+4507-16021-0034_256316_rock.00072.wav,0.25,0.1429,0.1818,1,3,6,"Bathtub (filling or washing); Drip; Liquid; Pour; Splash, splatter; Trickle, dribble; Walk, footsteps","Bathtub (filling or washing); Sink (filling or washing); Water; Water tap, faucet"
+4507-16021-0039_178885_metal.00072.wav,0.0,0.0,0.0,0,0,2,Door; Slam,
+4970-29093-0001_426317_nomusic.wav,0.0,0.0,0.0,0,2,1,"Cutlery, silverware","Chink, clink; Coin (dropping)"
+4970-29093-0002_271621_nomusic.wav,0.0,0.0,0.0,0,0,1,Laughter,
+4970-29093-0003_340897_disco.00024.wav,0.3333,1.0,0.5,1,2,0,Toilet flush,Liquid; Toilet flush; Water
+4970-29093-0005_406995_metal.00030.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+4970-29093-0010_235605_metal.00030.wav,0.3333,0.3333,0.3333,1,2,2,"Chink, clink; Glass; Wood","Chink, clink; Cutlery, silverware; Dishes, pots, and pans"
+4970-29093-0011_328758_nomusic.wav,0.3333,0.25,0.2857,1,2,3,Alarm; Engine; Mechanisms; Tools,"Alarm; Alarm clock; Smoke detector, smoke alarm"
+4970-29095-0001_340865_disco.00046.wav,0.0,0.0,0.0,0,0,1,Zipper (clothing),
+4970-29095-0003_83157_pop.00002.wav,1.0,0.3333,0.5,2,0,4,"Gurgling; Liquid; Pour; Stream; Trickle, dribble; Water","Stream; Trickle, dribble"
+4970-29095-0018_70938_rock.00017.wav,0.3333,0.25,0.2857,1,2,3,Alarm; Motor vehicle (road); Siren; Vehicle,Emergency vehicle; Police car (siren); Siren
+4970-29095-0020_320063_classical.00027.wav,0.6667,0.6667,0.6667,2,1,1,Rain; Raindrop; Water,Rain; Rain on surface; Raindrop
+4970-29095-0028_70083_metal.00063.wav,0.0,0.0,0.0,0,1,2,Mechanical fan; Mechanisms,Vehicle
+4970-29095-0031_342733_nomusic.wav,1.0,0.2857,0.4444,2,0,5,"Animal; Bird; Bird vocalization, bird call, bird song; Cricket; Frog; Insect; Wild animals",Cricket; Insect
+4992-23283-0005_119445_jazz.00064.wav,0.0,0.0,0.0,0,2,5,Animal; Buzz; Engine; Insect; Wild animals,"Electric shaver, electric razor; Electric toothbrush"
+4992-23283-0012_123748_disco.00010.wav,0.0,0.0,0.0,0,0,2,Shout; Yell,
+4992-41797-0001_323169_rock.00042.wav,0.0,0.0,0.0,0,1,2,Crack; Hands,Tap
+4992-41797-0009_45907_nomusic.wav,0.0,0.0,0.0,0,3,3,Crowd; Laughter; Shout,Fowl; Goose; Honk
+4992-41806-0000_179045_pop.00059.wav,0.0,0.0,0.0,0,0,3,Camera; Mechanisms; Wind,
+4992-41806-0002_24003_hiphop.00057.wav,0.75,0.75,0.75,3,1,1,Rain; Thunder; Thunderstorm; Water,"Gunshot, gunfire; Rain; Thunder; Thunderstorm"
+4992-41806-0006_361498_jazz.00094.wav,0.5,0.2,0.2857,1,1,4,"Aircraft; Chatter; Engine; Fixed-wing aircraft, airplane; Vehicle",Car; Vehicle
+4992-41806-0007_118231_metal.00061.wav,0.0,0.0,0.0,0,3,2,Door; Slam,"Fusillade; Gunshot, gunfire; Machine gun"
+4992-41806-0008_341550_blues.00045.wav,0.5,0.1667,0.25,1,1,5,"Bus; Chatter; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle",Car; Vehicle
+4992-41806-0014_210059_metal.00021.wav,0.0,0.0,0.0,0,0,2,"Chink, clink; Glass",
+4992-41806-0015_327399_jazz.00045.wav,0.0,0.0,0.0,0,0,2,Breathing; Gasp,
+4992-41806-0016_1047_metal.00009.wav,0.0,0.0,0.0,0,2,1,Crackle,"Smash, crash; Whack, thwack"
+4992-41806-0017_323318_blues.00036.wav,0.5,0.6667,0.5714,2,2,1,"Animal; Dog; Domestic animals, pets",Animal; Dog; Pant; Roar
+5105-28233-0003_196751_pop.00082.wav,0.4,0.2857,0.3333,2,3,5,"Accelerating, revving, vroom; Car; Engine; Engine starting; Idling; Motor vehicle (road); Vehicle","Car; Car passing by; Race car, auto racing; Tire squeal; Vehicle"
+5105-28233-0005_174467_pop.00054.wav,0.25,1.0,0.4,1,3,0,Frying (food),Frying (food); Sizzle; Stir; Water
+5105-28233-0007_399800_reggae.00011.wav,0.5,1.0,0.6667,1,1,0,"Burping, eructation","Burping, eructation; Grunt"
+5105-28233-0008_266191_nomusic.wav,0.0,0.0,0.0,0,0,3,Chatter; Cough; Crowd,
+5105-28233-0010_144184_jazz.00094.wav,0.0,0.0,0.0,0,3,1,"Dishes, pots, and pans",Filing (rasp); Rub; Wood
+5105-28240-0001_399830_classical.00071.wav,1.0,0.3333,0.5,1,0,2,Chatter; Finger snapping; Hands,Finger snapping
+5105-28240-0006_71586_pop.00052.wav,0.0,0.0,0.0,0,2,1,Tearing,"Crumpling, crinkling; Crunch"
+5105-28240-0008_188089_classical.00036.wav,1.0,0.1111,0.2,1,0,8,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Engine; Motor vehicle (road); Motorcycle; Vehicle; Wild animals",Vehicle
+5105-28240-0009_366980_nomusic.wav,0.3333,1.0,0.5,1,2,0,Keys jangling,Car; Keys jangling; Vehicle
+5105-28240-0021_191117_country.00060.wav,0.6667,0.5,0.5714,2,1,2,Car; Car passing by; Motor vehicle (road); Vehicle,Basketball bounce; Car; Vehicle
+5105-28240-0023_366028_pop.00009.wav,0.0,0.0,0.0,0,2,4,"Animal; Cat; Domestic animals, pets; Purr",Car; Vehicle
+5105-28241-0001_406110_blues.00055.wav,0.0,0.0,0.0,0,4,2,Engine; Idling,Drill; Power tool; Tools; Vehicle
+5105-28241-0002_118077_nomusic.wav,0.8333,0.8333,0.8333,5,1,1,Car; Engine; Engine starting; Idling; Motor vehicle (road); Vehicle,Car; Engine; Engine starting; Idling; Medium engine (mid frequency); Vehicle
+5105-28241-0004_21314_jazz.00013.wav,0.5,1.0,0.6667,1,1,0,Cough,Cough; Throat clearing
+5105-28241-0011_94813_rock.00078.wav,0.8,0.8,0.8,4,1,1,"Animal; Cat; Domestic animals, pets; Meow; Purr","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+5105-28241-0015_172738_metal.00014.wav,0.0,0.0,0.0,0,6,1,"Crying, sobbing","Animal; Bow-wow; Dog; Domestic animals, pets; Whimper (dog); Yip"
+5105-28241-0017_352134_blues.00025.wav,1.0,0.1,0.1818,1,0,9,"Aircraft; Animal; Bird; Bird vocalization, bird call, bird song; Chatter; Chirp, tweet; Engine; Fixed-wing aircraft, airplane; Vehicle; Wild animals",Vehicle
+5105-28241-0018_121193_reggae.00058.wav,0.0,0.0,0.0,0,1,1,Crack,"Chink, clink"
+5142-36377-0014_191737_classical.00016.wav,0.3333,0.2857,0.3077,2,4,5,"Animal; Bird; Bird vocalization, bird call, bird song; Chatter; Fowl; Livestock, farm animals, working animals; Wild animals",Animal; Bird; Duck; Goose; Honk; Quack
+5142-36377-0021_327438_rock.00004.wav,0.6667,0.5714,0.6154,4,2,3,"Animal; Cat; Domestic animals, pets; Growling; Hiss; Meow; Water","Animal; Cat; Caterwaul; Domestic animals, pets; Meow; Thunk"
+5142-36377-0022_198397_nomusic.wav,1.0,0.3333,0.5,1,0,2,"Chink, clink; Cutlery, silverware; Glass",Glass
+5142-36377-0025_331347_reggae.00040.wav,0.0,0.0,0.0,0,3,2,Computer keyboard; Typing,Breaking; Crack; Thunk
+5142-36600-0001_40807_jazz.00014.wav,0.6,0.3333,0.4286,3,2,6,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Rain; Thunder; Thunderstorm; Water; Wild animals",Rain; Rain on surface; Raindrop; Thunder; Thunderstorm
+5338-24615-0000_369194_rock.00034.wav,0.5,0.2,0.2857,1,1,4,"Accelerating, revving, vroom; Bus; Engine; Motor vehicle (road); Vehicle",Car; Vehicle
+5338-24615-0003_366604_jazz.00093.wav,0.1667,0.25,0.2,1,5,3,"Animal; Dog; Domestic animals, pets; Growling","Animal; Oink; Pig; Roar; Roaring cats (lions, tigers); Wild animals"
+5338-24615-0004_417947_metal.00024.wav,0.0,0.0,0.0,0,0,6,"Animal; Bird; Chicken, rooster; Fowl; Livestock, farm animals, working animals; Wild animals",
+5338-24615-0005_1043_hiphop.00026.wav,1.0,0.2222,0.3636,2,0,7,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Engine; Motor vehicle (road); Motorcycle; Vehicle; Wild animals",Motorcycle; Vehicle
+5338-24615-0006_64459_jazz.00096.wav,0.75,0.75,0.75,3,1,1,Rain; Thunder; Thunderstorm; Water,Rain; Rain on surface; Thunder; Thunderstorm
+5338-24615-0007_327688_rock.00032.wav,0.0,0.0,0.0,0,5,1,Zipper (clothing),"Animal; Bow-wow; Dog; Domestic animals, pets; Yip"
+5338-24615-0014_85760_blues.00055.wav,1.0,0.5,0.6667,1,0,1,Skateboard; Vehicle,Skateboard
+5338-24640-0001_118984_nomusic.wav,1.0,1.0,1.0,2,0,0,"Run; Walk, footsteps","Run; Walk, footsteps"
+5338-24640-0005_272380_hiphop.00008.wav,0.0,0.0,0.0,0,0,1,"Walk, footsteps",
+5338-24640-0006_130875_classical.00016.wav,0.0,0.0,0.0,0,0,1,"Crumpling, crinkling",
+5338-24640-0007_433586_jazz.00096.wav,0.0,0.0,0.0,0,2,1,Cupboard open or close,"Power windows, electric windows; Thunk"
+5338-24640-0008_135447_nomusic.wav,0.5,0.25,0.3333,1,1,3,Animal; Bird; Wild animals; Wind,Rustling leaves; Wind
+5338-24640-0009_372871_nomusic.wav,0.0,0.0,0.0,0,2,3,Alarm; Chatter; Mechanisms,"Doorbell; Ice cream truck, ice cream van"
+5338-284437-0009_401302_nomusic.wav,0.5,0.5,0.5,1,1,1,Tap; Writing,Chopping (food); Writing
+5338-284437-0013_154834_reggae.00057.wav,0.0,0.0,0.0,0,5,2,"Chatter; Crying, sobbing","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+5338-284437-0020_144115_metal.00036.wav,0.6667,0.6667,0.6667,2,1,1,"Chink, clink; Glass; Shatter","Breaking; Chink, clink; Shatter"
+5338-284437-0022_380664_metal.00065.wav,0.4,0.25,0.3077,2,3,6,"Alarm; Motor vehicle (road); Rain; Raindrop; Siren; Traffic noise, roadway noise; Vehicle; Water",Emergency vehicle; Police car (siren); Siren; Vehicle; Yell
+5536-43358-0002_366614_hiphop.00098.wav,0.0,0.0,0.0,0,1,3,Clock; Mechanisms; Tick-tock,Skateboard
+5536-43358-0005_117089_pop.00074.wav,0.0,0.0,0.0,0,0,6,"Car; Door; Motor vehicle (road); Slam; Thump, thud; Vehicle",
+5536-43358-0006_393694_blues.00036.wav,0.4444,0.5,0.4706,4,5,4,"Animal; Bark; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Dog; Domestic animals, pets; Wild animals","Animal; Bark; Bow-wow; Canidae, dogs, wolves; Dog; Domestic animals, pets; Howl; Whimper (dog); Yip"
+5536-43358-0008_218848_classical.00047.wav,0.0,0.0,0.0,0,3,1,Sink (filling or washing),Frying (food); Sizzle; Water
+5536-43358-0013_253880_disco.00043.wav,0.0,0.0,0.0,0,2,3,Bus; Motor vehicle (road); Vehicle,Hiss; Spray
+5536-43358-0017_221518_metal.00024.wav,0.0,0.0,0.0,0,1,3,Breathing; Gasp; Sneeze,Animal
+5536-43358-0018_364356_rock.00076.wav,0.5,1.0,0.6667,2,2,0,Liquid; Pour,"Liquid; Pour; Trickle, dribble; Water"
+5536-43359-0001_15552_jazz.00093.wav,0.0,0.0,0.0,0,0,5,"Animal; Bird; Bird vocalization, bird call, bird song; Insect; Wild animals",
+5536-43359-0002_237501_blues.00007.wav,1.0,0.3333,0.5,1,0,2,Chatter; Rail transport; Vehicle,Vehicle
+5536-43359-0003_83467_nomusic.wav,0.5,1.0,0.6667,3,3,0,"Fill (with liquid); Liquid; Water tap, faucet","Fill (with liquid); Liquid; Pump (liquid); Sink (filling or washing); Water; Water tap, faucet"
+5536-43359-0007_1933_metal.00063.wav,0.0,0.0,0.0,0,0,3,"Rail transport; Subway, metro, underground; Vehicle",
+5536-43359-0011_119088_nomusic.wav,0.3333,1.0,0.5,1,2,0,"Cutlery, silverware","Coin (dropping); Cutlery, silverware; Dishes, pots, and pans"
+5536-43363-0006_77740_jazz.00014.wav,0.0,0.0,0.0,0,0,1,Mechanisms,
+5536-43363-0008_58015_nomusic.wav,0.2,0.2,0.2,1,4,4,Alarm; Car; Motor vehicle (road); Siren; Vehicle,Ambulance (siren); Car alarm; Emergency vehicle; Police car (siren); Siren
+5536-43363-0009_327556_pop.00059.wav,1.0,0.5,0.6667,1,0,1,Coin (dropping); Glass,Coin (dropping)
+5536-43363-0010_264481_rock.00093.wav,1.0,0.5,0.6667,3,0,3,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Insect; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+5536-43363-0014_152722_disco.00010.wav,0.5,0.2,0.2857,1,1,4,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Chirp, tweet; Squawk"
+5639-40744-0000_365562_nomusic.wav,0.0,0.0,0.0,0,3,2,"Cutlery, silverware; Glass",Rub; Sawing; Toothbrush
+5639-40744-0001_118995_hiphop.00067.wav,0.0,0.0,0.0,0,1,4,Rain; Thunder; Thunderstorm; Water,Vehicle
+5639-40744-0003_353793_hiphop.00034.wav,0.0,0.0,0.0,0,1,1,"Dishes, pots, and pans","Chink, clink"
+5639-40744-0004_94227_jazz.00055.wav,0.3333,1.0,0.5,1,2,0,Frying (food),Frying (food); Sizzle; Stir
+5639-40744-0015_174936_disco.00024.wav,1.0,1.0,1.0,1,0,0,Run,Run
+5639-40744-0018_347647_nomusic.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Artillery fire; Gunshot, gunfire; Machine gun"
+5639-40744-0019_198977_hiphop.00098.wav,0.0,0.0,0.0,0,3,1,Rattle,Coin (dropping); Keys jangling; Shatter
+5639-40744-0021_344150_hiphop.00067.wav,0.0,0.0,0.0,0,2,1,"Thump, thud",Chop; Skateboard
+5639-40744-0022_76590_blues.00098.wav,0.8,0.8,0.8,4,1,1,"Animal; Cat; Domestic animals, pets; Meow; Tap","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+5639-40744-0023_235905_hiphop.00039.wav,0.0,0.0,0.0,0,3,1,"Chewing, mastication","Crumpling, crinkling; Crunch; Tearing"
+5639-40744-0026_210362_hiphop.00070.wav,0.0,0.0,0.0,0,1,2,Mechanisms; Printer,Skateboard
+5639-40744-0027_394296_jazz.00094.wav,0.6667,1.0,0.8,2,1,0,Computer keyboard; Typing,Computer keyboard; Typewriter; Typing
+5639-40744-0028_346168_blues.00036.wav,0.5,1.0,0.6667,1,1,0,Coin (dropping),Coin (dropping); Rattle
+5639-40744-0030_64460_rock.00093.wav,0.0,0.0,0.0,0,4,12,"Animal; Bark; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Dog; Domestic animals, pets; Rain; Thunder; Thunderstorm; Water; Wild animals","Artillery fire; Fusillade; Gunshot, gunfire; Machine gun"
+5639-40744-0031_434634_metal.00051.wav,1.0,0.2,0.3333,1,0,4,Mechanical fan; Mechanisms; Rail transport; Train; Vehicle,Vehicle
+5639-40744-0032_403643_metal.00030.wav,0.0,0.0,0.0,0,3,1,Wood,"Crack; Crumpling, crinkling; Crunch"
+5639-40744-0034_148317_blues.00055.wav,0.6667,0.6667,0.6667,2,1,1,"Liquid; Splash, splatter; Water","Slosh; Splash, splatter; Water"
+5639-40744-0035_155513_nomusic.wav,0.0,0.0,0.0,0,3,5,Animal; Buzz; Engine; Insect; Wild animals,"Drill; Electric shaver, electric razor; Electric toothbrush"
+5639-40744-0036_401604_nomusic.wav,0.3333,1.0,0.5,1,2,0,Tearing,Scrape; Tearing; Zipper (clothing)
+5639-40744-0037_410572_nomusic.wav,0.0,0.0,0.0,0,0,2,Giggle; Laughter,
+5639-40744-0038_340901_classical.00035.wav,0.0,0.0,0.0,0,0,1,"Burping, eructation",
+5639-40744-0039_132846_nomusic.wav,0.0,0.0,0.0,0,2,2,Clock; Mechanisms,Alarm clock; Radio
+5639-40744-0041_152958_nomusic.wav,0.5,1.0,0.6667,1,1,0,Toilet flush,Toilet flush; Water
+5683-32865-0005_396550_classical.00071.wav,0.0,0.0,0.0,0,2,3,Chatter; Skateboard; Vehicle,Firecracker; Fireworks
+5683-32865-0012_363833_classical.00036.wav,0.0,0.0,0.0,0,1,2,Hammer; Tools,Coin (dropping)
+5683-32866-0009_71523_nomusic.wav,0.0,0.0,0.0,0,3,1,Water,Rain; Rain on surface; Raindrop
+5683-32866-0010_399272_hiphop.00026.wav,0.0,0.0,0.0,0,2,6,"Animal; Chicken, rooster; Fowl; Livestock, farm animals, working animals; Thump, thud; Wild animals",Bleat; Sheep
+5683-32866-0019_383748_hiphop.00026.wav,0.0,0.0,0.0,0,1,1,"Thump, thud",Chopping (food)
+5683-32879-0002_427893_nomusic.wav,1.0,0.6,0.75,3,0,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+5683-32879-0004_330856_hiphop.00054.wav,0.0,0.0,0.0,0,5,1,Shout,"Animal; Cat; Children playing; Domestic animals, pets; Meow"
+5683-32879-0006_426594_pop.00074.wav,0.0,0.0,0.0,0,1,3,Alarm; Door; Doorbell,Bicycle bell
+5683-32879-0013_326373_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,Applause; Clapping; Hands,Applause; Chopping (food); Clapping
+5683-32879-0016_164747_classical.00016.wav,0.0,0.0,0.0,0,3,1,Crushing,"Crack; Crumpling, crinkling; Crunch"
+5683-32879-0017_121877_disco.00081.wav,0.0,0.0,0.0,0,2,2,Chatter; Crowd,Car; Vehicle
+5694-64025-0002_331704_reggae.00007.wav,0.25,0.3333,0.2857,1,3,2,Clock; Mechanisms; Tick-tock,"Bicycle; Gears; Mechanisms; Ratchet, pawl"
+5694-64025-0010_234736_hiphop.00070.wav,0.0,0.0,0.0,0,2,2,Thunder; Thunderstorm,Car; Vehicle
+5694-64025-0014_56531_hiphop.00027.wav,0.0,0.0,0.0,0,1,7,"Animal; Bird; Insect; Ocean; Water; Waves, surf; Wild animals",Basketball bounce
+5694-64029-0016_352381_reggae.00057.wav,0.5,0.5,0.5,1,1,1,Door; Slam,Door; Thunk
+5694-64029-0020_387209_jazz.00058.wav,0.0,0.0,0.0,0,1,2,"Cutlery, silverware; Drawer open or close",Coin (dropping)
+5694-64029-0024_50176_hiphop.00034.wav,0.5,1.0,0.6667,1,1,0,Laughter,Laughter; Snicker
+5694-64038-0017_181936_metal.00030.wav,0.0,0.0,0.0,0,2,7,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Livestock, farm animals, working animals; Thump, thud; Wild animals",Tick; Tick-tock
+5694-64038-0018_349847_metal.00014.wav,0.0,0.0,0.0,0,0,2,Sawing; Tools,
+5694-64038-0022_403206_metal.00006.wav,0.75,0.75,0.75,3,1,1,"Animal; Dog; Domestic animals, pets; Growling","Animal; Bow-wow; Dog; Domestic animals, pets"
+5895-34615-0004_378905_rock.00004.wav,0.6667,0.6667,0.6667,2,1,1,Bicycle; Mechanisms; Vehicle,Bicycle; Jackhammer; Vehicle
+5895-34615-0012_163419_reggae.00049.wav,0.0,0.0,0.0,0,3,3,"Chink, clink; Glass; Rattle",Fart; Mechanisms; Oink
+5895-34615-0016_397265_rock.00034.wav,0.0,0.0,0.0,0,0,1,Tap,
+5895-34615-0021_339849_country.00050.wav,0.5,0.5,0.5,1,1,1,Camera; Mechanisms,Camera; Single-lens reflex camera
+5895-34622-0009_194926_disco.00010.wav,0.0,0.0,0.0,0,1,4,"Animal; Cat; Domestic animals, pets; Purr",Skateboard
+5895-34622-0013_418545_jazz.00013.wav,0.0,0.0,0.0,0,1,1,Run,Thunk
+5895-34622-0022_365372_nomusic.wav,0.0,0.0,0.0,0,5,1,Breathing,"Animal; Dog; Domestic animals, pets; Grunt; Oink"
+5895-34629-0026_170167_metal.00027.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Fusillade; Gunshot, gunfire; Machine gun"
+5895-34629-0030_119853_rock.00032.wav,1.0,1.0,1.0,1,0,0,Scissors,Scissors
+61-70970-0004_44774_hiphop.00068.wav,1.0,0.3333,0.5,2,0,4,"Car; Car passing by; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle",Car; Vehicle
+6241-61943-0027_186473_metal.00030.wav,0.0,0.0,0.0,0,2,1,"Walk, footsteps",Basketball bounce; Run
+6241-61946-0011_240264_metal.00006.wav,0.0,0.0,0.0,0,1,2,Crackle; Fire,Firecracker
+6241-61946-0020_161698_rock.00072.wav,0.75,0.6,0.6667,3,1,2,"Aircraft; Ocean; Vehicle; Water; Waves, surf","Car; Ocean; Vehicle; Waves, surf"
+6241-66616-0005_389590_hiphop.00054.wav,0.0,0.0,0.0,0,0,1,"Whoosh, swoosh, swish",
+6241-66616-0008_378204_blues.00002.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Artillery fire; Fusillade; Gunshot, gunfire"
+6241-66616-0009_235180_hiphop.00025.wav,0.0,0.0,0.0,0,1,1,"Cutlery, silverware",Shatter
+6241-66616-0012_257435_nomusic.wav,0.0,0.0,0.0,0,4,1,Microwave oven,"Alarm; Buzzer; Smoke detector, smoke alarm; Vehicle"
+6241-66616-0025_127125_nomusic.wav,0.2,0.25,0.2222,1,4,3,Rain; Thunder; Thunderstorm; Water,"Artillery fire; Eruption; Explosion; Gunshot, gunfire; Thunder"
+6295-244435-0004_317335_metal.00061.wav,0.0,0.0,0.0,0,0,1,Fire,
+6295-244435-0008_261432_pop.00002.wav,0.0,0.0,0.0,0,2,3,"Liquid; Splash, splatter; Water",Chop; Squish
+6295-244435-0016_244245_nomusic.wav,0.0,0.0,0.0,0,1,2,Glass; Tap,"Chink, clink"
+6295-244435-0033_124720_rock.00046.wav,0.5,0.75,0.6,3,3,1,"Fill (with liquid); Liquid; Pour; Trickle, dribble","Liquid; Pour; Sink (filling or washing); Trickle, dribble; Water; Water tap, faucet"
+6295-64301-0000_19697_country.00032.wav,0.0,0.0,0.0,0,4,1,Sigh,"Animal; Roar; Roaring cats (lions, tigers); Wild animals"
+6295-64301-0022_326458_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,Clock; Mechanisms; Tick-tock,Clock; Tick; Tick-tock
+6295-64301-0023_408800_blues.00036.wav,0.0,0.0,0.0,0,1,5,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals",Finger snapping
+6295-64301-0026_422157_metal.00065.wav,0.0,0.0,0.0,0,0,1,Rattle,
+6295-64301-0028_194944_metal.00036.wav,0.0,0.0,0.0,0,2,6,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Walk, footsteps; Wild animals",Hoot; Owl
+6295-64301-0029_107125_nomusic.wav,1.0,1.0,1.0,4,0,0,"Animal; Cat; Domestic animals, pets; Purr","Animal; Cat; Domestic animals, pets; Purr"
+6313-66125-0027_127955_disco.00010.wav,0.0,0.0,0.0,0,0,1,Run,
+6313-66129-0001_110536_hiphop.00070.wav,0.0,0.0,0.0,0,0,2,Giggle; Laughter,
+6313-66129-0014_399874_blues.00025.wav,0.0,0.0,0.0,0,0,3,Clock; Mechanisms; Tick-tock,
+6313-66129-0021_232981_classical.00047.wav,0.6667,0.6667,0.6667,2,1,1,Chatter; Computer keyboard; Typing,Computer keyboard; Thunk; Typing
+6313-66129-0026_260721_jazz.00014.wav,0.0,0.0,0.0,0,1,3,"Chink, clink; Cutlery, silverware; Glass",Rattle
+6313-76958-0013_163727_jazz.00096.wav,0.3333,0.125,0.1818,1,2,7,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Cricket; Insect; Livestock, farm animals, working animals; Wild animals","Cattle, bovinae; Livestock, farm animals, working animals; Moo"
+6313-76958-0021_340860_metal.00024.wav,0.0,0.0,0.0,0,2,1,Zipper (clothing),"Smash, crash; Whack, thwack"
+6319-275224-0001_44791_hiphop.00034.wav,0.5,0.2727,0.3529,3,3,8,"Alarm; Bus; Car; Chatter; Engine; Idling; Motor vehicle (road); Traffic noise, roadway noise; Vehicle; Vehicle horn, car horn, honking; Walk, footsteps","Air horn, truck horn; Car; Toot; Truck; Vehicle; Vehicle horn, car horn, honking"
+6319-275224-0003_57703_blues.00007.wav,0.0,0.0,0.0,0,0,1,Explosion,
+6319-275224-0005_114510_hiphop.00025.wav,0.0,0.0,0.0,0,0,2,Door; Slam,
+6319-275224-0006_426333_hiphop.00057.wav,0.0,0.0,0.0,0,1,3,Animal; Bird; Wild animals,Skateboard
+6319-275224-0008_198858_hiphop.00054.wav,0.0,0.0,0.0,0,1,3,Thunder; Thunderstorm; Wind,Vehicle
+6319-275224-0011_59677_blues.00082.wav,1.0,0.2222,0.3636,2,0,7,"Accelerating, revving, vroom; Car; Car passing by; Engine; Engine starting; Idling; Motor vehicle (road); Truck; Vehicle",Car; Vehicle
+6319-275224-0020_108671_classical.00027.wav,0.0,0.0,0.0,0,1,2,Door; Slam,Thunk
+6319-57405-0001_245202_nomusic.wav,0.5,1.0,0.6667,3,3,0,"Rail transport; Subway, metro, underground; Vehicle","Clickety-clack; Rail transport; Railroad car, train wagon; Subway, metro, underground; Train; Vehicle"
+6319-57405-0008_400079_blues.00082.wav,0.3333,0.25,0.2857,1,2,3,Rain; Thunder; Thunderstorm; Water,Rain; Rain on surface; Raindrop
+6319-57405-0009_408745_hiphop.00068.wav,0.0,0.0,0.0,0,1,1,Tap,Skateboard
+6319-64726-0000_395593_disco.00043.wav,0.0,0.0,0.0,0,0,4,Animal; Buzz; Insect; Wild animals,
+6319-64726-0001_389997_jazz.00064.wav,0.3333,0.25,0.2857,1,2,3,"Drip; Liquid; Splash, splatter; Thump, thud",Liquid; Slosh; Water
+6319-64726-0002_387216_nomusic.wav,0.0,0.0,0.0,0,0,1,Tap,
+6319-64726-0004_110430_metal.00061.wav,0.0,0.0,0.0,0,0,1,Fart,
+6319-64726-0007_85694_hiphop.00067.wav,0.0,0.0,0.0,0,1,1,Tearing,Coin (dropping)
+6319-64726-0009_433584_pop.00052.wav,0.0,0.0,0.0,0,0,7,"Accelerating, revving, vroom; Car; Engine; Engine starting; Idling; Motor vehicle (road); Vehicle",
+6319-64726-0018_118256_rock.00042.wav,0.0,0.0,0.0,0,0,2,Crack; Hands,
+6319-64726-0019_219627_nomusic.wav,0.0,0.0,0.0,0,3,2,Hammer; Tools,"Chink, clink; Ding; Glass"
+6345-64257-0000_383765_reggae.00040.wav,0.0,0.0,0.0,0,1,1,Keys jangling,"Chink, clink"
+6345-64257-0001_324773_rock.00093.wav,0.3333,1.0,0.5,2,4,0,"Bathtub (filling or washing); Water tap, faucet","Bathtub (filling or washing); Frying (food); Sink (filling or washing); Sizzle; Water; Water tap, faucet"
+6345-64257-0002_234857_nomusic.wav,0.5,0.3333,0.4,1,1,2,Door; Slam; Wood,Door; Thunk
+6345-64257-0009_376509_blues.00002.wav,0.0,0.0,0.0,0,0,2,Sawing; Tools,
+6345-93302-0005_380760_pop.00074.wav,0.5,0.3333,0.4,1,1,2,Clock; Mechanisms; Tick-tock,Tick; Tick-tock
+6345-93302-0029_255951_nomusic.wav,0.5,0.1667,0.25,1,1,5,"Boat, Water vehicle; Chatter; Engine; Ocean; Vehicle; Water",Car; Vehicle
+6345-93306-0000_107621_nomusic.wav,0.3333,0.5,0.4,1,2,1,"Explosion; Gunshot, gunfire","Gunshot, gunfire; Jackhammer; Machine gun"
+6345-93306-0001_207963_blues.00051.wav,0.0,0.0,0.0,0,0,1,Writing,
+6345-93306-0013_166433_metal.00065.wav,0.0,0.0,0.0,0,0,6,Applause; Cheering; Clapping; Crowd; Hands; Shout,
+6345-93306-0022_137764_classical.00047.wav,0.3333,0.2857,0.3077,2,4,5,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Fowl; Livestock, farm animals, working animals; Wild animals",Animal; Duck; Fowl; Goose; Honk; Quack
+6345-93306-0023_425208_metal.00053.wav,1.0,1.0,1.0,1,0,0,"Burping, eructation","Burping, eructation"
+6345-93306-0025_159761_pop.00074.wav,0.0,0.0,0.0,0,1,2,Rain; Water,Squish
+652-129742-0009_256859_country.00038.wav,0.0,0.0,0.0,0,7,1,Writing,Animal; Dog; Filing (rasp); Pant; Rub; Sanding; Wood
+652-129742-0015_245969_country.00060.wav,0.0,0.0,0.0,0,3,3,Door; Slam; Squeak,"Tap; Thump, thud; Thunk"
+652-129742-0016_39834_nomusic.wav,0.0,0.0,0.0,0,1,2,Mechanical fan; Mechanisms,Vehicle
+652-130726-0001_72843_classical.00047.wav,0.3333,0.1667,0.2222,1,2,5,Applause; Chatter; Clapping; Crowd; Hands; Laughter,Chatter; Snicker; Vehicle
+652-130726-0002_377589_disco.00043.wav,0.0,0.0,0.0,0,0,2,"Chuckle, chortle; Laughter",
+652-130726-0011_402555_pop.00054.wav,0.0,0.0,0.0,0,0,1,Shout,
+652-130726-0016_326366_blues.00061.wav,0.6667,0.3333,0.4444,2,1,4,Applause; Cheering; Clapping; Crowd; Hands; Shout,Applause; Clapping; Run
+652-130726-0021_376462_country.00076.wav,0.3333,0.3333,0.3333,1,2,2,"Chink, clink; Glass; Shatter","Breaking; Chink, clink; Coin (dropping)"
+652-130726-0022_259925_hiphop.00027.wav,1.0,0.3333,0.5,2,0,4,"Accelerating, revving, vroom; Car; Engine; Idling; Motor vehicle (road); Vehicle",Car; Vehicle
+652-130726-0033_246190_jazz.00045.wav,0.0,0.0,0.0,0,5,1,Sneeze,"Animal; Groan; Roar; Roaring cats (lions, tigers); Wild animals"
+652-130726-0034_232608_blues.00002.wav,0.0,0.0,0.0,0,0,3,Animal; Bird; Wild animals,
+672-122797-0001_26216_pop.00088.wav,1.0,1.0,1.0,1,0,0,Fart,Fart
+672-122797-0002_232357_rock.00032.wav,0.25,0.5,0.3333,1,3,1,Rain; Water,Rain; Rain on surface; Raindrop; Stream
+672-122797-0004_406587_disco.00046.wav,0.3333,0.6667,0.4444,2,4,1,"Hands; Sink (filling or washing); Water tap, faucet","Liquid; Pour; Sink (filling or washing); Trickle, dribble; Water; Water tap, faucet"
+672-122797-0006_367999_metal.00065.wav,0.0,0.0,0.0,0,2,5,Animal; Buzz; Engine; Insect; Wild animals,"Electric shaver, electric razor; Electric toothbrush"
+672-122797-0022_408832_classical.00036.wav,1.0,1.0,1.0,4,0,0,"Animal; Cat; Domestic animals, pets; Purr","Animal; Cat; Domestic animals, pets; Purr"
+672-122797-0025_85711_hiphop.00026.wav,0.3333,1.0,0.5,1,2,0,Zipper (clothing),Fart; Roar; Zipper (clothing)
+672-122797-0026_172748_metal.00065.wav,0.0,0.0,0.0,0,0,3,Crackle; Fire; Hiss,
+672-122797-0042_170883_rock.00017.wav,0.5,0.3333,0.4,1,1,2,Animal; Frog; Wild animals,Croak; Frog
+672-122797-0045_366246_nomusic.wav,0.0,0.0,0.0,0,1,5,Drip; Liquid; Rain; Raindrop; Water,Plop
+672-122797-0064_382591_jazz.00094.wav,0.0,0.0,0.0,0,0,1,Wind,
+672-122797-0067_232257_nomusic.wav,0.5,0.6667,0.5714,2,2,1,Clock; Mechanisms; Tick-tock,Camera; Clock; Tick; Tick-tock
+6829-68769-0000_198844_pop.00052.wav,0.0,0.0,0.0,0,0,7,"Alarm; Car; Door; Motor vehicle (road); Slam; Vehicle; Vehicle horn, car horn, honking",
+6829-68771-0000_364112_classical.00016.wav,0.0,0.0,0.0,0,2,2,"Liquid; Splash, splatter",Crack; Pour
+6829-68771-0001_167507_country.00050.wav,0.0,0.0,0.0,0,1,1,"Chewing, mastication",Crunch
+6829-68771-0007_409297_hiphop.00098.wav,0.5,0.3333,0.4,1,1,2,"Chink, clink; Glass; Shatter",Breaking; Shatter
+6829-68771-0009_266950_rock.00046.wav,0.0,0.0,0.0,0,2,1,"Dishes, pots, and pans",Bleat; Sheep
+6829-68771-0012_337435_rock.00094.wav,0.5,0.5,0.5,2,2,2,Animal; Cricket; Insect; Wild animals,Cricket; Croak; Frog; Insect
+6930-75918-0001_120017_metal.00014.wav,0.8,1.0,0.8889,4,1,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+6930-75918-0003_201278_nomusic.wav,0.0,0.0,0.0,0,0,2,Breathing; Tap,
+6930-75918-0004_118796_pop.00057.wav,0.5,0.3333,0.4,1,1,2,"Chink, clink; Cutlery, silverware; Glass","Chink, clink; Ding"
+6930-75918-0005_154458_pop.00088.wav,0.0,0.0,0.0,0,0,2,Breathing; Zipper (clothing),
+6930-75918-0016_72240_nomusic.wav,0.6,0.375,0.4615,3,2,5,"Alarm; Car; Chatter; Chuckle, chortle; Laughter; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking","Car; Car alarm; Toot; Vehicle; Vehicle horn, car horn, honking"
+6930-75918-0018_56258_rock.00022.wav,0.0,0.0,0.0,0,1,1,Microwave oven,Skateboard
+6930-76324-0015_365908_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,Door; Knock; Rattle,Door; Knock; Thunk
+6930-81414-0001_82562_hiphop.00068.wav,0.0,0.0,0.0,0,1,1,"Crumpling, crinkling",Pour
+6930-81414-0009_415928_blues.00082.wav,0.0,0.0,0.0,0,2,2,Boiling; Liquid,Run; Vehicle
+7021-79730-0001_416226_pop.00009.wav,0.0,0.0,0.0,0,2,3,"Ocean; Water; Waves, surf",Car; Vehicle
+7021-79730-0004_393333_pop.00052.wav,0.5,0.3333,0.4,1,1,2,Alarm; Door; Doorbell,Ding-dong; Doorbell
+7021-79730-0007_54086_pop.00009.wav,0.0,0.0,0.0,0,3,5,"Alarm; Car; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking","Buzzer; Fire alarm; Smoke detector, smoke alarm"
+7021-79730-0008_347944_hiphop.00057.wav,1.0,0.3333,0.5,1,0,2,Door; Knock; Wood,Knock
+7021-79730-0009_405070_rock.00042.wav,0.0,0.0,0.0,0,4,6,"Liquid; Ocean; Splash, splatter; Water; Waves, surf; Wind","Boat, Water vehicle; Rowboat, canoe, kayak; Slosh; Vehicle"
+7021-79740-0000_408449_metal.00051.wav,0.0,0.0,0.0,0,0,1,"Crumpling, crinkling",
+7021-79740-0008_398485_metal.00027.wav,0.0,0.0,0.0,0,0,4,Aircraft; Chatter; Engine; Vehicle,
+7021-79740-0010_243971_nomusic.wav,0.6667,0.4,0.5,2,1,3,Drip; Liquid; Rain; Raindrop; Water,Rain; Rain on surface; Raindrop
+7021-79740-0014_318671_blues.00055.wav,0.3333,1.0,0.5,1,2,0,Hiss,Animal; Hiss; Spray
+7021-79759-0005_180694_nomusic.wav,0.75,1.0,0.8571,3,1,0,"Chink, clink; Cutlery, silverware; Glass","Chink, clink; Cutlery, silverware; Dishes, pots, and pans; Glass"
+7021-85628-0003_379088_reggae.00058.wav,0.0,0.0,0.0,0,1,4,Door; Keys jangling; Slam; Squeak,Coin (dropping)
+7021-85628-0007_138049_jazz.00055.wav,1.0,0.5,0.6667,1,0,1,Typewriter; Typing,Typewriter
+7021-85628-0013_349187_jazz.00058.wav,0.5,0.3333,0.4,1,1,2,Alarm; Ringtone; Telephone,Telephone; Telephone bell ringing
+7021-85628-0015_201895_classical.00028.wav,0.3333,0.2,0.25,1,2,4,Animal; Buzz; Coin (dropping); Insect; Wild animals,"Chink, clink; Coin (dropping); Glass"
+7127-75946-0000_32733_nomusic.wav,0.0,0.0,0.0,0,4,1,Water,Frying (food); Hiss; Sizzle; Snake
+7127-75946-0014_118080_country.00076.wav,0.0,0.0,0.0,0,0,2,Alarm; Telephone,
+7127-75946-0016_411548_hiphop.00070.wav,0.0,0.0,0.0,0,0,1,Sneeze,
+7127-75946-0017_205659_nomusic.wav,1.0,0.6667,0.8,2,0,1,Door; Slam; Sliding door,Door; Sliding door
+7127-75946-0022_275340_country.00076.wav,0.0,0.0,0.0,0,0,2,Giggle; Laughter,
+7127-75946-0026_388272_country.00052.wav,0.0,0.0,0.0,0,1,3,"Chink, clink; Dishes, pots, and pans; Glass",Ding
+7127-75946-0028_75403_rock.00095.wav,0.0,0.0,0.0,0,1,7,"Animal; Bicycle; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Vehicle; Wild animals",Boom
+7127-75947-0000_220049_hiphop.00067.wav,0.0,0.0,0.0,0,0,2,Screaming; Shout,
+7127-75947-0009_271655_metal.00006.wav,0.5,0.5,0.5,1,1,1,"Chink, clink; Glass","Chink, clink; Doorbell"
+7127-75947-0022_353924_pop.00057.wav,0.0,0.0,0.0,0,0,2,Breathing; Gasp,
+7127-75947-0038_347400_metal.00030.wav,0.0,0.0,0.0,0,0,3,Alarm; Door; Doorbell,
+7127-75947-0040_50451_blues.00036.wav,0.5,0.5,0.5,1,1,1,Camera; Mechanisms,Camera; Single-lens reflex camera
+7176-88083-0001_355052_nomusic.wav,0.0,0.0,0.0,0,2,1,Crushing,"Crumpling, crinkling; Crunch"
+7176-88083-0007_48189_country.00060.wav,0.0,0.0,0.0,0,2,1,Keys jangling,Coin (dropping); Rattle
+7176-88083-0011_244500_reggae.00049.wav,1.0,0.1667,0.2857,1,0,5,Applause; Chatter; Clapping; Crowd; Hands; Shout,Applause
+7176-88083-0013_94989_metal.00063.wav,0.25,1.0,0.4,1,3,0,Fart,Car; Fart; Mosquito; Vehicle
+7176-88083-0018_44297_pop.00082.wav,0.6667,1.0,0.8,2,1,0,Computer keyboard; Typing,Computer keyboard; Typewriter; Typing
+7176-92135-0000_328053_classical.00051.wav,0.5,1.0,0.6667,1,1,0,Zipper (clothing),Rub; Zipper (clothing)
+7176-92135-0012_116329_rock.00032.wav,1.0,0.5,0.6667,1,0,1,Glass; Shatter,Shatter
+7176-92135-0014_427140_nomusic.wav,0.25,1.0,0.4,1,3,0,"Dishes, pots, and pans","Breaking; Chink, clink; Dishes, pots, and pans; Glass"
+7176-92135-0025_210613_classical.00047.wav,0.0,0.0,0.0,0,2,1,Explosion,"Artillery fire; Gunshot, gunfire"
+7176-92135-0040_398608_metal.00021.wav,0.0,0.0,0.0,0,1,1,"Whoosh, swoosh, swish",Bow-wow
+7176-92135-0043_31166_reggae.00060.wav,0.0,0.0,0.0,0,1,1,Wood,Chop
+7729-102255-0003_117090_pop.00088.wav,0.0,0.0,0.0,0,0,5,"Car; Door; Motor vehicle (road); Thump, thud; Vehicle",
+7729-102255-0004_122174_nomusic.wav,1.0,0.8,0.8889,4,0,1,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet"
+7729-102255-0006_25281_nomusic.wav,0.0,0.0,0.0,0,1,2,Crowd; Laughter,Gasp
+7729-102255-0008_323164_rock.00093.wav,1.0,0.5,0.6667,1,0,1,Coin (dropping); Wood,Coin (dropping)
+7729-102255-0009_320273_rock.00076.wav,0.0,0.0,0.0,0,0,2,Clapping; Hands,
+7729-102255-0011_218048_metal.00009.wav,0.0,0.0,0.0,0,4,1,"Burping, eructation",Animal; Croak; Frog; Wild animals
+7729-102255-0016_205194_classical.00036.wav,0.0,0.0,0.0,0,0,1,"Whoosh, swoosh, swish",
+7729-102255-0017_52161_country.00085.wav,0.0,0.0,0.0,0,1,4,Door; Keys jangling; Slam; Squeak,Animal
+7729-102255-0020_162192_jazz.00058.wav,0.5,1.0,0.6667,1,1,0,Coin (dropping),Coin (dropping); Rattle
+7729-102255-0022_378070_hiphop.00098.wav,0.0,0.0,0.0,0,2,2,Mechanical fan; Mechanisms,Car; Vehicle
+7729-102255-0024_377602_nomusic.wav,0.0,0.0,0.0,0,0,2,Giggle; Laughter,
+7729-102255-0032_69296_classical.00027.wav,0.0,0.0,0.0,0,1,1,Run,Thunk
+7729-102255-0037_419999_pop.00009.wav,0.6667,1.0,0.8,2,1,0,"Sink (filling or washing); Water tap, faucet","Sink (filling or washing); Water; Water tap, faucet"
+7729-102255-0040_250386_blues.00082.wav,0.0,0.0,0.0,0,1,1,Tap,Finger snapping
+7729-102255-0043_390159_pop.00054.wav,0.0,0.0,0.0,0,0,6,Animal; Fire; Hiss; Insect; Tick; Wild animals,
+7729-102255-0044_119633_nomusic.wav,0.6,0.6,0.6,3,2,2,"Alarm; Crowd; Explosion; Gunshot, gunfire; Siren","Emergency vehicle; Explosion; Gunshot, gunfire; Police car (siren); Siren"
+7729-102255-0046_199922_hiphop.00070.wav,1.0,0.5,0.6667,1,0,1,Coin (dropping); Glass,Coin (dropping)
+777-126732-0007_188628_nomusic.wav,0.0,0.0,0.0,0,1,2,Camera; Mechanisms,Electric toothbrush
+777-126732-0013_335027_metal.00014.wav,0.5,0.2,0.2857,1,1,4,"Liquid; Pour; Splash, splatter; Squeak; Tap",Liquid; Water
+777-126732-0016_188629_metal.00065.wav,0.1667,0.5,0.25,1,5,1,Camera; Mechanisms,"Drill; Gears; Mechanisms; Power tool; Ratchet, pawl; Tools"
+777-126732-0024_116796_blues.00098.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+777-126732-0028_211077_jazz.00058.wav,0.0,0.0,0.0,0,0,4,Door; Rattle; Sliding door; Squeak,
+777-126732-0031_199929_rock.00095.wav,0.6,1.0,0.75,3,2,0,Drill; Power tool; Tools,"Drill; Mechanisms; Power tool; Ratchet, pawl; Tools"
+777-126732-0041_392257_nomusic.wav,0.75,0.375,0.5,3,1,5,"Alarm; Bus; Car; Chatter; Engine; Motor vehicle (road); Vehicle; Vehicle horn, car horn, honking","Car; Motor vehicle (road); Traffic noise, roadway noise; Vehicle"
+777-126732-0057_365711_classical.00028.wav,0.5,0.5,0.5,1,1,1,Camera; Mechanisms,Camera; Single-lens reflex camera
+777-126732-0063_414483_country.00052.wav,0.0,0.0,0.0,0,1,2,Mechanical fan; Mechanisms,Vehicle
+777-126732-0066_1949_nomusic.wav,0.0,0.0,0.0,0,3,1,"Whoosh, swoosh, swish","Bird; Coo; Pigeon, dove"
+777-126732-0079_235554_pop.00054.wav,1.0,0.4,0.5714,2,0,3,Drip; Gurgling; Liquid; Toilet flush; Water,Toilet flush; Water
+7850-111771-0004_360728_rock.00034.wav,1.0,0.125,0.2222,1,0,7,Animal; Bird; Crow; Engine; Motor vehicle (road); Motorcycle; Vehicle; Wild animals,Vehicle
+7850-111771-0007_389989_disco.00090.wav,0.0,0.0,0.0,0,4,2,"Bathtub (filling or washing); Water tap, faucet",Frying (food); Sink (filling or washing); Sizzle; Water
+7850-286674-0010_257642_metal.00024.wav,0.6667,0.6667,0.6667,2,1,1,"Chink, clink; Glass; Shatter","Breaking; Chink, clink; Shatter"
+7850-286674-0016_94775_hiphop.00034.wav,0.0,0.0,0.0,0,2,4,Computer keyboard; Cough; Hands; Typing,Rub; Sanding
+7850-73752-0003_396270_hiphop.00093.wav,0.3333,0.2,0.25,1,2,4,Boom; Explosion; Fire; Glass; Shatter,"Crack; Shatter; Smash, crash"
+7850-73752-0007_232499_jazz.00096.wav,0.0,0.0,0.0,0,2,1,"Water tap, faucet",Rattle; Sizzle
+7850-73752-0008_367811_jazz.00013.wav,0.4286,0.75,0.5455,3,4,1,Rail transport; Train; Vehicle; Wind,"Rail transport; Railroad car, train wagon; Steam whistle; Train; Train horn; Train whistle; Vehicle"
+7850-73752-0010_118566_country.00050.wav,1.0,0.1111,0.2,1,0,8,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Engine; Motor vehicle (road); Motorcycle; Vehicle; Wild animals",Vehicle
+7850-73752-0018_54820_country.00039.wav,0.75,0.6,0.6667,3,1,2,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Wild animals","Animal; Bird; Chirp, tweet; Whistling"
+7976-105575-0013_410968_metal.00051.wav,0.0,0.0,0.0,0,1,2,Crack; Hands,Chop
+7976-105575-0016_391283_metal.00021.wav,0.0,0.0,0.0,0,1,2,"Liquid; Splash, splatter",Sizzle
+7976-105575-0029_345599_pop.00057.wav,0.0,0.0,0.0,0,0,4,"Door; Knock; Liquid; Splash, splatter",
+7976-110124-0006_104425_jazz.00014.wav,1.0,1.0,1.0,1,0,0,Fart,Fart
+7976-110523-0000_96937_country.00060.wav,1.0,0.6667,0.8,2,0,1,Chatter; Crowd; Laughter,Chatter; Crowd
+7976-110523-0012_410294_classical.00000.wav,0.0,0.0,0.0,0,0,2,Door; Knock,
+7976-110523-0017_115256_reggae.00049.wav,0.0,0.0,0.0,0,0,5,Rain; Raindrop; Thunder; Thunderstorm; Water,
+8224-274381-0001_395239_nomusic.wav,1.0,1.0,1.0,2,0,0,Computer keyboard; Typing,Computer keyboard; Typing
+8224-274381-0002_52353_classical.00035.wav,0.5,0.5,0.5,1,1,1,Rain; Water,Stream; Water
+8224-274381-0003_204052_blues.00007.wav,1.0,0.5,0.6667,2,0,2,Animal; Cricket; Insect; Wild animals,Cricket; Insect
+8224-274381-0004_156095_country.00032.wav,0.5,0.5,0.5,2,2,2,Engine; Motor vehicle (road); Motorcycle; Vehicle,Bicycle; Car; Motorcycle; Vehicle
+8224-274381-0005_17417_rock.00076.wav,1.0,1.0,1.0,1,0,0,Zipper (clothing),Zipper (clothing)
+8224-274381-0006_128509_pop.00082.wav,0.0,0.0,0.0,0,0,1,Crackle,
+8224-274381-0007_389214_classical.00035.wav,0.0,0.0,0.0,0,2,1,Microwave oven,"Alarm clock; Beep, bleep"
+8224-274381-0008_174283_pop.00088.wav,0.0,0.0,0.0,0,0,2,"Explosion; Gunshot, gunfire",
+8224-274381-0010_322614_metal.00036.wav,0.0,0.0,0.0,0,0,2,"Animal; Livestock, farm animals, working animals",
+8224-274381-0012_382634_classical.00000.wav,0.25,1.0,0.4,1,3,0,Hiss,Hiss; Sizzle; Snake; Steam
+8224-274381-0013_58548_blues.00051.wav,1.0,0.3333,0.5,2,0,4,"Accelerating, revving, vroom; Car; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle",Car; Vehicle
+8224-274381-0014_107842_classical.00051.wav,0.75,1.0,0.8571,3,1,0,Drill; Power tool; Tools,Drill; Power tool; Tools; Wood
+8224-274381-0015_133829_nomusic.wav,0.25,0.5,0.3333,1,3,1,Drawer open or close; Rattle,Door; Drawer open or close; Sliding door; Thunk
+8224-274381-0016_78483_classical.00036.wav,0.0,0.0,0.0,0,3,5,"Bicycle; Mechanisms; Thump, thud; Vehicle; Walk, footsteps",Breaking; Shatter; Thunk
+8224-274381-0017_82486_hiphop.00025.wav,0.6667,0.1818,0.2857,2,1,9,"Accelerating, revving, vroom; Animal; Bird; Car; Car passing by; Crow; Engine; Motor vehicle (road); Traffic noise, roadway noise; Vehicle; Wild animals",Animal; Caw; Crow
+8224-274384-0001_154465_rock.00017.wav,0.0,0.0,0.0,0,0,3,"Hammer; Thump, thud; Tools",
+8224-274384-0004_403881_rock.00072.wav,1.0,1.0,1.0,1,0,0,Cough,Cough
+8224-274384-0008_425664_rock.00076.wav,0.0,0.0,0.0,0,2,1,Writing,Pant; Toothbrush
+8224-274384-0010_343098_reggae.00060.wav,0.0,0.0,0.0,0,2,1,Tearing,Camera; Single-lens reflex camera
+8224-274384-0011_137172_nomusic.wav,0.0,0.0,0.0,0,3,1,"Walk, footsteps","Gears; Mechanisms; Ratchet, pawl"
+8224-274384-0012_253606_nomusic.wav,0.5,0.3333,0.4,2,2,4,"Boat, Water vehicle; Chatter; Engine; Ocean; Vehicle; Water",Engine; Helicopter; Jackhammer; Vehicle
+8230-279154-0001_412507_nomusic.wav,1.0,1.0,1.0,1,0,0,"Burping, eructation","Burping, eructation"
+8230-279154-0002_370219_nomusic.wav,0.3333,0.3333,0.3333,1,2,2,"Boom; Explosion; Gunshot, gunfire","Artillery fire; Fusillade; Gunshot, gunfire"
+8230-279154-0004_126949_nomusic.wav,1.0,0.5,0.6667,2,0,2,Animal; Cricket; Insect; Wild animals,Cricket; Insect
+8230-279154-0007_431395_country.00052.wav,0.0,0.0,0.0,0,5,2,"Bathtub (filling or washing); Water tap, faucet",Frying (food); Pour; Rain on surface; Stream; Water
+8230-279154-0009_114725_metal.00024.wav,0.0,0.0,0.0,0,0,1,Sigh,
+8230-279154-0010_416064_country.00076.wav,0.0,0.0,0.0,0,1,1,Engine,Vehicle
+8230-279154-0013_96925_country.00038.wav,1.0,0.5,0.6667,1,0,1,Typewriter; Typing,Typewriter
+8230-279154-0016_390473_pop.00082.wav,0.0,0.0,0.0,0,0,2,Finger snapping; Hands,
+8230-279154-0018_59460_rock.00034.wav,0.0,0.0,0.0,0,1,1,Laughter,Baby laughter
+8230-279154-0019_90787_reggae.00011.wav,0.0,0.0,0.0,0,1,1,"Walk, footsteps",Skateboard
+8230-279154-0034_52303_disco.00090.wav,0.5,0.2,0.2857,1,1,4,Engine; Idling; Motor vehicle (road); Truck; Vehicle,Car; Vehicle
+8230-279154-0037_114305_hiphop.00039.wav,0.0,0.0,0.0,0,1,2,Mechanisms; Printer,Skateboard
+8230-279154-0041_212710_nomusic.wav,0.0,0.0,0.0,0,1,1,Screaming,Sigh
+8230-279154-0043_158442_hiphop.00039.wav,0.5,1.0,0.6667,1,1,0,"Burping, eructation","Burping, eructation; Grunt"
+8297-275154-0000_330021_disco.00043.wav,0.0,0.0,0.0,0,1,4,Cupboard open or close; Drawer open or close; Rattle; Wood,Skateboard
+8297-275154-0001_32309_rock.00004.wav,0.0,0.0,0.0,0,0,1,Crackle,
+8297-275154-0006_319017_country.00085.wav,0.3333,1.0,0.5,1,2,0,Frying (food),Frying (food); Sizzle; Stir
+8297-275155-0004_176021_reggae.00058.wav,0.0,0.0,0.0,0,1,4,Rain; Thunder; Thunderstorm; Water,"Chink, clink"
+8297-275155-0029_328043_rock.00072.wav,0.0,0.0,0.0,0,0,2,Fire; Tick,
+8297-275155-0032_343771_metal.00053.wav,0.25,0.5,0.3333,1,3,1,Hands; Screaming,Drill; Power tool; Screaming; Tools
+8297-275156-0005_181344_hiphop.00027.wav,0.8,1.0,0.8889,4,1,0,"Animal; Cat; Domestic animals, pets; Meow","Animal; Cat; Caterwaul; Domestic animals, pets; Meow"
+8297-275156-0010_220307_disco.00024.wav,0.0,0.0,0.0,0,0,1,Screaming,
+8297-275156-0013_198846_metal.00027.wav,0.5,0.25,0.3333,1,1,3,Bus; Engine; Motor vehicle (road); Vehicle,Car; Vehicle
+84-121123-0002_144902_reggae.00057.wav,0.0,0.0,0.0,0,0,1,Tap,
+84-121123-0024_81207_rock.00046.wav,0.6,1.0,0.75,3,2,0,Rail transport; Train; Vehicle,"Rail transport; Railroad car, train wagon; Skateboard; Train; Vehicle"
+84-121123-0026_376507_hiphop.00068.wav,0.0,0.0,0.0,0,4,2,Sawing; Tools,"Animal; Dog; Domestic animals, pets; Pant"
+8455-210777-0001_127126_hiphop.00027.wav,0.0,0.0,0.0,0,1,4,Rain; Thunderstorm; Water; Wind,Skateboard
+8455-210777-0003_408561_hiphop.00026.wav,0.0,0.0,0.0,0,0,2,Scissors; Tap,
+8455-210777-0016_256579_blues.00061.wav,0.3333,1.0,0.5,1,2,0,"Dishes, pots, and pans","Cutlery, silverware; Dishes, pots, and pans; Ping"
+8455-210777-0022_58014_disco.00090.wav,0.4,0.5,0.4444,2,3,2,Alarm; Motor vehicle (road); Siren; Vehicle,Ambulance (siren); Emergency vehicle; Police car (siren); Siren; Vehicle
+8455-210777-0027_127725_reggae.00007.wav,0.0,0.0,0.0,0,0,4,Aircraft; Chatter; Engine; Vehicle,
+8455-210777-0030_58630_nomusic.wav,0.0,0.0,0.0,0,1,1,Engine,Electric toothbrush
+8455-210777-0036_85706_pop.00088.wav,0.6667,1.0,0.8,2,1,0,"Cutlery, silverware; Dishes, pots, and pans","Chink, clink; Cutlery, silverware; Dishes, pots, and pans"
+8455-210777-0038_256547_metal.00063.wav,0.25,0.5,0.3333,1,3,1,"Sink (filling or washing); Water tap, faucet","Liquid; Pour; Water; Water tap, faucet"
+8455-210777-0045_162817_nomusic.wav,0.0,0.0,0.0,0,3,3,Rail transport; Train; Vehicle,Dial tone; Telephone; Telephone bell ringing
+8455-210777-0051_351607_jazz.00055.wav,0.0,0.0,0.0,0,0,3,Animal; Insect; Wild animals,
+8455-210777-0057_336772_blues.00045.wav,0.0,0.0,0.0,0,2,2,Crackle; Fire,Frying (food); Sizzle
+8463-287645-0005_223279_reggae.00040.wav,0.0,0.0,0.0,0,1,1,Water,"Waves, surf"
+8463-287645-0007_208718_jazz.00055.wav,0.0,0.0,0.0,0,0,3,Door; Slam; Sliding door,
+8463-294825-0002_360649_reggae.00011.wav,0.0,0.0,0.0,0,0,1,"Cutlery, silverware",
+8463-294825-0006_154855_pop.00002.wav,1.0,0.3333,0.5,1,0,2,Skateboard; Squeak; Vehicle,Skateboard
+8463-294825-0007_254351_rock.00094.wav,0.3333,0.6667,0.4444,2,4,1,Gurgling; Liquid; Water,Animal; Bleat; Liquid; Sheep; Slosh; Water
+8463-294825-0013_274909_nomusic.wav,0.5,0.2,0.2857,1,1,4,"Boat, Water vehicle; Engine; Engine starting; Keys jangling; Vehicle",Sewing machine; Vehicle
+8463-294828-0007_179312_classical.00028.wav,0.0,0.0,0.0,0,3,1,Breathing,Camera; Chopping (food); Shuffling cards
+8463-294828-0035_396490_nomusic.wav,0.6667,0.6667,0.6667,2,1,1,Animal; Frog; Wild animals,Animal; Croak; Frog
+8463-294828-0038_82318_rock.00094.wav,0.0,0.0,0.0,0,0,1,Crushing,
+8555-284447-0006_256575_classical.00051.wav,0.0,0.0,0.0,0,2,1,"Thump, thud",Chop; Chopping (food)
+8555-284447-0010_101355_country.00032.wav,0.0,0.0,0.0,0,2,1,Alarm,Buzzer; Car alarm
+8555-284447-0015_381862_disco.00043.wav,0.0,0.0,0.0,0,2,2,"Fire; Whoosh, swoosh, swish",Car; Vehicle
+8555-284447-0017_330025_nomusic.wav,0.3333,0.5,0.4,2,4,2,"Fill (with liquid); Liquid; Pour; Trickle, dribble","Drip; Fill (with liquid); Liquid; Sink (filling or washing); Water; Water tap, faucet"
+8555-284447-0019_178313_blues.00002.wav,0.0,0.0,0.0,0,5,1,Screaming,"Animal; Bleat; Goat; Livestock, farm animals, working animals; Sheep"
+8555-284447-0021_350317_reggae.00057.wav,0.0,0.0,0.0,0,0,1,Cupboard open or close,
+8555-284449-0000_265044_nomusic.wav,1.0,0.5,0.6667,1,0,1,Door; Knock,Knock
+8555-284449-0002_55830_country.00050.wav,0.0,0.0,0.0,0,0,2,Boom; Explosion,
+8555-284449-0004_348032_country.00039.wav,0.0,0.0,0.0,0,1,2,"Rattle; Thump, thud",Machine gun
+8555-284449-0011_429028_nomusic.wav,1.0,1.0,1.0,2,0,0,"Chink, clink; Glass","Chink, clink; Glass"
+8555-284449-0017_408390_blues.00098.wav,0.0,0.0,0.0,0,0,1,Run,
+8555-292519-0000_394840_reggae.00049.wav,0.3333,1.0,0.5,1,2,0,"Crumpling, crinkling","Crack; Crumpling, crinkling; Crunch"
+8555-292519-0001_363002_nomusic.wav,0.0,0.0,0.0,0,2,1,Crushing,"Crumpling, crinkling; Tearing"
+8555-292519-0003_62484_rock.00046.wav,0.0,0.0,0.0,0,0,1,Zipper (clothing),
+8555-292519-0006_249146_pop.00052.wav,0.0,0.0,0.0,0,3,2,"Explosion; Gunshot, gunfire","Machine gun; Pigeon, dove; Sewing machine"
+8555-292519-0009_154401_nomusic.wav,0.5,0.5,0.5,1,1,1,Camera; Mechanisms,Camera; Single-lens reflex camera
+8842-302196-0000_403217_blues.00002.wav,0.0,0.0,0.0,0,0,2,Mechanisms; Printer,
+8842-302196-0005_427772_reggae.00011.wav,0.6,0.5,0.5455,3,2,3,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Insect; Wild animals","Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Whistle; Whistling"
+8842-302201-0002_34521_nomusic.wav,1.0,0.5,0.6667,2,0,2,Animal; Cricket; Insect; Wild animals,Cricket; Insect
+8842-302203-0000_366083_classical.00036.wav,0.0,0.0,0.0,0,1,3,"Mechanisms; Rattle; Thump, thud",Bicycle
+8842-302203-0010_390775_country.00052.wav,0.0,0.0,0.0,0,0,1,"Whoosh, swoosh, swish",
+8842-304647-0006_365568_rock.00076.wav,0.0,0.0,0.0,0,0,7,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Dog; Domestic animals, pets; Wild animals",
+8842-304647-0009_340867_rock.00034.wav,0.0,0.0,0.0,0,0,1,Zipper (clothing),
+908-157963-0000_280220_nomusic.wav,0.6667,0.5,0.5714,2,1,2,"Chatter; Liquid; Splash, splatter; Water","Slosh; Splash, splatter; Water"
+908-157963-0004_367812_pop.00082.wav,0.3333,0.5,0.4,1,2,1,Stream; Water,Hair dryer; Stream; Waterfall
+908-157963-0011_413042_nomusic.wav,0.0,0.0,0.0,0,3,1,Run,Firecracker; Fireworks; Tap
+908-157963-0012_23229_blues.00051.wav,0.0,0.0,0.0,0,0,2,Thunder; Thunderstorm,
+908-157963-0015_433539_metal.00021.wav,1.0,0.25,0.4,1,0,3,"Chink, clink; Cutlery, silverware; Dishes, pots, and pans; Glass","Chink, clink"
+908-157963-0019_175627_metal.00027.wav,0.0,0.0,0.0,0,1,1,Fire,Quack
+908-157963-0021_100265_country.00032.wav,0.4286,0.25,0.3158,3,4,9,"Alarm; Animal; Bird; Bird vocalization, bird call, bird song; Car; Chirp, tweet; Motor vehicle (road); Rail transport; Train; Vehicle; Vehicle horn, car horn, honking; Wild animals","Clickety-clack; Rail transport; Railroad car, train wagon; Train; Train horn; Train whistle; Vehicle"
+908-31957-0001_85702_nomusic.wav,0.0,0.0,0.0,0,3,1,Writing,Filing (rasp); Rub; Wood
+908-31957-0004_332066_reggae.00040.wav,0.0,0.0,0.0,0,0,6,Animal; Bird; Rail transport; Train; Vehicle; Wild animals,
+908-31957-0021_408209_nomusic.wav,0.0,0.0,0.0,0,3,2,Tap; Writing,Rub; Sanding; Wood
+908-31957-0022_181904_blues.00082.wav,1.0,0.5,0.6667,1,0,1,Coin (dropping); Wood,Coin (dropping)
+908-31957-0025_408467_jazz.00013.wav,0.0,0.0,0.0,0,0,6,"Animal; Bird; Bird vocalization, bird call, bird song; Chirp, tweet; Thump, thud; Wild animals",

@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0005.flac",
+  "model": "Whisper base",
+  "transcription": "Still, the rose tree stood out that there must be some great advantages in a gardener's care, for she could not pretend to be ignorant of her own superiority to all her wild relations and the words.",
+  "combined_file": "6319-275224-0005_114510_hiphop.00025.wav",
+  "condition": "clean",
+  "reference": "STILL THE ROSE TREE STOOD OUT THAT THERE MUST BE SOME GREAT ADVANTAGES IN A GARDENER'S CARE FOR SHE COULD NOT PRETEND TO BE IGNORANT OF HER OWN SUPERIORITY TO ALL HER WILD RELATIONS IN THE WOODS",
+  "wer": 0.05263157894736842,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 38,
+  "utterance_id": "6319-275224-0005",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

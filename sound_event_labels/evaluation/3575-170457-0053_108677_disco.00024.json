@@ -1,0 +1,33 @@
+{
+  "source_file": "3575-170457-0053_108677_disco.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toilet flush",
+      "score": 0.7072
+    },
+    {
+      "label": "Water",
+      "score": 0.2885
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1226
+    },
+    {
+      "label": "Hair dryer",
+      "score": 0.1037
+    }
+  ],
+  "keywords": [
+    "Toilet flush",
+    "Water",
+    "Inside, small room",
+    "Hair dryer"
+  ],
+  "reference": [
+    "Toilet flush"
+  ]
+}

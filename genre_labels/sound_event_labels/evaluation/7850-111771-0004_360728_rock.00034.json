@@ -1,0 +1,25 @@
+{
+  "source_file": "7850-111771-0004_360728_rock.00034.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.142
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Crow",
+    "Engine",
+    "Motor vehicle (road)",
+    "Motorcycle",
+    "Vehicle",
+    "Wild animals"
+  ]
+}

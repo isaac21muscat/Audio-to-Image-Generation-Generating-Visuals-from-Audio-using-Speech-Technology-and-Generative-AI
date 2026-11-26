@@ -1,0 +1,11 @@
+{
+  "source_file": "672-122797-0064_382591_jazz.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Wind"
+  ]
+}

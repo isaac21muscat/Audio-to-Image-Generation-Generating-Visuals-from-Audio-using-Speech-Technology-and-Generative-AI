@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-24615-0014.flac",
+  "model": "Whisper base",
+  "transcription": "Everything around appeared solitary, and would have been silent, but for the continued plashing of the fountain, and the whole scene still maintained the monastic illusion, which the fancy of Wey-Rally had conjured up.",
+  "combined_file": "5338-24615-0014_85760_blues.00055.wav",
+  "condition": "clean",
+  "reference": "EVERYTHING AROUND APPEARED SOLITARY AND WOULD HAVE BEEN SILENT BUT FOR THE CONTINUED PLASHING OF THE FOUNTAIN AND THE WHOLE SCENE STILL MAINTAINED THE MONASTIC ILLUSION WHICH THE FANCY OF WAVERLEY HAD CONJURED UP",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 33,
+  "reference_words": 34,
+  "utterance_id": "5338-24615-0014",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

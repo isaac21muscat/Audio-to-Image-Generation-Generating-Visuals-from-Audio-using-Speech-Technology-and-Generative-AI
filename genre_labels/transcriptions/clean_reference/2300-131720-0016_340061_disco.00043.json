@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0016.flac",
+  "model": "Whisper base",
+  "transcription": "Then again, there was no known way to lubricate an engine for continuous running. And Mr. Edison informed me that as a marine engine started before the ship left New York and continued running until it reached its home port, so an engine for his purposes must produce light at all times.",
+  "combined_file": "2300-131720-0016_340061_disco.00043.wav",
+  "condition": "clean",
+  "reference": "THEN AGAIN THERE WAS NO KNOWN WAY TO LUBRICATE AN ENGINE FOR CONTINUOUS RUNNING AND MISTER EDISON INFORMED ME THAT AS A MARINE ENGINE STARTED BEFORE THE SHIP LEFT NEW YORK AND CONTINUED RUNNING UNTIL IT REACHED ITS HOME PORT SO AN ENGINE FOR HIS PURPOSES MUST PRODUCE LIGHT AT ALL TIMES",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 52,
+  "reference_words": 52,
+  "utterance_id": "2300-131720-0016",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

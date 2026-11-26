@@ -1,0 +1,20 @@
+{
+  "source_file": "174-50561-0015.flac",
+  "model": "Whisper base",
+  "transcription": "Now you may play a serena singer, a dream of night for an apple gold lady, for the fruit is now on the apple bow, and the moon is up and the lawn is shady. Singer, singer, wandering singer, oh my honey sweet singer.",
+  "combined_file": "174-50561-0015_410243_pop.00059.wav",
+  "condition": "clean",
+  "reference": "NOW YOU MAY PLAY A SERENA SINGER A DREAM OF NIGHT FOR AN APPLE GOLD LADY FOR THE FRUIT IS NOW ON THE APPLE BOUGH AND THE MOON IS UP AND THE LAWN IS SHADY SINGER SINGER WANDERING SINGER O MY HONEY SWEET SINGER",
+  "wer": 0.022727272727272728,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 44,
+  "utterance_id": "174-50561-0015",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

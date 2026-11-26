@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0027_366760_blues.00061.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young woman sits in a room, surrounded by old books and a faintly visible window, with a subtle hint of a cityscape outside.",
+  "word_count": 24,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

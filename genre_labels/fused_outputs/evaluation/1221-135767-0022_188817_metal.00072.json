@@ -1,0 +1,43 @@
+{
+  "source_file": "1221-135767-0022_188817_metal.00072.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But the proprietor appeared already to have relinquished us hopeless, the effort to perpetuate on this side of the Atlantic in a hard soil and amid the close struggle for subsistence, the native English taste for ornamental gardening.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4236417810122172,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.46305304765701294,
+    "entropy": 2.3453127073880617,
+    "all_scores": {
+      "hiphop": 0.46305304765701294,
+      "disco": 0.1745937615633011,
+      "rock": 0.12739966809749603,
+      "reggae": 0.08448783308267593,
+      "metal": 0.07740579545497894,
+      "country": 0.02817997895181179,
+      "pop": 0.018839476630091667,
+      "blues": 0.015682965517044067,
+      "jazz": 0.0052922628819942474,
+      "classical": 0.005065201781690121
+    }
+  }
+}

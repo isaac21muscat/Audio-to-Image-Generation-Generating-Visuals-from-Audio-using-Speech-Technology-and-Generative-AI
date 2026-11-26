@@ -1,0 +1,44 @@
+{
+  "combined_file": "6345-93306-0025_159761_pop.00074.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "6345-93306-0025.flac",
+    "ground_truth_transcription": "IT WAS PLAIN THAT HIS CASTANET GIRL HIS MOTHER AND SISTER TOOK A PLEASURE IN CREDITING HER DAILY WITH SOME FRESH AND UNPLEASING INSTRUMENT COULD HAVE HAD NEITHER TASTE MONEY NOR HONESTY TO SUCH A POINT AS THIS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "159761.wav",
+    "ground_truth_labels": [
+      "Rain",
+      "Water"
+    ],
+    "ground_truth_mids": [
+      "/m/06mb1",
+      "/m/0838f"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "pop.00074.wav",
+    "ground_truth_genre": "pop",
+    "reuse_index": 5
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.55,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 20.0,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

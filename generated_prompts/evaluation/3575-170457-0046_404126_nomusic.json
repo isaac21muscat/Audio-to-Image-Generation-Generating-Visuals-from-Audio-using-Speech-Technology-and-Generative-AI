@@ -1,0 +1,14 @@
+{
+  "source_file": "3575-170457-0046_404126_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A village setting with a thatched roof cottage, a garden, and a cat sitting on a windowsill, surrounded by a woman in a long dress, with a dog and a cat in the foreground, amidst a serene English countryside.",
+  "word_count": 39,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "3000-15664-0035_366072_reggae.00058.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Clock",
+    "Mechanisms",
+    "Tick-tock"
+  ]
+}

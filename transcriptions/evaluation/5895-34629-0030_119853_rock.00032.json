@@ -1,0 +1,20 @@
+{
+  "source_file": "5895-34629-0030_119853_rock.00032.wav",
+  "model": "Whisper base",
+  "transcription": "One evening, Ursa's was in the side scene, which was the kitchen door of the green box. Seeing Master Nicholas standing by him, showed him this man in the crowd and asked him.",
+  "combined_file": "5895-34629-0030_119853_rock.00032.wav",
+  "condition": "evaluation",
+  "reference": "ONE EVENING URSUS WAS IN THE SIDE SCENE WHICH WAS THE KITCHEN DOOR OF THE GREEN BOX SEEING MASTER NICLESS STANDING BY HIM SHOWED HIM THIS MAN IN THE CROWD AND ASKED HIM",
+  "wer": 0.09090909090909091,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 31,
+  "reference_words": 33,
+  "utterance_id": "5895-34629-0030",
+  "speaker_id": "5895",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,19 @@
+{
+  "source_file": "5536-43363-0009_327556_pop.00059.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.1471
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)"
+  ],
+  "reference": [
+    "Coin (dropping)",
+    "Glass"
+  ]
+}

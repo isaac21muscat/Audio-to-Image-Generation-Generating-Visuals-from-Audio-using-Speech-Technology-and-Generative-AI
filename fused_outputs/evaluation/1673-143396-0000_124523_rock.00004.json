@@ -1,0 +1,44 @@
+{
+  "source_file": "1673-143396-0000_124523_rock.00004.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A lot of a regard for the honor of the First of Puzzleite has countenance to the belief, the hope, the wish, that the Ebionites, or at least the Nazarens, were distinguished only by their opposite perseverance in the practice of the Mosaic rights.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4590451916058858,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5532017350196838,
+    "entropy": 1.8862544248030635,
+    "all_scores": {
+      "hiphop": 0.5532017350196838,
+      "reggae": 0.23558969795703888,
+      "blues": 0.11463887244462967,
+      "disco": 0.03081974759697914,
+      "country": 0.01935734413564205,
+      "rock": 0.019062308594584465,
+      "jazz": 0.011974376626312733,
+      "metal": 0.00853883009403944,
+      "pop": 0.004599389154464006,
+      "classical": 0.002217743080109358
+    }
+  }
+}

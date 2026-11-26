@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0036_401604_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits alone, surrounded by the sounds of tearing fabric and a zipper closing, with a scrape echoing in the background, amidst a dimly lit, empty room.",
+  "word_count": 28,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

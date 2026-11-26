@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0000.flac",
+  "model": "Whisper base",
+  "transcription": "Master and man dismounted from their beasts, and as soon as they had settled themselves at the foot of the trees, Sancho, who had had a good noon-tine meal that day, let himself, without Moradu, pass the gates of sleep.",
+  "combined_file": "3576-138058-0000_261433_reggae.00049.wav",
+  "condition": "clean",
+  "reference": "MASTER AND MAN DISMOUNTED FROM THEIR BEASTS AND AS SOON AS THEY HAD SETTLED THEMSELVES AT THE FOOT OF THE TREES SANCHO WHO HAD HAD A GOOD NOONTIDE MEAL THAT DAY LET HIMSELF WITHOUT MORE ADO PASS THE GATES OF SLEEP",
+  "wer": 0.0975609756097561,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 38,
+  "reference_words": 41,
+  "utterance_id": "3576-138058-0000",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

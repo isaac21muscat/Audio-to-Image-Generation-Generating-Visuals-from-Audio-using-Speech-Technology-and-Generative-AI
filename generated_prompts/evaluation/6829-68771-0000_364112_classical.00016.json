@@ -1,0 +1,14 @@
+{
+  "source_file": "6829-68771-0000_364112_classical.00016.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dignified gentleman sits in a dimly lit room, surrounded by old books and papers, as a faint sound of a crack echoes in the background, with a faint pour sound in the distance, amidst a subtle hip-hop ambiance.",
+  "word_count": 39,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

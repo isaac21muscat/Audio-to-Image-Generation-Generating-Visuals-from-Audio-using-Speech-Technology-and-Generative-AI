@@ -1,0 +1,56 @@
+{
+  "source_file": "5338-24615-0005_1043_hiphop.00026.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "This avenue was straight and of moderate length running between a double row a very ancient horse chestnuts Planted alternately with thick of words which rose to such huge heights and nourished so luxuriantly that their bows completely over arched the broad road",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Motorcycle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.176
+      },
+      {
+        "label": "Motorcycle",
+        "score": 0.1351
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4415932595729828,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7675689458847046,
+    "entropy": 1.3130906623552876,
+    "all_scores": {
+      "hiphop": 0.7675689458847046,
+      "reggae": 0.10895311832427979,
+      "disco": 0.048075009137392044,
+      "jazz": 0.028912629932165146,
+      "blues": 0.015015004202723503,
+      "pop": 0.013653459958732128,
+      "rock": 0.005844381637871265,
+      "metal": 0.005827751476317644,
+      "country": 0.003455173457041383,
+      "classical": 0.0026946309953927994
+    }
+  }
+}

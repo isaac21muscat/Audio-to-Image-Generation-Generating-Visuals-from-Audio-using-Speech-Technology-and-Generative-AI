@@ -1,0 +1,11 @@
+{
+  "source_file": "8555-284449-0017_408390_blues.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Run"
+  ]
+}

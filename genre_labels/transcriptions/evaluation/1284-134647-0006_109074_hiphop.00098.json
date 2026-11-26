@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-134647-0006_109074_hiphop.00098.wav",
+  "model": "Whisper base",
+  "transcription": "bishops, virgins, and even spotless infants were subjected to the disgrace of a public penance before they could be admitted to the communion of the down the stairs.",
+  "combined_file": "1284-134647-0006_109074_hiphop.00098.wav",
+  "condition": "evaluation",
+  "reference": "BISHOPS VIRGINS AND EVEN SPOTLESS INFANTS WERE SUBJECTED TO THE DISGRACE OF A PUBLIC PENANCE BEFORE THEY COULD BE ADMITTED TO THE COMMUNION OF THE DONATISTS",
+  "wer": 0.11538461538461539,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 25,
+  "reference_words": 26,
+  "utterance_id": "1284-134647-0006",
+  "speaker_id": "1284",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

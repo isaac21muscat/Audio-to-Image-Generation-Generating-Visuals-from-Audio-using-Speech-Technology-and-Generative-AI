@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0016.flac",
+  "model": "Whisper base",
+  "transcription": "The seasons, allies of spring, followed him closely to form a quadrille, which, after many words of more or less flattering import, was the commencement of the dance.",
+  "combined_file": "7127-75946-0016_411548_hiphop.00070.wav",
+  "condition": "clean",
+  "reference": "THE SEASONS ALLIES OF SPRING FOLLOWED HIM CLOSELY TO FORM A QUADRILLE WHICH AFTER MANY WORDS OF MORE OR LESS FLATTERING IMPORT WAS THE COMMENCEMENT OF THE DANCE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 28,
+  "utterance_id": "7127-75946-0016",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

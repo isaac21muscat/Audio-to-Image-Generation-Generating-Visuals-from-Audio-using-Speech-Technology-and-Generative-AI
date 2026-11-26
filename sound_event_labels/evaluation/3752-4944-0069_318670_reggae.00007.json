@@ -1,0 +1,34 @@
+{
+  "source_file": "3752-4944-0069_318670_reggae.00007.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.3185
+    },
+    {
+      "label": "Wood",
+      "score": 0.1936
+    },
+    {
+      "label": "Sawing",
+      "score": 0.1493
+    },
+    {
+      "label": "Filing (rasp)",
+      "score": 0.1039
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Wood",
+    "Sawing",
+    "Filing (rasp)"
+  ],
+  "reference": [
+    "Scissors",
+    "Tap"
+  ]
+}

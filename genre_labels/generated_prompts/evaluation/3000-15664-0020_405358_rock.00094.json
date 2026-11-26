@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0020_405358_rock.00094.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A vast, rugged landscape unfolds, with a towering mountain, Mount Shasta, rising in the distance. In the foreground, a wild animal roams, set against a backdrop of rocky outcroppings and a serene, natural environment.",
+  "word_count": 34,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

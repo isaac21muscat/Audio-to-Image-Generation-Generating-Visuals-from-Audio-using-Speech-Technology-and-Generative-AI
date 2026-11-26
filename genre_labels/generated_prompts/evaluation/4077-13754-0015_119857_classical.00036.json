@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13754-0015_119857_classical.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old church with a grandiose facade stands amidst a lush, green landscape, with a housefly buzzing around its entrance, a bee hovering near a nearby window, and a mosquito flying in the distance.",
+  "word_count": 36,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

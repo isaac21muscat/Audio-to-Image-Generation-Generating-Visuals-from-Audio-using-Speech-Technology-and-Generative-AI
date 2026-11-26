@@ -1,0 +1,55 @@
+{
+  "source_file": "7127-75946-0000_32733_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "At the conclusion of the banquet, which was served at five o'clock, the king entered his cabinet, where his tailors were awaiting him for the purpose of trying on the celebrated costume representing spring, which was the result of so much imagination and had cost so many efforts of thought to the designers and ornament workers of the court.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Snake",
+      "Sizzle",
+      "Frying (food)",
+      "Hiss"
+    ],
+    "detections": [
+      {
+        "label": "Snake",
+        "score": 0.6267
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.4088
+      },
+      {
+        "label": "Frying (food)",
+        "score": 0.1913
+      },
+      {
+        "label": "Hiss",
+        "score": 0.126
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005804960227881868,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

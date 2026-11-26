@@ -1,0 +1,55 @@
+{
+  "source_file": "7729-102255-0032_69296_classical.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The Free State Hotel, a stone building, in dimensions 50 by 70 feet, three stories high and handsomely furnished, previously occupied only for lodging rooms, on that day for the first time opened its table accommodations to the public and provided a free dinner and honor the occasion.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.598
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1226
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44769203662872314,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.4830032289028168,
+    "entropy": 1.9982054855179399,
+    "all_scores": {
+      "rock": 0.4830032289028168,
+      "country": 0.3154586851596832,
+      "blues": 0.08830249309539795,
+      "reggae": 0.023709692060947418,
+      "classical": 0.021544035524129868,
+      "metal": 0.02103489078581333,
+      "disco": 0.02024109475314617,
+      "pop": 0.01378436665982008,
+      "hiphop": 0.008211386390030384,
+      "jazz": 0.004710097331553698
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "source_file": "2961-960-0003_413824_jazz.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Animal",
+      "score": 0.2746
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1583
+    },
+    {
+      "label": "Chicken, rooster",
+      "score": 0.1453
+    }
+  ],
+  "keywords": [
+    "Animal",
+    "Domestic animals, pets",
+    "Chicken, rooster"
+  ],
+  "reference": [
+    "Animal",
+    "Chicken, rooster",
+    "Fowl",
+    "Livestock, farm animals, working animals"
+  ]
+}

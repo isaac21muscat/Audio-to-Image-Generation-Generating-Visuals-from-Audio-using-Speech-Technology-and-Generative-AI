@@ -1,0 +1,43 @@
+{
+  "source_file": "8230-279154-0009_114725_metal.00024.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Our confidence or lack of confidence in the accuracy of a memory image must in fundamental cases be based upon a characteristic of the image itself since we cannot evoke the past bodily and compare it with the present image.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.47179678082466125,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6613842844963074,
+    "entropy": 1.7636335782977137,
+    "all_scores": {
+      "metal": 0.6613842844963074,
+      "hiphop": 0.14290933310985565,
+      "rock": 0.07014648616313934,
+      "country": 0.03375569358468056,
+      "blues": 0.03275574743747711,
+      "disco": 0.01735779456794262,
+      "classical": 0.015360015444457531,
+      "reggae": 0.011654485948383808,
+      "pop": 0.00878529530018568,
+      "jazz": 0.00589079549536109
+    }
+  }
+}

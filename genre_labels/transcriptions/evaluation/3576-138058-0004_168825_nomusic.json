@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0004_168825_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Dossenea is perishing. Thou art living on regardless. I am dying of hope deferred. Therefore, untrust thyself with a goodwill. For mine it is, here, in this retired spot, to give thee at least 2,000 lashes.",
+  "combined_file": "3576-138058-0004_168825_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "DULCINEA IS PERISHING THOU ART LIVING ON REGARDLESS I AM DYING OF HOPE DEFERRED THEREFORE UNTRUSS THYSELF WITH A GOOD WILL FOR MINE IT IS HERE IN THIS RETIRED SPOT TO GIVE THEE AT LEAST TWO THOUSAND LASHES",
+  "wer": 0.10810810810810811,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 37,
+  "utterance_id": "3576-138058-0004",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

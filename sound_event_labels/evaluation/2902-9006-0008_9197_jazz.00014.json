@@ -1,0 +1,24 @@
+{
+  "source_file": "2902-9006-0008_9197_jazz.00014.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2465
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Accelerating, revving, vroom",
+    "Engine",
+    "Idling",
+    "Motor vehicle (road)",
+    "Motorcycle",
+    "Traffic noise, roadway noise",
+    "Vehicle"
+  ]
+}

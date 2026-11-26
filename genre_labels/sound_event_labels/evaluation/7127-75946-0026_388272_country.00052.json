@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0026_388272_country.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Ding",
+      "score": 0.1098
+    }
+  ],
+  "keywords": [
+    "Ding"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Dishes, pots, and pans",
+    "Glass"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "combined_file": "2428-83699-0008_347947_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2428-83699-0008.flac",
+    "ground_truth_transcription": "UNDER SUCH CIRCUMSTANCES SHE WAS HARDLY LIKELY TO BE LIVELY HERSELF BUT HER NAME WAS MADGE AND IT WAS THE ACCIDENT OF HER CHRISTIAN NAME WHICH DECIDED ME TO GO"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "347947.wav",
+    "ground_truth_labels": [
+      "Hiss",
+      "Fire"
+    ],
+    "ground_truth_mids": [
+      "/m/07rjwbb",
+      "/m/02_41"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.38,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.928,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -4.098
+  }
+}

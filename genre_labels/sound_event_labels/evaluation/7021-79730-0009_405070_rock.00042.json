@@ -1,0 +1,38 @@
+{
+  "source_file": "7021-79730-0009_405070_rock.00042.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Boat, Water vehicle",
+      "score": 0.2017
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.1994
+    },
+    {
+      "label": "Rowboat, canoe, kayak",
+      "score": 0.1559
+    },
+    {
+      "label": "Slosh",
+      "score": 0.1213
+    }
+  ],
+  "keywords": [
+    "Boat, Water vehicle",
+    "Vehicle",
+    "Rowboat, canoe, kayak",
+    "Slosh"
+  ],
+  "reference": [
+    "Liquid",
+    "Ocean",
+    "Splash, splatter",
+    "Water",
+    "Waves, surf",
+    "Wind"
+  ]
+}

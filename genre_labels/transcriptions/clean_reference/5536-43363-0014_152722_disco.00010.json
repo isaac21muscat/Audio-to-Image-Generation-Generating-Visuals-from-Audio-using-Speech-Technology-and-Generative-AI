@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43363-0014.flac",
+  "model": "Whisper base",
+  "transcription": "At the age of about 75 years he saved his band from utter destruction at the hands of their ancestral enemies by suddenly giving warning received in a dream of the approach of a large war party.",
+  "combined_file": "5536-43363-0014_152722_disco.00010.wav",
+  "condition": "clean",
+  "reference": "AT THE AGE OF ABOUT SEVENTY FIVE YEARS HE SAVED HIS BAND FROM UTTER DESTRUCTION AT THE HANDS OF THEIR ANCESTRAL ENEMIES BY SUDDENLY GIVING WARNING RECEIVED IN A DREAM OF THE APPROACH OF A LARGE WAR PARTY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 37,
+  "utterance_id": "5536-43363-0014",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

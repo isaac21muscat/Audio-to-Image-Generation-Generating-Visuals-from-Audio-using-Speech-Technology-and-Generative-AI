@@ -1,0 +1,14 @@
+{
+  "source_file": "6319-64726-0019_219627_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "In a grand, old castle, a grand almener marries royal lovers in a chapel, surrounded by a grand piano, a glass vase, and a dinner table with fine china, as a violinist and a hoboys player sit nearby, with a glass, a violin, and a hoboys instrument on the table.",
+  "word_count": 50,
+  "clip_tokens": 66,
+  "fits_clip_limit": true
+}

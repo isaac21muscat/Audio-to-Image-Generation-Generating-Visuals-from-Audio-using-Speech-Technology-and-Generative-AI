@@ -1,0 +1,29 @@
+{
+  "source_file": "2412-153954-0015_2155_hiphop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sizzle",
+      "score": 0.634
+    },
+    {
+      "label": "Frying (food)",
+      "score": 0.4654
+    },
+    {
+      "label": "Stir",
+      "score": 0.2534
+    }
+  ],
+  "keywords": [
+    "Sizzle",
+    "Frying (food)",
+    "Stir"
+  ],
+  "reference": [
+    "Hiss",
+    "Water"
+  ]
+}

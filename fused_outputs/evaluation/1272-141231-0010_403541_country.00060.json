@@ -1,0 +1,56 @@
+{
+  "source_file": "1272-141231-0010_403541_country.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Particularly so, on this last night, when only two of the little cubicles were occupied, the thousands of others standing with dark empty doors.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Thunk",
+      "Door"
+    ],
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.3738
+      },
+      {
+        "label": "Door",
+        "score": 0.1469
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42842209339141846,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.6635239124298096,
+    "entropy": 1.4919601028864231,
+    "all_scores": {
+      "country": 0.6635239124298096,
+      "rock": 0.22177104651927948,
+      "blues": 0.06045915186405182,
+      "metal": 0.011313572525978088,
+      "classical": 0.010457807220518589,
+      "pop": 0.010192343033850193,
+      "reggae": 0.009498768486082554,
+      "disco": 0.005958226975053549,
+      "hiphop": 0.004472507629543543,
+      "jazz": 0.00235265982337296
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "source_file": "1221-135767-0003_36957_reggae.00011.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Mechanisms",
+      "score": 0.3668
+    },
+    {
+      "label": "Ratchet, pawl",
+      "score": 0.3238
+    },
+    {
+      "label": "Gears",
+      "score": 0.3114
+    },
+    {
+      "label": "Creak",
+      "score": 0.1273
+    }
+  ],
+  "keywords": [
+    "Mechanisms",
+    "Ratchet, pawl",
+    "Gears",
+    "Creak"
+  ],
+  "reference": [
+    "Fart"
+  ]
+}

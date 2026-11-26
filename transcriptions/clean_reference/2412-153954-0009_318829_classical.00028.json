@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153954-0009.flac",
+  "model": "Whisper base",
+  "transcription": "I have always delighted in and reverenced beauty, but I felt simply abashed in the presence of such a splendid type, a compound of all that is best in Egyptian Greek and Italian.",
+  "combined_file": "2412-153954-0009_318829_classical.00028.wav",
+  "condition": "clean",
+  "reference": "I HAVE ALWAYS DELIGHTED IN AND REVERENCED BEAUTY BUT I FELT SIMPLY ABASHED IN THE PRESENCE OF SUCH A SPLENDID TYPE A COMPOUND OF ALL THAT IS BEST IN EGYPTIAN GREEK AND ITALIAN",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "2412-153954-0009",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

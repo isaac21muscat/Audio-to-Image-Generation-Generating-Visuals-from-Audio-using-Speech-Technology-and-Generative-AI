@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28240-0001.flac",
+  "model": "Whisper base",
+  "transcription": "It was quite true that a vessel was in sight, hardly more than six miles from the shore, but owing to the increase in the earth's convexity and the consequent limitation of the range of vision, the rigging of the top-mast salone was visible above the water.",
+  "combined_file": "5105-28240-0001_399830_classical.00071.wav",
+  "condition": "clean",
+  "reference": "IT WAS QUITE TRUE THAT A VESSEL WAS IN SIGHT HARDLY MORE THAN SIX MILES FROM THE SHORE BUT OWING TO THE INCREASE IN THE EARTH'S CONVEXITY AND THE CONSEQUENT LIMITATION OF THE RANGE OF VISION THE RIGGING OF THE TOPMASTS ALONE WAS VISIBLE ABOVE THE WATER",
+  "wer": 0.0625,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 46,
+  "reference_words": 48,
+  "utterance_id": "5105-28240-0001",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

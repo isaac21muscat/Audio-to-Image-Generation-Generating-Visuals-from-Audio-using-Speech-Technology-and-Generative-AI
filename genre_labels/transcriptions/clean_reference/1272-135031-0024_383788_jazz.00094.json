@@ -1,0 +1,20 @@
+{
+  "source_file": "1272-135031-0024.flac",
+  "model": "Whisper base",
+  "transcription": "Having returned to the Royal Cavern, Calico first pounded the gong and then sat in the throne, wearing reggados discarded ruby crown and holding in his hand the scepter which reggato had so often thrown at his head.",
+  "combined_file": "1272-135031-0024_383788_jazz.00094.wav",
+  "condition": "clean",
+  "reference": "HAVING RETURNED TO THE ROYAL CAVERN KALIKO FIRST POUNDED THE GONG AND THEN SAT IN THE THRONE WEARING RUGGEDO'S DISCARDED RUBY CROWN AND HOLDING IN HIS HAND THE SCEPTRE WHICH RUGGEDO HAD SO OFTEN THROWN AT HIS HEAD",
+  "wer": 0.10256410256410256,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 39,
+  "utterance_id": "1272-135031-0024",
+  "speaker_id": "1272",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

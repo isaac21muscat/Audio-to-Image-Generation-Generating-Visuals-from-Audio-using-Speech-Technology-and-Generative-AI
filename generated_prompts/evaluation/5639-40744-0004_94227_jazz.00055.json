@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0004_94227_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval knight stands in a dimly lit kitchen, his face hidden behind a cloak, as a sizzling pan of food cooks on the stove, with a wooden spoon lying nearby.",
+  "word_count": 31,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

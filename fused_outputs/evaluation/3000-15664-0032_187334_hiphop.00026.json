@@ -1,0 +1,51 @@
+{
+  "source_file": "3000-15664-0032_187334_hiphop.00026.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The ducks must wear a capter places really swimming in and out through openings in the rushes rippling the glassy water and raising spangles in their way",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Burping, eructation"
+    ],
+    "detections": [
+      {
+        "label": "Burping, eructation",
+        "score": 0.5195
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5279548366864523,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.9096763730049133,
+    "entropy": 0.6554526331305441,
+    "all_scores": {
+      "hiphop": 0.9096763730049133,
+      "reggae": 0.04293522983789444,
+      "disco": 0.014901719987392426,
+      "blues": 0.00884460099041462,
+      "metal": 0.007215389981865883,
+      "jazz": 0.005340372212231159,
+      "rock": 0.0035382534842938185,
+      "country": 0.002872797893360257,
+      "pop": 0.002786257304251194,
+      "classical": 0.0018890887731686234
+    }
+  }
+}

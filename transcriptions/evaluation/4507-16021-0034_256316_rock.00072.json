@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0034_256316_rock.00072.wav",
+  "model": "Whisper base",
+  "transcription": "They constitute two different orders of facts which force guns to each other, which are always interlaced, and which often bring forth results.",
+  "combined_file": "4507-16021-0034_256316_rock.00072.wav",
+  "condition": "evaluation",
+  "reference": "THEY CONSTITUTE TWO DIFFERENT ORDERS OF FACTS WHICH CORRESPOND TO EACH OTHER WHICH ARE ALWAYS INTERLACED AND WHICH OFTEN BRING FORTH RESULTS",
+  "wer": 0.09090909090909091,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 21,
+  "reference_words": 22,
+  "utterance_id": "4507-16021-0034",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

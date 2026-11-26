@@ -1,0 +1,31 @@
+{
+  "source_file": "6319-64726-0001_389997_jazz.00064.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Water",
+      "score": 0.2975
+    },
+    {
+      "label": "Liquid",
+      "score": 0.1404
+    },
+    {
+      "label": "Slosh",
+      "score": 0.1054
+    }
+  ],
+  "keywords": [
+    "Water",
+    "Liquid",
+    "Slosh"
+  ],
+  "reference": [
+    "Drip",
+    "Liquid",
+    "Splash, splatter",
+    "Thump, thud"
+  ]
+}

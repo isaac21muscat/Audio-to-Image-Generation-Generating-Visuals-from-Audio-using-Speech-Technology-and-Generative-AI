@@ -1,0 +1,78 @@
+{
+  "selection_rule": "maximum F1 on the tuning set; middle of tied range",
+  "chosen_threshold": 0.144,
+  "tied_range": [
+    0.14,
+    0.147
+  ],
+  "previous_threshold": 0.144,
+  "tuning_set": {
+    "directory": "tuning_dataset",
+    "n": 200,
+    "n_music": 160,
+    "n_no_music": 40,
+    "build_info": {
+      "n_requested": 200,
+      "n_built": 200,
+      "n_failed": 0,
+      "n_with_music": 160,
+      "n_unique_music_clips": 160,
+      "music_clips_per_genre": {
+        "blues": 19,
+        "classical": 19,
+        "country": 13,
+        "disco": 17,
+        "hiphop": 16,
+        "jazz": 12,
+        "metal": 12,
+        "pop": 24,
+        "reggae": 13,
+        "rock": 15
+      },
+      "dialogue_per_subset": {
+        "dev-clean": 29,
+        "dev-other": 142,
+        "test-clean": 29
+      },
+      "seed": 7,
+      "no_music_fraction": 0.2,
+      "sample_rate": 32000,
+      "duration_seconds": 30,
+      "min_dialogue_seconds": 10,
+      "dialogue_level_dbfs": -20.0,
+      "sfx_gain_db": -10.0,
+      "music_gain_db": -12.0,
+      "excluded_datasets": [
+        "evaluation_dataset"
+      ],
+      "sources": {
+        "dialogue": "LibriSpeech test-clean + dev-clean + dev-other",
+        "sfx": "FSD50K eval (speech/music-labelled clips excluded)",
+        "music": "GTZAN training split (test_size=0.1, seed=42) (marsyas/gtzan)"
+      }
+    }
+  },
+  "tuning_roc_auc": 0.99953125,
+  "metrics_at_chosen": {
+    "threshold": 0.144,
+    "accuracy": 0.99,
+    "precision": 0.9876543209876543,
+    "recall": 1.0,
+    "f1": 0.9937888198757764,
+    "tp": 160,
+    "fp": 2,
+    "fn": 0,
+    "tn": 38
+  },
+  "metrics_at_previous": {
+    "threshold": 0.144,
+    "accuracy": 0.99,
+    "precision": 0.9876543209876543,
+    "recall": 1.0,
+    "f1": 0.9937888198757764,
+    "tp": 160,
+    "fp": 2,
+    "fn": 0,
+    "tn": 38
+  }
+}

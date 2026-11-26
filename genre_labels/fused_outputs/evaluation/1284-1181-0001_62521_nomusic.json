@@ -1,0 +1,54 @@
+{
+  "source_file": "1284-1181-0001_62521_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Margulott had first made the girl's form from the patchwork quilt and then she had dressed it with a patchwork skirt and an apron with pockets in it using the same game material throughout.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.4964
+      },
+      {
+        "label": "Water",
+        "score": 0.4875
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.4836
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1206
+      }
+    ],
+    "keywords": [
+      "Sink (filling or washing)",
+      "Water",
+      "Water tap, faucet",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.04830408344666163,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

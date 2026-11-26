@@ -1,0 +1,44 @@
+{
+  "combined_file": "8230-279154-0009_114725_metal.00024.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8230-279154-0009.flac",
+    "ground_truth_transcription": "OUR CONFIDENCE OR LACK OF CONFIDENCE IN THE ACCURACY OF A MEMORY IMAGE MUST IN FUNDAMENTAL CASES BE BASED UPON A CHARACTERISTIC OF THE IMAGE ITSELF SINCE WE CANNOT EVOKE THE PAST BODILY AND COMPARE IT WITH THE PRESENT IMAGE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "114725.wav",
+    "ground_truth_labels": [
+      "Sigh",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/07plz5l",
+      "/m/09l8g"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00024.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 5
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 16.91,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.713,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -1.896
+  }
+}

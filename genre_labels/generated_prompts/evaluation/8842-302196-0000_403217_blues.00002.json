@@ -1,0 +1,14 @@
+{
+  "source_file": "8842-302196-0000_403217_blues.00002.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, 19th-century study with a lone figure seated at a wooden desk, surrounded by stacks of dusty books and papers, with a faintly visible, old-fashioned globe on a nearby shelf.",
+  "word_count": 32,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

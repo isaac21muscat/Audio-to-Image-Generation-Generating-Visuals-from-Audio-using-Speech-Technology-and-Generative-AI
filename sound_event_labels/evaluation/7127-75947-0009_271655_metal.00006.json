@@ -1,0 +1,24 @@
+{
+  "source_file": "7127-75947-0009_271655_metal.00006.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chink, clink",
+      "score": 0.5504
+    },
+    {
+      "label": "Doorbell",
+      "score": 0.1742
+    }
+  ],
+  "keywords": [
+    "Chink, clink",
+    "Doorbell"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Glass"
+  ]
+}

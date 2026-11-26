@@ -1,0 +1,14 @@
+{
+  "source_file": "4992-41806-0014_210059_metal.00021.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits in a dimly lit room, surrounded by tools and a partially assembled wooden object, with a bushel basket and a few scattered wooden pieces on a nearby table.",
+  "word_count": 31,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

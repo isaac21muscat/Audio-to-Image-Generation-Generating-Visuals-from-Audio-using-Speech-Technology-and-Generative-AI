@@ -1,0 +1,52 @@
+{
+  "combined_file": "2035-152373-0013_392881_jazz.00096.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2035-152373-0013.flac",
+    "ground_truth_transcription": "WHILE THE LIBERATED EXILES REJOICED ON THE PLAIN OF MEATH THE TENT OF THE ABBOT OF IONA WAS PITCHED ON THE RATH OF TARA A FACT WHICH WOULD SEEM TO INDICATE THAT ALREADY IN LITTLE MORE THAN A CENTURY SINCE THE INTERDICT HAD FALLEN ON IT THE EDIFICES WHICH MADE SO FINE A SHOW IN THE DAYS OF PATRICK WERE RUINED AND UNINHABITABLE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "392881.wav",
+    "ground_truth_labels": [
+      "Crackle",
+      "Motor_vehicle_(road)",
+      "Alarm",
+      "Siren",
+      "Car",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/07pzfmf",
+      "/m/012f08",
+      "/m/07pp_mv",
+      "/m/03kmc9",
+      "/m/0k4j",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00096.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 20.47,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 20.167,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -4.184
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "source_file": "672-122797-0045_366246_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Plop",
+      "score": 0.9216
+    }
+  ],
+  "keywords": [
+    "Plop"
+  ],
+  "reference": [
+    "Drip",
+    "Liquid",
+    "Rain",
+    "Raindrop",
+    "Water"
+  ]
+}

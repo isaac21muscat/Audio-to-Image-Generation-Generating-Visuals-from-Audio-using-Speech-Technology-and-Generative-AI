@@ -1,0 +1,30 @@
+{
+  "source_file": "5683-32865-0005_396550_classical.00071.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Fireworks",
+      "score": 0.1167
+    },
+    {
+      "label": "Outside, urban or manmade",
+      "score": 0.1051
+    },
+    {
+      "label": "Firecracker",
+      "score": 0.1043
+    }
+  ],
+  "keywords": [
+    "Fireworks",
+    "Outside, urban or manmade",
+    "Firecracker"
+  ],
+  "reference": [
+    "Chatter",
+    "Skateboard",
+    "Vehicle"
+  ]
+}

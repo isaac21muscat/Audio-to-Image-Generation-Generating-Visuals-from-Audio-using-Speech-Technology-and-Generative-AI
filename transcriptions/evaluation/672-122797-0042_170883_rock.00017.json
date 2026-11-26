@@ -1,0 +1,20 @@
+{
+  "source_file": "672-122797-0042_170883_rock.00017.wav",
+  "model": "Whisper base",
+  "transcription": "But they dragged him out of the room and up the stairs into the loft. And here in a dark corner where no daylight could enter, they left him.",
+  "combined_file": "672-122797-0042_170883_rock.00017.wav",
+  "condition": "evaluation",
+  "reference": "BUT THEY DRAGGED HIM OUT OF THE ROOM AND UP THE STAIRS INTO THE LOFT AND HERE IN A DARK CORNER WHERE NO DAYLIGHT COULD ENTER THEY LEFT HIM",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "672-122797-0042",
+  "speaker_id": "672",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

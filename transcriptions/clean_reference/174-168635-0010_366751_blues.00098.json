@@ -1,0 +1,20 @@
+{
+  "source_file": "174-168635-0010.flac",
+  "model": "Whisper base",
+  "transcription": "When these two souls perceive each other, they recognize each other as necessary to each other, and embrace each other closely.",
+  "combined_file": "174-168635-0010_366751_blues.00098.wav",
+  "condition": "clean",
+  "reference": "WHEN THESE TWO SOULS PERCEIVED EACH OTHER THEY RECOGNIZED EACH OTHER AS NECESSARY TO EACH OTHER AND EMBRACED EACH OTHER CLOSELY",
+  "wer": 0.14285714285714285,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 18,
+  "reference_words": 21,
+  "utterance_id": "174-168635-0010",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

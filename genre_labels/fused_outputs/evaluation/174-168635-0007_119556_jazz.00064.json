@@ -1,0 +1,50 @@
+{
+  "source_file": "174-168635-0007_119556_jazz.00064.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The man no longer produced on her, the effect of being on her door. She thought Jean-Faussion handsome, just as she thought the Hubble pretty.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cash register",
+        "score": 0.2329
+      }
+    ],
+    "keywords": [
+      "Cash register"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4090959330399831,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5060501098632812,
+    "entropy": 1.6707825519102808,
+    "all_scores": {
+      "country": 0.5060501098632812,
+      "rock": 0.3827473521232605,
+      "blues": 0.03276599943637848,
+      "classical": 0.02903413213789463,
+      "metal": 0.015125004574656487,
+      "pop": 0.012622837908565998,
+      "reggae": 0.006610039621591568,
+      "disco": 0.006578140892088413,
+      "hiphop": 0.00443346006795764,
+      "jazz": 0.004032965283840895
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "source_file": "1919-142785-0001_166441_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toilet flush",
+      "score": 0.78
+    },
+    {
+      "label": "Water",
+      "score": 0.2978
+    },
+    {
+      "label": "Gargling",
+      "score": 0.1203
+    }
+  ],
+  "keywords": [
+    "Toilet flush",
+    "Water",
+    "Gargling"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Car passing by",
+    "Door",
+    "Motor vehicle (road)",
+    "Toilet flush",
+    "Vehicle",
+    "Vehicle horn, car horn, honking"
+  ]
+}

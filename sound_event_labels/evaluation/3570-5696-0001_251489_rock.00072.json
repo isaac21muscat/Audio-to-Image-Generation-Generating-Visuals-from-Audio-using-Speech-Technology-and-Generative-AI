@@ -1,0 +1,18 @@
+{
+  "source_file": "3570-5696-0001_251489_rock.00072.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cough",
+      "score": 0.2067
+    }
+  ],
+  "keywords": [
+    "Cough"
+  ],
+  "reference": [
+    "Cough"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134500-0018.flac",
+  "model": "Whisper base",
+  "transcription": "He reached up among the branches and began to pick the sweet, insipid fruit. Long ivory-colored berries tipped with maint pink like white coral that fall to the ground unheated all summer through.",
+  "combined_file": "237-134500-0018_385820_country.00032.wav",
+  "condition": "clean",
+  "reference": "HE REACHED UP AMONG THE BRANCHES AND BEGAN TO PICK THE SWEET INSIPID FRUIT LONG IVORY COLORED BERRIES TIPPED WITH FAINT PINK LIKE WHITE CORAL THAT FALL TO THE GROUND UNHEEDED ALL SUMMER THROUGH",
+  "wer": 0.058823529411764705,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "237-134500-0018",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

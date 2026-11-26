@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153954-0004.flac",
+  "model": "Whisper base",
+  "transcription": "Even on this ledge of human society there was a stunted growth of shoplets, which had taken and vegetated somehow, though as in an air-American tile of the bleakest.",
+  "combined_file": "2412-153954-0004_169139_hiphop.00093.wav",
+  "condition": "clean",
+  "reference": "EVEN ON THIS LEDGE OF HUMAN SOCIETY THERE WAS A STUNTED GROWTH OF SHOPLETS WHICH HAD TAKEN ROOT AND VEGETATED SOMEHOW THOUGH AS IN AN AIR MERCANTILE OF THE BLEAKEST",
+  "wer": 0.1,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 28,
+  "reference_words": 30,
+  "utterance_id": "2412-153954-0004",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

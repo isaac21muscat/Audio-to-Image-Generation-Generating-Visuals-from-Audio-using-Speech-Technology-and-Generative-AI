@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0034_94922_rock.00080.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a large lake-like spring and a mountain in the background, featuring a grand spring on the east side, with a nearby sink and a body of water in the foreground.",
+  "word_count": 34,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

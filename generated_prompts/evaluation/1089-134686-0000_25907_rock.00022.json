@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134686-0000_25907_rock.00022.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic kitchen with a wooden table and chairs, a large stew pot on the hearth, and a few vegetables scattered about, including turnips, carrots, and bruised potatoes, with a faint disco dance party in the background, featuring a disco ball and a few dancing figures.",
+  "word_count": 48,
+  "clip_tokens": 62,
+  "fits_clip_limit": true
+}

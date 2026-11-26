@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0022_365986_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A wounded gentleman lies with his eyes closed, surrounded by a subtle, fair lady, in a dimly lit room with a filing cabinet in the background, a panting person nearby, and a person engaged in gentle rubbing motions.",
+  "word_count": 38,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

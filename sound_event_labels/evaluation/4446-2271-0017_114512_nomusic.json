@@ -1,0 +1,34 @@
+{
+  "source_file": "4446-2271-0017_114512_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Door",
+      "score": 0.582
+    },
+    {
+      "label": "Thunk",
+      "score": 0.34
+    },
+    {
+      "label": "Sliding door",
+      "score": 0.1975
+    },
+    {
+      "label": "Knock",
+      "score": 0.1309
+    }
+  ],
+  "keywords": [
+    "Door",
+    "Thunk",
+    "Sliding door",
+    "Knock"
+  ],
+  "reference": [
+    "Door",
+    "Slam"
+  ]
+}

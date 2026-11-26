@@ -1,0 +1,23 @@
+{
+  "source_file": "8224-274384-0010_343098_reggae.00060.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Single-lens reflex camera",
+      "score": 0.3585
+    },
+    {
+      "label": "Camera",
+      "score": 0.1979
+    }
+  ],
+  "keywords": [
+    "Single-lens reflex camera",
+    "Camera"
+  ],
+  "reference": [
+    "Tearing"
+  ]
+}

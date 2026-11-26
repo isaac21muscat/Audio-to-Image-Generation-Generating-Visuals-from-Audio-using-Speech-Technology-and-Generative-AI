@@ -1,0 +1,20 @@
+{
+  "source_file": "2961-960-0008_426898_blues.00051.wav",
+  "model": "Whisper base",
+  "transcription": "We do not know how Plato would have arranged his own dialogues, or whether the thought of arranging any of them, besides the two trilogies which he has expressly connected, was ever present to his mind.",
+  "combined_file": "2961-960-0008_426898_blues.00051.wav",
+  "condition": "evaluation",
+  "reference": "WE DO NOT KNOW HOW PLATO WOULD HAVE ARRANGED HIS OWN DIALOGUES OR WHETHER THE THOUGHT OF ARRANGING ANY OF THEM BESIDES THE TWO TRILOGIES WHICH HE HAS EXPRESSLY CONNECTED WAS EVER PRESENT TO HIS MIND",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 36,
+  "utterance_id": "2961-960-0008",
+  "speaker_id": "2961",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

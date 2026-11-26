@@ -1,0 +1,14 @@
+{
+  "source_file": "6313-76958-0021_340860_metal.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged cowman on horseback, riding through a dusty open range, with a herd of cattle in the background, as a smash or crash sound effect echoes in the distance, amidst a country music scene with a lone rider on horseback in the foreground.",
+  "word_count": 44,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

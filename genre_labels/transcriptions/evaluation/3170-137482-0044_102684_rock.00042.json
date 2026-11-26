@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0044_102684_rock.00042.wav",
+  "model": "Whisper base",
+  "transcription": "Besides, I found it very flattering my vanity, and become the subject of the spectacularly chattering of empty fools who have nothing else to do, and always trying to find out the cause of every moral phenomena they make with, which their mirror easily cannot understand.",
+  "combined_file": "3170-137482-0044_102684_rock.00042.wav",
+  "condition": "evaluation",
+  "reference": "BESIDES I FOUND IT VERY FLATTERING TO MY VANITY TO BECOME THE SUBJECT OF THE SPECULATIVE CHATTERING OF EMPTY FOOLS WHO HAVING NOTHING ELSE TO DO ARE ALWAYS TRYING TO FIND OUT THE CAUSE OF EVERY MORAL PHENOMENON THEY MEET WITH WHICH THEIR NARROW INTELLECT CANNOT UNDERSTAND",
+  "wer": 0.19148936170212766,
+  "substitutions": 8,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 47,
+  "utterance_id": "3170-137482-0044",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

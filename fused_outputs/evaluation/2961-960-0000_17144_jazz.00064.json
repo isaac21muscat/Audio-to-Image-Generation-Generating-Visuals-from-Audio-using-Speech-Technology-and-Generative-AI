@@ -1,0 +1,44 @@
+{
+  "source_file": "2961-960-0000_17144_jazz.00064.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He passes abruptly from persons, the ideas and numbers, and from ideas and numbers to persons, from the heavens to man, from astronomy to physiology. He confuses, a rather, does not distinguish, subject and object, first and final causes, and is dreaming of geometrical figures lost in a flux of sense.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4724079767862956,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.48088228702545166,
+    "entropy": 2.173053200870994,
+    "all_scores": {
+      "rock": 0.48088228702545166,
+      "country": 0.2732613980770111,
+      "reggae": 0.06153324991464615,
+      "disco": 0.053181473165750504,
+      "blues": 0.0523352175951004,
+      "pop": 0.031242739409208298,
+      "hiphop": 0.014480583369731903,
+      "metal": 0.013752651400864124,
+      "classical": 0.011998381465673447,
+      "jazz": 0.007331970147788525
+    }
+  }
+}

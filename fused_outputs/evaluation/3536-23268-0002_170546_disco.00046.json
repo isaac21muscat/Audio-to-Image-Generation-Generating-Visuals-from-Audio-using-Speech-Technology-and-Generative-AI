@@ -1,0 +1,56 @@
+{
+  "source_file": "3536-23268-0002_170546_disco.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Yet did the watchful Miss Whitley oftentimes hear a si-escape from her unknown to herself, till she was reminded of it, and then a sudden blush would instantly overspread her face.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Typing",
+      "Computer keyboard"
+    ],
+    "detections": [
+      {
+        "label": "Typing",
+        "score": 0.1321
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.1201
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5639155705769857,
+    "music_detected": true,
+    "top_genre": "pop",
+    "raw_top_genre": "pop",
+    "confidence": 0.5197587609291077,
+    "entropy": 1.5092589749326668,
+    "all_scores": {
+      "pop": 0.5197587609291077,
+      "disco": 0.40331897139549255,
+      "hiphop": 0.022234851494431496,
+      "rock": 0.017057150602340698,
+      "reggae": 0.011547270230948925,
+      "jazz": 0.00877339206635952,
+      "metal": 0.007239226251840591,
+      "classical": 0.004271854646503925,
+      "country": 0.0036813977640122175,
+      "blues": 0.002117013558745384
+    }
+  }
+}

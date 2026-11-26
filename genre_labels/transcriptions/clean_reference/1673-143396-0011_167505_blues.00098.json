@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0011.flac",
+  "model": "Whisper base",
+  "transcription": "A fetus that could increase from an invisible point to its full maturity. A child that could attain the stature of perfect madhood without deriving any nourishment from the ordinary sources might continue to exist without repairing a daily waste by a daily supply of external matter.",
+  "combined_file": "1673-143396-0011_167505_blues.00098.wav",
+  "condition": "clean",
+  "reference": "A FOETUS THAT COULD INCREASE FROM AN INVISIBLE POINT TO ITS FULL MATURITY A CHILD THAT COULD ATTAIN THE STATURE OF PERFECT MANHOOD WITHOUT DERIVING ANY NOURISHMENT FROM THE ORDINARY SOURCES MIGHT CONTINUE TO EXIST WITHOUT REPAIRING A DAILY WASTE BY A DAILY SUPPLY OF EXTERNAL MATTER",
+  "wer": 0.02127659574468085,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 47,
+  "utterance_id": "1673-143396-0011",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

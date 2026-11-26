@@ -1,0 +1,44 @@
+{
+  "source_file": "422-122949-0021_154418_rock.00005.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The greater the danger, the greater is the need of agreeing quickly and readily about what is necessary. Not to misunderstand one another in danger. That is what cannot at all be dispensed within intercourse.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4177618424097697,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.4560343027114868,
+    "entropy": 1.7538740819338525,
+    "all_scores": {
+      "country": 0.4560343027114868,
+      "rock": 0.4230245351791382,
+      "blues": 0.023673750460147858,
+      "metal": 0.02159767970442772,
+      "classical": 0.019524244591593742,
+      "pop": 0.017711307853460312,
+      "disco": 0.013470066711306572,
+      "reggae": 0.012724628672003746,
+      "hiphop": 0.009507084265351295,
+      "jazz": 0.002732268301770091
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "1993-147149-0029_270271_jazz.00058.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was a comfort to her when scolded by miss Simmons to think of the day when she would drive up to the door in her own carriage To order her gowns from the hasty tempered yet kind dressmaker",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4864350954691569,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.674515426158905,
+    "entropy": 1.5403685097892323,
+    "all_scores": {
+      "reggae": 0.674515426158905,
+      "disco": 0.2057579606771469,
+      "rock": 0.025522908195853233,
+      "blues": 0.02306692861020565,
+      "pop": 0.02187979221343994,
+      "hiphop": 0.021564781665802002,
+      "jazz": 0.01557497400790453,
+      "country": 0.007232864387333393,
+      "classical": 0.002493707463145256,
+      "metal": 0.0023906042333692312
+    }
+  }
+}

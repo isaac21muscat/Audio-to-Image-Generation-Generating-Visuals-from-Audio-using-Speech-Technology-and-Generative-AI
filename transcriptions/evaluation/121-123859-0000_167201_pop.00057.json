@@ -1,0 +1,20 @@
+{
+  "source_file": "121-123859-0000_167201_pop.00057.wav",
+  "model": "Whisper base",
+  "transcription": "You are my all the world and I must strive to know my shames and praises from your tongue. None else to me nor I to none alive, that my steeled sense or changes right or wrong.",
+  "combined_file": "121-123859-0000_167201_pop.00057.wav",
+  "condition": "evaluation",
+  "reference": "YOU ARE MY ALL THE WORLD AND I MUST STRIVE TO KNOW MY SHAMES AND PRAISES FROM YOUR TONGUE NONE ELSE TO ME NOR I TO NONE ALIVE THAT MY STEEL'D SENSE OR CHANGES RIGHT OR WRONG",
+  "wer": 0.05263157894736842,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 38,
+  "utterance_id": "121-123859-0000",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

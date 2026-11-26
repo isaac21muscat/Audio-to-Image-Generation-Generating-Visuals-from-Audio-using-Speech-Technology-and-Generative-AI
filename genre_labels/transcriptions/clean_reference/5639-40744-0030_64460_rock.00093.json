@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0030.flac",
+  "model": "Whisper base",
+  "transcription": "Just then Leocadia came to herself, and embracing the cross seemed changed into a sea of tears, and the gentleman remaining in Atrevew Wilderman, until his wife had repeated to him from beginning to end Leocadia's whole story, and he believed it, through the blessed dispensation of heaven, which had confirmed it, by so many convincing testimonies.",
+  "combined_file": "5639-40744-0030_64460_rock.00093.wav",
+  "condition": "clean",
+  "reference": "JUST THEN LEOCADIA CAME TO HERSELF AND EMBRACING THE CROSS SEEMED CHANGED INTO A SEA OF TEARS AND THE GENTLEMAN REMAINED IN UTTER BEWILDERMENT UNTIL HIS WIFE HAD REPEATED TO HIM FROM BEGINNING TO END LEOCADIA'S WHOLE STORY AND HE BELIEVED IT THROUGH THE BLESSED DISPENSATION OF HEAVEN WHICH HAD CONFIRMED IT BY SO MANY CONVINCING TESTIMONIES",
+  "wer": 0.05172413793103448,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 55,
+  "reference_words": 58,
+  "utterance_id": "5639-40744-0030",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

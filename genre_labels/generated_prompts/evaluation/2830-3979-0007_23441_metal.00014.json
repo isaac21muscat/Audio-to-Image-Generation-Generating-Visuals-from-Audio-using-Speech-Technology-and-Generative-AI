@@ -1,0 +1,14 @@
+{
+  "source_file": "2830-3979-0007_23441_metal.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits in a home circle, surrounded by books, with a friend in the process of preparing an addition of his Latin works. In the background, a person presses buttons on a device emitting a beep, while a radio or music system plays a hiphop song with a man dancing in the distance.",
+  "word_count": 54,
+  "clip_tokens": 63,
+  "fits_clip_limit": true
+}

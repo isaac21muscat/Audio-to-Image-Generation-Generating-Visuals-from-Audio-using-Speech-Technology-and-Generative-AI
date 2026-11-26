@@ -1,0 +1,14 @@
+{
+  "source_file": "1919-142785-0008_94213_metal.00053.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a kitchen, surrounded by a saucepan, a stove, and a kitchen island, with a wooden spoon and a lemon resting on the counter. A telephone sits on the kitchen island, with a cord plugged into it. In the background, a rock band performs on a dimly lit stage.",
+  "word_count": 52,
+  "clip_tokens": 66,
+  "fits_clip_limit": true
+}

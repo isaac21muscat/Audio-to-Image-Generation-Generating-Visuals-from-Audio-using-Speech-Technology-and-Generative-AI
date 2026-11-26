@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0013_1923_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Unless he could secure an engine of smoother running and more exactly government regularly than those available for his dynamo and lamp Edison realized that he would find it almost impossible to give a steady life",
+  "combined_file": "2300-131720-0013_1923_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "UNLESS HE COULD SECURE AN ENGINE OF SMOOTHER RUNNING AND MORE EXACTLY GOVERNED AND REGULATED THAN THOSE AVAILABLE FOR HIS DYNAMO AND LAMP EDISON REALIZED THAT HE WOULD FIND IT ALMOST IMPOSSIBLE TO GIVE A STEADY LIGHT",
+  "wer": 0.10810810810810811,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 37,
+  "utterance_id": "2300-131720-0013",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

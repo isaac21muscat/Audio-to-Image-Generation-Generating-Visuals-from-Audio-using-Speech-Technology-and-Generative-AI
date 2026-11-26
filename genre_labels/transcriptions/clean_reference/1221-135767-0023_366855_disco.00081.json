@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0023.flac",
+  "model": "Whisper base",
+  "transcription": "There were a few rose bushes, however, and a number of apple trees, probably the descendants of those planted by the Reverend Mr. Blackstone, the first settler of the peninsula, that half-mythological personage who rides through our early annals seated on the back of a bowl.",
+  "combined_file": "1221-135767-0023_366855_disco.00081.wav",
+  "condition": "clean",
+  "reference": "THERE WERE A FEW ROSE BUSHES HOWEVER AND A NUMBER OF APPLE TREES PROBABLY THE DESCENDANTS OF THOSE PLANTED BY THE REVEREND MISTER BLACKSTONE THE FIRST SETTLER OF THE PENINSULA THAT HALF MYTHOLOGICAL PERSONAGE WHO RIDES THROUGH OUR EARLY ANNALS SEATED ON THE BACK OF A BULL",
+  "wer": 0.02127659574468085,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 47,
+  "utterance_id": "1221-135767-0023",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

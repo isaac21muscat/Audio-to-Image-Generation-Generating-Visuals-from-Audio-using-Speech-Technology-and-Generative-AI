@@ -1,0 +1,14 @@
+{
+  "source_file": "1988-148538-0005_238561_rock.00046.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, cluttered room with a single bed and a bedside table, a small alarm clock sits on the table, its digital display glowing softly, as a person lies in bed, reading a book.",
+  "word_count": 35,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

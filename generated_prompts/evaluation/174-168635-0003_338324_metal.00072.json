@@ -1,0 +1,14 @@
+{
+  "source_file": "174-168635-0003_338324_metal.00072.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, war-torn landscape with a lone figure, likely a soldier, standing amidst the ruins, with a distant artillery fire and a faint sound of a machine gun in the background, set against a backdrop of a rocky, barren terrain.",
+  "word_count": 41,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

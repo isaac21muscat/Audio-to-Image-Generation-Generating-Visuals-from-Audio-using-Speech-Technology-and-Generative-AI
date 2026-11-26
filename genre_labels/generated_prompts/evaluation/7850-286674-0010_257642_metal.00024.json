@@ -1,0 +1,14 @@
+{
+  "source_file": "7850-286674-0010_257642_metal.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dragon with a long, jaded arm-like face and tweezers on it stands amidst a scene of destruction, with shards of glass and broken objects scattered around, as if a nearby window has shattered.",
+  "word_count": 34,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "7176-92135-0040_398608_metal.00021.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A gentleman with a telescope in the upper circle stands in a room with a tray, an empty teapot, and a cup painted brown inside. A dog sits nearby, looking up at the gentleman. The room is dimly lit, with a subtle background of a hiphop-inspired cityscape.",
+  "word_count": 47,
+  "clip_tokens": 59,
+  "fits_clip_limit": true
+}

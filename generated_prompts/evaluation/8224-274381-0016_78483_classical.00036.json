@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274381-0016_78483_classical.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, 17th-century-style study with a wooden desk, leather-bound books, and a single, flickering candle. In the center, a stern-looking gentleman sits, quill in hand, surrounded by papers and a faintly audible sound of a shattering glass, a breaking object, and a distant thunk.",
+  "word_count": 45,
+  "clip_tokens": 74,
+  "fits_clip_limit": true
+}

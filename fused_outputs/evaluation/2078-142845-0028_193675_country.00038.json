@@ -1,0 +1,44 @@
+{
+  "source_file": "2078-142845-0028_193675_country.00038.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Move it backwards and forwards until the bread is nicely colored. Then turn it and toast the other side. And do not place it so near the fire that it blackens.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.402964323759079,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.21521586179733276,
+    "entropy": 2.7710354386441454,
+    "all_scores": {
+      "hiphop": 0.21521586179733276,
+      "reggae": 0.19915466010570526,
+      "rock": 0.17699190974235535,
+      "blues": 0.16509167850017548,
+      "disco": 0.10483072698116302,
+      "country": 0.08088447898626328,
+      "metal": 0.0364551767706871,
+      "pop": 0.010728095658123493,
+      "jazz": 0.005861835554242134,
+      "classical": 0.004785607568919659
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134686-0012_34261_disco.00010.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.1119
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Door",
+    "Knock",
+    "Wood"
+  ]
+}

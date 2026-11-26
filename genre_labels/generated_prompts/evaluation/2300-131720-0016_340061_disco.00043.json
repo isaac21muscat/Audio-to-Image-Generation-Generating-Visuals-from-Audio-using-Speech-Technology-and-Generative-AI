@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0016_340061_disco.00043.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A vintage ship engine, with a dimly lit control room in the background, stands on a docked vessel, surrounded by a faintly visible cityscape at dusk.",
+  "word_count": 26,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

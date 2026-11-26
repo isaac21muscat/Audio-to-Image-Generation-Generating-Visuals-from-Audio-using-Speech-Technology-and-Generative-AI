@@ -1,0 +1,20 @@
+{
+  "source_file": "908-31957-0022_181904_blues.00082.wav",
+  "model": "Whisper base",
+  "transcription": "Then I, long tried by natural beings, received the comfort fast while budding. At the eyesight my program staff gave out green leaves with morning dew and fur.",
+  "combined_file": "908-31957-0022_181904_blues.00082.wav",
+  "condition": "evaluation",
+  "reference": "THEN I LONG TRIED BY NATURAL ILLS RECEIVED THE COMFORT FAST WHILE BUDDING AT THY SIGHT MY PILGRIM'S STAFF GAVE OUT GREEN LEAVES WITH MORNING DEWS IMPEARLED",
+  "wer": 0.2857142857142857,
+  "substitutions": 6,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 21,
+  "reference_words": 28,
+  "utterance_id": "908-31957-0022",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

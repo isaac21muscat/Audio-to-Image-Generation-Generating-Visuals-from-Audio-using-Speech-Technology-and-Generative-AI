@@ -1,0 +1,14 @@
+{
+  "source_file": "2094-142345-0014_222763_metal.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A Victorian-era housemate, Mrs. Poiser, scolds Molly in a dimly lit, cluttered room with a broken glass on a worn wooden table, amidst the sound of a person clinking dishes in the background.",
+  "word_count": 33,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

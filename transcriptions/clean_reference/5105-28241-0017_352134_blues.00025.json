@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28241-0017.flac",
+  "model": "Whisper base",
+  "transcription": "After pondering a while, he said, if we were farther away, I should expect to find a depth of two or three hundred fathoms instead of five fathoms. Five fathoms!",
+  "combined_file": "5105-28241-0017_352134_blues.00025.wav",
+  "condition": "clean",
+  "reference": "AFTER PONDERING AWHILE HE SAID IF WE WERE FARTHER AWAY I SHOULD EXPECT TO FIND A DEPTH OF TWO OR THREE HUNDRED FATHOMS INSTEAD OF FIVE FATHOMS FIVE FATHOMS",
+  "wer": 0.07142857142857142,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 27,
+  "reference_words": 28,
+  "utterance_id": "5105-28241-0017",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

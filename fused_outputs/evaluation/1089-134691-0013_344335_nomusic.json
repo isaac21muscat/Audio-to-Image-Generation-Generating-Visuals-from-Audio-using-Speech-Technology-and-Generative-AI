@@ -1,0 +1,45 @@
+{
+  "source_file": "1089-134691-0013_344335_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Idol and imbitering, finally, to argue against his own dispassionate certitude, that the commandment of love bait us not to love our neighbor as ourselves with the same amount and intensity of love, but to love him as ourselves with the same kind of love.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Burping, eructation",
+      "Clicking"
+    ],
+    "detections": [
+      {
+        "label": "Burping, eructation",
+        "score": 0.869
+      },
+      {
+        "label": "Clicking",
+        "score": 0.4619
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0033969179106255374,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

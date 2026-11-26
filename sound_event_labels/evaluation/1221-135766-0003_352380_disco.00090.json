@@ -1,0 +1,12 @@
+{
+  "source_file": "1221-135766-0003_352380_disco.00090.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Door",
+    "Slam"
+  ]
+}

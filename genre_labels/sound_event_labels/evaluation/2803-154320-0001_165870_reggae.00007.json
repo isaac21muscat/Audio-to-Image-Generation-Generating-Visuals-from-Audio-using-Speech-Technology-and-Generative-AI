@@ -1,0 +1,33 @@
+{
+  "source_file": "2803-154320-0001_165870_reggae.00007.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frying (food)",
+      "score": 0.1429
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.1398
+    },
+    {
+      "label": "Water",
+      "score": 0.1254
+    },
+    {
+      "label": "Pour",
+      "score": 0.1029
+    }
+  ],
+  "keywords": [
+    "Frying (food)",
+    "Sizzle",
+    "Water",
+    "Pour"
+  ],
+  "reference": [
+    "Crackle"
+  ]
+}

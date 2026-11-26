@@ -1,0 +1,65 @@
+{
+  "source_file": "7729-102255-0037_419999_pop.00009.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Half an hour later, turning a deaf ear to all remonstrants, he gave the proprietors until five o'clock to remove their families and personal property from the free state hotel.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.3894
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.1933
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.1895
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1011
+      }
+    ],
+    "keywords": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43859925866127014,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6875205636024475,
+    "entropy": 1.6863566916771902,
+    "all_scores": {
+      "metal": 0.6875205636024475,
+      "hiphop": 0.13859839737415314,
+      "rock": 0.0437413789331913,
+      "blues": 0.038105081766843796,
+      "classical": 0.027689704671502113,
+      "country": 0.01855403557419777,
+      "disco": 0.017439257353544235,
+      "pop": 0.009913323447108269,
+      "jazz": 0.009779080748558044,
+      "reggae": 0.008659183979034424
+    }
+  }
+}

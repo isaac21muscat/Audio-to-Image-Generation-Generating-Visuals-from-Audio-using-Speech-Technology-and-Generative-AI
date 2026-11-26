@@ -1,0 +1,44 @@
+{
+  "source_file": "1272-128104-0004_185226_disco.00090.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Lynille's pictures are a sort of up guards and atom paintings and Mason's exquisite ittles are as national as a jingo poem. Mr. Burke Foster's landscapes smile at one much in the same way that Mr. Carker used to flash his teeth and Mr. John Collier gives his sitter a cheerful slap from the back before he says like a shan, who in a Turkish bath. Next man!",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.6076638201872507,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "blues",
+    "confidence": 0.36628884077072144,
+    "entropy": 2.134504845420537,
+    "all_scores": {
+      "blues": 0.36628884077072144,
+      "reggae": 0.3078867197036743,
+      "hiphop": 0.22057771682739258,
+      "disco": 0.03156733140349388,
+      "country": 0.02370329201221466,
+      "rock": 0.02323635295033455,
+      "jazz": 0.011408151127398014,
+      "metal": 0.008423557505011559,
+      "pop": 0.0039827278815209866,
+      "classical": 0.0029253459069877863
+    }
+  }
+}

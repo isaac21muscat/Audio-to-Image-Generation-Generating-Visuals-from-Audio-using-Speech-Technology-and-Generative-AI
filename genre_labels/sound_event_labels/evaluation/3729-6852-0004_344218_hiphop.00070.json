@@ -1,0 +1,29 @@
+{
+  "source_file": "3729-6852-0004_344218_hiphop.00070.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2402
+    },
+    {
+      "label": "Car",
+      "score": 0.1773
+    },
+    {
+      "label": "Skateboard",
+      "score": 0.1759
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car",
+    "Skateboard"
+  ],
+  "reference": [
+    "Door",
+    "Sliding door"
+  ]
+}

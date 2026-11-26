@@ -1,0 +1,61 @@
+{
+  "source_file": "3729-6852-0001_86324_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Without saying it positively, she made me understand that being herself an illustrious member of the Republic of Letters, she was well aware that she was speaking to an insect.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Breaking",
+      "Shatter",
+      "Chink, clink"
+    ],
+    "detections": [
+      {
+        "label": "Breaking",
+        "score": 0.3608
+      },
+      {
+        "label": "Shatter",
+        "score": 0.25
+      },
+      {
+        "label": "Chink, clink",
+        "score": 0.1008
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.25376148025194806,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.9150579571723938,
+    "entropy": 0.6565526961446164,
+    "all_scores": {
+      "hiphop": 0.9150579571723938,
+      "reggae": 0.02837696671485901,
+      "disco": 0.014563020318746567,
+      "metal": 0.010741380043327808,
+      "blues": 0.008718296885490417,
+      "rock": 0.005818844772875309,
+      "country": 0.005180861800909042,
+      "jazz": 0.004748593550175428,
+      "pop": 0.003975467290729284,
+      "classical": 0.0028186561539769173
+    }
+  }
+}

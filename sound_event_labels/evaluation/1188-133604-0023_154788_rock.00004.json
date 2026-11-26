@@ -1,0 +1,38 @@
+{
+  "source_file": "1188-133604-0023_154788_rock.00004.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toilet flush",
+      "score": 0.8446
+    },
+    {
+      "label": "Water",
+      "score": 0.3934
+    },
+    {
+      "label": "Pour",
+      "score": 0.2438
+    },
+    {
+      "label": "Liquid",
+      "score": 0.1431
+    }
+  ],
+  "keywords": [
+    "Toilet flush",
+    "Water",
+    "Pour",
+    "Liquid"
+  ],
+  "reference": [
+    "Gurgling",
+    "Liquid",
+    "Pour",
+    "Toilet flush",
+    "Trickle, dribble",
+    "Water"
+  ]
+}

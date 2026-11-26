@@ -1,0 +1,47 @@
+{
+  "source_file": "3729-6852-0040_347407_jazz.00014.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Water",
+      "score": 0.3934
+    },
+    {
+      "label": "Water tap, faucet",
+      "score": 0.2735
+    },
+    {
+      "label": "Sink (filling or washing)",
+      "score": 0.2549
+    },
+    {
+      "label": "Liquid",
+      "score": 0.1889
+    },
+    {
+      "label": "Drip",
+      "score": 0.117
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.111
+    }
+  ],
+  "keywords": [
+    "Water",
+    "Water tap, faucet",
+    "Sink (filling or washing)",
+    "Liquid",
+    "Drip",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Liquid",
+    "Pour",
+    "Stream",
+    "Trickle, dribble",
+    "Water"
+  ]
+}

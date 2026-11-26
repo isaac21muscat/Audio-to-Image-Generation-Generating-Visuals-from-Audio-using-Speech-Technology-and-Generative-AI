@@ -1,0 +1,56 @@
+{
+  "source_file": "3576-138058-0028_413451_metal.00021.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Quaddea told him she meant to go to a monastery of which an antipers was a base where she intended to pass her life with a better and everlasting spouse.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Door",
+      "Sliding door"
+    ],
+    "detections": [
+      {
+        "label": "Door",
+        "score": 0.1822
+      },
+      {
+        "label": "Sliding door",
+        "score": 0.1033
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4066602687040965,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.686260461807251,
+    "entropy": 1.6306569440030736,
+    "all_scores": {
+      "hiphop": 0.686260461807251,
+      "metal": 0.16188357770442963,
+      "disco": 0.039970871061086655,
+      "rock": 0.02663380652666092,
+      "reggae": 0.026125632226467133,
+      "blues": 0.022289449349045753,
+      "jazz": 0.01234437432140112,
+      "pop": 0.009049843065440655,
+      "country": 0.00836199801415205,
+      "classical": 0.007080001290887594
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0044_411933_blues.00007.wav",
+  "model": "Whisper base",
+  "transcription": "It will be well for you. You join not with those who instead of kites fly falcons. Instead of obeying the last words of the great cloud shepherd, to feed his sheep, live the lives, how much less than vanity, of the war wolf and the gear eagle.",
+  "combined_file": "1188-133604-0044_411933_blues.00007.wav",
+  "condition": "evaluation",
+  "reference": "IT WILL BE WELL FOR YOU IF YOU JOIN NOT WITH THOSE WHO INSTEAD OF KITES FLY FALCONS WHO INSTEAD OF OBEYING THE LAST WORDS OF THE GREAT CLOUD SHEPHERD TO FEED HIS SHEEP LIVE THE LIVES HOW MUCH LESS THAN VANITY OF THE WAR WOLF AND THE GIER EAGLE",
+  "wer": 0.06,
+  "substitutions": 1,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 50,
+  "utterance_id": "1188-133604-0044",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0033.flac",
+  "model": "Whisper base",
+  "transcription": "At this instant, one or two of those squires who were posted as sentinels on the roads to watch who came along them and report what passed to their chief came up and said, Senior, there is a great troop of people not far off coming along the road to Barcelona.",
+  "combined_file": "3576-138058-0033_342656_hiphop.00093.wav",
+  "condition": "clean",
+  "reference": "AT THIS INSTANT ONE OR TWO OF THOSE SQUIRES WHO WERE POSTED AS SENTINELS ON THE ROADS TO WATCH WHO CAME ALONG THEM AND REPORT WHAT PASSED TO THEIR CHIEF CAME UP AND SAID SENOR THERE IS A GREAT TROOP OF PEOPLE NOT FAR OFF COMING ALONG THE ROAD TO BARCELONA",
+  "wer": 0.0196078431372549,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 50,
+  "reference_words": 51,
+  "utterance_id": "3576-138058-0033",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

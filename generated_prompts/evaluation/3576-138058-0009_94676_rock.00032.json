@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0009_94676_rock.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval knight, Don Quixote, stands in a desolate landscape, surrounded by a distant highway and a lone vehicle, under a grey sky with a hint of a rocky outcropping in the background.",
+  "word_count": 33,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

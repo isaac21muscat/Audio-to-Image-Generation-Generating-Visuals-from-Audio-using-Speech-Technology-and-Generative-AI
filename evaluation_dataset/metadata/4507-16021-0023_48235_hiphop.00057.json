@@ -1,0 +1,48 @@
+{
+  "combined_file": "4507-16021-0023_48235_hiphop.00057.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "4507-16021-0023.flac",
+    "ground_truth_transcription": "THE SUGAR MANUFACTURER WHO SAYS LOAF CLARIFIED LUMPS BASTARD COMMON BURNT THIS HONEST MANUFACTURER TALKS SLANG"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "48235.wav",
+    "ground_truth_labels": [
+      "Cutlery_and_silverware",
+      "Chink_and_clink",
+      "Domestic_sounds_and_home_sounds",
+      "Glass"
+    ],
+    "ground_truth_mids": [
+      "/m/023pjk",
+      "/m/07q7njn",
+      "/t/dd00071",
+      "/m/039jq"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00057.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 12.07,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.521,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.65
+  }
+}

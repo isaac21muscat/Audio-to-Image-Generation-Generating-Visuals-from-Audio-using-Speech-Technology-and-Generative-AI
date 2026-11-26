@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0040_250386_blues.00082.wav",
+  "model": "Whisper base",
+  "transcription": "In this incident, contrasting the creative and the destructive spirit of the factions, the immigrant aid society of Massachusetts finds its most honorable and triumphant vindication.",
+  "combined_file": "7729-102255-0040_250386_blues.00082.wav",
+  "condition": "evaluation",
+  "reference": "IN THIS INCIDENT CONTRASTING THE CREATIVE AND THE DESTRUCTIVE SPIRIT OF THE FACTIONS THE EMIGRANT AID SOCIETY OF MASSACHUSETTS FINDS ITS MOST HONORABLE AND TRIUMPHANT VINDICATION",
+  "wer": 0.038461538461538464,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 26,
+  "utterance_id": "7729-102255-0040",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

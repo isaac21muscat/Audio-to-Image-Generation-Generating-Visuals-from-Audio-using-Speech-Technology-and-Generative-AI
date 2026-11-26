@@ -1,0 +1,44 @@
+{
+  "source_file": "777-126732-0016_188629_metal.00065.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Ratchet, pawl",
+      "score": 0.8868
+    },
+    {
+      "label": "Mechanisms",
+      "score": 0.7709
+    },
+    {
+      "label": "Drill",
+      "score": 0.5079
+    },
+    {
+      "label": "Gears",
+      "score": 0.3965
+    },
+    {
+      "label": "Power tool",
+      "score": 0.2471
+    },
+    {
+      "label": "Tools",
+      "score": 0.2433
+    }
+  ],
+  "keywords": [
+    "Ratchet, pawl",
+    "Mechanisms",
+    "Drill",
+    "Gears",
+    "Power tool",
+    "Tools"
+  ],
+  "reference": [
+    "Camera",
+    "Mechanisms"
+  ]
+}

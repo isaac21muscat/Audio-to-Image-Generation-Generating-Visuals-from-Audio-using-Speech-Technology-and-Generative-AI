@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0024.flac",
+  "model": "Whisper base",
+  "transcription": "On perceiving this, Claudia, when she had convinced herself that her beloved husband was no more, rent the air with her size, and made the heavens ring with her lamentations. She tore her hair and scattered it to the winds. She beat her face with her hands and showed all the signs of grief and sorrow that could be conceived to come from an afflicted heart.",
+  "combined_file": "3576-138058-0024_325318_classical.00000.wav",
+  "condition": "clean",
+  "reference": "ON PERCEIVING THIS CLAUDIA WHEN SHE HAD CONVINCED HERSELF THAT HER BELOVED HUSBAND WAS NO MORE RENT THE AIR WITH HER SIGHS AND MADE THE HEAVENS RING WITH HER LAMENTATIONS SHE TORE HER HAIR AND SCATTERED IT TO THE WINDS SHE BEAT HER FACE WITH HER HANDS AND SHOWED ALL THE SIGNS OF GRIEF AND SORROW THAT COULD BE CONCEIVED TO COME FROM AN AFFLICTED HEART",
+  "wer": 0.015151515151515152,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 65,
+  "reference_words": 66,
+  "utterance_id": "3576-138058-0024",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

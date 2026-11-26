@@ -1,0 +1,20 @@
+{
+  "source_file": "3575-170457-0046.flac",
+  "model": "Whisper base",
+  "transcription": "A good neighbor of the Brontes, a clever, intelligent Yorkshire woman who keeps a drug as shop and haw worth. From her occupation, her experience and excellent sense holds the position of village doctrine and nurse, and as such has been a friend in many a time of trial and sickness and death in the household's round. Told me a characteristic little incident connected with Tabby's fractured leg.",
+  "combined_file": "3575-170457-0046_404126_nomusic.wav",
+  "condition": "clean",
+  "reference": "A GOOD NEIGHBOUR OF THE BRONTES A CLEVER INTELLIGENT YORKSHIRE WOMAN WHO KEEPS A DRUGGIST'S SHOP IN HAWORTH AND FROM HER OCCUPATION HER EXPERIENCE AND EXCELLENT SENSE HOLDS THE POSITION OF VILLAGE DOCTRESS AND NURSE AND AS SUCH HAS BEEN A FRIEND IN MANY A TIME OF TRIAL AND SICKNESS AND DEATH IN THE HOUSEHOLDS ROUND TOLD ME A CHARACTERISTIC LITTLE INCIDENT CONNECTED WITH TABBY'S FRACTURED LEG",
+  "wer": 0.11594202898550725,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 62,
+  "reference_words": 69,
+  "utterance_id": "3575-170457-0046",
+  "speaker_id": "3575",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

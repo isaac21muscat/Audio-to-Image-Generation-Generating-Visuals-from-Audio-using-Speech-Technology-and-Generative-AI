@@ -1,0 +1,51 @@
+{
+  "source_file": "8463-287645-0005_223279_reggae.00040.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A few years back, one of their slaves, a coachman, was kept on the coachbox one cold night when they were out at a ball until he became almost frozen to death. In fact, he did die in the infirmary from the effects of the frost about one week after.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Waves, surf"
+    ],
+    "detections": [
+      {
+        "label": "Waves, surf",
+        "score": 0.1063
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.3260791879147291,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.4068022668361664,
+    "entropy": 2.577214506677275,
+    "all_scores": {
+      "rock": 0.4068022668361664,
+      "country": 0.1640007197856903,
+      "reggae": 0.10906700789928436,
+      "disco": 0.09681779891252518,
+      "hiphop": 0.08569216728210449,
+      "blues": 0.07489294558763504,
+      "metal": 0.026789763942360878,
+      "pop": 0.02035306952893734,
+      "jazz": 0.009224293753504753,
+      "classical": 0.006359877996146679
+    }
+  }
+}

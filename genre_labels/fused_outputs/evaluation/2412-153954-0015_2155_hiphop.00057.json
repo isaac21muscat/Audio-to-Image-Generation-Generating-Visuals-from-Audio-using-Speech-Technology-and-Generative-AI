@@ -1,0 +1,60 @@
+{
+  "source_file": "2412-153954-0015_2155_hiphop.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The vise that I found myself taken before the chief magistrate and by his orders was placed in an apartment with two other people. So we're the first I had seen looking anything but well in handsome.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sizzle",
+        "score": 0.634
+      },
+      {
+        "label": "Frying (food)",
+        "score": 0.4654
+      },
+      {
+        "label": "Stir",
+        "score": 0.2534
+      }
+    ],
+    "keywords": [
+      "Sizzle",
+      "Frying (food)",
+      "Stir"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4468687375386556,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8742560148239136,
+    "entropy": 0.9064366413855258,
+    "all_scores": {
+      "hiphop": 0.8742560148239136,
+      "reggae": 0.03232956305146217,
+      "jazz": 0.022790327668190002,
+      "blues": 0.0192298274487257,
+      "metal": 0.016992930322885513,
+      "disco": 0.012909813784062862,
+      "country": 0.005578137934207916,
+      "rock": 0.005522902123630047,
+      "pop": 0.005442779045552015,
+      "classical": 0.004947690758854151
+    }
+  }
+}

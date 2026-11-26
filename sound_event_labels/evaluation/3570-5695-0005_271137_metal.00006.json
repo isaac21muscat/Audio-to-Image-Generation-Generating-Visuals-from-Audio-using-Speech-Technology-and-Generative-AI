@@ -1,0 +1,12 @@
+{
+  "source_file": "3570-5695-0005_271137_metal.00006.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Hammer",
+    "Tools"
+  ]
+}

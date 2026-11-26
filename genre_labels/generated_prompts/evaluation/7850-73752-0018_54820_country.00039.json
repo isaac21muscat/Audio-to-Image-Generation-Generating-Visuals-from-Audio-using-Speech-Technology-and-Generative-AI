@@ -1,0 +1,14 @@
+{
+  "source_file": "7850-73752-0018_54820_country.00039.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty forest glade with a lone figure sitting on a tree stump, surrounded by a few birds perched on branches, one whistling softly in the distance.",
+  "word_count": 28,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "1284-1181-0006_154777_metal.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

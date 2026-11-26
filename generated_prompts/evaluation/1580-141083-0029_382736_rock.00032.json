@@ -1,0 +1,14 @@
+{
+  "source_file": "1580-141083-0029_382736_rock.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sheep grazes in a rugged, rocky landscape under a grey sky, with a distant figure in a hurry fleeing in the background, amidst scattered papers.",
+  "word_count": 26,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

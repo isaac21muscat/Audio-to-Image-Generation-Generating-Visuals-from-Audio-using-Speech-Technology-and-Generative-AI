@@ -1,0 +1,34 @@
+{
+  "source_file": "672-122797-0002_232357_rock.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rain on surface",
+      "score": 0.2401
+    },
+    {
+      "label": "Rain",
+      "score": 0.2321
+    },
+    {
+      "label": "Raindrop",
+      "score": 0.1938
+    },
+    {
+      "label": "Stream",
+      "score": 0.129
+    }
+  ],
+  "keywords": [
+    "Rain on surface",
+    "Rain",
+    "Raindrop",
+    "Stream"
+  ],
+  "reference": [
+    "Rain",
+    "Water"
+  ]
+}

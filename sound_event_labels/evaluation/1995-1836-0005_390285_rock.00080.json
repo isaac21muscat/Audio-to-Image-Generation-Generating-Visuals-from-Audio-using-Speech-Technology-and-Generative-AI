@@ -1,0 +1,15 @@
+{
+  "source_file": "1995-1836-0005_390285_rock.00080.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Animal",
+    "Cricket",
+    "Insect",
+    "Water",
+    "Wild animals"
+  ]
+}

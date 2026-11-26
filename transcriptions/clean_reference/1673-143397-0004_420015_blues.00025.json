@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143397-0004.flac",
+  "model": "Whisper base",
+  "transcription": "Oresti is complained, but his just complaints were too quickly forgotten by the ministers of theodosius, and too deeply remembered by a priest who affected to pardon and continued to hate the prefective Egypt.",
+  "combined_file": "1673-143397-0004_420015_blues.00025.wav",
+  "condition": "clean",
+  "reference": "ORESTES COMPLAINED BUT HIS JUST COMPLAINTS WERE TOO QUICKLY FORGOTTEN BY THE MINISTERS OF THEODOSIUS AND TOO DEEPLY REMEMBERED BY A PRIEST WHO AFFECTED TO PARDON AND CONTINUED TO HATE THE PRAEFECT OF EGYPT",
+  "wer": 0.11764705882352941,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 31,
+  "reference_words": 34,
+  "utterance_id": "1673-143397-0004",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

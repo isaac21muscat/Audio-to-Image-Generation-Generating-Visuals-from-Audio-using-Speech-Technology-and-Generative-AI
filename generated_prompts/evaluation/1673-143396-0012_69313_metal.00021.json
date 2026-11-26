@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0012_69313_metal.00021.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a distant vehicle on a road, set against a backdrop of rolling hills and a clear blue sky, with a subtle hint of a rock band performing in the distance.",
+  "word_count": 34,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

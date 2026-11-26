@@ -1,0 +1,43 @@
+{
+  "source_file": "1089-134691-0021_325952_country.00085.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Their diving stone poised on its rude supports and rocking under their plunges and the rough humed stones of the sloping breakwater over which they scrambled in their horse play, and was cleaned with cold wet luster.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.49860186378161114,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.6208515763282776,
+    "entropy": 1.697850833585421,
+    "all_scores": {
+      "country": 0.6208515763282776,
+      "blues": 0.18887561559677124,
+      "rock": 0.11852308362722397,
+      "reggae": 0.026421405375003815,
+      "hiphop": 0.015013332478702068,
+      "pop": 0.0073324646800756454,
+      "classical": 0.006472522392868996,
+      "metal": 0.006430408451706171,
+      "disco": 0.0058230627328157425,
+      "jazz": 0.004256521351635456
+    }
+  }
+}

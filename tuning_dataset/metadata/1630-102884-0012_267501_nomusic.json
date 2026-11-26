@@ -1,0 +1,38 @@
+{
+  "combined_file": "1630-102884-0012_267501_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "1630-102884-0012.flac",
+    "ground_truth_transcription": "BY SQUEEZING HUMAN BEINGS IN THE GRIP OF AN INELASTIC SYSTEM AND FORCIBLY HOLDING THEM FIXED WE HAVE IGNORED THE LAWS OF LIFE AND GROWTH"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "267501.wav",
+    "ground_truth_labels": [
+      "Writing",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/081rb",
+      "/t/dd00071"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.695,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 3.83,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

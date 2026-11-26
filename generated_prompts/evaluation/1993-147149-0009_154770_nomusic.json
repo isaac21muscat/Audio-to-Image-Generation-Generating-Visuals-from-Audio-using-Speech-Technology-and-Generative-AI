@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0009_154770_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A father gently carries his sleeping son upstairs in a small, dimly lit room, surrounded by the quiet of a peaceful night.",
+  "word_count": 22,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

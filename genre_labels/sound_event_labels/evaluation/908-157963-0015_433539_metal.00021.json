@@ -1,0 +1,21 @@
+{
+  "source_file": "908-157963-0015_433539_metal.00021.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chink, clink",
+      "score": 0.5036
+    }
+  ],
+  "keywords": [
+    "Chink, clink"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Cutlery, silverware",
+    "Dishes, pots, and pans",
+    "Glass"
+  ]
+}

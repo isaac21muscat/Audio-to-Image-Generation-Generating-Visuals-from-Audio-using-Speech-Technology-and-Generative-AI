@@ -1,0 +1,23 @@
+{
+  "source_file": "1188-133604-0019_383895_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Clicking",
+      "score": 0.4241
+    },
+    {
+      "label": "Computer keyboard",
+      "score": 0.1012
+    }
+  ],
+  "keywords": [
+    "Clicking",
+    "Computer keyboard"
+  ],
+  "reference": [
+    "Fart"
+  ]
+}

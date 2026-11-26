@@ -1,0 +1,31 @@
+{
+  "source_file": "5338-24615-0014_85760_blues.00055.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "genre",
+  "music_presence": 0.30014394720395404,
+  "music_detected": true,
+  "top_genre": "blues",
+  "raw_top_genre": "blues",
+  "confidence": 0.43208029866218567,
+  "entropy": 2.089046161187568,
+  "all_scores": {
+    "blues": 0.43208029866218567,
+    "reggae": 0.29422277212142944,
+    "hiphop": 0.14794690907001495,
+    "jazz": 0.06487255543470383,
+    "country": 0.01865089312195778,
+    "disco": 0.017255859449505806,
+    "rock": 0.013875145465135574,
+    "pop": 0.004981182981282473,
+    "metal": 0.003761742962524295,
+    "classical": 0.0023527536541223526
+  },
+  "true_is_music": true,
+  "true_genre": "blues"
+}

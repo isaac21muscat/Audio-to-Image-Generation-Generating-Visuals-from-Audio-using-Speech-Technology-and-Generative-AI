@@ -1,0 +1,14 @@
+{
+  "source_file": "1272-128104-0011_403889_hiphop.00039.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a bird perched on a branch, surrounded by lush greenery, with a subtle hint of a hiphop-inspired cityscape in the distance, featuring a few buildings and a streetlamp.",
+  "word_count": 32,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

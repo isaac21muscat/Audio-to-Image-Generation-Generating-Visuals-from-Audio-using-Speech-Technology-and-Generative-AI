@@ -1,0 +1,36 @@
+{
+  "source_file": "6829-68771-0012_337435_rock.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frog",
+      "score": 0.7682
+    },
+    {
+      "label": "Croak",
+      "score": 0.6009
+    },
+    {
+      "label": "Insect",
+      "score": 0.1768
+    },
+    {
+      "label": "Cricket",
+      "score": 0.1442
+    }
+  ],
+  "keywords": [
+    "Frog",
+    "Croak",
+    "Insect",
+    "Cricket"
+  ],
+  "reference": [
+    "Animal",
+    "Cricket",
+    "Insect",
+    "Wild animals"
+  ]
+}

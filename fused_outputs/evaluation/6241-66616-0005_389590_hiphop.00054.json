@@ -1,0 +1,44 @@
+{
+  "source_file": "6241-66616-0005_389590_hiphop.00054.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "From that hour, dated one of the most sangrenary feuds in the history of the great trading company. A feud which, as we shall see, was destined to live even under the second generation.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4708116054534912,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8536589741706848,
+    "entropy": 0.9174847022353111,
+    "all_scores": {
+      "hiphop": 0.8536589741706848,
+      "reggae": 0.07810202986001968,
+      "blues": 0.02442711405456066,
+      "disco": 0.016410861164331436,
+      "jazz": 0.010009841993451118,
+      "metal": 0.004743447061628103,
+      "rock": 0.004393607843667269,
+      "country": 0.003895378205925226,
+      "pop": 0.0023800141643732786,
+      "classical": 0.0019787666387856007
+    }
+  }
+}

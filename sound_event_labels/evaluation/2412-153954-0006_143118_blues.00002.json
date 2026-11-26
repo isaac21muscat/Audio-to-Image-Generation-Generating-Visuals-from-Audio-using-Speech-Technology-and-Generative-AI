@@ -1,0 +1,21 @@
+{
+  "source_file": "2412-153954-0006_143118_blues.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1186
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Animal",
+    "Buzz",
+    "Insect",
+    "Wild animals"
+  ]
+}

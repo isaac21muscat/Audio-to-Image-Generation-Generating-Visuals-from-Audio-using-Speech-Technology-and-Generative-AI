@@ -1,0 +1,55 @@
+{
+  "source_file": "7127-75947-0009_271655_metal.00006.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A quarter of an hour afterwards, he returned to the theater. But it will be readily believed that it was only a powerful effort of reason over his great excitement that enabled him to go back. Or perhaps, who or love is thus strangely constituted, he found it impossible even to remain much longer separated from the presence of one who had broken his heart.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.5504
+      },
+      {
+        "label": "Doorbell",
+        "score": 0.1742
+      }
+    ],
+    "keywords": [
+      "Chink, clink",
+      "Doorbell"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3941878179709117,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.4326729476451874,
+    "entropy": 2.2511356612794784,
+    "all_scores": {
+      "blues": 0.4326729476451874,
+      "country": 0.20785033702850342,
+      "hiphop": 0.19134345650672913,
+      "reggae": 0.0736904963850975,
+      "rock": 0.046315524727106094,
+      "jazz": 0.013249542564153671,
+      "metal": 0.01255313865840435,
+      "disco": 0.010885017924010754,
+      "pop": 0.006225586868822575,
+      "classical": 0.005213992204517126
+    }
+  }
+}

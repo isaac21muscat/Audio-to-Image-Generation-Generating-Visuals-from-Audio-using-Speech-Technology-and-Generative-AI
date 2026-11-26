@@ -1,0 +1,20 @@
+{
+  "source_file": "8224-274381-0010.flac",
+  "model": "Whisper base",
+  "transcription": "By a quick and unexpected march, Montrose hastened to Innerlocchi and presented himself in order of battle before the surprised but not frightened covenenters.",
+  "combined_file": "8224-274381-0010_322614_metal.00036.wav",
+  "condition": "clean",
+  "reference": "BY A QUICK AND UNEXPECTED MARCH MONTROSE HASTENED TO INNERLOCHY AND PRESENTED HIMSELF IN ORDER OF BATTLE BEFORE THE SURPRISED BUT NOT AFFRIGHTENED COVENANTERS",
+  "wer": 0.125,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 24,
+  "utterance_id": "8224-274381-0010",
+  "speaker_id": "8224",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0004_406587_disco.00046.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A hare leaps over a small tree in a snowy winter landscape, with a water tap or faucet in the background, pouring water into a sink.",
+  "word_count": 26,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

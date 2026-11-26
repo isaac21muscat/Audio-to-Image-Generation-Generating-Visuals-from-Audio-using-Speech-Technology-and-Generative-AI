@@ -1,0 +1,20 @@
+{
+  "source_file": "2277-149897-0022.flac",
+  "model": "Whisper base",
+  "transcription": "All day, the bar being closed, Hebrew did alone. Shut out from home, from the excitement of his resort, from Carrie, and without the ability to alter his condition, one Iota.",
+  "combined_file": "2277-149897-0022_354023_hiphop.00068.wav",
+  "condition": "clean",
+  "reference": "ALL DAY THE BAR BEING CLOSED HE BROODED ALONE SHUT OUT FROM HOME FROM THE EXCITEMENT OF HIS RESORT FROM CARRIE AND WITHOUT THE ABILITY TO ALTER HIS CONDITION ONE IOTA",
+  "wer": 0.06451612903225806,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "2277-149897-0022",
+  "speaker_id": "2277",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

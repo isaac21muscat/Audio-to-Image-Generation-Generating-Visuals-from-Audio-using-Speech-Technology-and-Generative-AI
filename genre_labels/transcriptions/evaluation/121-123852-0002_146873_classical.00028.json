@@ -1,0 +1,20 @@
+{
+  "source_file": "121-123852-0002_146873_classical.00028.wav",
+  "model": "Whisper base",
+  "transcription": "No matter then, although my foot did stand upon the farthest earth removed from thee, for Nimble thought can jump both sea and land as soon as think the place where he would be. But ah...",
+  "combined_file": "121-123852-0002_146873_classical.00028.wav",
+  "condition": "evaluation",
+  "reference": "NO MATTER THEN ALTHOUGH MY FOOT DID STAND UPON THE FARTHEST EARTH REMOV'D FROM THEE FOR NIMBLE THOUGHT CAN JUMP BOTH SEA AND LAND AS SOON AS THINK THE PLACE WHERE HE WOULD BE BUT AH",
+  "wer": 0.08108108108108109,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "121-123852-0002",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

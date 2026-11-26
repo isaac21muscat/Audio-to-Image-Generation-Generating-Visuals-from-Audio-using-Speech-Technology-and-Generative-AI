@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-79730-0008_347944_hiphop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a quiet room, surrounded by books, with a door creaking open in the background, as a faint hip hop beat plays softly in the distance.",
+  "word_count": 29,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

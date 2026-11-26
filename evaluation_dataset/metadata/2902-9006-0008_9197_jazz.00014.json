@@ -1,0 +1,54 @@
+{
+  "combined_file": "2902-9006-0008_9197_jazz.00014.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2902-9006-0008.flac",
+    "ground_truth_transcription": "THEY BROUGHT BEFORE THE MINDS OF CHURCHMEN A THOUSAND NEW QUESTIONS WHICH MUST BE SOLVED UNLESS THE CHURCH WAS TO RELINQUISH FOR EVER HER CLAIMS AS THE GREAT TEACHER AND SATISFIER OF THE HUMAN SOUL"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "9197.wav",
+    "ground_truth_labels": [
+      "Idling",
+      "Motorcycle",
+      "Traffic_noise_and_roadway_noise",
+      "Accelerating_and_revving_and_vroom",
+      "Engine",
+      "Motor_vehicle_(road)",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/07pb8fc",
+      "/m/04_sv",
+      "/m/0btp2",
+      "/m/07q2z82",
+      "/m/02mk9",
+      "/m/012f08",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00014.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.08,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 18.879,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.387
+  }
+}

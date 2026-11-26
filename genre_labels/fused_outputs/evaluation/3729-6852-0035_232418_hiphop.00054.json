@@ -1,0 +1,50 @@
+{
+  "source_file": "3729-6852-0035_232418_hiphop.00054.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It seems to me, I replied, that such approval, such ratification of the opinion expressed by the king, the princes of the blood, etc. Is rather a proof of the affection felt for them by the nation, for the French carry that affection to such an extent that they believe them infallible. I'm gonna put some fries on the power of it. I'm gonna take you in, we're gonna go through stress. And that prevention from doing your best. Take a second to clean your head and don't get mad.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Bouncing",
+        "score": 0.1362
+      }
+    ],
+    "keywords": [
+      "Bouncing"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3451113800207774,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.4533800482749939,
+    "entropy": 1.6769350846056255,
+    "all_scores": {
+      "reggae": 0.4533800482749939,
+      "hiphop": 0.4230429530143738,
+      "blues": 0.05976481735706329,
+      "disco": 0.028262676671147346,
+      "jazz": 0.01736130379140377,
+      "rock": 0.006344653200358152,
+      "country": 0.00487533351406455,
+      "pop": 0.0026473484467715025,
+      "metal": 0.0024483315646648407,
+      "classical": 0.0018725055269896984
+    }
+  }
+}

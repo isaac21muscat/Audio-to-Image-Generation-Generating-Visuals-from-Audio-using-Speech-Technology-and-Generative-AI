@@ -1,0 +1,20 @@
+{
+  "source_file": "7976-105575-0013_410968_metal.00051.wav",
+  "model": "Whisper base",
+  "transcription": "When morning came the firing opens and for all that day the battle raged fiercely at the left and center left. We get in the worst of it too.",
+  "combined_file": "7976-105575-0013_410968_metal.00051.wav",
+  "condition": "evaluation",
+  "reference": "WHEN MORNING CAME THE FIRING OPENED AND FOR ALL THAT DAY THE BATTLE RAGED FIERCELY AT THE LEFT AND CENTER LEFT WE GETTING THE WORST OF IT TOO",
+  "wer": 0.10714285714285714,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 26,
+  "reference_words": 28,
+  "utterance_id": "7976-105575-0013",
+  "speaker_id": "7976",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,29 @@
+{
+  "source_file": "5895-34629-0026_170167_metal.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.6399
+    },
+    {
+      "label": "Machine gun",
+      "score": 0.5719
+    },
+    {
+      "label": "Fusillade",
+      "score": 0.1941
+    }
+  ],
+  "keywords": [
+    "Gunshot, gunfire",
+    "Machine gun",
+    "Fusillade"
+  ],
+  "reference": [
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

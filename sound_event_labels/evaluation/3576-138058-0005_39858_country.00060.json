@@ -1,0 +1,16 @@
+{
+  "source_file": "3576-138058-0005_39858_country.00060.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Gurgling",
+    "Liquid",
+    "Pour",
+    "Toilet flush",
+    "Trickle, dribble",
+    "Water"
+  ]
+}

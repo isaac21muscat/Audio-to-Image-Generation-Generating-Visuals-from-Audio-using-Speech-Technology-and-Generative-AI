@@ -1,0 +1,50 @@
+{
+  "source_file": "5536-43358-0002_366614_hiphop.00098.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was silent because all speech is of necessity feeble and imperfect. Therefore, the souls of my ancestors descend to God in wordless adoration.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.2274
+      }
+    ],
+    "keywords": [
+      "Skateboard"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4814825455347697,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8435116410255432,
+    "entropy": 1.0256770537671374,
+    "all_scores": {
+      "hiphop": 0.8435116410255432,
+      "reggae": 0.059062838554382324,
+      "blues": 0.03847754746675491,
+      "disco": 0.014394385740160942,
+      "metal": 0.012076403945684433,
+      "jazz": 0.010172839276492596,
+      "country": 0.008127753622829914,
+      "rock": 0.007483610417693853,
+      "pop": 0.0033949781209230423,
+      "classical": 0.0032980164978653193
+    }
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "source_file": "1221-135767-0013_366586_disco.00081.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Lifting the iron hammer that hung at the portal, Pester Prin gave a summons which was answered by one of the governor's bonzer. A freeborn Englishman, but now a seven-year slave.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.3324
+      },
+      {
+        "label": "Frying (food)",
+        "score": 0.3001
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.2495
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.2158
+      },
+      {
+        "label": "Stir",
+        "score": 0.2154
+      }
+    ],
+    "keywords": [
+      "Water",
+      "Frying (food)",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Stir"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42763420939445496,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.5086808800697327,
+    "entropy": 1.7178849290115203,
+    "all_scores": {
+      "reggae": 0.5086808800697327,
+      "hiphop": 0.3399161398410797,
+      "disco": 0.09463053941726685,
+      "blues": 0.02253841795027256,
+      "rock": 0.011156599968671799,
+      "jazz": 0.008465435355901718,
+      "pop": 0.0049295187927782536,
+      "metal": 0.00415109284222126,
+      "country": 0.003989273216575384,
+      "classical": 0.0015421143034473062
+    }
+  }
+}

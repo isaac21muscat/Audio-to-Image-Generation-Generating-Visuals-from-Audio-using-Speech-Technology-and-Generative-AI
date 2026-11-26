@@ -1,0 +1,61 @@
+{
+  "source_file": "5639-40744-0004_94227_jazz.00055.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "They drew their swords, hid their faces in the flaps of their clothes. Turned back and soon came in front of a little part, who had not yet done getting thanks to God for their escape from those audacious men.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "detections": [
+      {
+        "label": "Frying (food)",
+        "score": 0.8898
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.6729
+      },
+      {
+        "label": "Stir",
+        "score": 0.1839
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.2813706000645955,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6586406826972961,
+    "entropy": 1.7742797300445339,
+    "all_scores": {
+      "hiphop": 0.6586406826972961,
+      "blues": 0.1132119745016098,
+      "reggae": 0.08254120498895645,
+      "jazz": 0.07159115374088287,
+      "metal": 0.026226650923490524,
+      "disco": 0.01728765293955803,
+      "rock": 0.009928431361913681,
+      "country": 0.008814526721835136,
+      "pop": 0.0062538995407521725,
+      "classical": 0.005503809545189142
+    }
+  }
+}

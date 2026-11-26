@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-161169-0015_250122_metal.00006.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit industrial setting with a lone figure, a metal worker, standing near a large, rusty pipe with a faintly visible inscription, surrounded by a faint, metallic glow emanating from the background.",
+  "word_count": 33,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

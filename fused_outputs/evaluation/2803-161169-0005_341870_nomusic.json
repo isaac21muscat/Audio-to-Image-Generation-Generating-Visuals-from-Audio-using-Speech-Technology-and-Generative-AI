@@ -1,0 +1,40 @@
+{
+  "source_file": "2803-161169-0005_341870_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Walk down the sloping footpath now and be careful to keep out of the way of the little cars that are coming and going on each side of you. Load it on one side and empty on the other and seeming to run up and down by themselves.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Buzzer"
+    ],
+    "detections": [
+      {
+        "label": "Buzzer",
+        "score": 0.5267
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.027141224592924118,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

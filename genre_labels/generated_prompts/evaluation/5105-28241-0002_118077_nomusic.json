@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28241-0002_118077_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, deserted road at dusk, with a vehicle in the distance, its engine starting to roar, a car idling nearby, and a medium engine humming in the background, amidst a serene landscape.",
+  "word_count": 34,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

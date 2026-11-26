@@ -1,0 +1,43 @@
+{
+  "source_file": "652-130726-0002_377589_disco.00043.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One of his waiters, Phil Tyson, was one of the earlier ones to go back into the Bern District to begin business. And he opened a restaurant called the Del Monte in Pauel Street near Margon. But it was too early for success and closed after a short career.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5550848444302877,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.561712384223938,
+    "entropy": 1.6711674981316882,
+    "all_scores": {
+      "hiphop": 0.561712384223938,
+      "reggae": 0.29885241389274597,
+      "blues": 0.06767136603593826,
+      "disco": 0.03966085612773895,
+      "jazz": 0.009320350363850594,
+      "rock": 0.008271371014416218,
+      "country": 0.005973489489406347,
+      "metal": 0.004228804726153612,
+      "pop": 0.0028209956362843513,
+      "classical": 0.00148782751057297
+    }
+  }
+}

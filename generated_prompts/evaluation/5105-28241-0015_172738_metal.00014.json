@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28241-0015_172738_metal.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dog sits on a terraced cityscape, with a hip-hop music scene unfolding in the background, amidst a cityscape with buildings and streets.",
+  "word_count": 23,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

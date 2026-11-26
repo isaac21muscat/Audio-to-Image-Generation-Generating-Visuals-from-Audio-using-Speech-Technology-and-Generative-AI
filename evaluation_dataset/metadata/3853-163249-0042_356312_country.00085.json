@@ -1,0 +1,44 @@
+{
+  "combined_file": "3853-163249-0042_356312_country.00085.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3853-163249-0042.flac",
+    "ground_truth_transcription": "AS A MARRIED WOMAN YOU WILL GET ON BETTER AS MY WIFE YOU WILL BE ALLOWED TO COME TO ME IF I NEED YOU AND AS MY HE STOPPED THERE FOR HE COULD NOT ADD AS MY WIDOW YOU WILL HAVE MY PENSION TO SUPPORT YOU"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "356312.wav",
+    "ground_truth_labels": [
+      "Shatter",
+      "Glass"
+    ],
+    "ground_truth_mids": [
+      "/m/07rn7sz",
+      "/m/039jq"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "country.00085.wav",
+    "ground_truth_genre": "country",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.185,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 5.089,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

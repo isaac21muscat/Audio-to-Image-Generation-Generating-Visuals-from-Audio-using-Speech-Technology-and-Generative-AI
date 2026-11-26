@@ -1,0 +1,55 @@
+{
+  "source_file": "7729-102255-0004_122174_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The free state men had only their convictions, their intelligence, their courage, and the moral support of the North. The conspiracy had its secret combination, the territorial, officials, the legislature, the bogus laws, the courts, the militia officers, the president, and the army.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Bird",
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Bird",
+        "score": 0.4094
+      },
+      {
+        "label": "Chirp, tweet",
+        "score": 0.3875
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.3635
+      },
+      {
+        "label": "Animal",
+        "score": 0.1116
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0027344771660864353,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_file": "1320-122617-0002_414357_disco.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Finger snapping",
+    "Hands"
+  ]
+}

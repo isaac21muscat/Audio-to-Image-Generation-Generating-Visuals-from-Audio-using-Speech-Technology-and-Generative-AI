@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134686-0011_383777_hiphop.00068.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A chapel interior with a cushioned kneeling desk at the right of the altar, a cat sitting on the cushion, and a faintly visible group of boys kneeling in the background.",
+  "word_count": 31,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

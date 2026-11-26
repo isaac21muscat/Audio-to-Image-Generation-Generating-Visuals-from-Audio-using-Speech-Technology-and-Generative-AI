@@ -1,0 +1,51 @@
+{
+  "source_file": "5639-40744-0026_210362_hiphop.00070.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Lewis was out of danger in a fortnight. In a month he rose from his bed and drewing all that time. It was visited daily by his mother and grandmother and treated by the master and mistress of the house, as if he was their own child.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Skateboard"
+    ],
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.5879
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3670828839143117,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.5709183812141418,
+    "entropy": 1.7393404853009815,
+    "all_scores": {
+      "reggae": 0.5709183812141418,
+      "hiphop": 0.25794997811317444,
+      "blues": 0.09915030002593994,
+      "disco": 0.026943134143948555,
+      "rock": 0.015698296949267387,
+      "country": 0.010860499925911427,
+      "jazz": 0.010221720673143864,
+      "metal": 0.0037277278024703264,
+      "pop": 0.0025681869592517614,
+      "classical": 0.001961747882887721
+    }
+  }
+}

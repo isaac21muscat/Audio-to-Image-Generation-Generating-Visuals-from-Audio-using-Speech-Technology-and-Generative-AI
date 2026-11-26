@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0010.flac",
+  "model": "Whisper base",
+  "transcription": "We have always thought that it was sometimes a courageous act, and at least a simple and useful deed, were the of the sympathetic attention which duty accepted in fulfilled merits.",
+  "combined_file": "4507-16021-0010_325944_classical.00047.wav",
+  "condition": "clean",
+  "reference": "WE HAVE ALWAYS THOUGHT THAT IT WAS SOMETIMES A COURAGEOUS ACT AND AT LEAST A SIMPLE AND USEFUL DEED WORTHY OF THE SYMPATHETIC ATTENTION WHICH DUTY ACCEPTED AND FULFILLED MERITS",
+  "wer": 0.1,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 28,
+  "reference_words": 30,
+  "utterance_id": "4507-16021-0010",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

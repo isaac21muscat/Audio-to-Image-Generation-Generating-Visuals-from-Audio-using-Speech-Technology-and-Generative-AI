@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-93306-0025_159761_pop.00074.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a dimly lit room, surrounded by a castanet girl, her mother, and sister, amidst a cluttered space with a faintly visible Squish toy in the corner, set against a backdrop of a cityscape at dusk.",
+  "word_count": 39,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

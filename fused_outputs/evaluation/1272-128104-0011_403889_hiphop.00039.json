@@ -1,0 +1,66 @@
+{
+  "source_file": "1272-128104-0011_403889_hiphop.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In fact, he is quite severe on Mr. Ruskin for not recognizing that a picture should denote the frailty of man and remarks with pleasing courtesy and that many cases were feeling.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chirp, tweet",
+      "Bird",
+      "Bird vocalization, bird call, bird song",
+      "Squawk"
+    ],
+    "detections": [
+      {
+        "label": "Chirp, tweet",
+        "score": 0.335
+      },
+      {
+        "label": "Bird",
+        "score": 0.3073
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.2618
+      },
+      {
+        "label": "Squawk",
+        "score": 0.1607
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3688848614692688,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7700890898704529,
+    "entropy": 1.2448234942905,
+    "all_scores": {
+      "hiphop": 0.7700890898704529,
+      "reggae": 0.12823094427585602,
+      "blues": 0.049745116382837296,
+      "disco": 0.013263591565191746,
+      "jazz": 0.009417016990482807,
+      "metal": 0.009179298765957355,
+      "country": 0.007764594629406929,
+      "rock": 0.006115591153502464,
+      "pop": 0.003122924827039242,
+      "classical": 0.003071977524086833
+    }
+  }
+}

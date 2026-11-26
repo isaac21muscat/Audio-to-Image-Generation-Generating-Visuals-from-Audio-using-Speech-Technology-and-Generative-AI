@@ -1,0 +1,61 @@
+{
+  "source_file": "5895-34615-0004_378905_rock.00004.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It seemed evident that a mysterious and probably occult science, which was to surgery what alchemy was to chemistry, had chiseled his flesh, evidently at a very tender age, and manufactured his countenance with premeditation.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Bicycle",
+      "Vehicle",
+      "Jackhammer"
+    ],
+    "detections": [
+      {
+        "label": "Bicycle",
+        "score": 0.2988
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.2972
+      },
+      {
+        "label": "Jackhammer",
+        "score": 0.1034
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.40794144074122113,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.2508840560913086,
+    "entropy": 2.723730949410979,
+    "all_scores": {
+      "hiphop": 0.2508840560913086,
+      "reggae": 0.21950043737888336,
+      "blues": 0.213592067360878,
+      "country": 0.09931215643882751,
+      "rock": 0.09864820539951324,
+      "jazz": 0.03933073207736015,
+      "disco": 0.03664439916610718,
+      "metal": 0.02291540987789631,
+      "pop": 0.015153832733631134,
+      "classical": 0.004018826875835657
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "source_file": "6930-75918-0004_118796_pop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Ding",
+      "score": 0.1779
+    },
+    {
+      "label": "Chink, clink",
+      "score": 0.1361
+    }
+  ],
+  "keywords": [
+    "Ding",
+    "Chink, clink"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Cutlery, silverware",
+    "Glass"
+  ]
+}

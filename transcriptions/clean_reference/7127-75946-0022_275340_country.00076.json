@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0022.flac",
+  "model": "Whisper base",
+  "transcription": "Sire, he said, your majesty's most devoted servant approaches to perform a service on this occasion with similar zeal that he has already shown on the field of battle.",
+  "combined_file": "7127-75946-0022_275340_country.00076.wav",
+  "condition": "clean",
+  "reference": "SIRE HE SAID YOUR MAJESTY'S MOST DEVOTED SERVANT APPROACHES TO PERFORM A SERVICE ON THIS OCCASION WITH SIMILAR ZEAL THAT HE HAS ALREADY SHOWN ON THE FIELD OF BATTLE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 30,
+  "utterance_id": "7127-75946-0022",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

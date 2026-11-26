@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0026_172748_metal.00065.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A room filled with large easy chairs, silk sofas, and tables full of picture books and toys, with a faint presence of a person in the background, surrounded by subtle hints of a blues-inspired atmosphere.",
+  "word_count": 35,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

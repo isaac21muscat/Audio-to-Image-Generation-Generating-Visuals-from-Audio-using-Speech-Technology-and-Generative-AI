@@ -1,0 +1,50 @@
+{
+  "combined_file": "7021-79730-0007_54086_pop.00009.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "7021-79730-0007.flac",
+    "ground_truth_transcription": "IF YOU SHOULD NOT BE A GOOD GIRL BUT SHOULD SHOW SIGNS OF MAKING US ANY TROUBLE I SHALL HAVE TO SEND YOU OUT SOMEWHERE TO THE BACK PART OF THE HOUSE UNTIL WE ARE GONE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "54086.wav",
+    "ground_truth_labels": [
+      "Vehicle_horn_and_car_horn_and_honking",
+      "Alarm",
+      "Car",
+      "Motor_vehicle_(road)",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/0912c9",
+      "/m/07pp_mv",
+      "/m/0k4j",
+      "/m/012f08",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "pop.00009.wav",
+    "ground_truth_genre": "pop",
+    "reuse_index": 7
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 12.455,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.598,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153948-0006_170464_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "I was to see the sheep not necessarily close at hand, or to get them in a single mob, but to see enough of them here and there to feel easy that nothing had gone wrong. This was no difficult matter, for there were not above 800 of them, and being all breeding use they were pretty quiet.",
+  "combined_file": "2412-153948-0006_170464_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "I WAS TO SEE THE SHEEP NOT NECESSARILY CLOSE AT HAND NOR TO GET THEM IN A SINGLE MOB BUT TO SEE ENOUGH OF THEM HERE AND THERE TO FEEL EASY THAT NOTHING HAD GONE WRONG THIS WAS NO DIFFICULT MATTER FOR THERE WERE NOT ABOVE EIGHT HUNDRED OF THEM AND BEING ALL BREEDING EWES THEY WERE PRETTY QUIET",
+  "wer": 0.034482758620689655,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 56,
+  "reference_words": 58,
+  "utterance_id": "2412-153948-0006",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,60 @@
+{
+  "source_file": "3575-170457-0008_232868_hiphop.00093.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "And so life and death have dispersed the circle of violent radicals and dissenters into which 20 years ago the little quiet, resolute Virgin Man's daughter was received and by whom she was truly loved and honored.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.4683
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.2825
+      },
+      {
+        "label": "Fusillade",
+        "score": 0.1767
+      }
+    ],
+    "keywords": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Fusillade"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.38324933250745136,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.839018702507019,
+    "entropy": 0.9737342571433739,
+    "all_scores": {
+      "hiphop": 0.839018702507019,
+      "reggae": 0.09331342577934265,
+      "disco": 0.02074141800403595,
+      "blues": 0.01591617427766323,
+      "jazz": 0.008679375983774662,
+      "metal": 0.007483952213078737,
+      "rock": 0.005597312934696674,
+      "country": 0.0036467090249061584,
+      "pop": 0.003532887203618884,
+      "classical": 0.0020700867753475904
+    }
+  }
+}

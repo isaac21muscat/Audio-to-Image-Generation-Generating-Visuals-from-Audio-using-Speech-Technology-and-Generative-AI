@@ -1,0 +1,59 @@
+{
+  "source_file": "3570-5694-0020_272389_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "So, those offices which are by right the proper employment of the leisure class are noble, such as government fighting hunting the care of arms and accoutrements and the life. In short, those which may be classed as ostensibly predatory employment.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.5127
+      },
+      {
+        "label": "Water",
+        "score": 0.4964
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.3369
+      },
+      {
+        "label": "Frying (food)",
+        "score": 0.1525
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.1067
+      }
+    ],
+    "keywords": [
+      "Sink (filling or washing)",
+      "Water",
+      "Water tap, faucet",
+      "Frying (food)",
+      "Sizzle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.004575120595594247,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

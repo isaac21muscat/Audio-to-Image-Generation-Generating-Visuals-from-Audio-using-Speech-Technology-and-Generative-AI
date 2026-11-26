@@ -1,0 +1,43 @@
+{
+  "source_file": "1993-147149-0018_14828_metal.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Car",
+      "score": 0.4007
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.342
+    },
+    {
+      "label": "Skidding",
+      "score": 0.2136
+    },
+    {
+      "label": "Tire squeal",
+      "score": 0.2011
+    },
+    {
+      "label": "Race car, auto racing",
+      "score": 0.1636
+    }
+  ],
+  "keywords": [
+    "Car",
+    "Vehicle",
+    "Skidding",
+    "Tire squeal",
+    "Race car, auto racing"
+  ],
+  "reference": [
+    "Car",
+    "Car passing by",
+    "Engine",
+    "Motor vehicle (road)",
+    "Race car, auto racing",
+    "Vehicle"
+  ]
+}

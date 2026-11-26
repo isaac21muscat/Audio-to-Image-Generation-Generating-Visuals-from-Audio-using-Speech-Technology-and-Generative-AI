@@ -1,0 +1,44 @@
+{
+  "source_file": "652-130726-0034_232608_blues.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Under ordinary circumstances, the Abelone is tough and unpalatable. But after the deft manipulation of Herbert, they are tender and make a fine dish, either fried, as chowder or alanoverk.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5151609778404236,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.6481063961982727,
+    "entropy": 1.5643891141731936,
+    "all_scores": {
+      "blues": 0.6481063961982727,
+      "reggae": 0.22265054285526276,
+      "hiphop": 0.06107843294739723,
+      "jazz": 0.021494021639227867,
+      "country": 0.017887428402900696,
+      "rock": 0.011125601828098297,
+      "disco": 0.00834511686116457,
+      "metal": 0.003757862141355872,
+      "classical": 0.003340903203934431,
+      "pop": 0.002213612664490938
+    }
+  }
+}

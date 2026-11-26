@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43358-0018.flac",
+  "model": "Whisper base",
+  "transcription": "In his own thought he rose superior to them. He scorned them, even as lofty spirit absorbed in its stern task rejects the soft beds, the luxurious food, the pleasure worshiping dalliance of the rich neighbor.",
+  "combined_file": "5536-43358-0018_364356_rock.00076.wav",
+  "condition": "clean",
+  "reference": "IN HIS OWN THOUGHT HE ROSE SUPERIOR TO THEM HE SCORNED THEM EVEN AS A LOFTY SPIRIT ABSORBED IN ITS STERN TASK REJECTS THE SOFT BEDS THE LUXURIOUS FOOD THE PLEASURE WORSHIPING DALLIANCE OF A RICH NEIGHBOR",
+  "wer": 0.05405405405405406,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "5536-43358-0018",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

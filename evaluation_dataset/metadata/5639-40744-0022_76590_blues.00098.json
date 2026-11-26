@@ -1,0 +1,50 @@
+{
+  "combined_file": "5639-40744-0022_76590_blues.00098.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5639-40744-0022.flac",
+    "ground_truth_transcription": "TIME ROLLED ON THE HOUR OF HER DELIVERY ARRIVED IT TOOK PLACE IN THE UTMOST SECRECY HER MOTHER TAKING UPON HER THE OFFICE OF MIDWIFE AND SHE GAVE BIRTH TO A SON ONE OF THE MOST BEAUTIFUL EVER SEEN"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "76590.wav",
+    "ground_truth_labels": [
+      "Meow",
+      "Tap",
+      "Cat",
+      "Domestic_animals_and_pets",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07qrkrw",
+      "/m/07qcpgn",
+      "/m/01yrx",
+      "/m/068hy",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "blues.00098.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.645,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.434,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.293
+  }
+}

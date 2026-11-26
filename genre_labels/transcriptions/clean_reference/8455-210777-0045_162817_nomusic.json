@@ -1,0 +1,20 @@
+{
+  "source_file": "8455-210777-0045.flac",
+  "model": "Whisper base",
+  "transcription": "Then, the Republic of Britain, Yula, was to be declared as non-existent, and the British flag was to be exalted, and the British governor installed in the executive chambers.",
+  "combined_file": "8455-210777-0045_162817_nomusic.wav",
+  "condition": "clean",
+  "reference": "THEN THE REPUBLIC OF BRITANNULA WAS TO BE DECLARED AS NON EXISTENT AND THE BRITISH FLAG WAS TO BE EXALTED AND A BRITISH GOVERNOR INSTALLED IN THE EXECUTIVE CHAMBERS",
+  "wer": 0.10344827586206896,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 27,
+  "reference_words": 29,
+  "utterance_id": "8455-210777-0045",
+  "speaker_id": "8455",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

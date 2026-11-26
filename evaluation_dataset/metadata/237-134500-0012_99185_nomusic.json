@@ -1,0 +1,48 @@
+{
+  "combined_file": "237-134500-0012_99185_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "237-134500-0012.flac",
+    "ground_truth_transcription": "IN A FEW MOMENTS HE HEARD THE CHERRIES DROPPING SMARTLY INTO THE PAIL AND HE BEGAN TO SWING HIS SCYTHE WITH THAT LONG EVEN STROKE THAT FEW AMERICAN BOYS EVER LEARN"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "99185.wav",
+    "ground_truth_labels": [
+      "Chirp_and_tweet",
+      "Dog",
+      "Domestic_animals_and_pets",
+      "Animal",
+      "Bird_vocalization_and_bird_call_and_bird_song",
+      "Bird",
+      "Wild_animals"
+    ],
+    "ground_truth_mids": [
+      "/m/07pggtn",
+      "/m/0bt9lr",
+      "/m/068hy",
+      "/m/0jbk",
+      "/m/020bb7",
+      "/m/015p6",
+      "/m/01280g"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.935,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.921,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

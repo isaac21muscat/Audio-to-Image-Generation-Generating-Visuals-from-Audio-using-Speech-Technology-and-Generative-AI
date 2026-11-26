@@ -1,0 +1,55 @@
+{
+  "source_file": "5338-24615-0000_369194_rock.00034.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was about noon when Captain Waverly entered the straggling village or rather hamlet up to the very line. Closer which was situated the mansion of the proprietor.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.414
+      },
+      {
+        "label": "Car",
+        "score": 0.1865
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4989084800084432,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.4488586485385895,
+    "entropy": 2.004617184294386,
+    "all_scores": {
+      "rock": 0.4488586485385895,
+      "country": 0.37066006660461426,
+      "blues": 0.03904730826616287,
+      "classical": 0.03547941893339157,
+      "pop": 0.03209182992577553,
+      "metal": 0.023375073447823524,
+      "disco": 0.017141101881861687,
+      "jazz": 0.013650728389620781,
+      "reggae": 0.012075267732143402,
+      "hiphop": 0.007620647549629211
+    }
+  }
+}

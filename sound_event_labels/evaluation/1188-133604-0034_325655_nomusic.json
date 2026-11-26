@@ -1,0 +1,23 @@
+{
+  "source_file": "1188-133604-0034_325655_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toothbrush",
+      "score": 0.3381
+    },
+    {
+      "label": "Rub",
+      "score": 0.1838
+    }
+  ],
+  "keywords": [
+    "Toothbrush",
+    "Rub"
+  ],
+  "reference": [
+    "Rattle"
+  ]
+}

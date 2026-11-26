@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153947-0011.flac",
+  "model": "Whisper base",
+  "transcription": "I attribute its unlooked for success mainly to two early favorable reviews. The first in the Palmol Gazette of April 12th, and the second in the spectator of April 20th.",
+  "combined_file": "2412-153947-0011_190031_blues.00045.wav",
+  "condition": "clean",
+  "reference": "I ATTRIBUTE ITS UNLOOKED FOR SUCCESS MAINLY TO TWO EARLY FAVOURABLE REVIEWS THE FIRST IN THE PALL MALL GAZETTE OF APRIL TWELFTH AND THE SECOND IN THE SPECTATOR OF APRIL TWENTIETH",
+  "wer": 0.06451612903225806,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "2412-153947-0011",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

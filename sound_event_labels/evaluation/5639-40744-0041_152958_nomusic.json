@@ -1,0 +1,23 @@
+{
+  "source_file": "5639-40744-0041_152958_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toilet flush",
+      "score": 0.7731
+    },
+    {
+      "label": "Water",
+      "score": 0.264
+    }
+  ],
+  "keywords": [
+    "Toilet flush",
+    "Water"
+  ],
+  "reference": [
+    "Toilet flush"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13754-0008_369070_country.00085.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged, mountainous landscape with a lone figure standing at the edge of a valley, surrounded by a shattered glass or crystal fragment, set against a backdrop of a rocky outcropping, with a distant, rugged mountain range in the background, and a faint, rock-inspired silhouette in the foreground.",
+  "word_count": 48,
+  "clip_tokens": 63,
+  "fits_clip_limit": true
+}

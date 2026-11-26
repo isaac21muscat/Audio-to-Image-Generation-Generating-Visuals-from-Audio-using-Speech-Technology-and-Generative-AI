@@ -1,0 +1,22 @@
+{
+  "source_file": "3000-15664-0033_186395_disco.00081.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sewing machine",
+      "score": 0.1133
+    }
+  ],
+  "keywords": [
+    "Sewing machine"
+  ],
+  "reference": [
+    "Engine",
+    "Engine starting",
+    "Motor vehicle (road)",
+    "Motorcycle",
+    "Vehicle"
+  ]
+}

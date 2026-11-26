@@ -1,0 +1,49 @@
+{
+  "source_file": "8224-274384-0011_137172_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The English, it is evident, had they not been previously assured of receiving the king, would never have parted with so considerable a sum, and while they weakened themselves, by the same measure, have strengthened the people in whom they must afterness, have so material and interest to discuss.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Mechanisms",
+        "score": 0.2975
+      },
+      {
+        "label": "Ratchet, pawl",
+        "score": 0.2701
+      },
+      {
+        "label": "Gears",
+        "score": 0.1059
+      }
+    ],
+    "keywords": [
+      "Mechanisms",
+      "Ratchet, pawl",
+      "Gears"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.011650864190111557,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

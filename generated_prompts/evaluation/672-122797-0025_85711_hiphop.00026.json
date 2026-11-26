@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0025_85711_hiphop.00026.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man stands in a courtyard surrounded by trees, with a zipper sound and a faint roar in the background, amidst a hiphop music scene with a cityscape in the distance.",
+  "word_count": 31,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

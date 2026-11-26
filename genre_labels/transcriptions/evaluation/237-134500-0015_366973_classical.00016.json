@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134500-0015_366973_classical.00016.wav",
+  "model": "Whisper base",
+  "transcription": "That summer the reins had been so many and opportune that it was almost more than Shabbata and his man could do to keep up with the corn. The orchard was an exalted wilderness.",
+  "combined_file": "237-134500-0015_366973_classical.00016.wav",
+  "condition": "evaluation",
+  "reference": "THAT SUMMER THE RAINS HAD BEEN SO MANY AND OPPORTUNE THAT IT WAS ALMOST MORE THAN SHABATA AND HIS MAN COULD DO TO KEEP UP WITH THE CORN THE ORCHARD WAS A NEGLECTED WILDERNESS",
+  "wer": 0.11764705882352941,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 34,
+  "utterance_id": "237-134500-0015",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

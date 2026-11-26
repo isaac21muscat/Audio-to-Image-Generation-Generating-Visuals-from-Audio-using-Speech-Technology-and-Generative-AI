@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-287645-0005.flac",
+  "model": "Whisper base",
+  "transcription": "A few years back, one of their slaves, a coachman, was kept on the coach box one cold night when they were out at a ball until he became almost frozen to death. In fact, he did die in the infirmary from the effects of the frost about one week afterwards.",
+  "combined_file": "8463-287645-0005_223279_reggae.00040.wav",
+  "condition": "clean",
+  "reference": "A FEW YEARS BACK ONE OF THEIR SLAVES A COACHMAN WAS KEPT ON THE COACH BOX ONE COLD NIGHT WHEN THEY WERE OUT AT A BALL UNTIL HE BECAME ALMOST FROZEN TO DEATH IN FACT HE DID DIE IN THE INFIRMARY FROM THE EFFECTS OF THE FROST ABOUT ONE WEEK AFTERWARDS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 51,
+  "reference_words": 51,
+  "utterance_id": "8463-287645-0005",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "174-84280-0002_278186_country.00038.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a rugged landscape, surrounded by rocky outcroppings and sparse vegetation, with a distant mountain range in the background. They are dressed in simple, earth-toned clothing, and a faint hint of a guitar or banjo echoes in the air.",
+  "word_count": 42,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

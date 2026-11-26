@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0012_210901_country.00050.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A refined, elegant woman stands in a serene, natural setting, surrounded by subtle hints of a rock concert: a distant crowd, a faint guitar riff, and a burst of vibrant, pop-inspired energy.",
+  "word_count": 32,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

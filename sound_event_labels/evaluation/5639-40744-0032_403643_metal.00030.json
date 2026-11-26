@@ -1,0 +1,28 @@
+{
+  "source_file": "5639-40744-0032_403643_metal.00030.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crunch",
+      "score": 0.2531
+    },
+    {
+      "label": "Crumpling, crinkling",
+      "score": 0.1858
+    },
+    {
+      "label": "Crack",
+      "score": 0.1108
+    }
+  ],
+  "keywords": [
+    "Crunch",
+    "Crumpling, crinkling",
+    "Crack"
+  ],
+  "reference": [
+    "Wood"
+  ]
+}

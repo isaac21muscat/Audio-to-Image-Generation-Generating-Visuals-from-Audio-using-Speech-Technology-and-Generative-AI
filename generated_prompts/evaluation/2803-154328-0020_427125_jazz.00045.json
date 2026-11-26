@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-154328-0020_427125_jazz.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman, Mary Grant, stands near a hut, with a man, Bernardin, in the background, stained with earth on his hand, which she teases and kisses. Nearby, an electric toothbrush, power tool, and tools are present, with a drill and wood in the vicinity.",
+  "word_count": 44,
+  "clip_tokens": 61,
+  "fits_clip_limit": true
+}

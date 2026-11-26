@@ -1,0 +1,66 @@
+{
+  "source_file": "3170-137482-0043_60906_metal.00021.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I might be told that if I had wished to follow the rules of pure morality, I ought either to have declined intimate intercourse with them or to have undecided them.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Slosh",
+      "Rowboat, canoe, kayak",
+      "Water",
+      "Splash, splatter"
+    ],
+    "detections": [
+      {
+        "label": "Slosh",
+        "score": 0.2397
+      },
+      {
+        "label": "Rowboat, canoe, kayak",
+        "score": 0.1848
+      },
+      {
+        "label": "Water",
+        "score": 0.1395
+      },
+      {
+        "label": "Splash, splatter",
+        "score": 0.1152
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4068313737710317,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5099350214004517,
+    "entropy": 2.183494693237748,
+    "all_scores": {
+      "hiphop": 0.5099350214004517,
+      "metal": 0.22565555572509766,
+      "blues": 0.10323092341423035,
+      "jazz": 0.0367426835000515,
+      "reggae": 0.02666143886744976,
+      "classical": 0.02477826178073883,
+      "rock": 0.022866949439048767,
+      "country": 0.021041015163064003,
+      "disco": 0.017610469833016396,
+      "pop": 0.011477603577077389
+    }
+  }
+}

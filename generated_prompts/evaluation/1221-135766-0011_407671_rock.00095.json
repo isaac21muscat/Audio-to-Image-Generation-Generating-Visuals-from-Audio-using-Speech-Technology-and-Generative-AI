@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135766-0011_407671_rock.00095.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman in a flowing gown rushes towards a young girl with a child's face, embracing her tightly and showering her with kisses, set against a dimly lit, possibly 19th-century, background with a hint of a tropical or island landscape in the distance.",
+  "word_count": 43,
+  "clip_tokens": 57,
+  "fits_clip_limit": true
+}

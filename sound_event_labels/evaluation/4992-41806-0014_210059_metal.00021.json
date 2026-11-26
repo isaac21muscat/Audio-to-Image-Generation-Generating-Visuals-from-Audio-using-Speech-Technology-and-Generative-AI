@@ -1,0 +1,12 @@
+{
+  "source_file": "4992-41806-0014_210059_metal.00021.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Chink, clink",
+    "Glass"
+  ]
+}

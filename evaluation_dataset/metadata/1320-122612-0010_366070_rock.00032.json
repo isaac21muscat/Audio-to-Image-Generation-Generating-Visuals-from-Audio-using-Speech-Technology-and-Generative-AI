@@ -1,0 +1,46 @@
+{
+  "combined_file": "1320-122612-0010_366070_rock.00032.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "1320-122612-0010.flac",
+    "ground_truth_transcription": "SEE SAID UNCAS POINTING NORTH AND SOUTH AT THE EVIDENT MARKS OF THE BROAD TRAIL ON EITHER SIDE OF HIM THE DARK HAIR HAS GONE TOWARD THE FOREST"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "366070.wav",
+    "ground_truth_labels": [
+      "Scissors",
+      "Tearing",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/01lsmm",
+      "/m/07qcx4z",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00032.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.195,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 23.287,
+    "sfx_looped": true,
+    "music_source_seconds": 30.401,
+    "music_looped": false,
+    "peak_normalisation_db": -3.775
+  }
+}

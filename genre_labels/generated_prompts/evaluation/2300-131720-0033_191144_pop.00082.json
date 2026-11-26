@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0033_191144_pop.00082.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned library setting with a single, bespectacled man sitting at a wooden desk, surrounded by dusty tomes and papers, as a small bird perches on the edge of the desk, making a faint squeak.",
+  "word_count": 37,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

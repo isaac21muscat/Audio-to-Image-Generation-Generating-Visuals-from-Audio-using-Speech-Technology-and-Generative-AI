@@ -1,0 +1,23 @@
+{
+  "source_file": "5639-40744-0028_346168_blues.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.9173
+    },
+    {
+      "label": "Rattle",
+      "score": 0.1458
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)",
+    "Rattle"
+  ],
+  "reference": [
+    "Coin (dropping)"
+  ]
+}

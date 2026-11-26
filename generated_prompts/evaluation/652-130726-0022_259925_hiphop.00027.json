@@ -1,0 +1,14 @@
+{
+  "source_file": "652-130726-0022_259925_hiphop.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene evening at the Heidelberg Inn, with a concert underway, features a crowd gathered near a vehicle, a car parked in the background, and a lively hiphop music performance.",
+  "word_count": 30,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

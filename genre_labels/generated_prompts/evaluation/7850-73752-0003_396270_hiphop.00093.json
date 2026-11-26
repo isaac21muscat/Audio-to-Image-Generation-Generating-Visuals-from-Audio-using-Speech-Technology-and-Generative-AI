@@ -1,0 +1,14 @@
+{
+  "source_file": "7850-73752-0003_396270_hiphop.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person strolls along Charles Street, lost in thought, with a city park in the background. A shattered window lies on the ground, and nearby, a broken object has been smashed, with a crack in the pavement nearby.",
+  "word_count": 38,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

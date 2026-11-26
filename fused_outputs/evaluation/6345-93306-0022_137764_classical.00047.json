@@ -1,0 +1,76 @@
+{
+  "source_file": "6345-93306-0022_137764_classical.00047.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He R kind, she said for the third time and reached her hand out to him. He did not kiss at them, only took it in his and felt how small and cold it was. Then it was taken away.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Duck",
+      "Honk",
+      "Goose",
+      "Quack",
+      "Fowl",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Duck",
+        "score": 0.3639
+      },
+      {
+        "label": "Honk",
+        "score": 0.326
+      },
+      {
+        "label": "Goose",
+        "score": 0.2783
+      },
+      {
+        "label": "Quack",
+        "score": 0.2418
+      },
+      {
+        "label": "Fowl",
+        "score": 0.2406
+      },
+      {
+        "label": "Animal",
+        "score": 0.1244
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3508460621039073,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.5788837671279907,
+    "entropy": 1.8030194949422382,
+    "all_scores": {
+      "disco": 0.5788837671279907,
+      "pop": 0.22110497951507568,
+      "rock": 0.11549770087003708,
+      "reggae": 0.03394755348563194,
+      "country": 0.013824212364852428,
+      "hiphop": 0.011745001189410686,
+      "metal": 0.011192962527275085,
+      "classical": 0.006311085075139999,
+      "jazz": 0.00391951622441411,
+      "blues": 0.0035731911193579435
+    }
+  }
+}

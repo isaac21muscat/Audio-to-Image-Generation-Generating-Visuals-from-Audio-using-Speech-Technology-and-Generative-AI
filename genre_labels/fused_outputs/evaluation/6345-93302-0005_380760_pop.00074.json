@@ -1,0 +1,55 @@
+{
+  "source_file": "6345-93302-0005_380760_pop.00074.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She only wished for May and the orchard instead of January and the dingy dusty waiting room, the plain-faced preoccupied travelers, the dim, desolate weather.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Tick",
+        "score": 0.163
+      },
+      {
+        "label": "Tick-tock",
+        "score": 0.1344
+      }
+    ],
+    "keywords": [
+      "Tick",
+      "Tick-tock"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.477150559425354,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.6911736726760864,
+    "entropy": 1.4283021448298658,
+    "all_scores": {
+      "reggae": 0.6911736726760864,
+      "hiphop": 0.15945589542388916,
+      "disco": 0.1094546765089035,
+      "blues": 0.01061169896274805,
+      "pop": 0.008461610414087772,
+      "rock": 0.008070487529039383,
+      "jazz": 0.00537316408008337,
+      "country": 0.0030308824498206377,
+      "metal": 0.002659738063812256,
+      "classical": 0.0017081883270293474
+    }
+  }
+}

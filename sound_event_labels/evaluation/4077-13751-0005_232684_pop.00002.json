@@ -1,0 +1,24 @@
+{
+  "source_file": "4077-13751-0005_232684_pop.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Camera",
+      "score": 0.2961
+    },
+    {
+      "label": "Single-lens reflex camera",
+      "score": 0.2672
+    }
+  ],
+  "keywords": [
+    "Camera",
+    "Single-lens reflex camera"
+  ],
+  "reference": [
+    "Camera",
+    "Mechanisms"
+  ]
+}

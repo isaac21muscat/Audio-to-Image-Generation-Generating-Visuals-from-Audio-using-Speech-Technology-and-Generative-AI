@@ -1,0 +1,49 @@
+{
+  "source_file": "1188-133604-0027_60755_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Dial tone",
+      "score": 0.5563
+    },
+    {
+      "label": "Telephone",
+      "score": 0.3071
+    },
+    {
+      "label": "Telephone dialing, DTMF",
+      "score": 0.2825
+    },
+    {
+      "label": "Sidetone",
+      "score": 0.1643
+    },
+    {
+      "label": "Busy signal",
+      "score": 0.1553
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1073
+    },
+    {
+      "label": "Radio",
+      "score": 0.1019
+    }
+  ],
+  "keywords": [
+    "Dial tone",
+    "Telephone",
+    "Telephone dialing, DTMF",
+    "Sidetone",
+    "Busy signal",
+    "Inside, small room",
+    "Radio"
+  ],
+  "reference": [
+    "Alarm",
+    "Telephone"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source_file": "5338-24640-0006_130875_classical.00016.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "genre",
+  "music_presence": 0.396949181954066,
+  "music_detected": true,
+  "top_genre": "classical",
+  "raw_top_genre": "classical",
+  "confidence": 0.9578924632170207,
+  "entropy": 0.35684228477917035,
+  "all_scores": {
+    "classical": 0.9578924632170207,
+    "jazz": 0.017003685882167986,
+    "blues": 0.007663606624851099,
+    "country": 0.007054214831347803,
+    "pop": 0.003016909439663056,
+    "metal": 0.0024485878628511554,
+    "rock": 0.0021911451321169756,
+    "disco": 0.0012661420812164204,
+    "hiphop": 0.0009733160943831611,
+    "reggae": 0.0004899288343815592
+  },
+  "true_is_music": true,
+  "true_genre": "classical"
+}

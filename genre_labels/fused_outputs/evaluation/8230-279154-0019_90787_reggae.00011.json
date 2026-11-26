@@ -1,0 +1,55 @@
+{
+  "source_file": "8230-279154-0019_90787_reggae.00011.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It would seem that only rather recent events can be placed at all accurately by means of feelings giving their temporal relation to the present, but it is clear that such feelings must play an essential part in the process of dating remembered events.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.3675
+      },
+      {
+        "label": "Outside, rural or natural",
+        "score": 0.1046
+      }
+    ],
+    "keywords": [
+      "Skateboard",
+      "Outside, rural or natural"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.37319111824035645,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6213576793670654,
+    "entropy": 1.7576049531729552,
+    "all_scores": {
+      "hiphop": 0.6213576793670654,
+      "reggae": 0.18516987562179565,
+      "blues": 0.09736210852861404,
+      "disco": 0.03945961967110634,
+      "rock": 0.016953034326434135,
+      "country": 0.012210032902657986,
+      "jazz": 0.01087273471057415,
+      "metal": 0.00985427014529705,
+      "pop": 0.003917521331459284,
+      "classical": 0.00284321210347116
+    }
+  }
+}

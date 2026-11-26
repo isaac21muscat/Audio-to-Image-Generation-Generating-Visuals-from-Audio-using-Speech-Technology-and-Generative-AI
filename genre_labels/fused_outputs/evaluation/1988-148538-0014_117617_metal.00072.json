@@ -1,0 +1,55 @@
+{
+  "source_file": "1988-148538-0014_117617_metal.00072.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When an aristocracy carries on the public affairs, its national pride naturally assumes this reserve in different and horticulture, which is imitated by all the other causes of the nation.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.1812
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.1232
+      }
+    ],
+    "keywords": [
+      "Gunshot, gunfire",
+      "Machine gun"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.49215470751126605,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6395821571350098,
+    "entropy": 1.8908207066861396,
+    "all_scores": {
+      "metal": 0.6395821571350098,
+      "hiphop": 0.13356077671051025,
+      "blues": 0.06819018721580505,
+      "rock": 0.0539499931037426,
+      "country": 0.028563925996422768,
+      "classical": 0.022265257313847542,
+      "jazz": 0.021639322862029076,
+      "disco": 0.012142687104642391,
+      "pop": 0.010619348846375942,
+      "reggae": 0.009486393071711063
+    }
+  }
+}

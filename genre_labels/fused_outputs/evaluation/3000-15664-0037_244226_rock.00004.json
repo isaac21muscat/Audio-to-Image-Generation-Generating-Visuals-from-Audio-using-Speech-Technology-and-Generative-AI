@@ -1,0 +1,60 @@
+{
+  "source_file": "3000-15664-0037_244226_rock.00004.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The visored green is the boulders beneath the water is very striking and colors the entire stream with the exception of the portions broken into foam.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Purr",
+        "score": 0.4839
+      },
+      {
+        "label": "Animal",
+        "score": 0.1397
+      },
+      {
+        "label": "Cat",
+        "score": 0.1036
+      }
+    ],
+    "keywords": [
+      "Purr",
+      "Animal",
+      "Cat"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4411601920922597,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.42503637075424194,
+    "entropy": 2.1124446850922847,
+    "all_scores": {
+      "blues": 0.42503637075424194,
+      "reggae": 0.31446146965026855,
+      "hiphop": 0.1354256123304367,
+      "country": 0.037740882486104965,
+      "rock": 0.033793866634368896,
+      "disco": 0.025564104318618774,
+      "metal": 0.011833670549094677,
+      "jazz": 0.00972578302025795,
+      "pop": 0.0041460320353507996,
+      "classical": 0.0022721565328538418
+    }
+  }
+}

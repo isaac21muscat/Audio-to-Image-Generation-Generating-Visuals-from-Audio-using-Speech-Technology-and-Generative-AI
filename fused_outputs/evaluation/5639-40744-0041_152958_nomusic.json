@@ -1,0 +1,45 @@
+{
+  "source_file": "5639-40744-0041_152958_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Nor was Rudolfo less surprised than they, and the better to assure himself of so wonderful the fact, he begged Locadia to give him some token which should make perfectly clear to him that which indeed he did not doubt since it was authenticated by his parents.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Toilet flush",
+      "Water"
+    ],
+    "detections": [
+      {
+        "label": "Toilet flush",
+        "score": 0.7731
+      },
+      {
+        "label": "Water",
+        "score": 0.264
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.007699532279123862,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

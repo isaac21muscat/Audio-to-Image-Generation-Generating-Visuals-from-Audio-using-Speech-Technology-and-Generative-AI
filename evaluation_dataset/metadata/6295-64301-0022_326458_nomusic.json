@@ -1,0 +1,40 @@
+{
+  "combined_file": "6295-64301-0022_326458_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "6295-64301-0022.flac",
+    "ground_truth_transcription": "HAST THOU YET TO LEARN THAT THE LOVE OF THE HUMAN IS LOVE IS DIVINE IS BUT A LOWER FORM OF A PART OF THE LOVE OF GOD"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "326458.wav",
+    "ground_truth_labels": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "ground_truth_mids": [
+      "/m/07qjznl",
+      "/m/01x3z",
+      "/t/dd00077"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.66,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 9.394,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

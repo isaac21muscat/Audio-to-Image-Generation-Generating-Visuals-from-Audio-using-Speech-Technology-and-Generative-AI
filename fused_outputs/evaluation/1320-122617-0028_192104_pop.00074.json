@@ -1,0 +1,44 @@
+{
+  "source_file": "1320-122617-0028_192104_pop.00074.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "My pursuits are peaceful and my temper I humbly trust is greatly given to mercy and love, return David a little nevel that so direct and attack on his manhood. But there are none who can say that I have ever forgotten my faith in the Lord, even in the greatest straits.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.48069952925046283,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "reggae",
+    "confidence": 0.32558053731918335,
+    "entropy": 2.164597851060779,
+    "all_scores": {
+      "reggae": 0.32558053731918335,
+      "hiphop": 0.32509419322013855,
+      "disco": 0.2353043258190155,
+      "rock": 0.044472046196460724,
+      "blues": 0.03036523424088955,
+      "country": 0.012302100658416748,
+      "metal": 0.0115531450137496,
+      "pop": 0.00851040706038475,
+      "jazz": 0.004222419578582048,
+      "classical": 0.0025955266319215298
+    }
+  }
+}

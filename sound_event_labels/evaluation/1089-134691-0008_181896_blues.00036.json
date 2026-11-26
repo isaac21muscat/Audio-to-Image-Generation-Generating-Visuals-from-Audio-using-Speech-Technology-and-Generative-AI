@@ -1,0 +1,29 @@
+{
+  "source_file": "1089-134691-0008_181896_blues.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.146
+    },
+    {
+      "label": "Outside, urban or manmade",
+      "score": 0.1321
+    },
+    {
+      "label": "Run",
+      "score": 0.1092
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Outside, urban or manmade",
+    "Run"
+  ],
+  "reference": [
+    "Rain",
+    "Water"
+  ]
+}

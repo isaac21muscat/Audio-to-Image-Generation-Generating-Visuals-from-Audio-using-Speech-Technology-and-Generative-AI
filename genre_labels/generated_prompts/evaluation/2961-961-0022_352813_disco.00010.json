@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-961-0022_352813_disco.00010.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit ancient Greek amphitheater, with a lone philosopher standing at a podium, addressing a crowd of men in togas, as a distant helicopter and vehicle rumble in the background, set against a backdrop of a rocky, mountainous landscape.",
+  "word_count": 40,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

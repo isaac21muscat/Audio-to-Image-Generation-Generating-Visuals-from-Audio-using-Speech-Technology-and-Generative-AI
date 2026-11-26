@@ -1,0 +1,13 @@
+{
+  "source_file": "3853-163249-0047_415296_disco.00081.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Car",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

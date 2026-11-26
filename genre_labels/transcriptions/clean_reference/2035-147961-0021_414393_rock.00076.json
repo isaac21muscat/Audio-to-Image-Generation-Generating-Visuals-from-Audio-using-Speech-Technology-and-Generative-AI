@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-147961-0021.flac",
+  "model": "Whisper base",
+  "transcription": "Something happened to the hindmost sledge. The driver lost control. He was probably very drunk. The horses left the road. The sledge was caught up in a clump of trees and overturned.",
+  "combined_file": "2035-147961-0021_414393_rock.00076.wav",
+  "condition": "clean",
+  "reference": "SOMETHING HAPPENED TO THE HINDMOST SLEDGE THE DRIVER LOST CONTROL HE WAS PROBABLY VERY DRUNK THE HORSES LEFT THE ROAD THE SLEDGE WAS CAUGHT IN A CLUMP OF TREES AND OVERTURNED",
+  "wer": 0.03225806451612903,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 31,
+  "reference_words": 31,
+  "utterance_id": "2035-147961-0021",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

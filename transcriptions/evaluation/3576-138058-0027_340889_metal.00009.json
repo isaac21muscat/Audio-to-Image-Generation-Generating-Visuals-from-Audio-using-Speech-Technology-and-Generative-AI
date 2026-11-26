@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0027_340889_metal.00009.wav",
+  "model": "Whisper base",
+  "transcription": "The servants brought. Claudius swooned a wing again and again, and the whole place seemed the field of sorrow and an abode of misfortune.",
+  "combined_file": "3576-138058-0027_340889_metal.00009.wav",
+  "condition": "evaluation",
+  "reference": "THE SERVANTS WEPT CLAUDIA SWOONED AWAY AGAIN AND AGAIN AND THE WHOLE PLACE SEEMED A FIELD OF SORROW AND AN ABODE OF MISFORTUNE",
+  "wer": 0.21739130434782608,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 19,
+  "reference_words": 23,
+  "utterance_id": "3576-138058-0027",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

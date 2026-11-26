@@ -1,0 +1,14 @@
+{
+  "source_file": "5142-36377-0021_327438_rock.00004.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a worn armchair and a wooden desk, features a middle-aged man reading a book. A cat sits on the windowsill, meowing softly.",
+  "word_count": 28,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

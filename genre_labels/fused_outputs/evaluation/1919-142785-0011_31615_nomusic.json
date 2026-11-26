@@ -1,0 +1,59 @@
+{
+  "source_file": "1919-142785-0011_31615_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Some springs are so highly impregnated with salt as to have received the name of brine springs and are supposed to have become so by passing through the salt rocks below ground and thus dissolving a portion of this mineral substance.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.4264
+      },
+      {
+        "label": "Chirp, tweet",
+        "score": 0.3718
+      },
+      {
+        "label": "Environmental noise",
+        "score": 0.3134
+      },
+      {
+        "label": "Bird",
+        "score": 0.3123
+      },
+      {
+        "label": "Outside, rural or natural",
+        "score": 0.166
+      }
+    ],
+    "keywords": [
+      "Bird vocalization, bird call, bird song",
+      "Chirp, tweet",
+      "Environmental noise",
+      "Bird",
+      "Outside, rural or natural"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005783347568164269,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

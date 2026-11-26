@@ -1,0 +1,44 @@
+{
+  "source_file": "3570-5694-0021_266394_disco.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Whenever, as in these cases, the menial servicing question has to do directly with the primary leisure employments of fighting and hunting. It easily acquires a reflected honorific character.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5253415405750275,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.7251052856445312,
+    "entropy": 1.4263621968096616,
+    "all_scores": {
+      "disco": 0.7251052856445312,
+      "hiphop": 0.1326838582754135,
+      "reggae": 0.06693243235349655,
+      "pop": 0.031428005546331406,
+      "rock": 0.02064996398985386,
+      "metal": 0.012618898414075375,
+      "blues": 0.0031760053243488073,
+      "jazz": 0.0031173930037766695,
+      "country": 0.0024048485793173313,
+      "classical": 0.0018831650959327817
+    }
+  }
+}

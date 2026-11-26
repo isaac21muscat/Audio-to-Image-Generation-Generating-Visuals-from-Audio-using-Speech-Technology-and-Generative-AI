@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294825-0002_360649_reggae.00011.wav",
+  "model": "Whisper base",
+  "transcription": "First as a Paris stockbroker, later as a celebrated author and yachtsman, he went on frequent forages to Britain, America, the Mediterranean. Once my goal is over, you're all right. Don't drop mine, I'm gonna get it in that hole. Oh, oh, oh, oh, oh. I like it, I like it, I like it. So I can still be laughing at it.",
+  "combined_file": "8463-294825-0002_360649_reggae.00011.wav",
+  "condition": "evaluation",
+  "reference": "FIRST AS A PARIS STOCKBROKER LATER AS A CELEBRATED AUTHOR AND YACHTSMAN HE WENT ON FREQUENT VOYAGES TO BRITAIN AMERICA THE MEDITERRANEAN",
+  "wer": 1.8636363636363635,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 40,
+  "hits": 21,
+  "reference_words": 22,
+  "utterance_id": "8463-294825-0002",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

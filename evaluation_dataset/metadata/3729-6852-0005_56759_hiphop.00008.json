@@ -1,0 +1,46 @@
+{
+  "combined_file": "3729-6852-0005_56759_hiphop.00008.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "3729-6852-0005.flac",
+    "ground_truth_transcription": "SILVIA WAS THE ADORATION OF FRANCE AND HER TALENT WAS THE REAL SUPPORT OF ALL THE COMEDIES WHICH THE GREATEST AUTHORS WROTE FOR HER ESPECIALLY OF THE PLAYS OF MARIVAUX FOR WITHOUT HER HIS COMEDIES WOULD NEVER HAVE GONE TO POSTERITY"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "56759.wav",
+    "ground_truth_labels": [
+      "Human_voice",
+      "Cough",
+      "Respiratory_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/09l8g",
+      "/m/01b_21",
+      "/m/09hlz4"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00008.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 18.54,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 1.353,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -4.182
+  }
+}

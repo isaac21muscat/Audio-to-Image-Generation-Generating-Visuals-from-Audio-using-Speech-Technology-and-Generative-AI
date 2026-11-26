@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-154328-0018_409102_metal.00027.wav",
+  "model": "Whisper base",
+  "transcription": "Their fingers are led, but still they worked down after a half an hour they had gone 3 feet deep. They perceived by the increased sharpness of the sounds that only a thin layer of earth prevented immediate communication.",
+  "combined_file": "2803-154328-0018_409102_metal.00027.wav",
+  "condition": "evaluation",
+  "reference": "THEIR FINGERS BLED BUT STILL THEY WORKED ON AFTER HALF AN HOUR THEY HAD GONE THREE FEET DEEP THEY PERCEIVED BY THE INCREASED SHARPNESS OF THE SOUNDS THAT ONLY A THIN LAYER OF EARTH PREVENTED IMMEDIATE COMMUNICATION",
+  "wer": 0.10810810810810811,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "2803-154328-0018",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

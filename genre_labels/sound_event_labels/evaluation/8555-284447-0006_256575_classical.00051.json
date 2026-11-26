@@ -1,0 +1,23 @@
+{
+  "source_file": "8555-284447-0006_256575_classical.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chopping (food)",
+      "score": 0.4225
+    },
+    {
+      "label": "Chop",
+      "score": 0.1235
+    }
+  ],
+  "keywords": [
+    "Chopping (food)",
+    "Chop"
+  ],
+  "reference": [
+    "Thump, thud"
+  ]
+}

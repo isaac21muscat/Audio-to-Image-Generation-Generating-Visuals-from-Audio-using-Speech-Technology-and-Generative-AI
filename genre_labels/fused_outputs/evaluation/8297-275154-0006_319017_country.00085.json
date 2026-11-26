@@ -1,0 +1,60 @@
+{
+  "source_file": "8297-275154-0006_319017_country.00085.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Randall wrote to accept the invitation, determining to present himself before the appointed hour, and to question Katherine privately, without giving her the advantage over him of preparing herself for the interview.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Frying (food)",
+        "score": 0.9076
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.8398
+      },
+      {
+        "label": "Stir",
+        "score": 0.5141
+      }
+    ],
+    "keywords": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.23035251100858053,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.48965010046958923,
+    "entropy": 2.1129017599920883,
+    "all_scores": {
+      "blues": 0.48965010046958923,
+      "hiphop": 0.27507537603378296,
+      "reggae": 0.07559294998645782,
+      "country": 0.05619781091809273,
+      "jazz": 0.02911306358873844,
+      "rock": 0.02606351673603058,
+      "metal": 0.024898642674088478,
+      "disco": 0.01053138542920351,
+      "classical": 0.006825486663728952,
+      "pop": 0.0060517191886901855
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "source_file": "5683-32879-0004_330856_hiphop.00054.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Meow",
+      "score": 0.32
+    },
+    {
+      "label": "Children playing",
+      "score": 0.2799
+    },
+    {
+      "label": "Cat",
+      "score": 0.2741
+    },
+    {
+      "label": "Animal",
+      "score": 0.13
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1099
+    }
+  ],
+  "keywords": [
+    "Meow",
+    "Children playing",
+    "Cat",
+    "Animal",
+    "Domestic animals, pets"
+  ],
+  "reference": [
+    "Shout"
+  ]
+}

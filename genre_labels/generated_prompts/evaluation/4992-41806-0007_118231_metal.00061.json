@@ -1,0 +1,14 @@
+{
+  "source_file": "4992-41806-0007_118231_metal.00061.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, medieval-style chamber with a long, narrow panel of canvas on a wall, a fire crackling in the hearth, and a figure standing by the fire, surrounded by a faintly visible, metal-themed soundscape.",
+  "word_count": 35,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

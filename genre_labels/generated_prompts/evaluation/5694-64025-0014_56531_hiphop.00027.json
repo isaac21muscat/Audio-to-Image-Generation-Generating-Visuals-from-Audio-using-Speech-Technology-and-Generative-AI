@@ -1,0 +1,14 @@
+{
+  "source_file": "5694-64025-0014_56531_hiphop.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A private soldier stands in a dimly lit basketball court, surrounded by empty bleachers, with a basketball lying on the floor.",
+  "word_count": 21,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

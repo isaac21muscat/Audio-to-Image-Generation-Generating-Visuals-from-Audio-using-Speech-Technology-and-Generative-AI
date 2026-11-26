@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-1180-0017_406839_classical.00071.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Clapping",
+      "score": 0.1124
+    }
+  ],
+  "keywords": [
+    "Clapping"
+  ],
+  "reference": [
+    "Clapping",
+    "Hands",
+    "Tap"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source_file": "5338-24615-0000_369194_rock.00034.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.414
+    },
+    {
+      "label": "Car",
+      "score": 0.1865
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Accelerating, revving, vroom",
+    "Bus",
+    "Engine",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

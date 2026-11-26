@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153947-0014.flac",
+  "model": "Whisper base",
+  "transcription": "I made a few further very trifling alterations before molds were taken, but since the summer of 1872. As new additions were from time to time wanted, they had been printed from stereos then made.",
+  "combined_file": "2412-153947-0014_267547_reggae.00057.wav",
+  "condition": "clean",
+  "reference": "I MADE A FEW FURTHER VERY TRIFLING ALTERATIONS BEFORE MOULDS WERE TAKEN BUT SINCE THE SUMMER OF EIGHTEEN SEVENTY TWO AS NEW EDITIONS WERE FROM TIME TO TIME WANTED THEY HAVE BEEN PRINTED FROM STEREOS THEN MADE",
+  "wer": 0.05714285714285714,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 35,
+  "utterance_id": "2412-153947-0014",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

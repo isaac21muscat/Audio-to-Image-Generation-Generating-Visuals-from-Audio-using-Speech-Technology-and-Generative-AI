@@ -1,0 +1,14 @@
+{
+  "source_file": "8463-294825-0013_274909_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A quiet, dimly lit room with a sewing machine on a table, surrounded by a vehicle parked outside through a window.",
+  "word_count": 21,
+  "clip_tokens": 27,
+  "fits_clip_limit": true
+}

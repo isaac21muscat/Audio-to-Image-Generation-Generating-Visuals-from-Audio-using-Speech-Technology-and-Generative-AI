@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0022_378070_hiphop.00098.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A fortified dwelling, possibly a guerrilla camp, sits amidst a landscape with a vehicle, likely a car, parked nearby, under a sky with a distant, uncertain music presence.",
+  "word_count": 28,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

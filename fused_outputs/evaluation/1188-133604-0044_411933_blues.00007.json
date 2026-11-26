@@ -1,0 +1,61 @@
+{
+  "source_file": "1188-133604-0044_411933_blues.00007.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It will be well for you. You join not with those who instead of kites fly falcons. Instead of obeying the last words of the great cloud shepherd, to feed his sheep, live the lives, how much less than vanity, of the war wolf and the gear eagle.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "detections": [
+      {
+        "label": "Frying (food)",
+        "score": 0.8557
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.7255
+      },
+      {
+        "label": "Stir",
+        "score": 0.3227
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.40302525957425434,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6957700252532959,
+    "entropy": 1.508222542786023,
+    "all_scores": {
+      "hiphop": 0.6957700252532959,
+      "metal": 0.19117218255996704,
+      "disco": 0.020480209961533546,
+      "blues": 0.019667133688926697,
+      "reggae": 0.015325352549552917,
+      "jazz": 0.014754828065633774,
+      "classical": 0.012608424760401249,
+      "rock": 0.012584800831973553,
+      "pop": 0.009523912332952023,
+      "country": 0.008113074116408825
+    }
+  }
+}

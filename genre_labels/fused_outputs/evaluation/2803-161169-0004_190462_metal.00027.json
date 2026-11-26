@@ -1,0 +1,50 @@
+{
+  "source_file": "2803-161169-0004_190462_metal.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The entrance is light because it opens so wide, but we can see that the floor slopes downwards and the way looks dark and narrow before us.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.2254
+      }
+    ],
+    "keywords": [
+      "Skateboard"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.40869688987731934,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.584442138671875,
+    "entropy": 2.0590934984684766,
+    "all_scores": {
+      "metal": 0.584442138671875,
+      "blues": 0.11221825331449509,
+      "hiphop": 0.1046372726559639,
+      "rock": 0.08594219386577606,
+      "country": 0.05082407593727112,
+      "classical": 0.01872366853058338,
+      "disco": 0.013982336968183517,
+      "reggae": 0.01131008006632328,
+      "pop": 0.009063237346708775,
+      "jazz": 0.008856711909174919
+    }
+  }
+}

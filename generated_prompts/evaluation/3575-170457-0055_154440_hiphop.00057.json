@@ -1,0 +1,14 @@
+{
+  "source_file": "3575-170457-0055_154440_hiphop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, dimly lit room with a woman sitting on a couch, surrounded by a faintly lit fireplace, a bookshelf, and a window with a cityscape outside, as a dog quietly thuds its tail on the floor nearby, with a faint reggae melody playing softly in the background.",
+  "word_count": 48,
+  "clip_tokens": 61,
+  "fits_clip_limit": true
+}

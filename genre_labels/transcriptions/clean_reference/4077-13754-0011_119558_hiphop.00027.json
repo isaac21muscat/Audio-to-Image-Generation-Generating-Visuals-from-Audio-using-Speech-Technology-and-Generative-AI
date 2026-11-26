@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13754-0011.flac",
+  "model": "Whisper base",
+  "transcription": "Federal judges and United States attorneys in Utah who were not Mormons nor lovers of Mormonism refused to entertain complaints or prosecute cases under the law because of its manifest injustice and inadequacy.",
+  "combined_file": "4077-13754-0011_119558_hiphop.00027.wav",
+  "condition": "clean",
+  "reference": "FEDERAL JUDGES AND UNITED STATES ATTORNEYS IN UTAH WHO WERE NOT MORMONS NOR LOVERS OF MORMONISM REFUSED TO ENTERTAIN COMPLAINTS OR PROSECUTE CASES UNDER THE LAW BECAUSE OF ITS MANIFEST INJUSTICE AND INADEQUACY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "4077-13754-0011",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122617-0004_400075_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned train station at dusk, with a hissing steam engine in the background, a snake slithering across the platform, and a woman sitting on a bench, looking concerned, while a man in a long coat stands nearby, lost in thought.",
+  "word_count": 43,
+  "clip_tokens": 58,
+  "fits_clip_limit": true
+}

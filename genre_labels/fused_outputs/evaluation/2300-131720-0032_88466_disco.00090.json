@@ -1,0 +1,60 @@
+{
+  "source_file": "2300-131720-0032_88466_disco.00090.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The standard Edison meter practice was to remove the cells once a month to the meter room of the central station company for examination. Another set being substitute.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Jackhammer",
+        "score": 0.3014
+      },
+      {
+        "label": "Engine",
+        "score": 0.1692
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.1037
+      }
+    ],
+    "keywords": [
+      "Jackhammer",
+      "Engine",
+      "Vehicle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3294600447018941,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8586600422859192,
+    "entropy": 0.939938353542145,
+    "all_scores": {
+      "hiphop": 0.8586600422859192,
+      "metal": 0.053906723856925964,
+      "disco": 0.03670493885874748,
+      "reggae": 0.017115985974669456,
+      "rock": 0.007857460528612137,
+      "blues": 0.007211913354694843,
+      "pop": 0.006239983253180981,
+      "jazz": 0.006019375286996365,
+      "classical": 0.0032869938295334578,
+      "country": 0.0029966135043650866
+    }
+  }
+}

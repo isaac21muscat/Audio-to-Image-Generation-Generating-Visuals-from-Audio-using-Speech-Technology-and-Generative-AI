@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0016.flac",
+  "model": "Whisper base",
+  "transcription": "The worthy friend of Athanasius, the worthy antagonist of Julian, he bravely wrestled with the Aryans and polypheists, and though he affected the rigor of geometrical demonstration, his commentaries revealed the literal and allegorical sense of the scriptures.",
+  "combined_file": "1673-143396-0016_188042_reggae.00057.wav",
+  "condition": "clean",
+  "reference": "THE WORTHY FRIEND OF ATHANASIUS THE WORTHY ANTAGONIST OF JULIAN HE BRAVELY WRESTLED WITH THE ARIANS AND POLYTHEISTS AND THOUGH HE AFFECTED THE RIGOR OF GEOMETRICAL DEMONSTRATION HIS COMMENTARIES REVEALED THE LITERAL AND ALLEGORICAL SENSE OF THE SCRIPTURES",
+  "wer": 0.05263157894736842,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 38,
+  "utterance_id": "1673-143396-0016",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

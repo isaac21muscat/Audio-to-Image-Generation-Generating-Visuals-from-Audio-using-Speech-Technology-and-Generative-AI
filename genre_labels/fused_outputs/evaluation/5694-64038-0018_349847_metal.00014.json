@@ -1,0 +1,43 @@
+{
+  "source_file": "5694-64038-0018_349847_metal.00014.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "We were ennored to privations and hardships, had been upon every march, in every battle, in every skirmish, in every advance, in every retreat, in every victory, in every defeat.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4348574181397756,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.7984989285469055,
+    "entropy": 1.251870979680524,
+    "all_scores": {
+      "metal": 0.7984989285469055,
+      "hiphop": 0.0845697671175003,
+      "classical": 0.029186753556132317,
+      "rock": 0.02333952486515045,
+      "blues": 0.01779954507946968,
+      "country": 0.012463178485631943,
+      "disco": 0.01021211314946413,
+      "jazz": 0.009093953296542168,
+      "pop": 0.009063247591257095,
+      "reggae": 0.005772918462753296
+    }
+  }
+}

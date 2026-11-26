@@ -1,0 +1,44 @@
+{
+  "combined_file": "2961-961-0022_352813_disco.00010.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "2961-961-0022.flac",
+    "ground_truth_transcription": "THEN NOW LET ME EXPLAIN TO YOU THE ORDER OF OUR ENTERTAINMENT FIRST TIMAEUS WHO IS A NATURAL PHILOSOPHER WILL SPEAK OF THE ORIGIN OF THE WORLD GOING DOWN TO THE CREATION OF MAN AND THEN I SHALL RECEIVE THE MEN WHOM HE HAS CREATED AND SOME OF WHOM WILL HAVE BEEN EDUCATED BY YOU AND INTRODUCE THEM TO YOU AS THE LOST ATHENIAN CITIZENS OF WHOM THE EGYPTIAN RECORD SPOKE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "352813.wav",
+    "ground_truth_labels": [
+      "Aircraft",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/0k5j",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "disco.00010.wav",
+    "ground_truth_genre": "disco",
+    "reuse_index": 4
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 25.985,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 26.237,
+    "sfx_looped": true,
+    "music_source_seconds": 30.012,
+    "music_looped": false,
+    "peak_normalisation_db": -1.959
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "source_file": "1993-147149-0028_264376_disco.00081.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The old leaven infused years ago by her audester fermented in her little bosom, and perhaps all the more for her father's aversion to the rich and the gentle.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Crowd",
+        "score": 0.1032
+      }
+    ],
+    "keywords": [
+      "Crowd"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48799073696136475,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.4022708535194397,
+    "entropy": 2.3467924378949494,
+    "all_scores": {
+      "rock": 0.4022708535194397,
+      "disco": 0.31855452060699463,
+      "hiphop": 0.05432168021798134,
+      "reggae": 0.050955794751644135,
+      "pop": 0.04963252693414688,
+      "metal": 0.04702436178922653,
+      "country": 0.036349426954984665,
+      "classical": 0.020185044035315514,
+      "blues": 0.012997175566852093,
+      "jazz": 0.007708621211349964
+    }
+  }
+}

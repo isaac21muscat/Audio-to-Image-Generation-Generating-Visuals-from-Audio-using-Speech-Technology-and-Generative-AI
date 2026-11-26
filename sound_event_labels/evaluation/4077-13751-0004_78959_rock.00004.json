@@ -1,0 +1,31 @@
+{
+  "source_file": "4077-13751-0004_78959_rock.00004.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.264
+    },
+    {
+      "label": "Car",
+      "score": 0.1122
+    },
+    {
+      "label": "Bicycle",
+      "score": 0.1033
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car",
+    "Bicycle"
+  ],
+  "reference": [
+    "Bicycle",
+    "Mechanisms",
+    "Thump, thud",
+    "Vehicle"
+  ]
+}

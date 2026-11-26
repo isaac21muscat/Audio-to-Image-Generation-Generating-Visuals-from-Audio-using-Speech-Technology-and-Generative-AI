@@ -1,0 +1,44 @@
+{
+  "combined_file": "5683-32879-0002_427893_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5683-32879-0002.flac",
+    "ground_truth_transcription": "SO THERE CAME A STEP AND A LITTLE RUSTLING OF FEMININE DRAPERIES THE SMALL DOOR OPENED AND RACHEL ENTERED WITH HER HAND EXTENDED AND A PALE SMILE OF WELCOME"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "427893.wav",
+    "ground_truth_labels": [
+      "Chirp_and_tweet",
+      "Bird_vocalization_and_bird_call_and_bird_song",
+      "Bird",
+      "Wild_animals",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07pggtn",
+      "/m/020bb7",
+      "/m/015p6",
+      "/m/01280g",
+      "/m/0jbk"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 11.085,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 19.775,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

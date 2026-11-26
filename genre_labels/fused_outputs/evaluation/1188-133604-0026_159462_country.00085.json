@@ -1,0 +1,60 @@
+{
+  "source_file": "1188-133604-0026_159462_country.00085.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Here's an equally typical Greek school landscape by Wilson. Lost holy and golden mist, the trees so slightly drawn that you don't know if they are trees or towers, and no care for color whatsoever. Perfectly deceptive and marvelous effect of sunshine through the mist, a pollo and a python.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Shatter",
+        "score": 0.6611
+      },
+      {
+        "label": "Breaking",
+        "score": 0.3587
+      },
+      {
+        "label": "Chink, clink",
+        "score": 0.1451
+      }
+    ],
+    "keywords": [
+      "Shatter",
+      "Breaking",
+      "Chink, clink"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42286741733551025,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.43050435185432434,
+    "entropy": 2.1666071075873004,
+    "all_scores": {
+      "country": 0.43050435185432434,
+      "rock": 0.30907294154167175,
+      "blues": 0.12284346669912338,
+      "reggae": 0.03940651938319206,
+      "metal": 0.027114054188132286,
+      "hiphop": 0.024817312136292458,
+      "disco": 0.017720332369208336,
+      "pop": 0.012742363847792149,
+      "classical": 0.01176391076296568,
+      "jazz": 0.004014774225652218
+    }
+  }
+}

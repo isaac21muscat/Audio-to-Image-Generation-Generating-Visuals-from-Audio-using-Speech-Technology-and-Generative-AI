@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28240-0001_399830_classical.00071.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Finger snapping",
+      "score": 0.1054
+    }
+  ],
+  "keywords": [
+    "Finger snapping"
+  ],
+  "reference": [
+    "Chatter",
+    "Finger snapping",
+    "Hands"
+  ]
+}

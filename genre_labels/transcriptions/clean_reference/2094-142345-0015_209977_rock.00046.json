@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0015.flac",
+  "model": "Whisper base",
+  "transcription": "To all appearance, Molly had got through her after dinner work in an exemplary manner. Had cleans herself with great dispatch, and now came to ask submissibly if she should sit down to her spinning till milking time.",
+  "combined_file": "2094-142345-0015_209977_rock.00046.wav",
+  "condition": "clean",
+  "reference": "TO ALL APPEARANCE MOLLY HAD GOT THROUGH HER AFTER DINNER WORK IN AN EXEMPLARY MANNER HAD CLEANED HERSELF WITH GREAT DISPATCH AND NOW CAME TO ASK SUBMISSIVELY IF SHE SHOULD SIT DOWN TO HER SPINNING TILL MILKING TIME",
+  "wer": 0.05263157894736842,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 38,
+  "utterance_id": "2094-142345-0015",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

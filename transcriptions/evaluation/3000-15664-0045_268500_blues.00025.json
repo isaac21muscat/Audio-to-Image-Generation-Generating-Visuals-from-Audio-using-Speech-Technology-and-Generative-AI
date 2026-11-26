@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0045_268500_blues.00025.wav",
+  "model": "Whisper base",
+  "transcription": "The great wiles of our country once held to be boundless and exhaustible are being rapidly invaded and overrun in every direction and Everything destructible in them is being destroyed",
+  "combined_file": "3000-15664-0045_268500_blues.00025.wav",
+  "condition": "evaluation",
+  "reference": "THE GREAT WILDS OF OUR COUNTRY ONCE HELD TO BE BOUNDLESS AND INEXHAUSTIBLE ARE BEING RAPIDLY INVADED AND OVERRUN IN EVERY DIRECTION AND EVERYTHING DESTRUCTIBLE IN THEM IS BEING DESTROYED",
+  "wer": 0.06666666666666667,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 30,
+  "utterance_id": "3000-15664-0045",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

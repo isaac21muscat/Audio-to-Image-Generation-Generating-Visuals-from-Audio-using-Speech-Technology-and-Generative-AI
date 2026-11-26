@@ -1,0 +1,14 @@
+{
+  "source_file": "5694-64025-0002_331704_reggae.00007.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A bicycle is parked in a dimly lit, industrial setting with a ratchet and gear system visible in the background, amidst a cityscape at dusk.",
+  "word_count": 25,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

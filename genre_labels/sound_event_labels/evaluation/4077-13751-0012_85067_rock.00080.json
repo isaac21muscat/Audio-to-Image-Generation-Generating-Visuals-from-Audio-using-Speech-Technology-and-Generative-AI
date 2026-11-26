@@ -1,0 +1,11 @@
+{
+  "source_file": "4077-13751-0012_85067_rock.00080.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Writing"
+  ]
+}

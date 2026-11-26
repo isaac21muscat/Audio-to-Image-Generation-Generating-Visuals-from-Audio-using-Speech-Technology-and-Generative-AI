@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43359-0007.flac",
+  "model": "Whisper base",
+  "transcription": "The remote degrees of kinship were fully recognized, and that not as a matter of form only, first cousins were known as brothers and sisters. The name of cousin constituted a binding claim, an rigid morality for bad marriage between cousins in any known degree, or in other words within the clan.",
+  "combined_file": "5536-43359-0007_1933_metal.00063.wav",
+  "condition": "clean",
+  "reference": "THE REMOTER DEGREES OF KINSHIP WERE FULLY RECOGNIZED AND THAT NOT AS A MATTER OF FORM ONLY FIRST COUSINS WERE KNOWN AS BROTHERS AND SISTERS THE NAME OF COUSIN CONSTITUTED A BINDING CLAIM AND OUR RIGID MORALITY FORBADE MARRIAGE BETWEEN COUSINS IN ANY KNOWN DEGREE OR IN OTHER WORDS WITHIN THE CLAN",
+  "wer": 0.09615384615384616,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 48,
+  "reference_words": 52,
+  "utterance_id": "5536-43359-0007",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

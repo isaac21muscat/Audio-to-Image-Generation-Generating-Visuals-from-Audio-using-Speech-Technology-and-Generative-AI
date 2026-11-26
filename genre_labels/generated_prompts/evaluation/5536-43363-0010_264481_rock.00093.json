@@ -1,0 +1,14 @@
+{
+  "source_file": "5536-43363-0010_264481_rock.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A bird perches on a branch amidst a serene landscape, with a subtle hint of a rock concert in the distance, featuring a guitarist and a drummer.",
+  "word_count": 27,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

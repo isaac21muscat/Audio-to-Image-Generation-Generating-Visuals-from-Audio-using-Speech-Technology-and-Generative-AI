@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13754-0010.flac",
+  "model": "Whisper base",
+  "transcription": "In 1862, a law was enacted with the purpose of suppressing plural marriage, and as had been predicted in the National Senate prior to its passage, it lay for many years at dead letter.",
+  "combined_file": "4077-13754-0010_108466_blues.00098.wav",
+  "condition": "clean",
+  "reference": "IN EIGHTEEN SIXTY TWO A LAW WAS ENACTED WITH THE PURPOSE OF SUPPRESSING PLURAL MARRIAGE AND AS HAD BEEN PREDICTED IN THE NATIONAL SENATE PRIOR TO ITS PASSAGE IT LAY FOR MANY YEARS A DEAD LETTER",
+  "wer": 0.029411764705882353,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 34,
+  "utterance_id": "4077-13754-0010",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

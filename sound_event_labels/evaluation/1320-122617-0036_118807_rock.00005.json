@@ -1,0 +1,22 @@
+{
+  "source_file": "1320-122617-0036_118807_rock.00005.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Whistle",
+      "score": 0.1451
+    }
+  ],
+  "keywords": [
+    "Whistle"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Motor vehicle (road)",
+    "Vehicle",
+    "Vehicle horn, car horn, honking"
+  ]
+}

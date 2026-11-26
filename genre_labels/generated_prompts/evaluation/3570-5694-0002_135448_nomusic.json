@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0002_135448_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands near a complex machine with visible gears and a ratchet mechanism, surrounded by a dimly lit industrial setting with a faint, distant cityscape in the background.",
+  "word_count": 29,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153948-0001.flac",
+  "model": "Whisper base",
+  "transcription": "It will be seen that I did not succeed in my design, and that however much I may have met with that was new and strange, I have been unable to reap any pecuniary advantage.",
+  "combined_file": "2412-153948-0001_414297_hiphop.00034.wav",
+  "condition": "clean",
+  "reference": "IT WILL BE SEEN THAT I DID NOT SUCCEED IN MY DESIGN AND THAT HOWEVER MUCH I MAY HAVE MET WITH THAT WAS NEW AND STRANGE I HAVE BEEN UNABLE TO REAP ANY PECUNIARY ADVANTAGE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 35,
+  "utterance_id": "2412-153948-0001",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

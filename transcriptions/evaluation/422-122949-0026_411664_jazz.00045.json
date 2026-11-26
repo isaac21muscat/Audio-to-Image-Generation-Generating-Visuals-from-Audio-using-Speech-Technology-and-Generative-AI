@@ -1,0 +1,20 @@
+{
+  "source_file": "422-122949-0026_411664_jazz.00045.wav",
+  "model": "Whisper base",
+  "transcription": "The highest instinct for purity places him who is affected with it in the most extraordinary and dangerous isolation as a saint. For it is just holding us the highest spiritualization of the instinct in question.",
+  "combined_file": "422-122949-0026_411664_jazz.00045.wav",
+  "condition": "evaluation",
+  "reference": "THE HIGHEST INSTINCT FOR PURITY PLACES HIM WHO IS AFFECTED WITH IT IN THE MOST EXTRAORDINARY AND DANGEROUS ISOLATION AS A SAINT FOR IT IS JUST HOLINESS THE HIGHEST SPIRITUALIZATION OF THE INSTINCT IN QUESTION",
+  "wer": 0.05714285714285714,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 34,
+  "reference_words": 35,
+  "utterance_id": "422-122949-0026",
+  "speaker_id": "422",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0008_198858_hiphop.00054.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.161
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Thunder",
+    "Thunderstorm",
+    "Wind"
+  ]
+}

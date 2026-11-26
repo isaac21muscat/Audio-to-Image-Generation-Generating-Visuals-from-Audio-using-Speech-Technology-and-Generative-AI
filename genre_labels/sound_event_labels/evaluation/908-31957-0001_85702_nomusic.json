@@ -1,0 +1,28 @@
+{
+  "source_file": "908-31957-0001_85702_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.4025
+    },
+    {
+      "label": "Filing (rasp)",
+      "score": 0.3674
+    },
+    {
+      "label": "Wood",
+      "score": 0.1783
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Filing (rasp)",
+    "Wood"
+  ],
+  "reference": [
+    "Writing"
+  ]
+}

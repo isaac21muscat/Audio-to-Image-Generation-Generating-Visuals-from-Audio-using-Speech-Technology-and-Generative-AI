@@ -1,0 +1,14 @@
+{
+  "source_file": "1995-1826-0021_383762_hiphop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rainy landscape with a woman turning into gold, surrounded by a cityscape, with a distant, uncertain metal music presence, faintly detectable in the background.",
+  "word_count": 25,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

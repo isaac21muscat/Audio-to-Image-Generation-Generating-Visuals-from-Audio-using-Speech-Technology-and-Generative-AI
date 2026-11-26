@@ -1,0 +1,23 @@
+{
+  "source_file": "3000-15664-0012_389170_country.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.4445
+    },
+    {
+      "label": "Whack, thwack",
+      "score": 0.1543
+    }
+  ],
+  "keywords": [
+    "Thunk",
+    "Whack, thwack"
+  ],
+  "reference": [
+    "Whoosh, swoosh, swish"
+  ]
+}

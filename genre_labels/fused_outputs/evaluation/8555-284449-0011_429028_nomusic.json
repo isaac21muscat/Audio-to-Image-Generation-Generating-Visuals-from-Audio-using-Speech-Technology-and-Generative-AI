@@ -1,0 +1,44 @@
+{
+  "source_file": "8555-284449-0011_429028_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The guards had a terrible struggle with the goat, which was loose in the room and still wanted to fight. But finally they subdued the animal, and then they took the bullaroo out of the frame who was tied in and brought both him and the goat before Queen Trot, who awaited them in the throne room of the palace.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.2915
+      },
+      {
+        "label": "Glass",
+        "score": 0.2081
+      }
+    ],
+    "keywords": [
+      "Chink, clink",
+      "Glass"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.06994143438835938,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

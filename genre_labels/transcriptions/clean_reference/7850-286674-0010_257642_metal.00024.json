@@ -1,0 +1,20 @@
+{
+  "source_file": "7850-286674-0010.flac",
+  "model": "Whisper base",
+  "transcription": "Indeed, the lower lip of a dragonfly child might well frighten people, for it is fastened on a long, jointed arm-like thing, and has pincers on it, with which it catches and holds its food.",
+  "combined_file": "7850-286674-0010_257642_metal.00024.wav",
+  "condition": "clean",
+  "reference": "INDEED THE LOWER LIP OF A DRAGON FLY CHILD MIGHT WELL FRIGHTEN PEOPLE FOR IT IS FASTENED ON A LONG JOINTED ARM LIKE THING AND HAS PINCERS ON IT WITH WHICH IT CATCHES AND HOLDS ITS FOOD",
+  "wer": 0.05405405405405406,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "7850-286674-0010",
+  "speaker_id": "7850",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

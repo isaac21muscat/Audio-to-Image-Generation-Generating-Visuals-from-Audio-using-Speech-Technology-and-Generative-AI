@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0006_426899_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, smoke-filled room with a lone figure slumped in a chair, surrounded by empty bottles and glasses, with a faint image of a person in the background, partially obscured by a haze of cigarette smoke, and a faint outline of a table with a half-empty bottle in the foreground.",
+  "word_count": 51,
+  "clip_tokens": 66,
+  "fits_clip_limit": true
+}

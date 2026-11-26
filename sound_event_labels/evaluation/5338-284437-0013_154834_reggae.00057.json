@@ -1,0 +1,39 @@
+{
+  "source_file": "5338-284437-0013_154834_reggae.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cat",
+      "score": 0.274
+    },
+    {
+      "label": "Meow",
+      "score": 0.2132
+    },
+    {
+      "label": "Animal",
+      "score": 0.2016
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1223
+    },
+    {
+      "label": "Caterwaul",
+      "score": 0.1031
+    }
+  ],
+  "keywords": [
+    "Cat",
+    "Meow",
+    "Animal",
+    "Domestic animals, pets",
+    "Caterwaul"
+  ],
+  "reference": [
+    "Chatter",
+    "Crying, sobbing"
+  ]
+}

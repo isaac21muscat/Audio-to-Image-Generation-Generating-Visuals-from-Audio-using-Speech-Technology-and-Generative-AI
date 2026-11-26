@@ -1,0 +1,20 @@
+{
+  "source_file": "1919-142785-0008_94213_metal.00053.wav",
+  "model": "Whisper base",
+  "transcription": "Put the sugar with 1 ¼ pint of water in a saucepan over the fire. Remove the scum as it rises and add the lemon peel and ginger with the outside scraped off. When the syrup is tolerably thick, take it off the fire and when cooled, wipe the cucumbers dry and put them in.",
+  "combined_file": "1919-142785-0008_94213_metal.00053.wav",
+  "condition": "evaluation",
+  "reference": "PUT THE SUGAR WITH ONE QUARTER PINT OF WATER IN A SAUCEPAN OVER THE FIRE REMOVE THE SCUM AS IT RISES AND ADD THE LEMON PEEL AND GINGER WITH THE OUTSIDE SCRAPED OFF WHEN THE SYRUP IS TOLERABLY THICK TAKE IT OFF THE FIRE AND WHEN COLD WIPE THE CUCUMBERS DRY AND PUT THEM IN",
+  "wer": 0.05454545454545454,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 53,
+  "reference_words": 55,
+  "utterance_id": "1919-142785-0008",
+  "speaker_id": "1919",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

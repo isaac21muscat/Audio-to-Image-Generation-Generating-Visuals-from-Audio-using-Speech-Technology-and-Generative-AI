@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147149-0003.flac",
+  "model": "Whisper base",
+  "transcription": "The board, not so formidable as she had imagined, had inquired into her case, and, instead of sending her to stoke clay-pull, her husband's buckeom-shire-parish, as she had dreaded, had agreed to pay her rent.",
+  "combined_file": "1993-147149-0003_154753_jazz.00045.wav",
+  "condition": "clean",
+  "reference": "THE BOARD NOT SO FORMIDABLE AS SHE HAD IMAGINED HAD INQUIRED INTO HER CASE AND INSTEAD OF SENDING HER TO STOKE CLAYPOLE HER HUSBAND'S BUCKINGHAMSHIRE PARISH AS SHE HAD DREADED HAD AGREED TO PAY HER RENT",
+  "wer": 0.10810810810810811,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "1993-147149-0003",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

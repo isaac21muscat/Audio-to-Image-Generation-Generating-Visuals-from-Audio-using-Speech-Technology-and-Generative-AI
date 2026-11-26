@@ -1,0 +1,14 @@
+{
+  "source_file": "5536-43358-0006_393694_blues.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene countryside setting with a dog standing in a lush green meadow, surrounded by wildflowers, with a distant farmhouse in the background, under a clear blue sky with a few puffy white clouds.",
+  "word_count": 34,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "777-126732-0016_188629_metal.00065.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, industrial kitchen with a low ceiling, featuring a man in a threadbare blue surge suit, standing near a ratchet and pawl, surrounded by mechanisms, a drill, and gears, with a power tool and tools on the counter.",
+  "word_count": 40,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

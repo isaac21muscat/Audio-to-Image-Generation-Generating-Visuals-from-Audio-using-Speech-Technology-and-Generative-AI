@@ -1,0 +1,19 @@
+{
+  "source_file": "1988-148538-0012_73260_hiphop.00034.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Fusillade",
+      "score": 0.1608
+    }
+  ],
+  "keywords": [
+    "Fusillade"
+  ],
+  "reference": [
+    "Rain",
+    "Water"
+  ]
+}

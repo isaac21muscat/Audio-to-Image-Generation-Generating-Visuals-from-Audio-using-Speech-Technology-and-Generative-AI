@@ -1,0 +1,18 @@
+{
+  "source_file": "8224-274381-0005_17417_rock.00076.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Zipper (clothing)",
+      "score": 0.1311
+    }
+  ],
+  "keywords": [
+    "Zipper (clothing)"
+  ],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

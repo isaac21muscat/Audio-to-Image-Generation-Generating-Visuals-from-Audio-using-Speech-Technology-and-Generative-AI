@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28241-0001_406110_blues.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A yacht, cruising in the Mediterranean, with a Power tool and a Vehicle in the background, a Drill nearby, and a person standing on the deck, surrounded by Tools.",
+  "word_count": 29,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3853-163249-0014_98936_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, possibly industrial setting with a man, David, standing with a grim expression, his eyes sparking with intensity, as he works amidst a backdrop of a thumping sound, a thud, a thump, a thud, a thud, a thud, and a thud, with a woman looking on, pale with concern.",
+  "word_count": 51,
+  "clip_tokens": 76,
+  "fits_clip_limit": true
+}

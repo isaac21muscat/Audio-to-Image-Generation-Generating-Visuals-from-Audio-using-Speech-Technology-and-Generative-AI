@@ -1,0 +1,20 @@
+{
+  "source_file": "2428-83705-0002.flac",
+  "model": "Whisper base",
+  "transcription": "I do not know when it is going to be, but it will be either next week or the week after, certainly at the earliest possible moment. And I shouldn't be at all surprised to learn that all Mary Ann's things have been already bought and perhaps some of them marked.",
+  "combined_file": "2428-83705-0002_104277_rock.00017.wav",
+  "condition": "clean",
+  "reference": "I DO NOT KNOW WHEN IT IS GOING TO BE BUT IT WILL BE EITHER NEXT WEEK OR THE WEEK AFTER CERTAINLY AT THE EARLIEST POSSIBLE MOMENT AND I SHOULDN'T BE AT ALL SURPRISED TO LEARN THAT ALL MARY ANN'S THINGS HAD BEEN ALREADY BOUGHT AND PERHAPS SOME OF THEM MARKED",
+  "wer": 0.018867924528301886,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 52,
+  "reference_words": 53,
+  "utterance_id": "2428-83705-0002",
+  "speaker_id": "2428",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

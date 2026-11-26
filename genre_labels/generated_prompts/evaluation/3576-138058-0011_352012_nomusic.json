@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0011_352012_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest landscape with a tree-lined clearing, a cricket perched on a branch, and an insect hovering nearby, amidst a tranquil atmosphere with no discernible music presence.",
+  "word_count": 28,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

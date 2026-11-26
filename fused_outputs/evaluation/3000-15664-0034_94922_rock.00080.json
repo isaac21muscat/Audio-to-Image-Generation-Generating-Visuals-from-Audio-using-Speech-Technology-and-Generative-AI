@@ -1,0 +1,56 @@
+{
+  "source_file": "3000-15664-0034_94922_rock.00080.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Thus, the Shasta River issues from a large lake-like spring in Shasta Valley, and about two-thirds of the volume of the McLeod, gushed forth in a grand spring on the east side of the mountain, a few miles back from its immediate base.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Water",
+      "Sink (filling or washing)"
+    ],
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.274
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.1056
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43044692277908325,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5647115707397461,
+    "entropy": 1.8153908354172261,
+    "all_scores": {
+      "hiphop": 0.5647115707397461,
+      "metal": 0.2696654200553894,
+      "disco": 0.0709621012210846,
+      "rock": 0.02946295030415058,
+      "reggae": 0.016635939478874207,
+      "blues": 0.01379942987114191,
+      "pop": 0.01262111309915781,
+      "classical": 0.009384974837303162,
+      "country": 0.007159703876823187,
+      "jazz": 0.005596699193120003
+    }
+  }
+}

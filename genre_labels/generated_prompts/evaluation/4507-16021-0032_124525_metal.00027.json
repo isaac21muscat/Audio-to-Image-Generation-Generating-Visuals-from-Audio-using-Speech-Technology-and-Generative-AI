@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0032_124525_metal.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, medieval-style chamber with a brother and a judge, both dressed in dark, ornate robes, stand facing each other. A dog, likely a domestic breed, sits at their feet. In the background, a faint blues-inspired scene unfolds, with subtle hints of a cityscape.",
+  "word_count": 45,
+  "clip_tokens": 64,
+  "fits_clip_limit": true
+}

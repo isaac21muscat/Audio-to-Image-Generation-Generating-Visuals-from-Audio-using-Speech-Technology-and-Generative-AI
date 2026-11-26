@@ -1,0 +1,61 @@
+{
+  "source_file": "2035-152373-0013_392881_jazz.00096.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "While the liberated exiles rejoiced on the plane of Meef, the tent of the abit of Iona was pitched on the wrath of Tara, a fact which would seem to indicate that already, in little more than a century since the interdict had fallen on it, the edifices which made so final show in the days of Patrick will ruin an uninhabitable.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Car alarm",
+      "Siren",
+      "Police car (siren)"
+    ],
+    "detections": [
+      {
+        "label": "Car alarm",
+        "score": 0.3223
+      },
+      {
+        "label": "Siren",
+        "score": 0.1771
+      },
+      {
+        "label": "Police car (siren)",
+        "score": 0.1267
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.37341172496477765,
+    "music_detected": true,
+    "top_genre": "pop",
+    "raw_top_genre": "pop",
+    "confidence": 0.7288763523101807,
+    "entropy": 1.4685471036019295,
+    "all_scores": {
+      "pop": 0.7288763523101807,
+      "jazz": 0.1371443271636963,
+      "disco": 0.04986613988876343,
+      "classical": 0.018480878323316574,
+      "rock": 0.01437138207256794,
+      "reggae": 0.013534060679376125,
+      "country": 0.012900889851152897,
+      "blues": 0.01141643337905407,
+      "hiphop": 0.01013024989515543,
+      "metal": 0.0032792207784950733
+    }
+  }
+}

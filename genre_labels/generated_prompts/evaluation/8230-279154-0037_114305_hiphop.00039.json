@@ -1,0 +1,14 @@
+{
+  "source_file": "8230-279154-0037_114305_hiphop.00039.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A cat sits on a skateboard in a dimly lit alleyway, surrounded by graffiti-covered walls and urban decay.",
+  "word_count": 18,
+  "clip_tokens": 26,
+  "fits_clip_limit": true
+}

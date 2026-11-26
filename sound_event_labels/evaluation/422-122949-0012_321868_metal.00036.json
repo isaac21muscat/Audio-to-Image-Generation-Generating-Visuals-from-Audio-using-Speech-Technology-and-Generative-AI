@@ -1,0 +1,21 @@
+{
+  "source_file": "422-122949-0012_321868_metal.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Yell",
+      "score": 0.1109
+    }
+  ],
+  "keywords": [
+    "Yell"
+  ],
+  "reference": [
+    "Animal",
+    "Buzz",
+    "Insect",
+    "Wild animals"
+  ]
+}

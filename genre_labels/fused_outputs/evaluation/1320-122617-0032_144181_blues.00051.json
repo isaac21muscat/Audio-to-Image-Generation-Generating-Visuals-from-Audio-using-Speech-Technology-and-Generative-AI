@@ -1,0 +1,43 @@
+{
+  "source_file": "1320-122617-0032_144181_blues.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Keep silent as long as may be, and it would be wise when you do speak to break out suddenly in one of your shoutings Which will serve to remind the Indians that you are not altogether as responsible as men should be",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4933190743128459,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.7226008772850037,
+    "entropy": 1.5982913951454107,
+    "all_scores": {
+      "blues": 0.7226008772850037,
+      "country": 0.08250871300697327,
+      "rock": 0.05357101559638977,
+      "reggae": 0.04583495482802391,
+      "hiphop": 0.039562761783599854,
+      "metal": 0.02350795269012451,
+      "disco": 0.014021601527929306,
+      "jazz": 0.007725842297077179,
+      "classical": 0.005728297866880894,
+      "pop": 0.004938021302223206
+    }
+  }
+}

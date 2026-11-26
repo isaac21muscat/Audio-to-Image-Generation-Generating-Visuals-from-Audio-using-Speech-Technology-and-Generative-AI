@@ -1,0 +1,66 @@
+{
+  "source_file": "1188-133604-0011_124533_jazz.00094.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "They are beyond all other works that I know existent, dependent for their effect on low subdued tones. Their favorite choice in time of day being either dawn or twilight, and even their brightest The sun sets produce a chiefly out of gray paper.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Rub",
+      "Wood",
+      "Sawing",
+      "Filing (rasp)"
+    ],
+    "detections": [
+      {
+        "label": "Rub",
+        "score": 0.7621
+      },
+      {
+        "label": "Wood",
+        "score": 0.7592
+      },
+      {
+        "label": "Sawing",
+        "score": 0.6939
+      },
+      {
+        "label": "Filing (rasp)",
+        "score": 0.2037
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.21954220533370972,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.8684831857681274,
+    "entropy": 0.9211428811264183,
+    "all_scores": {
+      "blues": 0.8684831857681274,
+      "reggae": 0.03204057738184929,
+      "country": 0.03171618655323982,
+      "hiphop": 0.02135888859629631,
+      "jazz": 0.015713268890976906,
+      "rock": 0.015090498141944408,
+      "metal": 0.005444568581879139,
+      "disco": 0.0048949322663247585,
+      "classical": 0.002894866280257702,
+      "pop": 0.002362967934459448
+    }
+  }
+}

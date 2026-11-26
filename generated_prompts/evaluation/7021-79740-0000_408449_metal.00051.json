@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-79740-0000_408449_metal.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books, with a faint hint of a cityscape outside the window. In the background, a person is reading a book, with a subtle nodding motion, while a faint outline of a cityscape is visible through the window.",
+  "word_count": 46,
+  "clip_tokens": 56,
+  "fits_clip_limit": true
+}

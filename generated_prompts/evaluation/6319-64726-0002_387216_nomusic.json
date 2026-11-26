@@ -1,0 +1,14 @@
+{
+  "source_file": "6319-64726-0002_387216_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval princess stands in a dimly lit, ornate chamber, with a fairy beside her, shaking her head in malice, as a spindle lies on a nearby table.",
+  "word_count": 28,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0016_205194_classical.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a room, speaking into a microphone, with a bookshelf and a window in the background. A dog lies on the floor nearby, and a guitar leans against the wall.",
+  "word_count": 33,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,49 @@
+{
+  "source_file": "3536-23268-0017_154431_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance which evins the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Writing",
+        "score": 0.3855
+      },
+      {
+        "label": "Scratch",
+        "score": 0.2626
+      },
+      {
+        "label": "Pant",
+        "score": 0.1448
+      }
+    ],
+    "keywords": [
+      "Writing",
+      "Scratch",
+      "Pant"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0060293059796094894,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

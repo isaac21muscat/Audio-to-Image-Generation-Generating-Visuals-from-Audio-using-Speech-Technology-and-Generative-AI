@@ -1,0 +1,35 @@
+{
+  "source_file": "1988-148538-0006_391908_pop.00059.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cricket",
+      "score": 0.347
+    },
+    {
+      "label": "Insect",
+      "score": 0.2727
+    },
+    {
+      "label": "Snake",
+      "score": 0.1461
+    },
+    {
+      "label": "Environmental noise",
+      "score": 0.1053
+    }
+  ],
+  "keywords": [
+    "Cricket",
+    "Insect",
+    "Snake",
+    "Environmental noise"
+  ],
+  "reference": [
+    "Animal",
+    "Insect",
+    "Wild animals"
+  ]
+}

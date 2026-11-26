@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13751-0015_338254_rock.00078.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small, rustic settlement on a creek, with a lone figure standing amidst the trees, under a cloudy sky with a few birds flying overhead, surrounded by a serene, natural landscape with a few trees and a creek in the distance.",
+  "word_count": 41,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

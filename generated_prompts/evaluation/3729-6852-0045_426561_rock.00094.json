@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0045_426561_rock.00094.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits at home surrounded by 20 cats, with a pipe in his mouth, as a car drives by outside, with a race car speeding in the distance, and a tire squealing in the background, set against a backdrop of a rock music scene.",
+  "word_count": 45,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,65 @@
+{
+  "source_file": "1988-148538-0006_391908_pop.00059.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In aristocracies, every man has one soul object which he unceasingly pursues. But amongst democratic nations, the existence of man is more complex. The same mind will almost always embrace several objects at the same time, and these objects are frequently wholly foreign to each other. As it cannot know them all well, the mind is readily satisfied with imperfect notions of each.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cricket",
+        "score": 0.347
+      },
+      {
+        "label": "Insect",
+        "score": 0.2727
+      },
+      {
+        "label": "Snake",
+        "score": 0.1461
+      },
+      {
+        "label": "Environmental noise",
+        "score": 0.1053
+      }
+    ],
+    "keywords": [
+      "Cricket",
+      "Insect",
+      "Snake",
+      "Environmental noise"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.424068550268809,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6287968754768372,
+    "entropy": 1.4660878019167318,
+    "all_scores": {
+      "hiphop": 0.6287968754768372,
+      "reggae": 0.2788582742214203,
+      "disco": 0.03583052381873131,
+      "blues": 0.02795465476810932,
+      "jazz": 0.008104379288852215,
+      "rock": 0.007115419954061508,
+      "country": 0.004863211885094643,
+      "metal": 0.003962773829698563,
+      "pop": 0.0032452810555696487,
+      "classical": 0.0012687068665400147
+    }
+  }
+}

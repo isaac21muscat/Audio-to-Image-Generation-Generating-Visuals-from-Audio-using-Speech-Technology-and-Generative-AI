@@ -1,0 +1,24 @@
+{
+  "source_file": "1188-133604-0009_214989_rock.00005.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Basketball bounce",
+      "score": 0.2526
+    }
+  ],
+  "keywords": [
+    "Basketball bounce"
+  ],
+  "reference": [
+    "Applause",
+    "Chatter",
+    "Cheering",
+    "Clapping",
+    "Crowd",
+    "Hands",
+    "Screaming"
+  ]
+}

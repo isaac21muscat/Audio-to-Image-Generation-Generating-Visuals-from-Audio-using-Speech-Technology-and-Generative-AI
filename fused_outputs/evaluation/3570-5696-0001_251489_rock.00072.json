@@ -1,0 +1,51 @@
+{
+  "source_file": "3570-5696-0001_251489_rock.00072.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But the actual course of development has been somewhat different from this ideal scheme. Leisure held the first place at the start and came to hold a rank very much above wasteful consumption of goods. Both as a direct exponent of wealth and as an element in the standard of decency during the course I piece will culture.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cough"
+    ],
+    "detections": [
+      {
+        "label": "Cough",
+        "score": 0.2067
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.46400442719459534,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.45968925952911377,
+    "entropy": 1.8829593142236054,
+    "all_scores": {
+      "reggae": 0.45968925952911377,
+      "disco": 0.3104449212551117,
+      "hiphop": 0.16460897028446198,
+      "rock": 0.02190086804330349,
+      "pop": 0.01808605156838894,
+      "blues": 0.007907350547611713,
+      "jazz": 0.006566135212779045,
+      "metal": 0.0048727416433393955,
+      "country": 0.003717309096828103,
+      "classical": 0.002206483855843544
+    }
+  }
+}

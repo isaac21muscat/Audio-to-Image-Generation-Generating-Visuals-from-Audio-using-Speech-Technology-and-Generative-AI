@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0030.flac",
+  "model": "Whisper base",
+  "transcription": "Assuredly, if the tongue which a nation or a province has spoken is worthy of interest, the language which has been spoken by a misery is still more worthy of attention and study.",
+  "combined_file": "4507-16021-0030_388764_nomusic.wav",
+  "condition": "clean",
+  "reference": "ASSUREDLY IF THE TONGUE WHICH A NATION OR A PROVINCE HAS SPOKEN IS WORTHY OF INTEREST THE LANGUAGE WHICH HAS BEEN SPOKEN BY A MISERY IS STILL MORE WORTHY OF ATTENTION AND STUDY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "4507-16021-0030",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

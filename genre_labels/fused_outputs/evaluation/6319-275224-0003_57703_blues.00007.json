@@ -1,0 +1,43 @@
+{
+  "source_file": "6319-275224-0003_57703_blues.00007.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "My young plants require heat, or they would not live. And the pots we are kept in protect us from those cool, wireworms that like to destroy our roots.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3301249146461487,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.787636399269104,
+    "entropy": 1.2520601282746109,
+    "all_scores": {
+      "reggae": 0.787636399269104,
+      "disco": 0.08727474510669708,
+      "hiphop": 0.04397420957684517,
+      "blues": 0.0293075293302536,
+      "rock": 0.027483869343996048,
+      "country": 0.007993674837052822,
+      "jazz": 0.005409908015280962,
+      "pop": 0.0052529750391840935,
+      "metal": 0.003699374618008733,
+      "classical": 0.001967316260561347
+    }
+  }
+}

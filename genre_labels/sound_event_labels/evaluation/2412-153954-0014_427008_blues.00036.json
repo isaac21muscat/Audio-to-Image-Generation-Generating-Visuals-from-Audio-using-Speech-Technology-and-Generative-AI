@@ -1,0 +1,11 @@
+{
+  "source_file": "2412-153954-0014_427008_blues.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Dishes, pots, and pans"
+  ]
+}

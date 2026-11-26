@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0035_232418_hiphop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by a faintly lit cityscape at dusk, with a faint reggae beat emanating from a nearby speaker. A person in the foreground holds a plate of fries, with a city street visible through a window behind them.",
+  "word_count": 45,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

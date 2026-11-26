@@ -1,0 +1,20 @@
+{
+  "source_file": "7176-92135-0043.flac",
+  "model": "Whisper base",
+  "transcription": "Two bites are made, and the bread is crumbled with an air of great eagerness. Indeed, one feels that in real life, the guests would clutch hold of the footmen and say, have a mold, chap, I haven't nearly finished. But the actor is better schooled than this.",
+  "combined_file": "7176-92135-0043_31166_reggae.00060.wav",
+  "condition": "clean",
+  "reference": "TWO BITES ARE MADE AND THE BREAD IS CRUMBLED WITH AN AIR OF GREAT EAGERNESS INDEED ONE FEELS THAT IN REAL LIFE THE GUEST WOULD CLUTCH HOLD OF THE FOOTMAN AND SAY HALF A MO OLD CHAP I HAVEN'T NEARLY FINISHED BUT THE ACTOR IS BETTER SCHOOLED THAN THIS",
+  "wer": 0.1,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 50,
+  "utterance_id": "7176-92135-0043",
+  "speaker_id": "7176",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0032_187334_hiphop.00026.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene pond scene unfolds, with ducks swimming in and out through openings in the rushes, rippling the glassy water and raising spangles in their wake, amidst a subtle, hiphop-infused atmosphere.",
+  "word_count": 31,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

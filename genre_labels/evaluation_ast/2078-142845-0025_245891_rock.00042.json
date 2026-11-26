@@ -1,0 +1,32 @@
+{
+  "source_file": "2078-142845-0025_245891_rock.00042.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "uncertain",
+  "music_presence": 0.37192856272061664,
+  "music_detected": true,
+  "top_genre": null,
+  "raw_top_genre": "blues",
+  "confidence": 0.2978793103828991,
+  "entropy": 2.65806964477282,
+  "all_scores": {
+    "blues": 0.2978793103828991,
+    "rock": 0.23700119031945652,
+    "jazz": 0.16928374390931508,
+    "pop": 0.08816716178077301,
+    "metal": 0.08470746253029816,
+    "country": 0.06488012206337213,
+    "reggae": 0.024030050742105045,
+    "disco": 0.018293303955862043,
+    "classical": 0.007907840493698897,
+    "hiphop": 0.007849813822220166
+  },
+  "true_is_music": true,
+  "true_genre": "rock"
+}

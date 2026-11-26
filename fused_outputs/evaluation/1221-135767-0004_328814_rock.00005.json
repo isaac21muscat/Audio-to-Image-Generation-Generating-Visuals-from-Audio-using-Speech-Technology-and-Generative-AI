@@ -1,0 +1,61 @@
+{
+  "source_file": "1221-135767-0004_328814_rock.00005.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "We have spoken of Pearl's rich and luxuriant beauty, a beauty that's shown with deep and vivid tints, a bright complexion, eyes possessing intensity both of depth and glow, and hair already of a deep glossy brown, and which in after years would be nearly akin to black.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Screaming",
+      "Whoop",
+      "Yell"
+    ],
+    "detections": [
+      {
+        "label": "Screaming",
+        "score": 0.2071
+      },
+      {
+        "label": "Whoop",
+        "score": 0.1229
+      },
+      {
+        "label": "Yell",
+        "score": 0.1225
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.462229589621226,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3870989680290222,
+    "entropy": 2.45445498157842,
+    "all_scores": {
+      "rock": 0.3870989680290222,
+      "country": 0.17062748968601227,
+      "disco": 0.1683390587568283,
+      "pop": 0.15198034048080444,
+      "reggae": 0.05564909055829048,
+      "blues": 0.017852818593382835,
+      "classical": 0.013758543878793716,
+      "hiphop": 0.012815538793802261,
+      "metal": 0.012734983116388321,
+      "jazz": 0.009143156930804253
+    }
+  }
+}

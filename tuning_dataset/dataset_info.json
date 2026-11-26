@@ -1,0 +1,40 @@
+{
+  "n_requested": 200,
+  "n_built": 200,
+  "n_failed": 0,
+  "n_with_music": 160,
+  "n_unique_music_clips": 160,
+  "music_clips_per_genre": {
+    "blues": 19,
+    "classical": 19,
+    "country": 13,
+    "disco": 17,
+    "hiphop": 16,
+    "jazz": 12,
+    "metal": 12,
+    "pop": 24,
+    "reggae": 13,
+    "rock": 15
+  },
+  "dialogue_per_subset": {
+    "dev-clean": 29,
+    "dev-other": 142,
+    "test-clean": 29
+  },
+  "seed": 7,
+  "no_music_fraction": 0.2,
+  "sample_rate": 32000,
+  "duration_seconds": 30,
+  "min_dialogue_seconds": 10,
+  "dialogue_level_dbfs": -20.0,
+  "sfx_gain_db": -10.0,
+  "music_gain_db": -12.0,
+  "excluded_datasets": [
+    "evaluation_dataset"
+  ],
+  "sources": {
+    "dialogue": "LibriSpeech test-clean + dev-clean + dev-other",
+    "sfx": "FSD50K eval (speech/music-labelled clips excluded)",
+    "music": "GTZAN training split (test_size=0.1, seed=42) (marsyas/gtzan)"
+  }
+}

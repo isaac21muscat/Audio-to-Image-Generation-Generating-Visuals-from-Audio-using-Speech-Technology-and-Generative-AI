@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-85628-0007_138049_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A grand hall with marble steps and courtiers in silk and velvet, where a person in a formal setting stands near a typewriter, surrounded by the subtle presence of a hiphop music scene.",
+  "word_count": 33,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

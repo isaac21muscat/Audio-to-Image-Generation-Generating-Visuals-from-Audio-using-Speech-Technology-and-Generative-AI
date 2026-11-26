@@ -1,0 +1,293 @@
+label,precision,recall,f1,tp,fp,fn
+Vehicle,0.632,0.5683,0.5985,79,46,60
+Animal,0.4937,0.2847,0.3611,39,40,98
+Wild animals,0.0,0.0,0.0,0,6,99
+Engine,0.8571,0.0698,0.129,6,1,80
+Motor vehicle (road),1.0,0.0118,0.0233,1,0,84
+Water,0.2642,0.1892,0.2205,14,39,60
+Bird,0.8,0.2353,0.3636,16,4,52
+Door,0.6471,0.1642,0.2619,11,6,56
+Mechanisms,0.3571,0.0847,0.137,5,9,54
+"Bird vocalization, bird call, bird song",0.8,0.2182,0.3429,12,3,43
+Alarm,0.7778,0.1296,0.2222,7,2,47
+Car,0.3051,0.3396,0.3214,18,41,35
+"Chirp, tweet",0.875,0.2917,0.4375,14,2,34
+Liquid,0.72,0.383,0.5,18,7,29
+Chatter,1.0,0.0465,0.0889,2,0,41
+"Domestic animals, pets",0.6286,0.5238,0.5714,22,13,20
+Glass,0.7273,0.1905,0.3019,8,3,34
+Hands,0.0,0.0,0.0,0,0,40
+Rain,0.7895,0.4054,0.5357,15,4,22
+Slam,0.5,0.0286,0.0541,1,1,34
+Insect,0.8333,0.2941,0.4348,10,2,24
+Laughter,0.8182,0.2727,0.4091,9,2,24
+Explosion,0.75,0.1,0.1765,3,1,27
+"Chink, clink",0.4211,0.6154,0.5,16,22,10
+Squeak,1.0,0.0769,0.1429,2,0,24
+"Cutlery, silverware",0.7778,0.28,0.4118,7,2,18
+Tools,0.3846,0.2,0.2632,5,8,20
+"Thump, thud",0.0,0.0,0.0,0,3,24
+Cat,0.7619,0.6957,0.7273,16,5,7
+Rail transport,0.7778,0.3043,0.4375,7,2,16
+Thunderstorm,1.0,0.3043,0.4667,7,0,16
+"Water tap, faucet",0.65,0.5652,0.6047,13,7,10
+Thunder,1.0,0.4091,0.5806,9,0,13
+"Dishes, pots, and pans",0.5,0.2381,0.3226,5,5,16
+Rattle,0.0,0.0,0.0,0,11,21
+"Walk, footsteps",0.6667,0.0952,0.1667,2,1,19
+Breathing,0.0,0.0,0.0,0,1,20
+Crowd,0.75,0.15,0.25,3,1,17
+Clapping,1.0,0.2105,0.3478,4,0,15
+Dog,0.4375,0.3684,0.4,7,9,12
+Idling,1.0,0.2105,0.3478,4,0,15
+Aircraft,0.3333,0.0556,0.0952,1,2,17
+Applause,1.0,0.7778,0.875,14,0,4
+Fart,0.7273,0.4444,0.5517,8,3,10
+Fire,0.0,0.0,0.0,0,0,18
+"Gunshot, gunfire",0.5652,0.7222,0.6341,13,10,5
+Pour,0.2778,0.2778,0.2778,5,13,13
+Shatter,0.6471,0.6111,0.6286,11,6,7
+Shout,0.0,0.0,0.0,0,0,18
+Wood,0.0,0.0,0.0,0,12,18
+Zipper (clothing),0.7778,0.3889,0.5185,7,2,11
+Knock,0.7143,0.2941,0.4167,5,2,12
+"Splash, splatter",1.0,0.2941,0.4545,5,0,12
+Tap,0.0,0.0,0.0,0,9,17
+Wind,0.5,0.0588,0.1053,1,1,16
+Car passing by,0.3333,0.0625,0.1053,1,2,15
+Crackle,0.0,0.0,0.0,0,0,16
+Sink (filling or washing),0.4091,0.5625,0.4737,9,13,7
+"Traffic noise, roadway noise",0.0,0.0,0.0,0,1,16
+Coin (dropping),0.48,0.8,0.6,12,13,3
+Meow,0.75,0.8,0.7742,12,4,3
+Run,0.3333,0.2667,0.2963,4,8,11
+Screaming,0.8333,0.3333,0.4762,5,1,10
+Train,0.6,0.4,0.48,6,4,9
+"Accelerating, revving, vroom",1.0,0.1429,0.25,2,0,12
+Clock,1.0,0.2857,0.4444,4,0,10
+Giggle,0.5,0.2143,0.3,3,3,11
+Motorcycle,0.8571,0.4286,0.5714,6,1,8
+"Trickle, dribble",0.3333,0.2143,0.2609,3,6,11
+"Vehicle horn, car horn, honking",1.0,0.2857,0.4444,4,0,10
+"Burping, eructation",0.9091,0.7692,0.8333,10,1,3
+Cricket,0.7778,0.5385,0.6364,7,2,6
+Finger snapping,0.6,0.2308,0.3333,3,2,10
+Hiss,0.5,0.3077,0.381,4,4,9
+"Livestock, farm animals, working animals",0.6667,0.1538,0.25,2,1,11
+Scissors,1.0,0.3077,0.4706,4,0,9
+Sliding door,0.3333,0.1538,0.2105,2,4,11
+Tick-tock,0.8333,0.3846,0.5263,5,1,8
+Typing,0.7143,0.3846,0.5,5,2,8
+"Whoosh, swoosh, swish",0.0,0.0,0.0,0,0,13
+Writing,1.0,0.2308,0.375,3,0,10
+Buzz,0.0,0.0,0.0,0,0,12
+Cheering,0.0,0.0,0.0,0,0,12
+Cough,1.0,0.5833,0.7368,7,0,5
+Engine starting,1.0,0.4167,0.5882,5,0,7
+Telephone,0.8333,0.4167,0.5556,5,1,7
+Camera,0.375,0.5455,0.4444,6,10,5
+Raindrop,0.2308,0.2727,0.25,3,10,8
+Bark,0.75,0.3,0.4286,3,1,7
+Bathtub (filling or washing),1.0,0.3,0.4615,3,0,7
+Bus,0.0,0.0,0.0,0,0,10
+Crack,0.0833,0.1,0.0909,1,11,9
+Drawer open or close,1.0,0.1,0.1818,1,0,9
+Drip,0.1111,0.1,0.1053,1,8,9
+Frying (food),0.3636,0.8,0.5,8,14,2
+Gurgling,0.0,0.0,0.0,0,1,10
+Tearing,0.1429,0.1,0.1176,1,6,9
+Toilet flush,0.7273,0.8,0.7619,8,3,2
+Computer keyboard,0.5,0.4444,0.4706,4,4,5
+Mechanical fan,0.0,0.0,0.0,0,0,9
+Microwave oven,0.0,0.0,0.0,0,0,9
+Purr,1.0,0.5556,0.7143,5,0,4
+Crushing,0.0,0.0,0.0,0,0,8
+Fowl,0.375,0.375,0.375,3,5,5
+Hammer,0.0,0.0,0.0,0,0,8
+Keys jangling,0.5,0.375,0.4286,3,3,5
+Printer,0.0,0.0,0.0,0,0,8
+Sawing,0.5714,0.5,0.5333,4,3,4
+Sneeze,0.0,0.0,0.0,0,0,8
+Bicycle,0.2857,0.2857,0.2857,2,5,5
+"Fixed-wing aircraft, airplane",0.0,0.0,0.0,0,1,7
+Gasp,0.0,0.0,0.0,0,2,7
+Ocean,0.5,0.1429,0.2222,1,1,6
+Siren,1.0,0.8571,0.9231,6,0,1
+"Subway, metro, underground",0.5,0.1429,0.2222,1,1,6
+Boom,0.0,0.0,0.0,0,1,6
+"Chewing, mastication",0.0,0.0,0.0,0,1,6
+"Chuckle, chortle",0.0,0.0,0.0,0,6,6
+"Crumpling, crinkling",0.2308,0.5,0.3158,3,10,3
+Cupboard open or close,0.0,0.0,0.0,0,0,6
+Fireworks,0.6,0.5,0.5455,3,2,3
+Growling,0.0,0.0,0.0,0,0,6
+Skateboard,0.0909,0.5,0.1538,3,30,3
+Stream,0.3333,0.5,0.4,3,6,3
+Tick,0.0,0.0,0.0,0,8,6
+Truck,0.5,0.1667,0.25,1,1,5
+"Chicken, rooster",0.6667,0.4,0.5,2,1,3
+"Crying, sobbing",0.0,0.0,0.0,0,2,5
+Drill,0.2857,0.8,0.4211,4,10,1
+Fill (with liquid),0.75,0.6,0.6667,3,1,2
+Frog,0.4,0.8,0.5333,4,6,1
+Power tool,0.3333,0.8,0.4706,4,8,1
+Ringtone,1.0,0.2,0.3333,1,0,4
+"Waves, surf",0.2,0.2,0.2,1,4,4
+Doorbell,0.4,0.5,0.4444,2,3,2
+"Race car, auto racing",0.125,0.25,0.1667,1,7,3
+"Ratchet, pawl",0.0833,0.25,0.125,1,11,3
+Sigh,0.0,0.0,0.0,0,1,4
+Typewriter,0.2143,0.75,0.3333,3,11,1
+"Boat, Water vehicle",0.0,0.0,0.0,0,3,3
+Boiling,0.0,0.0,0.0,0,0,3
+Crow,1.0,0.3333,0.5,1,0,2
+Yell,0.0,0.0,0.0,0,5,3
+Whispering,0.0,0.0,0.0,0,0,1
+Air brake,0.0,0.0,0.0,0,1,0
+"Air horn, truck horn",0.0,0.0,0.0,0,1,0
+Alarm clock,0.0,0.0,0.0,0,9,0
+Ambulance (siren),0.0,0.0,0.0,0,2,0
+Arrow,0.0,0.0,0.0,0,1,0
+Artillery fire,0.0,0.0,0.0,0,10,0
+"Baby cry, infant cry",0.0,0.0,0.0,0,2,0
+Baby laughter,0.0,0.0,0.0,0,7,0
+Basketball bounce,0.0,0.0,0.0,0,7,0
+"Bee, wasp, etc.",0.0,0.0,0.0,0,3,0
+"Beep, bleep",0.0,0.0,0.0,0,4,0
+Belly laugh,0.0,0.0,0.0,0,3,0
+Bicycle bell,0.0,0.0,0.0,0,1,0
+Biting,0.0,0.0,0.0,0,2,0
+Bleat,0.0,0.0,0.0,0,10,0
+Blender,0.0,0.0,0.0,0,3,0
+Bouncing,0.0,0.0,0.0,0,2,0
+Bow-wow,0.0,0.0,0.0,0,9,0
+Breaking,0.0,0.0,0.0,0,15,0
+"Burst, pop",0.0,0.0,0.0,0,3,0
+Busy signal,0.0,0.0,0.0,0,1,0
+Buzzer,0.0,0.0,0.0,0,5,0
+"Canidae, dogs, wolves",0.0,0.0,0.0,0,4,0
+Cap gun,0.0,0.0,0.0,0,5,0
+Car alarm,0.0,0.0,0.0,0,5,0
+Cash register,0.0,0.0,0.0,0,3,0
+Caterwaul,0.0,0.0,0.0,0,12,0
+"Cattle, bovinae",0.0,0.0,0.0,0,1,0
+Caw,0.0,0.0,0.0,0,2,0
+Children playing,0.0,0.0,0.0,0,3,0
+Chop,0.0,0.0,0.0,0,7,0
+Chopping (food),0.0,0.0,0.0,0,9,0
+Clickety-clack,0.0,0.0,0.0,0,2,0
+Clicking,0.0,0.0,0.0,0,3,0
+Cluck,0.0,0.0,0.0,0,1,0
+Coo,0.0,0.0,0.0,0,2,0
+Creak,0.0,0.0,0.0,0,1,0
+Croak,0.0,0.0,0.0,0,9,0
+"Crowing, cock-a-doodle-doo",0.0,0.0,0.0,0,1,0
+Crunch,0.0,0.0,0.0,0,14,0
+Dial tone,0.0,0.0,0.0,0,2,0
+Ding,0.0,0.0,0.0,0,3,0
+Ding-dong,0.0,0.0,0.0,0,2,0
+Duck,0.0,0.0,0.0,0,4,0
+"Electric shaver, electric razor",0.0,0.0,0.0,0,7,0
+Electric toothbrush,0.0,0.0,0.0,0,9,0
+Emergency vehicle,0.0,0.0,0.0,0,5,0
+Engine knocking,0.0,0.0,0.0,0,3,0
+Environmental noise,0.0,0.0,0.0,0,6,0
+Eruption,0.0,0.0,0.0,0,1,0
+Filing (rasp),0.0,0.0,0.0,0,9,0
+Fire alarm,0.0,0.0,0.0,0,2,0
+Firecracker,0.0,0.0,0.0,0,6,0
+"Fly, housefly",0.0,0.0,0.0,0,3,0
+Foghorn,0.0,0.0,0.0,0,1,0
+Fusillade,0.0,0.0,0.0,0,10,0
+Gargling,0.0,0.0,0.0,0,2,0
+Gears,0.0,0.0,0.0,0,10,0
+Goat,0.0,0.0,0.0,0,7,0
+Goose,0.0,0.0,0.0,0,4,0
+Groan,0.0,0.0,0.0,0,3,0
+Grunt,0.0,0.0,0.0,0,6,0
+Hair dryer,0.0,0.0,0.0,0,3,0
+Helicopter,0.0,0.0,0.0,0,4,0
+Honk,0.0,0.0,0.0,0,4,0
+Hoot,0.0,0.0,0.0,0,2,0
+Howl,0.0,0.0,0.0,0,2,0
+"Ice cream truck, ice cream van",0.0,0.0,0.0,0,3,0
+"Inside, large room or hall",0.0,0.0,0.0,0,1,0
+"Inside, public space",0.0,0.0,0.0,0,3,0
+"Inside, small room",0.0,0.0,0.0,0,80,0
+Jackhammer,0.0,0.0,0.0,0,5,0
+"Jingle, tinkle",0.0,0.0,0.0,0,1,0
+Machine gun,0.0,0.0,0.0,0,18,0
+Medium engine (mid frequency),0.0,0.0,0.0,0,4,0
+Moo,0.0,0.0,0.0,0,1,0
+Mosquito,0.0,0.0,0.0,0,5,0
+Mouse,0.0,0.0,0.0,0,2,0
+Oink,0.0,0.0,0.0,0,7,0
+"Outside, rural or natural",0.0,0.0,0.0,0,6,0
+"Outside, urban or manmade",0.0,0.0,0.0,0,18,0
+Owl,0.0,0.0,0.0,0,3,0
+Pant,0.0,0.0,0.0,0,6,0
+Pig,0.0,0.0,0.0,0,2,0
+"Pigeon, dove",0.0,0.0,0.0,0,4,0
+Ping,0.0,0.0,0.0,0,2,0
+Pink noise,0.0,0.0,0.0,0,7,0
+Plop,0.0,0.0,0.0,0,2,0
+Police car (siren),0.0,0.0,0.0,0,6,0
+"Power windows, electric windows",0.0,0.0,0.0,0,4,0
+Pulleys,0.0,0.0,0.0,0,3,0
+Pump (liquid),0.0,0.0,0.0,0,1,0
+Quack,0.0,0.0,0.0,0,5,0
+Radio,0.0,0.0,0.0,0,2,0
+"Railroad car, train wagon",0.0,0.0,0.0,0,8,0
+Rain on surface,0.0,0.0,0.0,0,18,0
+Reversing beeps,0.0,0.0,0.0,0,1,0
+Roar,0.0,0.0,0.0,0,7,0
+"Roaring cats (lions, tigers)",0.0,0.0,0.0,0,5,0
+"Rowboat, canoe, kayak",0.0,0.0,0.0,0,3,0
+Rub,0.0,0.0,0.0,0,20,0
+Rustling leaves,0.0,0.0,0.0,0,1,0
+Sanding,0.0,0.0,0.0,0,6,0
+Scrape,0.0,0.0,0.0,0,1,0
+Scratch,0.0,0.0,0.0,0,1,0
+Sewing machine,0.0,0.0,0.0,0,6,0
+Sheep,0.0,0.0,0.0,0,10,0
+Shuffling cards,0.0,0.0,0.0,0,1,0
+Sidetone,0.0,0.0,0.0,0,1,0
+Sine wave,0.0,0.0,0.0,0,1,0
+Single-lens reflex camera,0.0,0.0,0.0,0,13,0
+Sizzle,0.0,0.0,0.0,0,26,0
+Skidding,0.0,0.0,0.0,0,3,0
+Slosh,0.0,0.0,0.0,0,11,0
+"Smash, crash",0.0,0.0,0.0,0,3,0
+"Smoke detector, smoke alarm",0.0,0.0,0.0,0,3,0
+Snake,0.0,0.0,0.0,0,6,0
+Snicker,0.0,0.0,0.0,0,10,0
+Snoring,0.0,0.0,0.0,0,2,0
+Spray,0.0,0.0,0.0,0,2,0
+Squawk,0.0,0.0,0.0,0,6,0
+Squeal,0.0,0.0,0.0,0,1,0
+Squish,0.0,0.0,0.0,0,3,0
+Steam,0.0,0.0,0.0,0,3,0
+Steam whistle,0.0,0.0,0.0,0,2,0
+Stir,0.0,0.0,0.0,0,11,0
+Stomach rumble,0.0,0.0,0.0,0,1,0
+Telephone bell ringing,0.0,0.0,0.0,0,9,0
+"Telephone dialing, DTMF",0.0,0.0,0.0,0,4,0
+Television,0.0,0.0,0.0,0,1,0
+Throat clearing,0.0,0.0,0.0,0,5,0
+Thunk,0.0,0.0,0.0,0,34,0
+Tire squeal,0.0,0.0,0.0,0,8,0
+Toot,0.0,0.0,0.0,0,3,0
+Toothbrush,0.0,0.0,0.0,0,4,0
+Train horn,0.0,0.0,0.0,0,3,0
+Train wheels squealing,0.0,0.0,0.0,0,1,0
+Train whistle,0.0,0.0,0.0,0,4,0
+Waterfall,0.0,0.0,0.0,0,4,0
+"Whack, thwack",0.0,0.0,0.0,0,3,0
+Whale vocalization,0.0,0.0,0.0,0,1,0
+Whimper (dog),0.0,0.0,0.0,0,4,0
+Whip,0.0,0.0,0.0,0,2,0
+Whistle,0.0,0.0,0.0,0,2,0
+Whistling,0.0,0.0,0.0,0,2,0
+Whoop,0.0,0.0,0.0,0,1,0
+Wind noise (microphone),0.0,0.0,0.0,0,1,0
+Yip,0.0,0.0,0.0,0,6,0

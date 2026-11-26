@@ -1,0 +1,14 @@
+{
+  "source_file": "8463-294828-0007_179312_classical.00028.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits in a small room, shuffling cards on a table, with a camera nearby, while chopping food in the background.",
+  "word_count": 22,
+  "clip_tokens": 29,
+  "fits_clip_limit": true
+}

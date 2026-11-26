@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-64726-0007.flac",
+  "model": "Whisper base",
+  "transcription": "One said it was an enchanted castle, another that witches lived there. But most believed that it was occupied by a great ogre, which carried the other all the children he could catch and ate them up one at a time, for nobody could get Adams through the wood.",
+  "combined_file": "6319-64726-0007_85694_hiphop.00067.wav",
+  "condition": "clean",
+  "reference": "ONE SAID IT WAS AN ENCHANTED CASTLE ANOTHER THAT WITCHES LIVED THERE BUT MOST BELIEVED THAT IT WAS OCCUPIED BY A GREAT OGRE WHICH CARRIED THITHER ALL THE CHILDREN HE COULD CATCH AND ATE THEM UP ONE AT A TIME FOR NOBODY COULD GET AT HIM THROUGH THE WOOD",
+  "wer": 0.08163265306122448,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 46,
+  "reference_words": 49,
+  "utterance_id": "6319-64726-0007",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

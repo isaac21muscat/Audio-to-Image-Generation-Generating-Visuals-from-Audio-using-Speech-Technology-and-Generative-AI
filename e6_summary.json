@@ -1,0 +1,413 @@
+{
+  "clipscore": {
+    "n": 1000,
+    "mean": 0.858404,
+    "sd": 0.07551334099792346,
+    "median": 0.8592,
+    "q1": 0.804775,
+    "q3": 0.9036249999999999,
+    "min": 0.6043,
+    "max": 1.1109,
+    "cosine_min": 0.24172,
+    "cosine_max": 0.44436
+  },
+  "overlong_prompts": {
+    "n": 10,
+    "mean": 0.84274,
+    "sd": 0.06071851630451968,
+    "median": 0.85375,
+    "q1": 0.8097,
+    "q3": 0.870275,
+    "min": 0.7153,
+    "max": 0.9264
+  },
+  "groups": {
+    "genre_correct": {
+      "n": 219,
+      "mean": 0.8500127853881276,
+      "sd": 0.07375576370576542,
+      "median": 0.8492,
+      "q1": 0.8024,
+      "q3": 0.8973500000000001,
+      "min": 0.6606,
+      "max": 1.0855
+    },
+    "genre_incorrect": {
+      "n": 445,
+      "mean": 0.858832808988764,
+      "sd": 0.07443888025836255,
+      "median": 0.8614,
+      "q1": 0.8036,
+      "q3": 0.9033,
+      "min": 0.6043,
+      "max": 1.0637
+    },
+    "genre_uncertain": {
+      "n": 145,
+      "mean": 0.8578820689655172,
+      "sd": 0.07651206937195297,
+      "median": 0.862,
+      "q1": 0.8044,
+      "q3": 0.9008,
+      "min": 0.7072,
+      "max": 1.0668
+    },
+    "no_music_detected": {
+      "n": 191,
+      "mean": 0.8674225130890053,
+      "sd": 0.07868410904883552,
+      "median": 0.8695,
+      "q1": 0.81285,
+      "q3": 0.91585,
+      "min": 0.6712,
+      "max": 1.1109
+    },
+    "spurious_event_in_prompt": {
+      "n": 406,
+      "mean": 0.8633731527093595,
+      "sd": 0.08088260930088638,
+      "median": 0.8619,
+      "q1": 0.8027,
+      "q3": 0.91485,
+      "min": 0.6043,
+      "max": 1.1109
+    },
+    "no_spurious_event_in_prompt": {
+      "n": 594,
+      "mean": 0.8550075757575758,
+      "sd": 0.07148363267315279,
+      "median": 0.85575,
+      "q1": 0.805925,
+      "q3": 0.89795,
+      "min": 0.6606,
+      "max": 1.0855
+    },
+    "genre_named_in_prompt": {
+      "n": 448,
+      "mean": 0.8549678571428572,
+      "sd": 0.07756456698630973,
+      "median": 0.8579000000000001,
+      "q1": 0.80095,
+      "q3": 0.9027999999999999,
+      "min": 0.6043,
+      "max": 1.0637
+    },
+    "genre_not_named_in_prompt": {
+      "n": 216,
+      "mean": 0.8579064814814814,
+      "sd": 0.06706678972022144,
+      "median": 0.85495,
+      "q1": 0.806425,
+      "q3": 0.89565,
+      "min": 0.7083,
+      "max": 1.0855
+    },
+    "contains_music": {
+      "n": 800,
+      "mean": 0.8558122499999999,
+      "sd": 0.07468541718007406,
+      "median": 0.8571,
+      "q1": 0.80345,
+      "q3": 0.9008,
+      "min": 0.6043,
+      "max": 1.0855
+    },
+    "no_music": {
+      "n": 200,
+      "mean": 0.868771,
+      "sd": 0.07807168500163791,
+      "median": 0.86985,
+      "q1": 0.8161,
+      "q3": 0.917775,
+      "min": 0.6712,
+      "max": 1.1109
+    }
+  },
+  "tests": {
+    "genre_correct_vs_incorrect": {
+      "U": 45244.5,
+      "p": 0.13399212941953156,
+      "rank_biserial": -0.07147914422040946
+    },
+    "spurious_vs_none": {
+      "U": 127707.0,
+      "p": 0.11218586863049443,
+      "rank_biserial": 0.05908842115738677
+    },
+    "genre_named_vs_not": {
+      "U": 48045.5,
+      "p": 0.8839537026584149,
+      "rank_biserial": -0.006996114417989419
+    },
+    "music_vs_no_music": {
+      "U": 72059.0,
+      "p": 0.029741915870274194,
+      "rank_biserial": -0.09926250000000003
+    },
+    "spearman_sfx_f1_vs_clipscore": {
+      "rho": 0.04063985492999705,
+      "p": 0.19911809754846885,
+      "n": 1000
+    },
+    "spearman_wer_vs_clipscore": {
+      "rho": -0.011968840600856335,
+      "p": 0.7054096968805013,
+      "n": 1000
+    },
+    "spearman_tokens_vs_clipscore": {
+      "rho": -0.049870331675644954,
+      "p": 0.11501505372253064,
+      "n": 1000
+    }
+  },
+  "examples_by_rank": {
+    "highest": {
+      "stem": "6241-66616-0025_127125_nomusic",
+      "clipscore": 1.111,
+      "prompt": "A boy and his mother stand on a train platform, surrounded by a cityscape, with a train in the background. A dark stormy sky looms above, with flashes of lightning illuminating the clouds, and distant artillery fire and explosions echo through the air."
+    },
+    "median": {
+      "stem": "8224-274384-0010_343098_reggae.00060",
+      "clipscore": 0.859,
+      "prompt": "A person stands in a room, holding a Single-lens reflex camera, with a Camera visible in the background. A person in the foreground is speaking, while in the background, a person is likely dancing to a hip-hop beat."
+    },
+    "lowest": {
+      "stem": "672-122797-0002_232357_rock.00032",
+      "clipscore": 0.604,
+      "prompt": "A serene woods scene: a small cottage in the distance, surrounded by lush greenery and wild strawberries. A gentle stream runs nearby, its surface reflecting the sky. Rain falls from above, with raindrops hitting the ground. In the background, a metal band plays, with energetic musicians on stage."
+    },
+    "lowest_five": [
+      {
+        "stem": "672-122797-0002_232357_rock.00032",
+        "clipscore": 0.604,
+        "prompt": "A serene woods scene: a small cottage in the distance, surrounded by lush greenery and wild strawberries. A gentle stream runs nearby, its surface reflecting the sky. Rain falls from above, with raindrops hitting the ground. In the background, a metal band plays, with energetic musicians on stage."
+      },
+      {
+        "stem": "2803-161169-0003_191133_blues.00082",
+        "clipscore": 0.651,
+        "prompt": "A person stands in a kitchen, surrounded by utensils and a chopping board, with a knife in hand, about to chop ingredients. In the background, a rock band performs on a dimly lit stage."
+      },
+      {
+        "stem": "422-122949-0022_408621_metal.00014",
+        "clipscore": 0.661,
+        "prompt": "A dimly lit, minimalist room with a lone figure sitting on a couch, surrounded by books and a faintly lit fireplace. In the background, a metal band performs on a dimly lit stage, with a crowd of people headbanging and moshing."
+      },
+      {
+        "stem": "1580-141083-0001_327922_nomusic",
+        "clipscore": 0.671,
+        "prompt": "A man stands in a state of agitation, his hands clenched and his face tense, with a partially unzipped jacket and a zipper hanging open, as if he has just hastily dressed or undressed."
+      },
+      {
+        "stem": "2412-153947-0006_243654_country.00085",
+        "clipscore": 0.685,
+        "prompt": "A person stands in a room, speaking to others with a calm expression, while a radio or music player in the background plays upbeat pop music."
+      }
+    ],
+    "highest_five": [
+      {
+        "stem": "6241-66616-0025_127125_nomusic",
+        "clipscore": 1.111,
+        "prompt": "A boy and his mother stand on a train platform, surrounded by a cityscape, with a train in the background. A dark stormy sky looms above, with flashes of lightning illuminating the clouds, and distant artillery fire and explosions echo through the air."
+      },
+      {
+        "stem": "2094-142345-0015_209977_rock.00046",
+        "clipscore": 1.085,
+        "prompt": "A Victorian-era woman in a domestic setting, sitting on a chair, with a spinning wheel in the background, and a dog by her side, looking up at her with interest."
+      },
+      {
+        "stem": "908-157963-0011_413042_nomusic",
+        "clipscore": 1.081,
+        "prompt": "A serene landscape with a cow grazing peacefully in a lush green meadow, a small tap in the distance, and fireworks exploding in the sky above, their vibrant colors illuminating the scene."
+      },
+      {
+        "stem": "3536-23268-0016_381732_metal.00053",
+        "clipscore": 1.067,
+        "prompt": "A woman sits in a chamber, surrounded by domestic animals, pets, including a dog, which is standing nearby, barking loudly. In the background, a piano plays an unknown melody."
+      },
+      {
+        "stem": "1221-135766-0001_114521_blues.00061",
+        "clipscore": 1.064,
+        "prompt": "A woman sits on a rainy porch, cradling a baby, with a gentle rain falling around her, amidst a serene and peaceful atmosphere, with a subtle hip-hop melody playing softly in the background."
+      }
+    ]
+  },
+  "genre_accuracy_per_recording_test": {
+    "H": 57.30077806959335,
+    "p": 4.425741274523689e-09,
+    "groups": 10,
+    "n": 100,
+    "eta2_H": 0.5366753118843706
+  },
+  "trace_candidates": {
+    "success": [
+      {
+        "stem": "3081-166546-0088_36956_rock.00072",
+        "wer": 0.0,
+        "sfx_f1": 1.0,
+        "true_genre": "rock",
+        "pipeline": "rock",
+        "clipscore": 0.905,
+        "prompt": "A determined woman stands in a dimly lit room, her face set with resolve, as she holds a sword and prepares to strike. In the background, a dog sits calmly, while a faint, amused smile plays on a bystander's face, as they listen to a rock band playing in the distance."
+      },
+      {
+        "stem": "3536-23268-0027_52239_hiphop.00098",
+        "wer": 0.030303030303030304,
+        "sfx_f1": 1.0,
+        "true_genre": "hiphop",
+        "pipeline": "hiphop",
+        "clipscore": 0.832,
+        "prompt": "A woman sits in a room, looking at a man with a mix of emotions, her face a picture of conflicted feelings. A zipper is being zipped in the background. A hip-hop beat plays softly in the room."
+      },
+      {
+        "stem": "8297-275156-0005_181344_hiphop.00027",
+        "wer": 0.03225806451612903,
+        "sfx_f1": 0.888888888888889,
+        "true_genre": "hiphop",
+        "pipeline": "hiphop",
+        "clipscore": 0.797,
+        "prompt": "A dimly lit, old-fashioned parlour with a stern-looking father and a curious child seated on a worn couch, a cat lounging on a nearby armchair, its ears perked up as it caterwauls in the background, while a hip-hop melody plays softly in the background."
+      }
+    ],
+    "partial_wrong_genre": [
+      {
+        "stem": "1221-135766-0001_114521_blues.00061",
+        "wer": 0.041666666666666664,
+        "sfx_f1": 0.6666666666666666,
+        "true_genre": "blues",
+        "pipeline": "hiphop",
+        "clipscore": 1.064,
+        "prompt": "A woman sits on a rainy porch, cradling a baby, with a gentle rain falling around her, amidst a serene and peaceful atmosphere, with a subtle hip-hop melody playing softly in the background."
+      },
+      {
+        "stem": "5105-28241-0004_21314_jazz.00013",
+        "wer": 0.019230769230769232,
+        "sfx_f1": 0.6666666666666666,
+        "true_genre": "jazz",
+        "pipeline": "country",
+        "clipscore": 1.026,
+        "prompt": "A rugged coastline scene with a person standing at the edge, looking out at a rough sea. In the background, a dog is barking, and a person nearby is coughing and throat-clearing. A guitar player is seated on a nearby rock, strumming a country tune."
+      },
+      {
+        "stem": "1284-1180-0008_240276_pop.00059",
+        "wer": 0.05405405405405406,
+        "sfx_f1": 0.6666666666666666,
+        "true_genre": "pop",
+        "pipeline": "hiphop",
+        "clipscore": 1.014,
+        "prompt": "A young man, Ung, sits on a fallen tree trunk in a mountainous landscape, eating bread with his companion, Ojo. Nearby, a figure, possibly Ung or Ojo, coughs and clears their throat. In the distance, a hip-hop music performance is underway."
+      },
+      {
+        "stem": "251-137823-0004_203594_reggae.00040",
+        "wer": 0.0,
+        "sfx_f1": 0.6666666666666666,
+        "true_genre": "reggae",
+        "pipeline": "hiphop",
+        "clipscore": 0.997,
+        "prompt": "A chaotic warehouse scene: a heavy chain hoist lies on the floor amidst scattered electronic equipment, a distressed person groans on the ground, and another screams in the background, while a hip-hop music playlist plays in the background."
+      },
+      {
+        "stem": "2078-142845-0007_408107_pop.00052",
+        "wer": 0.03773584905660377,
+        "sfx_f1": 0.5,
+        "true_genre": "pop",
+        "pipeline": "hiphop",
+        "clipscore": 0.965,
+        "prompt": "A person stands in a room, holding a pan and spoon, with a chair or table nearby. A cup and flowers are on the table. In the background, a person coughs and clears their throat. A hip-hop music playlist is playing in the room."
+      }
+    ],
+    "speech_failure": [
+      {
+        "stem": "6295-244435-0033_124720_rock.00046",
+        "wer": 1.0,
+        "sfx_f1": 0.6,
+        "true_genre": "rock",
+        "pipeline": "metal",
+        "clipscore": 0.761,
+        "prompt": "A dimly lit bathroom with a sink and water running from a faucet, a glass filling with liquid, and a water tap in the background. A metal band plays in the distance, with a crowd of people in the foreground, some with their heads banging to the music."
+      },
+      {
+        "stem": "7127-75946-0014_118080_country.00076",
+        "wer": 0.8148148148148148,
+        "sfx_f1": 0.0,
+        "true_genre": "country",
+        "pipeline": "country",
+        "clipscore": 0.761,
+        "prompt": "A regal dais stands on the lake's edge, surrounded by a theater of elegant architecture. A lone figure sits on the dais, surrounded by opulent decorations. In the background, a musician plays a country-style instrument, with a guitar slung over their shoulder."
+      },
+      {
+        "stem": "2078-142845-0031_25274_hiphop.00039",
+        "wer": 0.8048780487804879,
+        "sfx_f1": 0.6666666666666666,
+        "true_genre": "hiphop",
+        "pipeline": "rock",
+        "clipscore": 0.89,
+        "prompt": "A crowded city street scene: a person stands near a bright fire, toasting thick slices of bread on a long fork, while a lively crowd gathers in the background, amidst a rock music performance."
+      },
+      {
+        "stem": "174-50561-0008_235506_hiphop.00008",
+        "wer": 0.7954545454545454,
+        "sfx_f1": 0.0,
+        "true_genre": "hiphop",
+        "pipeline": "reggae",
+        "clipscore": 0.883,
+        "prompt": "A young man stands on a distant shore, gazing out at the sea, with a determined look on his face. In the background, a lone figure, possibly a lady, stands on a cliff, her back turned to the viewer. A reggae melody plays in the distance, with a prominent bass line."
+      },
+      {
+        "stem": "3729-6852-0035_232418_hiphop.00054",
+        "wer": 0.7924528301886793,
+        "sfx_f1": 0.0,
+        "true_genre": "hiphop",
+        "pipeline": "reggae",
+        "clipscore": 0.956,
+        "prompt": "A person stands in a French setting, surrounded by a nation that holds them in high esteem. A dog is nearby, looking empty. In the background, a bouncing ball is visible. A reggae band plays in the distance, with a lively atmosphere and a carefree crowd."
+      }
+    ],
+    "errors_everywhere": [
+      {
+        "stem": "3729-6852-0035_232418_hiphop.00054",
+        "wer": 0.7924528301886793,
+        "sfx_f1": 0.0,
+        "true_genre": "hiphop",
+        "pipeline": "reggae",
+        "clipscore": 0.956,
+        "prompt": "A person stands in a French setting, surrounded by a nation that holds them in high esteem. A dog is nearby, looking empty. In the background, a bouncing ball is visible. A reggae band plays in the distance, with a lively atmosphere and a carefree crowd."
+      },
+      {
+        "stem": "2803-154328-0019_424600_disco.00043",
+        "wer": 0.3333333333333333,
+        "sfx_f1": 0.0,
+        "true_genre": "disco",
+        "pipeline": "rock",
+        "clipscore": 0.89,
+        "prompt": "A lone figure, likely a man, stands in a darkened landscape at night, holding a machete with its blade partially inserted into the ground, as a nearby axe chops wood in the distance, with a rock band playing in the background."
+      },
+      {
+        "stem": "4077-13751-0016_405427_classical.00035",
+        "wer": 0.3170731707317073,
+        "sfx_f1": 0.0,
+        "true_genre": "classical",
+        "pipeline": "reggae",
+        "clipscore": 0.904,
+        "prompt": "A dimly lit, old-fashioned office with a typewriter on a worn wooden desk, its keys clacking away. A rattle echoes from a nearby vase. In the background, a reggae band plays, with a guitarist strumming a laid-back melody."
+      },
+      {
+        "stem": "2902-9006-0019_325462_country.00076",
+        "wer": 0.3157894736842105,
+        "sfx_f1": 0.0,
+        "true_genre": "country",
+        "pipeline": "reggae",
+        "clipscore": 0.899,
+        "prompt": "A mother sits in a park with a baby, surrounded by lush greenery and vibrant flowers. A baby lies in a stroller, crying, while a caregiver tends to them. In the background, a reggae band plays music on a nearby stage."
+      },
+      {
+        "stem": "8555-284447-0019_178313_blues.00002",
+        "wer": 0.30303030303030304,
+        "sfx_f1": 0.0,
+        "true_genre": "blues",
+        "pipeline": "disco",
+        "clipscore": 0.929,
+        "prompt": "A regal goat stands on a rustic farm bench amidst a lively disco party, surrounded by sheep and other farm animals, with a king lying in the background amidst scattered coins."
+      }
+    ]
+  }
+}

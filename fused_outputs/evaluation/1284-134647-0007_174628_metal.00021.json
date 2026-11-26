@@ -1,0 +1,61 @@
+{
+  "source_file": "1284-134647-0007_174628_metal.00021.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Prescribed by the civil and ecclesiastical powers of the Empire, the Dorontists still maintain some prophecies particularly in the Midia, their superior numbers, and 400 bishops acknowledge the jurisdiction of their primate.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Snake",
+      "Hiss",
+      "Drill"
+    ],
+    "detections": [
+      {
+        "label": "Snake",
+        "score": 0.1231
+      },
+      {
+        "label": "Hiss",
+        "score": 0.1204
+      },
+      {
+        "label": "Drill",
+        "score": 0.1083
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4531733989715576,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4514652490615845,
+    "entropy": 1.9234463905760237,
+    "all_scores": {
+      "hiphop": 0.4514652490615845,
+      "metal": 0.3917206823825836,
+      "blues": 0.034419916570186615,
+      "rock": 0.023737825453281403,
+      "classical": 0.022935451939702034,
+      "jazz": 0.018993627279996872,
+      "disco": 0.017092084512114525,
+      "country": 0.015177661553025246,
+      "reggae": 0.01436048373579979,
+      "pop": 0.010097105987370014
+    }
+  }
+}

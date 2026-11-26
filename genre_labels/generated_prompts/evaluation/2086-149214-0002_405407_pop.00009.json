@@ -1,0 +1,14 @@
+{
+  "source_file": "2086-149214-0002_405407_pop.00009.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A butterfly perches on a page, surrounded by a dimly lit, old-fashioned study with leather-bound books and a quill pen lying nearby, as a faint, hiphop-inspired beat emanates from a distant radio.",
+  "word_count": 32,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

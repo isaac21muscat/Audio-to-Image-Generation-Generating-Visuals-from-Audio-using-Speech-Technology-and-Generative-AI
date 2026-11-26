@@ -1,0 +1,60 @@
+{
+  "source_file": "3853-163249-0036_235775_classical.00035.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "His wife said him with the fatifiland, regardless of consequences, his children revolved about him with tireless curiosity and wonder. His neighbors slopped into a plot, advised and admire. Everyone treated him with respect most grateful to his feelings. He was an object of interest, and with every hour his importance increased. So that by night he felt like a commander in chief and bore himself accordingly.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.2272
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.1576
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.1327
+      }
+    ],
+    "keywords": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3914673427740733,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.7230283617973328,
+    "entropy": 1.4322646726409418,
+    "all_scores": {
+      "blues": 0.7230283617973328,
+      "reggae": 0.13041585683822632,
+      "jazz": 0.07331979274749756,
+      "hiphop": 0.0335732027888298,
+      "country": 0.018002284690737724,
+      "rock": 0.008616454899311066,
+      "disco": 0.005371476523578167,
+      "classical": 0.0029460149817168713,
+      "pop": 0.0025279512628912926,
+      "metal": 0.0021986986976116896
+    }
+  }
+}

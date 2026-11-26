@@ -1,0 +1,14 @@
+{
+  "source_file": "6241-61946-0020_161698_rock.00072.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sturdy little pony stands on a separate stone, like a colossus, in a coastal landscape with waves and surf crashing in the background, a vehicle driving along a nearby road, and a distant ocean stretching out to the horizon.",
+  "word_count": 40,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

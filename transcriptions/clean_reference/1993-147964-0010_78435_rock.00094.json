@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147964-0010.flac",
+  "model": "Whisper base",
+  "transcription": "I can see them now, exactly as they looked, working about the table in the lamp light. Jake with his heavy features so rudely molded that his face seemed somehow unfinished. Otto with his half ear and the savage scar that made his upper lip curl so ferociously under his twisted moustache.",
+  "combined_file": "1993-147964-0010_78435_rock.00094.wav",
+  "condition": "clean",
+  "reference": "I CAN SEE THEM NOW EXACTLY AS THEY LOOKED WORKING ABOUT THE TABLE IN THE LAMPLIGHT JAKE WITH HIS HEAVY FEATURES SO RUDELY MOULDED THAT HIS FACE SEEMED SOMEHOW UNFINISHED OTTO WITH HIS HALF EAR AND THE SAVAGE SCAR THAT MADE HIS UPPER LIP CURL SO FEROCIOUSLY UNDER HIS TWISTED MUSTACHE",
+  "wer": 0.0392156862745098,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 50,
+  "reference_words": 51,
+  "utterance_id": "1993-147964-0010",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

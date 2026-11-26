@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134691-0012.flac",
+  "model": "Whisper base",
+  "transcription": "It was idle for him to move himself to be generous towards them, to tell himself that if he ever came to their gates, stripped of his pride, beaten and in beggar's weeds, that they would be generous towards him, loving him as themselves.",
+  "combined_file": "1089-134691-0012_352419_metal.00009.wav",
+  "condition": "clean",
+  "reference": "IT WAS IDLE FOR HIM TO MOVE HIMSELF TO BE GENEROUS TOWARDS THEM TO TELL HIMSELF THAT IF HE EVER CAME TO THEIR GATES STRIPPED OF HIS PRIDE BEATEN AND IN BEGGAR'S WEEDS THAT THEY WOULD BE GENEROUS TOWARDS HIM LOVING HIM AS THEMSELVES",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 45,
+  "utterance_id": "1089-134691-0012",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0001_33835_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old church interior with a lone figure sitting in a pew, surrounded by empty, ornate chairs, with a faint image of a person's hand in the foreground, fingers snapping softly.",
+  "word_count": 33,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

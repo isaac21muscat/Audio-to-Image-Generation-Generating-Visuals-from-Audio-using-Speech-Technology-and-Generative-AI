@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0008.flac",
+  "model": "Whisper base",
+  "transcription": "For, believe me, the final philosophy of art can only ratify their opinion that the beauty of a cock robin is to be read, and of a grass plot to be green, and the best skill of art is an instantly seizing on the manifold deliciousness of light, which you can only sees by precision of instantaneous touch.",
+  "combined_file": "1188-133604-0008_345853_disco.00010.wav",
+  "condition": "clean",
+  "reference": "FOR BELIEVE ME THE FINAL PHILOSOPHY OF ART CAN ONLY RATIFY THEIR OPINION THAT THE BEAUTY OF A COCK ROBIN IS TO BE RED AND OF A GRASS PLOT TO BE GREEN AND THE BEST SKILL OF ART IS IN INSTANTLY SEIZING ON THE MANIFOLD DELICIOUSNESS OF LIGHT WHICH YOU CAN ONLY SEIZE BY PRECISION OF INSTANTANEOUS TOUCH",
+  "wer": 0.05172413793103448,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 55,
+  "reference_words": 58,
+  "utterance_id": "1188-133604-0008",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

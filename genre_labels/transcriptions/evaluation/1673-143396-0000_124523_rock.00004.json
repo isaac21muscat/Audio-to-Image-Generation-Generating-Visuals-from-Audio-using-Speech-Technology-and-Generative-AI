@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0000_124523_rock.00004.wav",
+  "model": "Whisper base",
+  "transcription": "A lot of a regard for the honor of the First of Puzzleite has countenance to the belief, the hope, the wish, that the Ebionites, or at least the Nazarens, were distinguished only by their opposite perseverance in the practice of the Mosaic rights.",
+  "combined_file": "1673-143396-0000_124523_rock.00004.wav",
+  "condition": "evaluation",
+  "reference": "A LAUDABLE REGARD FOR THE HONOR OF THE FIRST PROSELYTE HAS COUNTENANCED THE BELIEF THE HOPE THE WISH THAT THE EBIONITES OR AT LEAST THE NAZARENES WERE DISTINGUISHED ONLY BY THEIR OBSTINATE PERSEVERANCE IN THE PRACTICE OF THE MOSAIC RITES",
+  "wer": 0.25,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 4,
+  "hits": 34,
+  "reference_words": 40,
+  "utterance_id": "1673-143396-0000",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,32 @@
+{
+  "source_file": "3170-137482-0002_115534_classical.00071.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Liquid",
+      "score": 0.1604
+    },
+    {
+      "label": "Water",
+      "score": 0.1325
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.102
+    }
+  ],
+  "keywords": [
+    "Liquid",
+    "Water",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Animal",
+    "Dishes, pots, and pans",
+    "Dog",
+    "Domestic animals, pets",
+    "Liquid"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134691-0013.flac",
+  "model": "Whisper base",
+  "transcription": "Idle and imbitering, finally, to argue against his own dispassionate certitude, that the commandment of love bait us not to love our neighbor as ourselves with the same amount and intensity of love, but to love him as ourselves with the same kind of love.",
+  "combined_file": "1089-134691-0013_344335_nomusic.wav",
+  "condition": "clean",
+  "reference": "IDLE AND EMBITTERING FINALLY TO ARGUE AGAINST HIS OWN DISPASSIONATE CERTITUDE THAT THE COMMANDMENT OF LOVE BADE US NOT TO LOVE OUR NEIGHBOUR AS OURSELVES WITH THE SAME AMOUNT AND INTENSITY OF LOVE BUT TO LOVE HIM AS OURSELVES WITH THE SAME KIND OF LOVE",
+  "wer": 0.044444444444444446,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 45,
+  "utterance_id": "1089-134691-0013",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

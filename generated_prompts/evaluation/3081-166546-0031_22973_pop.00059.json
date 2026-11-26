@@ -1,0 +1,14 @@
+{
+  "source_file": "3081-166546-0031_22973_pop.00059.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a chair, gently pushing another chair towards a man with a bundle of plates, in a room with a subtle disco atmosphere, a cat meows on the floor nearby.",
+  "word_count": 33,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

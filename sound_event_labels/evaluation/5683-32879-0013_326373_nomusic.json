@@ -1,0 +1,30 @@
+{
+  "source_file": "5683-32879-0013_326373_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Clapping",
+      "score": 0.4242
+    },
+    {
+      "label": "Chopping (food)",
+      "score": 0.1692
+    },
+    {
+      "label": "Applause",
+      "score": 0.1043
+    }
+  ],
+  "keywords": [
+    "Clapping",
+    "Chopping (food)",
+    "Applause"
+  ],
+  "reference": [
+    "Applause",
+    "Clapping",
+    "Hands"
+  ]
+}

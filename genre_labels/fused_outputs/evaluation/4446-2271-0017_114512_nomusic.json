@@ -1,0 +1,54 @@
+{
+  "source_file": "4446-2271-0017_114512_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One night when he and Winifred were sitting together on the bridge, he told me the things had happened while he was studying abroad, but he was sorry for. One thing in particular, and he asked her whether she thought she ought to know about them.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Door",
+        "score": 0.582
+      },
+      {
+        "label": "Thunk",
+        "score": 0.34
+      },
+      {
+        "label": "Sliding door",
+        "score": 0.1975
+      },
+      {
+        "label": "Knock",
+        "score": 0.1309
+      }
+    ],
+    "keywords": [
+      "Door",
+      "Thunk",
+      "Sliding door",
+      "Knock"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.007853018507982293,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

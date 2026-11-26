@@ -1,0 +1,20 @@
+{
+  "source_file": "174-50561-0008_235506_hiphop.00008.wav",
+  "model": "Whisper base",
+  "transcription": "But if I play you around a lady, get me a gift from the Emperor's Lotter. Her finger ring for my finger ring, though she's pledged to thousands leagues over the water. Lady, lady, my fair lady, oh my rose white lady. I",
+  "combined_file": "174-50561-0008_235506_hiphop.00008.wav",
+  "condition": "evaluation",
+  "reference": "BUT IF I PLAY YOU A ROUNDEL LADY GET ME A GIFT FROM THE EMPEROR'S DAUGHTER HER FINGER RING FOR MY FINGER BRING THOUGH SHE'S PLEDGED A THOUSAND LEAGUES OVER THE WATER LADY LADY MY FAIR LADY O MY ROSE WHITE LADY",
+  "wer": 0.1590909090909091,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 2,
+  "hits": 39,
+  "reference_words": 44,
+  "utterance_id": "174-50561-0008",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

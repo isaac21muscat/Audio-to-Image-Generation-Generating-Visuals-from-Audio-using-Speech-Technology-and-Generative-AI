@@ -1,0 +1,14 @@
+{
+  "source_file": "5338-24640-0009_372871_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A historic figure stands in a rural Western county, surrounded by rolling hills and old trees, with a horse and carriage in the background. In the distance, a cheerful ice cream truck drives by, its colorful decorations and music drawing a crowd.",
+  "word_count": 42,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

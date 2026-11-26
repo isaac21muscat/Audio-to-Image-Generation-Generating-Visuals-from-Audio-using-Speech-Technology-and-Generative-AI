@@ -1,0 +1,20 @@
+{
+  "source_file": "908-157963-0019_175627_metal.00027.wav",
+  "model": "Whisper base",
+  "transcription": "It is to tenfold life to love, to kiss and rapture, hope. Unseen descendant, way my life wings upon Bommi flowers, and caught the fair eye due to take me to her shining tent, a weakened virgin trembling in meals before the risen sun began.",
+  "combined_file": "908-157963-0019_175627_metal.00027.wav",
+  "condition": "evaluation",
+  "reference": "IT IS TO TENFOLD LIFE TO LOVE TO PEACE AND RAPTURES HOLY UNSEEN DESCENDING WEIGH MY LIGHT WINGS UPON BALMY FLOWERS AND COURT THE FAIR EYED DEW TO TAKE ME TO HER SHINING TENT THE WEEPING VIRGIN TREMBLING KNEELS BEFORE THE RISEN SUN",
+  "wer": 0.3488372093023256,
+  "substitutions": 13,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 30,
+  "reference_words": 43,
+  "utterance_id": "908-157963-0019",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

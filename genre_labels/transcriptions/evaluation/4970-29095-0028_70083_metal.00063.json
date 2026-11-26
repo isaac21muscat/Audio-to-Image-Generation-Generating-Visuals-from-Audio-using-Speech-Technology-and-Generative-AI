@@ -1,0 +1,20 @@
+{
+  "source_file": "4970-29095-0028_70083_metal.00063.wav",
+  "model": "Whisper base",
+  "transcription": "He doesn't say, but it's on the frontier, and on the map, everything beyond it is marked Indians and desert, and looks as desolate as a Wednesday meeting. It was time for him to do something.",
+  "combined_file": "4970-29095-0028_70083_metal.00063.wav",
+  "condition": "evaluation",
+  "reference": "HE DOESN'T SAY BUT IT'S ON THE FRONTIER AND ON THE MAP EVERYTHING BEYOND IT IS MARKED INDIANS AND DESERT AND LOOKS AS DESOLATE AS A WEDNESDAY MEETING HUMPH IT WAS TIME FOR HIM TO DO SOMETHING",
+  "wer": 0.02564102564102564,
+  "substitutions": 0,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 39,
+  "utterance_id": "4970-29095-0028",
+  "speaker_id": "4970",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

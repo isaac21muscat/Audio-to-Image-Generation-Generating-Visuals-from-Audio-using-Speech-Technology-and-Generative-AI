@@ -1,0 +1,48 @@
+{
+  "combined_file": "6295-244435-0033_124720_rock.00046.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "6295-244435-0033.flac",
+    "ground_truth_transcription": "IT WAS AFTERNOON WHEN HE REACHED THE LITTLE STATION OF WINTON AND LEFT THE TRAIN A TALL STURDY BOY THE SUPERIOR OF MANY A MAN IN SIZE STRENGTH AND AGILITY"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "124720.wav",
+    "ground_truth_labels": [
+      "Fill_(with_liquid)",
+      "Trickle_and_dribble",
+      "Liquid",
+      "Pour"
+    ],
+    "ground_truth_mids": [
+      "/m/07p7b8y",
+      "/m/07pqc89",
+      "/m/04k94",
+      "/m/07prgkl"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00046.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.25,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 8.069,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.47
+  }
+}

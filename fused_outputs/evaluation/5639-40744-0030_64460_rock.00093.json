@@ -1,0 +1,66 @@
+{
+  "source_file": "5639-40744-0030_64460_rock.00093.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Just then Leokaria came to herself, and embracing the cross seemed changed into a sea of tears, and the gentlemen remaining in utterly woven, until his wife had repeated to him from beginning to end, Leokaria's whole story, and he believed it, through the blessed dispensation which had confirmed it, by so many convincing testimonies.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Artillery fire",
+      "Fusillade"
+    ],
+    "detections": [
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.6412
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.3024
+      },
+      {
+        "label": "Artillery fire",
+        "score": 0.293
+      },
+      {
+        "label": "Fusillade",
+        "score": 0.2204
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.47366796930631,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.4822734296321869,
+    "entropy": 1.7020442752167222,
+    "all_scores": {
+      "country": 0.4822734296321869,
+      "rock": 0.40540939569473267,
+      "metal": 0.025655969977378845,
+      "pop": 0.019946658983826637,
+      "classical": 0.018700983375310898,
+      "blues": 0.017942553386092186,
+      "disco": 0.0127218347042799,
+      "reggae": 0.007413740735501051,
+      "hiphop": 0.007320435717701912,
+      "jazz": 0.002614943077787757
+    }
+  }
+}

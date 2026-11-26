@@ -1,0 +1,44 @@
+{
+  "combined_file": "5694-64025-0010_234736_hiphop.00070.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "5694-64025-0010.flac",
+    "ground_truth_transcription": "I HAD HEARD AND READ OF BATTLEFIELDS SEEN PICTURES OF BATTLEFIELDS OF HORSES AND MEN OF CANNON AND WAGONS ALL JUMBLED TOGETHER WHILE THE GROUND WAS STREWN WITH DEAD AND DYING AND WOUNDED BUT I MUST CONFESS THAT I NEVER REALIZED THE POMP AND CIRCUMSTANCE OF THE THING CALLED GLORIOUS WAR UNTIL I SAW THIS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "234736.wav",
+    "ground_truth_labels": [
+      "Thunder",
+      "Thunderstorm"
+    ],
+    "ground_truth_mids": [
+      "/m/0ngt1",
+      "/m/0jb2l"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00070.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 4
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 21.62,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 10.0,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

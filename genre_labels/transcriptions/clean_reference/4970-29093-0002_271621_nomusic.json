@@ -1,0 +1,20 @@
+{
+  "source_file": "4970-29093-0002.flac",
+  "model": "Whisper base",
+  "transcription": "He has no traditions to bind him or guide him, and his impulse is to break away from the occupation his father has followed, and make a new way for himself.",
+  "combined_file": "4970-29093-0002_271621_nomusic.wav",
+  "condition": "clean",
+  "reference": "HE HAS NO TRADITIONS TO BIND HIM OR GUIDE HIM AND HIS IMPULSE IS TO BREAK AWAY FROM THE OCCUPATION HIS FATHER HAS FOLLOWED AND MAKE A NEW WAY FOR HIMSELF",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 31,
+  "utterance_id": "4970-29093-0002",
+  "speaker_id": "4970",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

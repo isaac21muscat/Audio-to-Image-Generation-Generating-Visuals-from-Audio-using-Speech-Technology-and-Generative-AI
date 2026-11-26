@@ -1,0 +1,32 @@
+{
+  "source_file": "7021-85628-0015_201895_classical.00028.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chink, clink",
+      "score": 0.3435
+    },
+    {
+      "label": "Coin (dropping)",
+      "score": 0.2125
+    },
+    {
+      "label": "Glass",
+      "score": 0.1182
+    }
+  ],
+  "keywords": [
+    "Chink, clink",
+    "Coin (dropping)",
+    "Glass"
+  ],
+  "reference": [
+    "Animal",
+    "Buzz",
+    "Coin (dropping)",
+    "Insect",
+    "Wild animals"
+  ]
+}

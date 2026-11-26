@@ -1,0 +1,23 @@
+{
+  "source_file": "1089-134691-0013_344335_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Burping, eructation",
+      "score": 0.869
+    },
+    {
+      "label": "Clicking",
+      "score": 0.4619
+    }
+  ],
+  "keywords": [
+    "Burping, eructation",
+    "Clicking"
+  ],
+  "reference": [
+    "Burping, eructation"
+  ]
+}

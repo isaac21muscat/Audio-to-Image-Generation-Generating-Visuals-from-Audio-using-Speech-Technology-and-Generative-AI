@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-284449-0017_408390_blues.00098.wav",
+  "model": "Whisper base",
+  "transcription": "When first they entered the throne room, they tried to be as haughty and scornful as ever. But the blues who were assembled there all laughed at the end year of them. But there was not a single person in all the three country he loved, the princess, the least little bit.",
+  "combined_file": "8555-284449-0017_408390_blues.00098.wav",
+  "condition": "evaluation",
+  "reference": "WHEN FIRST THEY ENTERED THE THRONE ROOM THEY TRIED TO BE AS HAUGHTY AND SCORNFUL AS EVER BUT THE BLUES WHO WERE ASSEMBLED THERE ALL LAUGHED AT THEM AND JEERED THEM FOR THERE WAS NOT A SINGLE PERSON IN ALL THE BLUE COUNTRY WHO LOVED THE PRINCESSES THE LEAST LITTLE BIT",
+  "wer": 0.1568627450980392,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 44,
+  "reference_words": 51,
+  "utterance_id": "8555-284449-0017",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

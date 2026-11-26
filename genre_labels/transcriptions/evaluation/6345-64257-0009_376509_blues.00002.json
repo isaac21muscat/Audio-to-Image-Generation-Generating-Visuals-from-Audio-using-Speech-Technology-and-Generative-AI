@@ -1,0 +1,20 @@
+{
+  "source_file": "6345-64257-0009_376509_blues.00002.wav",
+  "model": "Whisper base",
+  "transcription": "She entered and the servants, soft-footed and silent, were busy carrying away the vessels of hospitality and restoring order, as if already they prepared for another company on the marrow. No one heated her.",
+  "combined_file": "6345-64257-0009_376509_blues.00002.wav",
+  "condition": "evaluation",
+  "reference": "SHE ENTERED AND THE SERVANTS SOFT FOOTED AND SILENT WERE BUSY CARRYING AWAY THE VESSELS OF HOSPITALITY AND RESTORING ORDER AS IF ALREADY THEY PREPARED FOR ANOTHER COMPANY ON THE MORROW NO ONE HEEDED HER",
+  "wer": 0.05714285714285714,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 35,
+  "utterance_id": "6345-64257-0009",
+  "speaker_id": "6345",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

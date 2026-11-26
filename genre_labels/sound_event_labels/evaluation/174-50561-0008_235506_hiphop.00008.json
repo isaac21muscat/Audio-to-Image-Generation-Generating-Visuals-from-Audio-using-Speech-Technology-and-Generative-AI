@@ -1,0 +1,15 @@
+{
+  "source_file": "174-50561-0008_235506_hiphop.00008.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Motor vehicle (road)",
+    "Vehicle",
+    "Vehicle horn, car horn, honking"
+  ]
+}

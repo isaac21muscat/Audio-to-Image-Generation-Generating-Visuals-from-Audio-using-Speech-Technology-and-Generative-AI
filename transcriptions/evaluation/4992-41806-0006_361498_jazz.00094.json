@@ -1,0 +1,20 @@
+{
+  "source_file": "4992-41806-0006_361498_jazz.00094.wav",
+  "model": "Whisper base",
+  "transcription": "Ralph Thurston had found a line of Latin for them in his beloved Horace, Teepee splendid focus, for you the hearth choir shines.",
+  "combined_file": "4992-41806-0006_361498_jazz.00094.wav",
+  "condition": "evaluation",
+  "reference": "RALPH THURSTON HAD FOUND A LINE OF LATIN FOR THEM IN HIS BELOVED HORACE TIBI SPLENDET FOCUS FOR YOU THE HEARTH FIRE SHINES",
+  "wer": 0.13043478260869565,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 20,
+  "reference_words": 23,
+  "utterance_id": "4992-41806-0006",
+  "speaker_id": "4992",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

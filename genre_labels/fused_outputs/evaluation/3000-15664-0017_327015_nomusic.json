@@ -1,0 +1,39 @@
+{
+  "source_file": "3000-15664-0017_327015_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It is three or four miles long and terminates at an elevation of about 9,500 feet above sea level. In Lorraine's sprinkled ice cliffs, 60 feet high.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Owl",
+        "score": 0.5961
+      }
+    ],
+    "keywords": [
+      "Owl"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0029964537049333253,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

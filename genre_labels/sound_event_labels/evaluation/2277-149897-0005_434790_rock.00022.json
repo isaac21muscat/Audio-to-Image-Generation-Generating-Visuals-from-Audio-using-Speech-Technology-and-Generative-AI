@@ -1,0 +1,13 @@
+{
+  "source_file": "2277-149897-0005_434790_rock.00022.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Chuckle, chortle",
+    "Giggle",
+    "Laughter"
+  ]
+}

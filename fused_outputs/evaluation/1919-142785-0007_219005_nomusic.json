@@ -1,0 +1,33 @@
+{
+  "source_file": "1919-142785-0007_219005_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Mode. Choose the greenest cucumbers and those that are most free from seeds. Put them in strong salt and water with a cabbage leaf to keep them down. Tie a paper over them and put them in a warm place till they are yellow. Then wash them and set them over the fire in fresh water with a very little salt and another cabbage leaf over them. Cover very closely But take care they do not boil.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.01661641988903284,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

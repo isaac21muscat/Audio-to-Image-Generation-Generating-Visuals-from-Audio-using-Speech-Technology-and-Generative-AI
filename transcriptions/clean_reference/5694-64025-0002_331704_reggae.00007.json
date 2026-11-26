@@ -1,0 +1,20 @@
+{
+  "source_file": "5694-64025-0002.flac",
+  "model": "Whisper base",
+  "transcription": "I did not pretend to tell of what command distinguished itself of heroes, of blood and wounds, of shrieks and groans, of brilliant charges, of canon captured, etc.",
+  "combined_file": "5694-64025-0002_331704_reggae.00007.wav",
+  "condition": "clean",
+  "reference": "I DO NOT PRETEND TO TELL OF WHAT COMMAND DISTINGUISHED ITSELF OF HEROES OF BLOOD AND WOUNDS OF SHRIEKS AND GROANS OF BRILLIANT CHARGES OF CANNON CAPTURED ET CETERA",
+  "wer": 0.13793103448275862,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 29,
+  "utterance_id": "5694-64025-0002",
+  "speaker_id": "5694",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

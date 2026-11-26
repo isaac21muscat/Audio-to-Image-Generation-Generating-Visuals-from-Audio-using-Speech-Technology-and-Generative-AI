@@ -1,0 +1,14 @@
+{
+  "source_file": "777-126732-0028_211077_jazz.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit cavernous space with a figure standing at its center, looking towards a blind individual with a menacing stare, amidst a faintly lit, possibly rock-influenced, atmospheric backdrop.",
+  "word_count": 29,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

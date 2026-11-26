@@ -1,0 +1,20 @@
+{
+  "source_file": "3752-4943-0004_205658_pop.00054.wav",
+  "model": "Whisper base",
+  "transcription": "About dawn the next morning, Mr. North, who, amongst other vagaries, not approved of by his bishop, had a habit of prowling about the prison there, unofficial hours, was attracted by a dispute at the door of the dormitory.",
+  "combined_file": "3752-4943-0004_205658_pop.00054.wav",
+  "condition": "evaluation",
+  "reference": "ABOUT DAWN THE NEXT MORNING MISTER NORTH WHO AMONGST OTHER VAGARIES NOT APPROVED OF BY HIS BISHOP HAD A HABIT OF PROWLING ABOUT THE PRISON AT UNOFFICIAL HOURS WAS ATTRACTED BY A DISPUTE AT THE DOOR OF THE DORMITORY",
+  "wer": 0.02564102564102564,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 39,
+  "utterance_id": "3752-4943-0004",
+  "speaker_id": "3752",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

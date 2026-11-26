@@ -1,0 +1,50 @@
+{
+  "source_file": "5536-43358-0017_221518_metal.00024.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Here's the Supreme Mystery that is the essence of worship. Without which there can be no religion and in the presence of this mystery our attitudes cannot be very unlike that of the natural philosopher who beholds with awe the divine and all I'll free you a show.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.1101
+      }
+    ],
+    "keywords": [
+      "Animal"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44906310240427655,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5411942005157471,
+    "entropy": 1.8298035956387912,
+    "all_scores": {
+      "country": 0.5411942005157471,
+      "rock": 0.2892224192619324,
+      "blues": 0.06446412205696106,
+      "metal": 0.04357968270778656,
+      "classical": 0.029338020831346512,
+      "pop": 0.011141723953187466,
+      "hiphop": 0.006254316307604313,
+      "reggae": 0.005435621365904808,
+      "jazz": 0.004876345861703157,
+      "disco": 0.004493530374020338
+    }
+  }
+}

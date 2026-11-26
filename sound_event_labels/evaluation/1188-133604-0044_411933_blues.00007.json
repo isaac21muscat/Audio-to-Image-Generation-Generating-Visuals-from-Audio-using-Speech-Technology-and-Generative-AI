@@ -1,0 +1,28 @@
+{
+  "source_file": "1188-133604-0044_411933_blues.00007.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frying (food)",
+      "score": 0.8557
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.7255
+    },
+    {
+      "label": "Stir",
+      "score": 0.3227
+    }
+  ],
+  "keywords": [
+    "Frying (food)",
+    "Sizzle",
+    "Stir"
+  ],
+  "reference": [
+    "Frying (food)"
+  ]
+}

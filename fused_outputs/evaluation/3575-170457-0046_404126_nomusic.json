@@ -1,0 +1,60 @@
+{
+  "source_file": "3575-170457-0046_404126_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A good neighbor of the Brontes, a clever, intelligent Yorkshire woman who keeps a drug as shop and haw worth. From her occupation, her experience and excellent sense holds the position of village doctrine and nurse. And as such has been a friend in many a time of trial and sickness and death in the household around. Told me a characteristic little incident connected with Tabby's fractured leg.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Howl",
+      "Animal",
+      "Domestic animals, pets",
+      "Cat",
+      "Dog"
+    ],
+    "detections": [
+      {
+        "label": "Howl",
+        "score": 0.3052
+      },
+      {
+        "label": "Animal",
+        "score": 0.2931
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.2658
+      },
+      {
+        "label": "Cat",
+        "score": 0.2245
+      },
+      {
+        "label": "Dog",
+        "score": 0.1558
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.01924644395088156,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

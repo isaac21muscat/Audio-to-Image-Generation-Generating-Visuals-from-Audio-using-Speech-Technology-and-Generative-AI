@@ -1,0 +1,50 @@
+{
+  "source_file": "2803-161169-0000_327665_metal.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One was the father who thought he would kill for his children a beautiful home Putting into it everything they could mean or desires throughout their lives",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.1027
+      }
+    ],
+    "keywords": [
+      "Animal"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5123635232448578,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.7228373885154724,
+    "entropy": 1.559251128180971,
+    "all_scores": {
+      "metal": 0.7228373885154724,
+      "hiphop": 0.12399254739284515,
+      "blues": 0.03589923307299614,
+      "rock": 0.028889963403344154,
+      "classical": 0.02647586166858673,
+      "country": 0.01712706871330738,
+      "jazz": 0.015430830419063568,
+      "disco": 0.011135425418615341,
+      "pop": 0.010812552645802498,
+      "reggae": 0.0073991576209664345
+    }
+  }
+}

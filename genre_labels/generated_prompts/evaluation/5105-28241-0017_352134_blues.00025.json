@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28241-0017_352134_blues.00025.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands on a rocky coastline, looking out at the sea, with a vehicle driving by in the distance. In the background, a blues musician plays a guitar.",
+  "word_count": 29,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

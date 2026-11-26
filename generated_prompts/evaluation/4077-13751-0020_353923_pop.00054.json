@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13751-0020_353923_pop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sheep stands in a field, surrounded by a goat and a distant bleating animal, set against a serene landscape with a faint, hiphop-inspired cityscape in the background.",
+  "word_count": 28,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,56 @@
+{
+  "combined_file": "5142-36377-0021_327438_rock.00004.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5142-36377-0021.flac",
+    "ground_truth_transcription": "ENVY HATRED MALICE AND UNCHARITABLENESS ARE NEVER SO ESSENTIALLY DETESTABLE TO MY MIND AS WHEN THEY ARE ANIMATED BY A SENSE OF PROPRIETY AND WORK UNDER THE SURFACE BUT FOR MY INTEREST IN NAOMI AND MY OTHER INTEREST IN THE LITTLE LOVE LOOKS WHICH I NOW AND THEN SURPRISED PASSING BETWEEN HER AND AMBROSE I SHOULD NEVER HAVE SAT THROUGH THAT SUPPER"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "327438.wav",
+    "ground_truth_labels": [
+      "Meow",
+      "Growling",
+      "Hiss",
+      "Water",
+      "Domestic_sounds_and_home_sounds",
+      "Cat",
+      "Domestic_animals_and_pets",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07qrkrw",
+      "/m/0ghcn6",
+      "/m/07rjwbb",
+      "/m/0838f",
+      "/t/dd00071",
+      "/m/01yrx",
+      "/m/068hy",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00004.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 18.87,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 15.828,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -2.471
+  }
+}

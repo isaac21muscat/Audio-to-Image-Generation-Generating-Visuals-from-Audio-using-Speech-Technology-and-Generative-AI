@@ -1,0 +1,44 @@
+{
+  "source_file": "6313-66129-0001_110536_hiphop.00070.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "With a shout the boys dash pale male to meet the pack train and falling in behind the slow-living birds Hersh the lawn The reverse of shouts and sundry resounding slaps on the animal's flanks",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5287109017372131,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.6982990503311157,
+    "entropy": 1.3955331597599037,
+    "all_scores": {
+      "reggae": 0.6982990503311157,
+      "hiphop": 0.19049277901649475,
+      "blues": 0.057932913303375244,
+      "disco": 0.023929530754685402,
+      "jazz": 0.01391293853521347,
+      "rock": 0.0054443650878965855,
+      "country": 0.004659666214138269,
+      "pop": 0.002604207955300808,
+      "metal": 0.0014790259301662445,
+      "classical": 0.0012454784009605646
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "174-50561-0001.flac",
+  "model": "Whisper base",
+  "transcription": "Worsen, worse, he is even presumed to be the cat of sweetheart, who weedles the flower, the ring, and the prison key out of the strict furchions for his own purposes, and flies with her at last in a shallow across the sea, to live with her happily ever after.",
+  "combined_file": "174-50561-0001_174229_metal.00053.wav",
+  "condition": "clean",
+  "reference": "WORSE AND WORSE HE IS EVEN PRESUMED TO BE THE CAPTIVE'S SWEETHEART WHO WHEEDLES THE FLOWER THE RING AND THE PRISON KEY OUT OF THE STRICT VIRGINS FOR HIS OWN PURPOSES AND FLIES WITH HER AT LAST IN HIS SHALLOP ACROSS THE SEA TO LIVE WITH HER HAPPILY EVER AFTER",
+  "wer": 0.1568627450980392,
+  "substitutions": 7,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 51,
+  "utterance_id": "174-50561-0001",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

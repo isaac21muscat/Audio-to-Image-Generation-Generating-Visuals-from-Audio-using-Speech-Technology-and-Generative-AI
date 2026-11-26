@@ -1,0 +1,56 @@
+{
+  "source_file": "1284-1181-0013_255977_reggae.00049.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Ojo became a bit uneasy at this, for he had already put quite a lot of the cleverness powder in the dish, but he dared not interfere, and so he comforted himself with the thought that one cannot have too much cleverness.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.6111
+      },
+      {
+        "label": "Car",
+        "score": 0.1655
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4694456458091736,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3115628957748413,
+    "entropy": 2.539383024988426,
+    "all_scores": {
+      "rock": 0.3115628957748413,
+      "country": 0.2523478865623474,
+      "reggae": 0.17330041527748108,
+      "blues": 0.08702348172664642,
+      "disco": 0.08607210963964462,
+      "hiphop": 0.05345702916383743,
+      "pop": 0.01642133854329586,
+      "metal": 0.010305102914571762,
+      "jazz": 0.004998311400413513,
+      "classical": 0.004511386156082153
+    }
+  }
+}

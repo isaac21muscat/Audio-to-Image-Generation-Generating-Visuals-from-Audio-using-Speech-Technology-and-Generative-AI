@@ -1,0 +1,49 @@
+{
+  "source_file": "3853-163249-0053_428668_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A very simple little marriage feast, but more love could will and tender wishes adorn the plane table than is often found at wedding breakfasts. Embedded in any speech or song was letty's broken whisper, as she pulled her arms round David's empty chair when no one saw her. Heaven bless and keep them bring him back to us.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Groan",
+        "score": 0.6032
+      },
+      {
+        "label": "Gasp",
+        "score": 0.1046
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1034
+      }
+    ],
+    "keywords": [
+      "Groan",
+      "Gasp",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.016750288506348927,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

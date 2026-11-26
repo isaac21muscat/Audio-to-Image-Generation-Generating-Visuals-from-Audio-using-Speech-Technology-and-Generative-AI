@@ -1,0 +1,66 @@
+{
+  "source_file": "2078-142845-0025_245891_rock.00042.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When they are quite hot, divide them lengthwise into three. Put some thin flakes of good butter between the slices. Press the rolls together and put them in the oven for a minute or two. But not longer or the butter would oil. Take them out of the oven, spread the butter equally over, divide the rolls in half and put them on to a very hot clean dish and send them instantly to table.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears",
+      "Pulleys"
+    ],
+    "detections": [
+      {
+        "label": "Ratchet, pawl",
+        "score": 0.8212
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.8209
+      },
+      {
+        "label": "Gears",
+        "score": 0.6485
+      },
+      {
+        "label": "Pulleys",
+        "score": 0.3329
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.37192856272061664,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7794990539550781,
+    "entropy": 1.2350840666742655,
+    "all_scores": {
+      "hiphop": 0.7794990539550781,
+      "reggae": 0.12395890802145004,
+      "blues": 0.029394028708338737,
+      "disco": 0.021906618028879166,
+      "rock": 0.011520681902766228,
+      "metal": 0.010182758793234825,
+      "country": 0.010104498825967312,
+      "jazz": 0.007475073449313641,
+      "pop": 0.003448608797043562,
+      "classical": 0.002509856829419732
+    }
+  }
+}

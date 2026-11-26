@@ -1,0 +1,20 @@
+{
+  "source_file": "84-121123-0024.flac",
+  "model": "Whisper base",
+  "transcription": "The district doctor approached with the indifference of a man accustomed to spend half his time amongst the dead. He then lifted the sheet, which was placed over the face and just unclosed to the lips.",
+  "combined_file": "84-121123-0024_81207_rock.00046.wav",
+  "condition": "clean",
+  "reference": "THE DISTRICT DOCTOR APPROACHED WITH THE INDIFFERENCE OF A MAN ACCUSTOMED TO SPEND HALF HIS TIME AMONGST THE DEAD HE THEN LIFTED THE SHEET WHICH WAS PLACED OVER THE FACE AND JUST UNCLOSED THE LIPS",
+  "wer": 0.02857142857142857,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 35,
+  "reference_words": 35,
+  "utterance_id": "84-121123-0024",
+  "speaker_id": "84",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

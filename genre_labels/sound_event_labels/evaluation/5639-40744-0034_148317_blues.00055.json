@@ -1,0 +1,30 @@
+{
+  "source_file": "5639-40744-0034_148317_blues.00055.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Splash, splatter",
+      "score": 0.6042
+    },
+    {
+      "label": "Slosh",
+      "score": 0.2395
+    },
+    {
+      "label": "Water",
+      "score": 0.2252
+    }
+  ],
+  "keywords": [
+    "Splash, splatter",
+    "Slosh",
+    "Water"
+  ],
+  "reference": [
+    "Liquid",
+    "Splash, splatter",
+    "Water"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0004_84396_pop.00082.wav",
+  "model": "Whisper base",
+  "transcription": "Owing to his insistence on low pressure, direct current for use in densely populated districts as the only safe and truly universal, profitable way of delivering electrical energy to the consumers. Edison has been frequently spoken of as an opponent of the alternating curve.",
+  "combined_file": "2300-131720-0004_84396_pop.00082.wav",
+  "condition": "evaluation",
+  "reference": "OWING TO HIS INSISTENCE ON LOW PRESSURE DIRECT CURRENT FOR USE IN DENSELY POPULATED DISTRICTS AS THE ONLY SAFE AND TRULY UNIVERSAL PROFITABLE WAY OF DELIVERING ELECTRICAL ENERGY TO THE CONSUMERS EDISON HAS BEEN FREQUENTLY SPOKEN OF AS AN OPPONENT OF THE ALTERNATING CURRENT",
+  "wer": 0.022727272727272728,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 44,
+  "utterance_id": "2300-131720-0004",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

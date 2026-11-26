@@ -1,0 +1,30 @@
+{
+  "source_file": "6313-66129-0021_232981_classical.00047.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Typing",
+      "score": 0.6848
+    },
+    {
+      "label": "Computer keyboard",
+      "score": 0.6272
+    },
+    {
+      "label": "Thunk",
+      "score": 0.1713
+    }
+  ],
+  "keywords": [
+    "Typing",
+    "Computer keyboard",
+    "Thunk"
+  ],
+  "reference": [
+    "Chatter",
+    "Computer keyboard",
+    "Typing"
+  ]
+}

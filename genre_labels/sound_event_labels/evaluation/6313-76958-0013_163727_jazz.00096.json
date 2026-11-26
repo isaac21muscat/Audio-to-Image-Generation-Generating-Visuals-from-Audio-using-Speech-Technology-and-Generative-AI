@@ -1,0 +1,35 @@
+{
+  "source_file": "6313-76958-0013_163727_jazz.00096.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Livestock, farm animals, working animals",
+      "score": 0.353
+    },
+    {
+      "label": "Moo",
+      "score": 0.2365
+    },
+    {
+      "label": "Cattle, bovinae",
+      "score": 0.2207
+    }
+  ],
+  "keywords": [
+    "Livestock, farm animals, working animals",
+    "Moo",
+    "Cattle, bovinae"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Cricket",
+    "Insect",
+    "Livestock, farm animals, working animals",
+    "Wild animals"
+  ]
+}

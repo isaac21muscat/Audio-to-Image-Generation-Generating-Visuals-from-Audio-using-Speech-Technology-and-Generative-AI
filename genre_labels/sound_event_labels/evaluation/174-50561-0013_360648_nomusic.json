@@ -1,0 +1,35 @@
+{
+  "source_file": "174-50561-0013_360648_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frying (food)",
+      "score": 0.7013
+    },
+    {
+      "label": "Sizzle",
+      "score": 0.6953
+    },
+    {
+      "label": "Stir",
+      "score": 0.5473
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.121
+    }
+  ],
+  "keywords": [
+    "Frying (food)",
+    "Sizzle",
+    "Stir",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Dishes, pots, and pans",
+    "Fire",
+    "Frying (food)"
+  ]
+}

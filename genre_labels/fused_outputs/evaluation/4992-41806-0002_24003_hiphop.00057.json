@@ -1,0 +1,65 @@
+{
+  "source_file": "4992-41806-0002_24003_hiphop.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "They began with the one in the family sitting. Colonel Wheeler, Ralph Thurston, Mr. and Mrs. Bill Harmon with Natty and Ruffus. Mr. and Mrs. Popham with Dick B and Lally Joy, all standing in admiring groups and thrilling with delight at the order of events.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunder",
+        "score": 0.2933
+      },
+      {
+        "label": "Thunderstorm",
+        "score": 0.2016
+      },
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.1343
+      },
+      {
+        "label": "Rain",
+        "score": 0.1146
+      }
+    ],
+    "keywords": [
+      "Thunder",
+      "Thunderstorm",
+      "Gunshot, gunfire",
+      "Rain"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4571957190831502,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.5098568797111511,
+    "entropy": 1.96922293324151,
+    "all_scores": {
+      "reggae": 0.5098568797111511,
+      "blues": 0.2646070122718811,
+      "hiphop": 0.11759568750858307,
+      "country": 0.03314610570669174,
+      "jazz": 0.027577942237257957,
+      "rock": 0.01842799037694931,
+      "disco": 0.01800091378390789,
+      "pop": 0.005103942006826401,
+      "metal": 0.003442554734647274,
+      "classical": 0.0022410585079342127
+    }
+  }
+}

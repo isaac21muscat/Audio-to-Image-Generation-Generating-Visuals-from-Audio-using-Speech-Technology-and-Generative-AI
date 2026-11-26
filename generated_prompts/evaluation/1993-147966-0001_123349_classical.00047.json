@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147966-0001_123349_classical.00047.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman, likely Mrs. Shemerda, stands in a domestic setting, surrounded by carpets, curtains, and furniture, with her daughter by her side, examining the interior with a critical eye.",
+  "word_count": 29,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

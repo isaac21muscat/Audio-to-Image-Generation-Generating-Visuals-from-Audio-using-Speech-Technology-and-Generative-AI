@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0032_72840_rock.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young girl stands beside a carriage, holding a snuff box, in a Parisian street scene, with a crowd of people applauding in the background, set against a backdrop of a cityscape with a mix of 19th-century and modern architecture.",
+  "word_count": 40,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1462-170138-0005_194942_pop.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Fowl",
+      "score": 0.117
+    }
+  ],
+  "keywords": [
+    "Fowl"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Wild animals"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "source_file": "1988-147956-0001_60930_reggae.00011.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Occasionally, one of the horses would tear off with his teeth, a plant full of blossom, and walk along, lunching it, the flower is nodding in time to his bite at the 8-down on court them.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Insect",
+      "Cricket",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Insect",
+        "score": 0.6048
+      },
+      {
+        "label": "Cricket",
+        "score": 0.5744
+      },
+      {
+        "label": "Animal",
+        "score": 0.1074
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.2964317599932353,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5302100777626038,
+    "entropy": 2.168672222460509,
+    "all_scores": {
+      "hiphop": 0.5302100777626038,
+      "blues": 0.17197297513484955,
+      "reggae": 0.10806065052747726,
+      "country": 0.07707566767930984,
+      "rock": 0.04058847576379776,
+      "disco": 0.023494353517889977,
+      "metal": 0.02262072078883648,
+      "jazz": 0.011344139464199543,
+      "pop": 0.009379376657307148,
+      "classical": 0.005253561772406101
+    }
+  }
+}

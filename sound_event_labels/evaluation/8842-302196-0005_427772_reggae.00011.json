@@ -1,0 +1,43 @@
+{
+  "source_file": "8842-302196-0005_427772_reggae.00011.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chirp, tweet",
+      "score": 0.474
+    },
+    {
+      "label": "Bird vocalization, bird call, bird song",
+      "score": 0.3552
+    },
+    {
+      "label": "Bird",
+      "score": 0.3085
+    },
+    {
+      "label": "Whistling",
+      "score": 0.2749
+    },
+    {
+      "label": "Whistle",
+      "score": 0.1668
+    }
+  ],
+  "keywords": [
+    "Chirp, tweet",
+    "Bird vocalization, bird call, bird song",
+    "Bird",
+    "Whistling",
+    "Whistle"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Insect",
+    "Wild animals"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1919-142785-0011.flac",
+  "model": "Whisper base",
+  "transcription": "Some springs are so highly impregnated with salt as to have received the name of brine springs and are supposed to have become so by passing through the salt rocks below ground and thus dissolving a portion of this mineral substance.",
+  "combined_file": "1919-142785-0011_31615_nomusic.wav",
+  "condition": "clean",
+  "reference": "SOME SPRINGS ARE SO HIGHLY IMPREGNATED WITH SALT AS TO HAVE RECEIVED THE NAME OF BRINE SPRINGS AND ARE SUPPOSED TO HAVE BECOME SO BY PASSING THROUGH THE SALT ROCKS BELOW GROUND AND THUS DISSOLVING A PORTION OF THIS MINERAL SUBSTANCE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 41,
+  "utterance_id": "1919-142785-0011",
+  "speaker_id": "1919",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

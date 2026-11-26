@@ -1,0 +1,43 @@
+{
+  "source_file": "1188-133604-0021_330395_metal.00072.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It will be wholly impossible for you to retain the tranquility of temper and felicity of faith necessary for noble, purest painting, unless you are actively engaged in promoting the Felicity in the piece of practical life.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4781874616940816,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6180970072746277,
+    "entropy": 1.8629953729473794,
+    "all_scores": {
+      "metal": 0.6180970072746277,
+      "hiphop": 0.19584745168685913,
+      "blues": 0.05221700668334961,
+      "rock": 0.03034660406410694,
+      "classical": 0.02733815833926201,
+      "country": 0.021518820896744728,
+      "jazz": 0.018262336030602455,
+      "disco": 0.013441418297588825,
+      "reggae": 0.012455830350518227,
+      "pop": 0.010475454851984978
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "7850-111771-0007_389989_disco.00090.wav",
+  "model": "Whisper base",
+  "transcription": "Time war away and on the 9th of April 8265 grants capture the Confederate Army under dust virtually and in the form.",
+  "combined_file": "7850-111771-0007_389989_disco.00090.wav",
+  "condition": "evaluation",
+  "reference": "TIME WORE AWAY AND ON THE NINTH OF APRIL EIGHTEEN SIXTY FIVE GRANT CAPTURED THE CONFEDERATE ARMY UNDER LEE THUS VIRTUALLY ENDING THE WAR",
+  "wer": 0.45454545454545453,
+  "substitutions": 10,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 12,
+  "reference_words": 22,
+  "utterance_id": "7850-111771-0007",
+  "speaker_id": "7850",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

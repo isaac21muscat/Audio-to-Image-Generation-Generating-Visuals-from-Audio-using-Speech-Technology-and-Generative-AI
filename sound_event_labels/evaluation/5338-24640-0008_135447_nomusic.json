@@ -1,0 +1,26 @@
+{
+  "source_file": "5338-24640-0008_135447_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rustling leaves",
+      "score": 0.1317
+    },
+    {
+      "label": "Wind",
+      "score": 0.1037
+    }
+  ],
+  "keywords": [
+    "Rustling leaves",
+    "Wind"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Wild animals",
+    "Wind"
+  ]
+}

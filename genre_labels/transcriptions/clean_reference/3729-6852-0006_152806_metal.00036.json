@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0006.flac",
+  "model": "Whisper base",
+  "transcription": "Sylvia did not think that her good conduct was a merit. For she knew that she was virtuous only because her self-love compelled her to be so, and she never exhibited any pride or assumed any superiority towards her theatrical sisters. Although satisfied to shine by their talent or their beauty, they cared little about rendering themselves conspicuous by their virtue.",
+  "combined_file": "3729-6852-0006_152806_metal.00036.wav",
+  "condition": "clean",
+  "reference": "SILVIA DID NOT THINK THAT HER GOOD CONDUCT WAS A MERIT FOR SHE KNEW THAT SHE WAS VIRTUOUS ONLY BECAUSE HER SELF LOVE COMPELLED HER TO BE SO AND SHE NEVER EXHIBITED ANY PRIDE OR ASSUMED ANY SUPERIORITY TOWARDS HER THEATRICAL SISTERS ALTHOUGH SATISFIED TO SHINE BY THEIR TALENT OR THEIR BEAUTY THEY CARED LITTLE ABOUT RENDERING THEMSELVES CONSPICUOUS BY THEIR VIRTUE",
+  "wer": 0.016129032258064516,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 61,
+  "reference_words": 62,
+  "utterance_id": "3729-6852-0006",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

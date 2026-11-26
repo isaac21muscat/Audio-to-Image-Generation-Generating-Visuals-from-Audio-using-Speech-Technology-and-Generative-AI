@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-154320-0001_165870_reggae.00007.wav",
+  "model": "Whisper base",
+  "transcription": "John Mangles therefore hopes that the merchant hull would reach the port without accident, but it grieves him that his companions should have to suffer so much discomfort from the defective arrangements of the grave.",
+  "combined_file": "2803-154320-0001_165870_reggae.00007.wav",
+  "condition": "evaluation",
+  "reference": "JOHN MANGLES THEREFORE HOPED THAT THE WRETCHED HULL WOULD REACH PORT WITHOUT ACCIDENT BUT IT GRIEVED HIM THAT HIS COMPANIONS SHOULD HAVE TO SUFFER SO MUCH DISCOMFORT FROM THE DEFECTIVE ARRANGEMENTS OF THE BRIG",
+  "wer": 0.14705882352941177,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 30,
+  "reference_words": 34,
+  "utterance_id": "2803-154320-0001",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

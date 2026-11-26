@@ -1,0 +1,43 @@
+{
+  "source_file": "237-134493-0005_361135_country.00050.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He was a splendid figure of a boy, tall and straight as a young pine tree, with a handsome head and stormy grey eyes deeply set under a serious brown.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5477883815765381,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5904699563980103,
+    "entropy": 1.7059679373854273,
+    "all_scores": {
+      "country": 0.5904699563980103,
+      "rock": 0.2717078924179077,
+      "blues": 0.05504288896918297,
+      "pop": 0.019210265949368477,
+      "reggae": 0.01891203597187996,
+      "disco": 0.015396366827189922,
+      "metal": 0.009547348134219646,
+      "hiphop": 0.008233151398599148,
+      "classical": 0.007628564722836018,
+      "jazz": 0.0038514696061611176
+    }
+  }
+}

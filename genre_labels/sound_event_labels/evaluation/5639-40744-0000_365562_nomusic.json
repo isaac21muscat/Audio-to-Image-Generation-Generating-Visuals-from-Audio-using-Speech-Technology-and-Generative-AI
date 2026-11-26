@@ -1,0 +1,29 @@
+{
+  "source_file": "5639-40744-0000_365562_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.1605
+    },
+    {
+      "label": "Sawing",
+      "score": 0.1456
+    },
+    {
+      "label": "Toothbrush",
+      "score": 0.117
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Sawing",
+    "Toothbrush"
+  ],
+  "reference": [
+    "Cutlery, silverware",
+    "Glass"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "source_file": "8224-274384-0001_154465_rock.00017.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Hammer",
+    "Thump, thud",
+    "Tools"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0009_380209_country.00052.wav",
+  "model": "Whisper base",
+  "transcription": "But Pearl, who was a don'tless child, after frowning, stamping her foot and shaking her little hand with a variety of threatening gestures, suddenly made a rush at the knot of her enemies and put them all to flight.",
+  "combined_file": "1221-135767-0009_380209_country.00052.wav",
+  "condition": "evaluation",
+  "reference": "BUT PEARL WHO WAS A DAUNTLESS CHILD AFTER FROWNING STAMPING HER FOOT AND SHAKING HER LITTLE HAND WITH A VARIETY OF THREATENING GESTURES SUDDENLY MADE A RUSH AT THE KNOT OF HER ENEMIES AND PUT THEM ALL TO FLIGHT",
+  "wer": 0.05128205128205128,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 38,
+  "reference_words": 39,
+  "utterance_id": "1221-135767-0009",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

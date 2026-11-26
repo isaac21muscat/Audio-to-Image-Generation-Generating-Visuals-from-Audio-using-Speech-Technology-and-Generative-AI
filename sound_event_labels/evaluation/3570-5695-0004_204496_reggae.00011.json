@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5695-0004_204496_reggae.00011.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Snicker",
+      "score": 0.1272
+    }
+  ],
+  "keywords": [
+    "Snicker"
+  ],
+  "reference": [
+    "Chuckle, chortle",
+    "Giggle",
+    "Laughter"
+  ]
+}

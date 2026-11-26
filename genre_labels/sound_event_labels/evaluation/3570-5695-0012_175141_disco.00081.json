@@ -1,0 +1,44 @@
+{
+  "source_file": "3570-5695-0012_175141_disco.00081.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Stream",
+      "score": 0.3721
+    },
+    {
+      "label": "Rain",
+      "score": 0.2972
+    },
+    {
+      "label": "Rain on surface",
+      "score": 0.2839
+    },
+    {
+      "label": "Raindrop",
+      "score": 0.1995
+    },
+    {
+      "label": "Waterfall",
+      "score": 0.13
+    },
+    {
+      "label": "Pink noise",
+      "score": 0.1126
+    }
+  ],
+  "keywords": [
+    "Stream",
+    "Rain",
+    "Rain on surface",
+    "Raindrop",
+    "Waterfall",
+    "Pink noise"
+  ],
+  "reference": [
+    "Stream",
+    "Water"
+  ]
+}

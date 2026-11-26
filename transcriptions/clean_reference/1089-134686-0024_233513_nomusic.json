@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134686-0024.flac",
+  "model": "Whisper base",
+  "transcription": "If the wine changed into vinegar and the host crumble into corruption after they have been consecrated, is Jesus Christ still present under their species as God and as man?",
+  "combined_file": "1089-134686-0024_233513_nomusic.wav",
+  "condition": "clean",
+  "reference": "IF THE WINE CHANGE INTO VINEGAR AND THE HOST CRUMBLE INTO CORRUPTION AFTER THEY HAVE BEEN CONSECRATED IS JESUS CHRIST STILL PRESENT UNDER THEIR SPECIES AS GOD AND AS MAN",
+  "wer": 0.03333333333333333,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 30,
+  "utterance_id": "1089-134686-0024",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

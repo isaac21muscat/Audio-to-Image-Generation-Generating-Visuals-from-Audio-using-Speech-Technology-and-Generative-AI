@@ -1,0 +1,13 @@
+{
+  "source_file": "8463-287645-0007_208718_jazz.00055.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Door",
+    "Slam",
+    "Sliding door"
+  ]
+}

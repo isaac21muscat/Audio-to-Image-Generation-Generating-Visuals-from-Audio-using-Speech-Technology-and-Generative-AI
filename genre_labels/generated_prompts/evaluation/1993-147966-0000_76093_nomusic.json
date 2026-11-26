@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147966-0000_76093_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small, dimly lit room with a grey slush-covered slope outside, a black water-filled gutter, and a windmill in the background, features a cap gun and a person in a small room.",
+  "word_count": 32,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

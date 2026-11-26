@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0022.flac",
+  "model": "Whisper base",
+  "transcription": "The wounded gentleman opened his all but closed eyes, and recognized in Claudia said, I seek clearly fair and mistaken lady, that it is thou that has slain me, a punishment not merited or deserved by my feelings toward thee. For never did I mean to, nor could I, wrong thee in thought or deed.",
+  "combined_file": "3576-138058-0022_365986_nomusic.wav",
+  "condition": "clean",
+  "reference": "THE WOUNDED GENTLEMAN OPENED HIS ALL BUT CLOSED EYES AND RECOGNISING CLAUDIA SAID I SEE CLEARLY FAIR AND MISTAKEN LADY THAT IT IS THOU THAT HAST SLAIN ME A PUNISHMENT NOT MERITED OR DESERVED BY MY FEELINGS TOWARDS THEE FOR NEVER DID I MEAN TO NOR COULD I WRONG THEE IN THOUGHT OR DEED",
+  "wer": 0.09259259259259259,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 50,
+  "reference_words": 54,
+  "utterance_id": "3576-138058-0022",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

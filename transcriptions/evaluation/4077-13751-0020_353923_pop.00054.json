@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0020_353923_pop.00054.wav",
+  "model": "Whisper base",
+  "transcription": "As a sample of the press comments against the brutality of the Missourians I quote a paragraph from the Quincy Argus, March 16th, 1839.",
+  "combined_file": "4077-13751-0020_353923_pop.00054.wav",
+  "condition": "evaluation",
+  "reference": "AS A SAMPLE OF THE PRESS COMMENTS AGAINST THE BRUTALITY OF THE MISSOURIANS I QUOTE A PARAGRAPH FROM THE QUINCY ARGUS MARCH SIXTEENTH EIGHTEEN THIRTY NINE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 24,
+  "utterance_id": "4077-13751-0020",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

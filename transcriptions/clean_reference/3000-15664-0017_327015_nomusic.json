@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0017.flac",
+  "model": "Whisper base",
+  "transcription": "It is three or four miles long and terminates at an elevation of about 9,500 feet above sea level. In moreane sprinkled ice cliffs, 60 feet high.",
+  "combined_file": "3000-15664-0017_327015_nomusic.wav",
+  "condition": "clean",
+  "reference": "IT IS THREE OR FOUR MILES LONG AND TERMINATES AT AN ELEVATION OF ABOUT NINE THOUSAND FIVE HUNDRED FEET ABOVE SEA LEVEL IN MORAINE SPRINKLED ICE CLIFFS SIXTY FEET HIGH",
+  "wer": 0.037037037037037035,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 27,
+  "utterance_id": "3000-15664-0017",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

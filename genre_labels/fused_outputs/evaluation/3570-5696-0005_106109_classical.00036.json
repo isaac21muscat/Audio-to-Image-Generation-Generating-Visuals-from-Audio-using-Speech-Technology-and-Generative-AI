@@ -1,0 +1,55 @@
+{
+  "source_file": "3570-5696-0005_106109_classical.00036.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Throughout the entire revolution of conspicuous expenditure, whether of books or of services or human life, runs the obvious implication that in order to effectively mend the consumer's good fame, it must be an expenditure of superfood.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.2025
+      },
+      {
+        "label": "Sewing machine",
+        "score": 0.1025
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Sewing machine"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.45523402094841003,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4456044137477875,
+    "entropy": 2.0215986597000466,
+    "all_scores": {
+      "hiphop": 0.4456044137477875,
+      "disco": 0.286923885345459,
+      "reggae": 0.1785212606191635,
+      "pop": 0.022703034803271294,
+      "rock": 0.02183719351887703,
+      "metal": 0.012561207637190819,
+      "blues": 0.012030678801238537,
+      "jazz": 0.010729576461017132,
+      "country": 0.0050184596329927444,
+      "classical": 0.0040703266859054565
+    }
+  }
+}

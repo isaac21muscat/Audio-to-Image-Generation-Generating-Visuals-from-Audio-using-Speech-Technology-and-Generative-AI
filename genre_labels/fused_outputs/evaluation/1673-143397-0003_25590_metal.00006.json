@@ -1,0 +1,55 @@
+{
+  "source_file": "1673-143397-0003_25590_metal.00006.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The zeal of Carol exposed him to the penalties of the Julian law. But as in his feeble government and the superstitious age, he was the cure of and even a praise.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2728
+      },
+      {
+        "label": "Engine knocking",
+        "score": 0.1003
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Engine knocking"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.444429208834966,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.797620952129364,
+    "entropy": 1.2558509014955597,
+    "all_scores": {
+      "metal": 0.797620952129364,
+      "rock": 0.07900654524564743,
+      "hiphop": 0.0411539152264595,
+      "blues": 0.017483504489064217,
+      "disco": 0.015040955506265163,
+      "classical": 0.014989390037953854,
+      "country": 0.014899805188179016,
+      "pop": 0.009012991562485695,
+      "reggae": 0.00567764462903142,
+      "jazz": 0.00511430948972702
+    }
+  }
+}

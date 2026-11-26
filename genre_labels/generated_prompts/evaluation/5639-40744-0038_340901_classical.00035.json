@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0038_340901_classical.00035.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, dimly lit ancient temple setting with a lone, hooded figure standing amidst a sea of tears, with a faint, blues-inspired melody drifting in the background, where a lone, hooded figure stands amidst a sea of tears.",
+  "word_count": 38,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

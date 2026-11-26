@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0003_60919_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A solemn, bearded man stands on a cross in a desert landscape, surrounded by a small pool of water with a gentle slosh, a dripping sound echoing from a nearby liquid source, and a splash of water in the distance.",
+  "word_count": 40,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

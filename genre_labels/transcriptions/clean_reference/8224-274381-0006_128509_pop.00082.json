@@ -1,0 +1,20 @@
+{
+  "source_file": "8224-274381-0006.flac",
+  "model": "Whisper base",
+  "transcription": "This nobleman's character, though celebrated for political courage and conduct, was very low for military prowess, and after some skirmishes in which he was worsted, he here allowed Montrose to escape him.",
+  "combined_file": "8224-274381-0006_128509_pop.00082.wav",
+  "condition": "clean",
+  "reference": "THIS NOBLEMAN'S CHARACTER THOUGH CELEBRATED FOR POLITICAL COURAGE AND CONDUCT WAS VERY LOW FOR MILITARY PROWESS AND AFTER SOME SKIRMISHES IN WHICH HE WAS WORSTED HE HERE ALLOWED MONTROSE TO ESCAPE HIM",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "8224-274381-0006",
+  "speaker_id": "8224",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

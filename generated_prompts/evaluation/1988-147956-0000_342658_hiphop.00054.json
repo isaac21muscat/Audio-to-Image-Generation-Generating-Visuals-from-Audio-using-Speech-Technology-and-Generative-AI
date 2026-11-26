@@ -1,0 +1,14 @@
+{
+  "source_file": "1988-147956-0000_342658_hiphop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A grandmother stands in a rustic setting, surrounded by a wagon, a sack of potatoes, a piece of cured pork, loaves of bread, a jar of butter, and several pumpkin pies, set against a warm, autumnal landscape.",
+  "word_count": 37,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

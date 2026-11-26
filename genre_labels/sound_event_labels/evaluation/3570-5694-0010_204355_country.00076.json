@@ -1,0 +1,19 @@
+{
+  "source_file": "3570-5694-0010_204355_country.00076.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.2483
+    }
+  ],
+  "keywords": [
+    "Thunk"
+  ],
+  "reference": [
+    "Mechanisms",
+    "Printer"
+  ]
+}

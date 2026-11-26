@@ -1,0 +1,51 @@
+{
+  "source_file": "672-122797-0001_26216_pop.00088.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The place he had was a very good one. The sun shown on him. As to fresh air, there was enough of that. And round him grew many large, sized comrades, pines as well as first.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Fart"
+    ],
+    "detections": [
+      {
+        "label": "Fart",
+        "score": 0.911
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.454369713862737,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.4807874858379364,
+    "entropy": 2.2078791649008247,
+    "all_scores": {
+      "blues": 0.4807874858379364,
+      "country": 0.21087920665740967,
+      "reggae": 0.11106343567371368,
+      "rock": 0.09992633014917374,
+      "hiphop": 0.04375188425183296,
+      "disco": 0.017954889684915543,
+      "jazz": 0.01183057390153408,
+      "metal": 0.009876110590994358,
+      "pop": 0.008909493684768677,
+      "classical": 0.0050205024890601635
+    }
+  }
+}

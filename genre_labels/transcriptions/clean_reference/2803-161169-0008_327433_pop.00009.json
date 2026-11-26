@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0008.flac",
+  "model": "Whisper base",
+  "transcription": "Here is something different. Rounded like a nut shell, you can split off one side and behold, there is the nut lined snugly as does any chestnut in its burr.",
+  "combined_file": "2803-161169-0008_327433_pop.00009.wav",
+  "condition": "clean",
+  "reference": "HERE IS SOMETHING DIFFERENT ROUNDED LIKE A NUT SHELL YOU CAN SPLIT OFF ONE SIDE AND BEHOLD THERE IS THE NUT LYING SNUGLY AS DOES ANY CHESTNUT IN ITS BUR",
+  "wer": 0.06666666666666667,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 30,
+  "utterance_id": "2803-161169-0008",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

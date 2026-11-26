@@ -1,0 +1,75 @@
+{
+  "source_file": "1988-148538-0004_157835_classical.00035.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Then there are two classes, a very large number of men constantly occupied with the series of affairs of the government, and those whose thoughts are not engaged in the direction of the Commonwealth are wholly engrossed by the acquisition of a private culture.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.2208
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1709
+      },
+      {
+        "label": "Fill (with liquid)",
+        "score": 0.1381
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.1287
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.1201
+      },
+      {
+        "label": "Toilet flush",
+        "score": 0.1105
+      }
+    ],
+    "keywords": [
+      "Water",
+      "Liquid",
+      "Fill (with liquid)",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Toilet flush"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.36813897887865704,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.46705713868141174,
+    "entropy": 2.3789151933115797,
+    "all_scores": {
+      "rock": 0.46705713868141174,
+      "reggae": 0.14166666567325592,
+      "country": 0.13722003996372223,
+      "blues": 0.09803029149770737,
+      "disco": 0.0778215155005455,
+      "hiphop": 0.025020623579621315,
+      "pop": 0.01883659139275551,
+      "metal": 0.018459556624293327,
+      "classical": 0.008356613107025623,
+      "jazz": 0.007530914153903723
+    }
+  }
+}

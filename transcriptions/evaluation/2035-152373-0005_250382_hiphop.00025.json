@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-152373-0005_250382_hiphop.00025.wav",
+  "model": "Whisper base",
+  "transcription": "It was the season when the ancient sun god had been accustomed to receive his annual ablations, and we can well believe that those whose hearts still tremble that the name of Bell must have connected the eclipse and the plague with the revolution in the national worship, and the overthrow of the ancient gods on that plane of frustration, where they They had so long received the homage of an entire people.",
+  "combined_file": "2035-152373-0005_250382_hiphop.00025.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS THE SEASON WHEN THE ANCIENT SUN GOD HAD BEEN ACCUSTOMED TO RECEIVE HIS ANNUAL OBLATIONS AND WE CAN WELL BELIEVE THAT THOSE WHOSE HEARTS STILL TREMBLED AT THE NAME OF BEL MUST HAVE CONNECTED THE ECLIPSE AND THE PLAGUE WITH THE REVOLUTION IN THE NATIONAL WORSHIP AND THE OVERTHROW OF THE ANCIENT GODS ON THAT PLAIN OF PROSTRATION WHERE THEY HAD SO LONG RECEIVED THE HOMAGE OF AN ENTIRE PEOPLE",
+  "wer": 0.09722222222222222,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 66,
+  "reference_words": 72,
+  "utterance_id": "2035-152373-0005",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

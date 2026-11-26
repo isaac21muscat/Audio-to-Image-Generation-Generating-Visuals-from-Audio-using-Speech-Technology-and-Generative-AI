@@ -1,0 +1,43 @@
+{
+  "source_file": "2902-9006-0016_178399_rock.00046.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Drill",
+      "score": 0.1729
+    },
+    {
+      "label": "Power tool",
+      "score": 0.1601
+    },
+    {
+      "label": "Blender",
+      "score": 0.1468
+    },
+    {
+      "label": "Hair dryer",
+      "score": 0.1342
+    },
+    {
+      "label": "Tools",
+      "score": 0.1281
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1241
+    }
+  ],
+  "keywords": [
+    "Drill",
+    "Power tool",
+    "Blender",
+    "Hair dryer",
+    "Tools",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Engine"
+  ]
+}

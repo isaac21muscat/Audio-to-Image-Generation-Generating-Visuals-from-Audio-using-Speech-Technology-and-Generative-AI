@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5694-0010.flac",
+  "model": "Whisper base",
+  "transcription": "The objection of course presents itself that expenditure on women's stress and household paraphernalia is an obvious exception to this rule, but it will appear in the sequel that this exception is much more obvious than substantial.",
+  "combined_file": "3570-5694-0010_204355_country.00076.wav",
+  "condition": "clean",
+  "reference": "THE OBJECTION OF COURSE PRESENTS ITSELF THAT EXPENDITURE ON WOMEN'S DRESS AND HOUSEHOLD PARAPHERNALIA IS AN OBVIOUS EXCEPTION TO THIS RULE BUT IT WILL APPEAR IN THE SEQUEL THAT THIS EXCEPTION IS MUCH MORE OBVIOUS THAN SUBSTANTIAL",
+  "wer": 0.02631578947368421,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 38,
+  "utterance_id": "3570-5694-0010",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

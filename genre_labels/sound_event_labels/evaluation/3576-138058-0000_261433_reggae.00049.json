@@ -1,0 +1,35 @@
+{
+  "source_file": "3576-138058-0000_261433_reggae.00049.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Drip",
+      "score": 0.2378
+    },
+    {
+      "label": "Squish",
+      "score": 0.1556
+    },
+    {
+      "label": "Liquid",
+      "score": 0.1548
+    },
+    {
+      "label": "Slosh",
+      "score": 0.1326
+    }
+  ],
+  "keywords": [
+    "Drip",
+    "Squish",
+    "Liquid",
+    "Slosh"
+  ],
+  "reference": [
+    "Drip",
+    "Liquid",
+    "Splash, splatter"
+  ]
+}

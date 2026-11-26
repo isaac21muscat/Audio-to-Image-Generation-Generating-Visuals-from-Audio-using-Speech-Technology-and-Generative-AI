@@ -1,0 +1,50 @@
+{
+  "source_file": "2830-3979-0007_23441_metal.00014.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Much later, when a friend of his was preparing an addition of all his Latin works, he remarked to his home circle. If I had my way about it, they would republish only those of my books, which have doctrine, my Galatians, for instance.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Beep, bleep",
+        "score": 0.1617
+      }
+    ],
+    "keywords": [
+      "Beep, bleep"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4799405038356781,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5740689039230347,
+    "entropy": 1.9579218924570077,
+    "all_scores": {
+      "hiphop": 0.5740689039230347,
+      "metal": 0.22807365655899048,
+      "blues": 0.06085434556007385,
+      "reggae": 0.027855567634105682,
+      "rock": 0.025898277759552002,
+      "disco": 0.024458246305584908,
+      "country": 0.020303092896938324,
+      "classical": 0.015342454425990582,
+      "jazz": 0.013931686989963055,
+      "pop": 0.009213803336024284
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source_file": "1188-133604-0028_377083_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cash register",
+      "score": 0.3531
+    }
+  ],
+  "keywords": [
+    "Cash register"
+  ],
+  "reference": [
+    "Mechanisms",
+    "Printer"
+  ]
+}

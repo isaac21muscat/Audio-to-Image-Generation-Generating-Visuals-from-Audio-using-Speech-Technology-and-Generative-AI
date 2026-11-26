@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0010_59622_country.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A train is parked on a railroad track, with a railroad car in the background, near a cityscape with a subway entrance.",
+  "word_count": 22,
+  "clip_tokens": 27,
+  "fits_clip_limit": true
+}

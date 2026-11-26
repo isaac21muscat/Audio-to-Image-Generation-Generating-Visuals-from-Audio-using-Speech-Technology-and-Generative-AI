@@ -1,0 +1,20 @@
+{
+  "source_file": "8230-279154-0007_431395_country.00052.wav",
+  "model": "Whisper base",
+  "transcription": "Habit is a concept involving the occurrence of similar events at different times. If the behavior is still confident that there is such a phenomenon as habit, that can only be because he trusts his members when it assures him that there have been other times.",
+  "combined_file": "8230-279154-0007_431395_country.00052.wav",
+  "condition": "evaluation",
+  "reference": "HABIT IS A CONCEPT INVOLVING THE OCCURRENCE OF SIMILAR EVENTS AT DIFFERENT TIMES IF THE BEHAVIOURIST FEELS CONFIDENT THAT THERE IS SUCH A PHENOMENON AS HABIT THAT CAN ONLY BE BECAUSE HE TRUSTS HIS MEMORY WHEN IT ASSURES HIM THAT THERE HAVE BEEN OTHER TIMES",
+  "wer": 0.08888888888888889,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 42,
+  "reference_words": 45,
+  "utterance_id": "8230-279154-0007",
+  "speaker_id": "8230",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

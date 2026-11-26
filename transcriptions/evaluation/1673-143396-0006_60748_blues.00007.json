@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0006_60748_blues.00007.wav",
+  "model": "Whisper base",
+  "transcription": "Nor could it seem strange or incredible that the first of these eons, the logos, more word of thought, of the same substance that the father should descend upon earth to deliver the human race from vice and error, and to conduct them in the paths of life and immortality.",
+  "combined_file": "1673-143396-0006_60748_blues.00007.wav",
+  "condition": "evaluation",
+  "reference": "NOR COULD IT SEEM STRANGE OR INCREDIBLE THAT THE FIRST OF THESE AEONS THE LOGOS OR WORD OF GOD OF THE SAME SUBSTANCE WITH THE FATHER SHOULD DESCEND UPON EARTH TO DELIVER THE HUMAN RACE FROM VICE AND ERROR AND TO CONDUCT THEM IN THE PATHS OF LIFE AND IMMORTALITY",
+  "wer": 0.06,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 50,
+  "utterance_id": "1673-143396-0006",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

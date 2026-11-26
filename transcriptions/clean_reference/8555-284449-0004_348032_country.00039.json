@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-284449-0004.flac",
+  "model": "Whisper base",
+  "transcription": "Since last Thursday, I, Gipgis isl, have been the lawful Bula Roo of the blue country, but now that you are conquered by Queen Shott, I suppose I am conquered too, and you have no Bula Roo at all.",
+  "combined_file": "8555-284449-0004_348032_country.00039.wav",
+  "condition": "clean",
+  "reference": "SINCE LAST THURSDAY I GHIP GHISIZZLE HAVE BEEN THE LAWFUL BOOLOOROO OF THE BLUE COUNTRY BUT NOW THAT YOU ARE CONQUERED BY QUEEN TROT I SUPPOSE I AM CONQUERED TOO AND YOU HAVE NO BOOLOOROO AT ALL",
+  "wer": 0.1891891891891892,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 32,
+  "reference_words": 37,
+  "utterance_id": "8555-284449-0004",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

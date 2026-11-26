@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-79740-0008_398485_metal.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Aircraft",
+    "Chatter",
+    "Engine",
+    "Vehicle"
+  ]
+}

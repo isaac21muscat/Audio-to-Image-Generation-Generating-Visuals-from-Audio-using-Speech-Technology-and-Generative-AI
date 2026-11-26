@@ -1,0 +1,20 @@
+{
+  "source_file": "174-168635-0007.flac",
+  "model": "Whisper base",
+  "transcription": "The man no longer produced on her the effect of being old or poor. She thought Jean-Faussion handsome, just as she thought the Hubble pretty.",
+  "combined_file": "174-168635-0007_119556_jazz.00064.wav",
+  "condition": "clean",
+  "reference": "THE MAN NO LONGER PRODUCED ON HER THE EFFECT OF BEING OLD OR POOR SHE THOUGHT JEAN VALJEAN HANDSOME JUST AS SHE THOUGHT THE HOVEL PRETTY",
+  "wer": 0.07692307692307693,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 26,
+  "utterance_id": "174-168635-0007",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

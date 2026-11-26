@@ -1,0 +1,43 @@
+{
+  "source_file": "3729-6852-0046_172753_rock.00095.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "His housekeeper had the management of everything. She never allowed him to be in need of anything But she gave no account of his money, which she kept all together Because he never asked her to render any accounts",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4921423892180125,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3506953716278076,
+    "entropy": 2.5433526494870544,
+    "all_scores": {
+      "rock": 0.3506953716278076,
+      "reggae": 0.24085241556167603,
+      "country": 0.15196973085403442,
+      "disco": 0.09457448869943619,
+      "hiphop": 0.05855289474129677,
+      "blues": 0.046224769204854965,
+      "pop": 0.02474382147192955,
+      "metal": 0.01725750043988228,
+      "classical": 0.009573904797434807,
+      "jazz": 0.0055551123805344105
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0002.flac",
+  "model": "Whisper base",
+  "transcription": "I felt that, in my first profession, as I was not blessed with the vocation necessary to it, I should have succeeded only by dint of hypocrisy, and I should have been despicable in my own estimation, even if I had seen the purple mantle on my shoulders, for the greatest dignities cannot silence a man's own conscious.",
+  "combined_file": "3170-137482-0002_115534_classical.00071.wav",
+  "condition": "clean",
+  "reference": "I FELT THAT IN MY FIRST PROFESSION AS I WAS NOT BLESSED WITH THE VOCATION NECESSARY TO IT I SHOULD HAVE SUCCEEDED ONLY BY DINT OF HYPOCRISY AND I SHOULD HAVE BEEN DESPICABLE IN MY OWN ESTIMATION EVEN IF I HAD SEEN THE PURPLE MANTLE ON MY SHOULDERS FOR THE GREATEST DIGNITIES CANNOT SILENCE A MAN'S OWN CONSCIENCE",
+  "wer": 0.01694915254237288,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 58,
+  "reference_words": 59,
+  "utterance_id": "3170-137482-0002",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,59 @@
+{
+  "source_file": "1089-134686-0024_233513_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "If the wine changed into vinegar and the host crumble into corruption after they have been consecrated, is Jesus Christ still present under their species as God and as man?",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Drip",
+        "score": 0.1304
+      },
+      {
+        "label": "Pour",
+        "score": 0.1263
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1152
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1142
+      },
+      {
+        "label": "Dishes, pots, and pans",
+        "score": 0.1055
+      }
+    ],
+    "keywords": [
+      "Drip",
+      "Pour",
+      "Liquid",
+      "Inside, small room",
+      "Dishes, pots, and pans"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.008737677863488594,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

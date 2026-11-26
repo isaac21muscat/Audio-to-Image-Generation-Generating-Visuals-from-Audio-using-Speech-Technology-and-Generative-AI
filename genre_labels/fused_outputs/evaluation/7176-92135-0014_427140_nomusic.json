@@ -1,0 +1,54 @@
+{
+  "source_file": "7176-92135-0014_427140_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "If it be granted first, that the thoughts of a certain character should be known to the audience, and secondly, that Soliloquy or the habit of thinking allowed is in opposition to modern stage technique, how will Soliloquy be avoided without damage to the play?",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.4832
+      },
+      {
+        "label": "Breaking",
+        "score": 0.3495
+      },
+      {
+        "label": "Glass",
+        "score": 0.3396
+      },
+      {
+        "label": "Dishes, pots, and pans",
+        "score": 0.129
+      }
+    ],
+    "keywords": [
+      "Chink, clink",
+      "Breaking",
+      "Glass",
+      "Dishes, pots, and pans"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.13763351117571196,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

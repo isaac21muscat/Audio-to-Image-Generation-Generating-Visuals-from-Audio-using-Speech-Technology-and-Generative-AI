@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0034_148317_blues.00055.wav",
+  "model": "Whisper base",
+  "transcription": "All rose to do her reverence, as if something from heaven had miraculously appeared before them. But gazing on her and trans to that narration, not one of them was able to address a single word to.",
+  "combined_file": "5639-40744-0034_148317_blues.00055.wav",
+  "condition": "evaluation",
+  "reference": "ALL ROSE TO DO HER REVERENCE AS IF SOMETHING FROM HEAVEN HAD MIRACULOUSLY APPEARED BEFORE THEM BUT GAZING ON HER ENTRANCED WITH ADMIRATION NOT ONE OF THEM WAS ABLE TO ADDRESS A SINGLE WORD TO HER",
+  "wer": 0.16666666666666666,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 2,
+  "hits": 32,
+  "reference_words": 36,
+  "utterance_id": "5639-40744-0034",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

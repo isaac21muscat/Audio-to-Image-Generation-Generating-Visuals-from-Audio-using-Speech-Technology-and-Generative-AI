@@ -1,0 +1,28 @@
+{
+  "source_file": "1221-135767-0004_328814_rock.00005.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Screaming",
+      "score": 0.2071
+    },
+    {
+      "label": "Whoop",
+      "score": 0.1229
+    },
+    {
+      "label": "Yell",
+      "score": 0.1225
+    }
+  ],
+  "keywords": [
+    "Screaming",
+    "Whoop",
+    "Yell"
+  ],
+  "reference": [
+    "Screaming"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43358-0013_253880_disco.00043.wav",
+  "model": "Whisper base",
+  "transcription": "From the sun, as the universal father proceeds the quickening fiscal in nature, and in the patient and fruitful womb of our mother, the Earth, are hidden embryos and plants and men.",
+  "combined_file": "5536-43358-0013_253880_disco.00043.wav",
+  "condition": "evaluation",
+  "reference": "FROM THE SUN AS THE UNIVERSAL FATHER PROCEEDS THE QUICKENING PRINCIPLE IN NATURE AND IN THE PATIENT AND FRUITFUL WOMB OF OUR MOTHER THE EARTH ARE HIDDEN EMBRYOS OF PLANTS AND MEN",
+  "wer": 0.0625,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 32,
+  "utterance_id": "5536-43358-0013",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

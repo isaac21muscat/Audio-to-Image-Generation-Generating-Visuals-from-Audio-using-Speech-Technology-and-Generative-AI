@@ -1,0 +1,14 @@
+{
+  "source_file": "8297-275155-0004_176021_reggae.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit hotel lobby with a charming widow standing near a table, where a waiter is pouring drinks, amidst the faint sound of glasses clinking.",
+  "word_count": 26,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

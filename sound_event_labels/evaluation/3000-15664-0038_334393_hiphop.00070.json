@@ -1,0 +1,23 @@
+{
+  "source_file": "3000-15664-0038_334393_hiphop.00070.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cap gun",
+      "score": 0.2217
+    },
+    {
+      "label": "Whip",
+      "score": 0.1306
+    }
+  ],
+  "keywords": [
+    "Cap gun",
+    "Whip"
+  ],
+  "reference": [
+    "Crack"
+  ]
+}

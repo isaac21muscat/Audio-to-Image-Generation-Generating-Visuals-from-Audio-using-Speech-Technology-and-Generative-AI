@@ -1,0 +1,14 @@
+{
+  "source_file": "174-50561-0015_410243_pop.00059.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, moonlit garden scene unfolds, with a serene singer standing on a lush, shady lawn, surrounded by a tranquil apple orchard, where a gardener is chopping apples, amidst a reggae melody.",
+  "word_count": 32,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

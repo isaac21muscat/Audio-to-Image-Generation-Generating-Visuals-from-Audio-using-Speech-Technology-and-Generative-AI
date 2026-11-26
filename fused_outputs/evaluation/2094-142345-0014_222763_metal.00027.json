@@ -1,0 +1,66 @@
+{
+  "source_file": "2094-142345-0014_222763_metal.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The fact that it was churning day was another reason why it was inconvenient to have the widows. And why consequently, Mrs. Poiser should scold Molly the housemate with unusual severity.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chink, clink",
+      "Breaking",
+      "Shatter",
+      "Glass"
+    ],
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.4958
+      },
+      {
+        "label": "Breaking",
+        "score": 0.3109
+      },
+      {
+        "label": "Shatter",
+        "score": 0.2525
+      },
+      {
+        "label": "Glass",
+        "score": 0.1183
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4283292392889659,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.34303852915763855,
+    "entropy": 2.6720625502437017,
+    "all_scores": {
+      "hiphop": 0.34303852915763855,
+      "rock": 0.16300246119499207,
+      "blues": 0.14801500737667084,
+      "country": 0.11357209831476212,
+      "metal": 0.10921288281679153,
+      "reggae": 0.06216331943869591,
+      "disco": 0.03161401301622391,
+      "pop": 0.010656969621777534,
+      "jazz": 0.009500199928879738,
+      "classical": 0.009224509820342064
+    }
+  }
+}

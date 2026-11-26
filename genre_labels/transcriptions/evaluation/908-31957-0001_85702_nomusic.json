@@ -1,0 +1,20 @@
+{
+  "source_file": "908-31957-0001_85702_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "I sit beneath thy looks as children do in the noon sun, with souls that tremble through their happy eyelids, from an unavered yet chronical inward joy.",
+  "combined_file": "908-31957-0001_85702_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "I SIT BENEATH THY LOOKS AS CHILDREN DO IN THE NOON SUN WITH SOULS THAT TREMBLE THROUGH THEIR HAPPY EYELIDS FROM AN UNAVERRED YET PRODIGAL INWARD JOY",
+  "wer": 0.07407407407407407,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 27,
+  "utterance_id": "908-31957-0001",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

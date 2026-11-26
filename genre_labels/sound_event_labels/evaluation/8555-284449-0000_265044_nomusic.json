@@ -1,0 +1,24 @@
+{
+  "source_file": "8555-284449-0000_265044_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Knock",
+      "score": 0.3
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1948
+    }
+  ],
+  "keywords": [
+    "Knock",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Door",
+    "Knock"
+  ]
+}

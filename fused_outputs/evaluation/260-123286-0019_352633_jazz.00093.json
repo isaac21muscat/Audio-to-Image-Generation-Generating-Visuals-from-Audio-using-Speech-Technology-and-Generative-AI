@@ -1,0 +1,56 @@
+{
+  "source_file": "260-123286-0019_352633_jazz.00093.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I suppose Professor Leidenbrock was of my opinion too and even shared my fears. For after having examined the pig his eyes traverse the ocean from side to side.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Insect",
+      "Cricket"
+    ],
+    "detections": [
+      {
+        "label": "Insect",
+        "score": 0.2786
+      },
+      {
+        "label": "Cricket",
+        "score": 0.1949
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.2870838940143585,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.4671466648578644,
+    "entropy": 2.1000458116178518,
+    "all_scores": {
+      "blues": 0.4671466648578644,
+      "reggae": 0.26501956582069397,
+      "hiphop": 0.1357220858335495,
+      "disco": 0.038793597370386124,
+      "country": 0.037155259400606155,
+      "rock": 0.034013185650110245,
+      "metal": 0.008283305913209915,
+      "jazz": 0.006504860240966082,
+      "pop": 0.003925694618374109,
+      "classical": 0.0034358815755695105
+    }
+  }
+}

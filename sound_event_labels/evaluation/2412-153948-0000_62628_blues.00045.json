@@ -1,0 +1,16 @@
+{
+  "source_file": "2412-153948-0000_62628_blues.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Car",
+    "Door",
+    "Motor vehicle (road)",
+    "Slam",
+    "Vehicle",
+    "Wind"
+  ]
+}

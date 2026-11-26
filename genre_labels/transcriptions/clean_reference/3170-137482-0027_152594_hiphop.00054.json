@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0027.flac",
+  "model": "Whisper base",
+  "transcription": "The physician who attended him was named Tarot. He thought, by some peculiar train of reasoning that he could cure him by applying a the material oruntment of the chest, to which no one raised any objection.",
+  "combined_file": "3170-137482-0027_152594_hiphop.00054.wav",
+  "condition": "clean",
+  "reference": "THE PHYSICIAN WHO ATTENDED HIM WAS NAMED TERRO HE THOUGHT BY SOME PECULIAR TRAIN OF REASONING THAT HE COULD CURE HIM BY APPLYING A MERCURIAL OINTMENT TO THE CHEST TO WHICH NO ONE RAISED ANY OBJECTION",
+  "wer": 0.1388888888888889,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 32,
+  "reference_words": 36,
+  "utterance_id": "3170-137482-0027",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

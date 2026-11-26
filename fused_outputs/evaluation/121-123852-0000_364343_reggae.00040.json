@@ -1,0 +1,51 @@
+{
+  "source_file": "121-123852-0000_364343_reggae.00040.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Those pretty wrongs that Liberty commits. When I am sometime absent from thy heart, Thy beauty and thy years fall well-befits. For still temptation follows where thou art. Spring, our humble bow, Green, green, green. What I love in there for you and me today",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Tick"
+    ],
+    "detections": [
+      {
+        "label": "Tick",
+        "score": 0.1514
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5392594635486603,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.874828577041626,
+    "entropy": 0.8581997563603035,
+    "all_scores": {
+      "hiphop": 0.874828577041626,
+      "reggae": 0.0543040856719017,
+      "disco": 0.0219217911362648,
+      "blues": 0.013042367063462734,
+      "metal": 0.010390455834567547,
+      "rock": 0.008302892558276653,
+      "country": 0.007160855922847986,
+      "pop": 0.004253801889717579,
+      "jazz": 0.003913617227226496,
+      "classical": 0.0018816039664670825
+    }
+  }
+}

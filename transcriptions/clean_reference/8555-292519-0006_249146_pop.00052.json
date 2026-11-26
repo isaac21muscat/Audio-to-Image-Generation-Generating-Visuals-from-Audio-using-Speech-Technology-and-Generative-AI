@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-292519-0006.flac",
+  "model": "Whisper base",
+  "transcription": "The pleasant graveyard of my soul with sentimental cypress trees and flowers is filled, that I may stroll in meditation at my ease.",
+  "combined_file": "8555-292519-0006_249146_pop.00052.wav",
+  "condition": "clean",
+  "reference": "THE PLEASANT GRAVEYARD OF MY SOUL WITH SENTIMENTAL CYPRESS TREES AND FLOWERS IS FILLED THAT I MAY STROLL IN MEDITATION AT MY EASE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 23,
+  "reference_words": 23,
+  "utterance_id": "8555-292519-0006",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

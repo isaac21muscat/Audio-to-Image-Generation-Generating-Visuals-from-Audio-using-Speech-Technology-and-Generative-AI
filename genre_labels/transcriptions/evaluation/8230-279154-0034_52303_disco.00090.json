@@ -1,0 +1,20 @@
+{
+  "source_file": "8230-279154-0034_52303_disco.00090.wav",
+  "model": "Whisper base",
+  "transcription": "Whenever the sense of familiarity occurs without a definite option, it leaves us to search the environment until we are satisfied that we have found the appropriate option, which leads us to the judgment. This is familiar.",
+  "combined_file": "8230-279154-0034_52303_disco.00090.wav",
+  "condition": "evaluation",
+  "reference": "WHENEVER THE SENSE OF FAMILIARITY OCCURS WITHOUT A DEFINITE OBJECT IT LEADS US TO SEARCH THE ENVIRONMENT UNTIL WE ARE SATISFIED THAT WE HAVE FOUND THE APPROPRIATE OBJECT WHICH LEADS US TO THE JUDGMENT THIS IS FAMILIAR",
+  "wer": 0.08108108108108109,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 37,
+  "utterance_id": "8230-279154-0034",
+  "speaker_id": "8230",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

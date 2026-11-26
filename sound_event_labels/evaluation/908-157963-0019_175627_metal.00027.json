@@ -1,0 +1,18 @@
+{
+  "source_file": "908-157963-0019_175627_metal.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Quack",
+      "score": 0.1148
+    }
+  ],
+  "keywords": [
+    "Quack"
+  ],
+  "reference": [
+    "Fire"
+  ]
+}

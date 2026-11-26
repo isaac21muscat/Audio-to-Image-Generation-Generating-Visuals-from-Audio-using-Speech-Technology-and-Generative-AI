@@ -1,0 +1,50 @@
+{
+  "source_file": "3000-15664-0036_387909_classical.00000.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Under certain conditions, you may hear the roar of the water rushing from the rock at a distance of half a mile or even more. Or you may not hear it until within a few rods.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Typewriter",
+        "score": 0.2043
+      }
+    ],
+    "keywords": [
+      "Typewriter"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.6117117206255595,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5266937613487244,
+    "entropy": 2.210817402747047,
+    "all_scores": {
+      "rock": 0.5266937613487244,
+      "disco": 0.183037668466568,
+      "country": 0.08561035990715027,
+      "reggae": 0.07629409432411194,
+      "pop": 0.03300238773226738,
+      "metal": 0.03190425783395767,
+      "hiphop": 0.024167047813534737,
+      "blues": 0.01919320598244667,
+      "classical": 0.01587342470884323,
+      "jazz": 0.0042237648740410805
+    }
+  }
+}

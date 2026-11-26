@@ -1,0 +1,20 @@
+{
+  "source_file": "908-157963-0015_433539_metal.00021.wav",
+  "model": "Whisper base",
+  "transcription": "A little cloud, the Virgin said. I charged the petal me. Why thou complainest now when in one hour thou fade away? Then we shall seek thee, but not fives. Ah, Bell is like to be.",
+  "combined_file": "908-157963-0015_433539_metal.00021.wav",
+  "condition": "evaluation",
+  "reference": "O LITTLE CLOUD THE VIRGIN SAID I CHARGE THEE TO TELL ME WHY THOU COMPLAINEST NOW WHEN IN ONE HOUR THOU FADE AWAY THEN WE SHALL SEEK THEE BUT NOT FIND AH THEL IS LIKE TO THEE",
+  "wer": 0.21621621621621623,
+  "substitutions": 7,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 37,
+  "utterance_id": "908-157963-0015",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

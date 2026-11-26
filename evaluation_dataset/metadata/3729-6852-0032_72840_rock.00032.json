@@ -1,0 +1,60 @@
+{
+  "combined_file": "3729-6852-0032_72840_rock.00032.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "3729-6852-0032.flac",
+    "ground_truth_transcription": "SIMPLY BY STOPPING HER CARRIAGE TWO OR THREE TIMES BEFORE THE SHOP TO HAVE HER SNUFF BOX FILLED AND BY SAYING ALOUD TO THE YOUNG GIRL WHO HANDED BACK THE BOX THAT HER SNUFF WAS THE VERY BEST IN PARIS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "72840.wav",
+    "ground_truth_labels": [
+      "Applause",
+      "Dishes_and_pots_and_pans",
+      "Crowd",
+      "Cheering",
+      "Clapping",
+      "Shout",
+      "Human_group_actions",
+      "Domestic_sounds_and_home_sounds",
+      "Human_voice",
+      "Hands"
+    ],
+    "ground_truth_mids": [
+      "/m/028ght",
+      "/m/04brg2",
+      "/m/03qtwd",
+      "/m/053hz1",
+      "/m/0l15bq",
+      "/m/07p6fty",
+      "/t/dd00012",
+      "/t/dd00071",
+      "/m/09l8g",
+      "/m/0k65p"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00032.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.64,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 8.638,
+    "sfx_looped": true,
+    "music_source_seconds": 30.401,
+    "music_looped": false,
+    "peak_normalisation_db": -3.284
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "source_file": "5694-64025-0014_56531_hiphop.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Basketball bounce",
+      "score": 0.1034
+    }
+  ],
+  "keywords": [
+    "Basketball bounce"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Insect",
+    "Ocean",
+    "Water",
+    "Waves, surf",
+    "Wild animals"
+  ]
+}

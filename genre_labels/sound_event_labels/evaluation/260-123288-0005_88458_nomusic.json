@@ -1,0 +1,43 @@
+{
+  "source_file": "260-123288-0005_88458_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Mechanisms",
+      "score": 0.6667
+    },
+    {
+      "label": "Ratchet, pawl",
+      "score": 0.5763
+    },
+    {
+      "label": "Gears",
+      "score": 0.4674
+    },
+    {
+      "label": "Rub",
+      "score": 0.185
+    },
+    {
+      "label": "Pulleys",
+      "score": 0.183
+    },
+    {
+      "label": "Filing (rasp)",
+      "score": 0.1549
+    }
+  ],
+  "keywords": [
+    "Mechanisms",
+    "Ratchet, pawl",
+    "Gears",
+    "Rub",
+    "Pulleys",
+    "Filing (rasp)"
+  ],
+  "reference": [
+    "Cutlery, silverware"
+  ]
+}

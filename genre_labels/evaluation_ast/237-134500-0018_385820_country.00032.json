@@ -1,0 +1,32 @@
+{
+  "source_file": "237-134500-0018_385820_country.00032.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "genre",
+  "music_presence": 0.42584774891535443,
+  "music_detected": true,
+  "top_genre": "country",
+  "raw_top_genre": "country",
+  "confidence": 0.533194711495414,
+  "entropy": 2.153663198614152,
+  "all_scores": {
+    "country": 0.533194711495414,
+    "blues": 0.15815023726990637,
+    "pop": 0.13197071010740274,
+    "jazz": 0.06104426378698542,
+    "classical": 0.04012780075109218,
+    "rock": 0.03180739680243566,
+    "metal": 0.020220867417703844,
+    "hiphop": 0.013480251543772559,
+    "reggae": 0.0069340310031352145,
+    "disco": 0.003069729822152028
+  },
+  "true_is_music": true,
+  "true_genre": "country"
+}

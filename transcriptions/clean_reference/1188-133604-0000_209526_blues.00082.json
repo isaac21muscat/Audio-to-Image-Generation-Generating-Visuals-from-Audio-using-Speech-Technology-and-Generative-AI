@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0000.flac",
+  "model": "Whisper base",
+  "transcription": "You will find me continually speaking of four men, Tishin, Holbein, Turner, and Tintaret, in almost the same terms.",
+  "combined_file": "1188-133604-0000_209526_blues.00082.wav",
+  "condition": "clean",
+  "reference": "YOU WILL FIND ME CONTINUALLY SPEAKING OF FOUR MEN TITIAN HOLBEIN TURNER AND TINTORET IN ALMOST THE SAME TERMS",
+  "wer": 0.10526315789473684,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 17,
+  "reference_words": 19,
+  "utterance_id": "1188-133604-0000",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

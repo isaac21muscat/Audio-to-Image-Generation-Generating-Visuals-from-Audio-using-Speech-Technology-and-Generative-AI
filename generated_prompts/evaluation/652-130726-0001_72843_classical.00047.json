@@ -1,0 +1,14 @@
+{
+  "source_file": "652-130726-0001_72843_classical.00047.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, upscale restaurant interior with a bustling atmosphere, featuring a large wooden table, a row of patrons engaged in lively chatter, a waiter standing near a counter, and a large sign reading \"Snicker\" above a dessert display case.",
+  "word_count": 40,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

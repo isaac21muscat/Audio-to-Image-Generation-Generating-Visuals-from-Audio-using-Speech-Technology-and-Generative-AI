@@ -1,0 +1,20 @@
+{
+  "source_file": "777-126732-0063_414483_country.00052.wav",
+  "model": "Whisper base",
+  "transcription": "Down below in the quiet narrow street measured footsteps approach the house, then died away unhurried infirm As if the passerby had started to pace out all eternity from gas lamp to gas lamp in the night without end And the drowsy ticking of the old clock on the landing they came distinctly audible in the bedroom",
+  "combined_file": "777-126732-0063_414483_country.00052.wav",
+  "condition": "evaluation",
+  "reference": "DOWN BELOW IN THE QUIET NARROW STREET MEASURED FOOTSTEPS APPROACHED THE HOUSE THEN DIED AWAY UNHURRIED AND FIRM AS IF THE PASSER BY HAD STARTED TO PACE OUT ALL ETERNITY FROM GAS LAMP TO GAS LAMP IN A NIGHT WITHOUT END AND THE DROWSY TICKING OF THE OLD CLOCK ON THE LANDING BECAME DISTINCTLY AUDIBLE IN THE BEDROOM",
+  "wer": 0.13793103448275862,
+  "substitutions": 5,
+  "deletions": 2,
+  "insertions": 1,
+  "hits": 51,
+  "reference_words": 58,
+  "utterance_id": "777-126732-0063",
+  "speaker_id": "777",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

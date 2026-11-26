@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5696-0003.flac",
+  "model": "Whisper base",
+  "transcription": "A reconciliation between the two conflicting requirements is affected by a resort to make believe. Many an intricate polite observances and social duties of a ceremonial nature are developed. Many organisations have founded, with some species object of amelioration embodied in their official style and title. There is much coming and going, and a deal of talk, to the end that the talk is may not have occasion to reflect on what is the effectual economic value of their traffic.",
+  "combined_file": "3570-5696-0003_148905_nomusic.wav",
+  "condition": "clean",
+  "reference": "A RECONCILIATION BETWEEN THE TWO CONFLICTING REQUIREMENTS IS EFFECTED BY A RESORT TO MAKE BELIEVE MANY AND INTRICATE POLITE OBSERVANCES AND SOCIAL DUTIES OF A CEREMONIAL NATURE ARE DEVELOPED MANY ORGANIZATIONS ARE FOUNDED WITH SOME SPECIOUS OBJECT OF AMELIORATION EMBODIED IN THEIR OFFICIAL STYLE AND TITLE THERE IS MUCH COMING AND GOING AND A DEAL OF TALK TO THE END THAT THE TALKERS MAY NOT HAVE OCCASION TO REFLECT ON WHAT IS THE EFFECTUAL ECONOMIC VALUE OF THEIR TRAFFIC",
+  "wer": 0.0759493670886076,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 74,
+  "reference_words": 79,
+  "utterance_id": "3570-5696-0003",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

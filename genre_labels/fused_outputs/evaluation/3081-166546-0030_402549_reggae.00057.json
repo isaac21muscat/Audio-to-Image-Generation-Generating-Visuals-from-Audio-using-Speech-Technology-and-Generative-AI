@@ -1,0 +1,50 @@
+{
+  "source_file": "3081-166546-0030_402549_reggae.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Their greeting was cordial and the lines on the latter space relaxed alone as he met the still bright eye of the man upon whose instinct and judgment So much reliance had always been placed",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sewing machine",
+        "score": 0.268
+      }
+    ],
+    "keywords": [
+      "Sewing machine"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.45001954833666485,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.509609043598175,
+    "entropy": 1.9620700439405538,
+    "all_scores": {
+      "hiphop": 0.509609043598175,
+      "disco": 0.22927962243556976,
+      "reggae": 0.162887841463089,
+      "rock": 0.044133834540843964,
+      "metal": 0.018952807411551476,
+      "pop": 0.012607041746377945,
+      "blues": 0.007974758744239807,
+      "country": 0.006595805753022432,
+      "jazz": 0.005326635669916868,
+      "classical": 0.0026325916405767202
+    }
+  }
+}

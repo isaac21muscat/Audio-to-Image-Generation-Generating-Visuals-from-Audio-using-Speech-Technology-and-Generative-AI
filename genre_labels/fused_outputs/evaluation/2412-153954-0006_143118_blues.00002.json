@@ -1,0 +1,50 @@
+{
+  "source_file": "2412-153954-0006_143118_blues.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Their expression was divine and as they glanced at me timidly but with parted lips and great bewilderment, I forgot all thoughts of their conversion and feelings that were far more earthly.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1186
+      }
+    ],
+    "keywords": [
+      "Vehicle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4334266682465871,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5532205104827881,
+    "entropy": 1.8961564234472095,
+    "all_scores": {
+      "country": 0.5532205104827881,
+      "rock": 0.2254199981689453,
+      "blues": 0.12926630675792694,
+      "reggae": 0.025384023785591125,
+      "pop": 0.017254630103707314,
+      "jazz": 0.01639019325375557,
+      "disco": 0.013029857538640499,
+      "classical": 0.008916693739593029,
+      "hiphop": 0.007264272775501013,
+      "metal": 0.0038533839397132397
+    }
+  }
+}

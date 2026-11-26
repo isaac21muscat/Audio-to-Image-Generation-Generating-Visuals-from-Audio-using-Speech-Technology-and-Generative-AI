@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0001.flac",
+  "model": "Whisper base",
+  "transcription": "You surely cannot suppose that in a natural state you would be forced to climb regularly up one tall bare stick, such as I see you upon now.",
+  "combined_file": "6319-275224-0001_44791_hiphop.00034.wav",
+  "condition": "clean",
+  "reference": "YOU SURELY CANNOT SUPPOSE THAT IN A NATURAL STATE YOU WOULD BE FORCED TO CLIMB REGULARLY UP ONE TALL BARE STICK SUCH AS I SEE YOU UPON NOW",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 28,
+  "utterance_id": "6319-275224-0001",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

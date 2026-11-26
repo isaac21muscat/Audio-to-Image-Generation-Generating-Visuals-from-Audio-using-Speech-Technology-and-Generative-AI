@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0017.flac",
+  "model": "Whisper base",
+  "transcription": "His legs, the best shaped at court, were displayed to great advantage in flesh-colored silken hose, a silk-so-fine and so transparent that it seemed almost like flesh itself.",
+  "combined_file": "7127-75946-0017_205659_nomusic.wav",
+  "condition": "clean",
+  "reference": "HIS LEGS THE BEST SHAPED AT COURT WERE DISPLAYED TO GREAT ADVANTAGE IN FLESH COLORED SILKEN HOSE OF SILK SO FINE AND SO TRANSPARENT THAT IT SEEMED ALMOST LIKE FLESH ITSELF",
+  "wer": 0.03225806451612903,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 31,
+  "utterance_id": "7127-75946-0017",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

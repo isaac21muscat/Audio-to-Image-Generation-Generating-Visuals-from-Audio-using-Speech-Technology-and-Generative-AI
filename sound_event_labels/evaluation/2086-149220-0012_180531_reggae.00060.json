@@ -1,0 +1,24 @@
+{
+  "source_file": "2086-149220-0012_180531_reggae.00060.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Fireworks",
+      "score": 0.4382
+    },
+    {
+      "label": "Firecracker",
+      "score": 0.3297
+    }
+  ],
+  "keywords": [
+    "Fireworks",
+    "Firecracker"
+  ],
+  "reference": [
+    "Explosion",
+    "Fireworks"
+  ]
+}

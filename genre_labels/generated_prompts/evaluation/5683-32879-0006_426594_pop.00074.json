@@ -1,0 +1,14 @@
+{
+  "source_file": "5683-32879-0006_426594_pop.00074.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a garden or park, surrounded by lush greenery, with a bicycle bell ringing in the distance. In the background, a reggae band plays on a outdoor stage, with a crowd of people dancing and enjoying the music.",
+  "word_count": 41,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

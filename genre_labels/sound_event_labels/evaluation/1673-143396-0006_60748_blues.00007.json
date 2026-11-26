@@ -1,0 +1,34 @@
+{
+  "source_file": "1673-143396-0006_60748_blues.00007.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tap",
+      "score": 0.1674
+    },
+    {
+      "label": "Thunk",
+      "score": 0.129
+    },
+    {
+      "label": "Machine gun",
+      "score": 0.1178
+    },
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.1045
+    }
+  ],
+  "keywords": [
+    "Tap",
+    "Thunk",
+    "Machine gun",
+    "Gunshot, gunfire"
+  ],
+  "reference": [
+    "Door",
+    "Knock"
+  ]
+}

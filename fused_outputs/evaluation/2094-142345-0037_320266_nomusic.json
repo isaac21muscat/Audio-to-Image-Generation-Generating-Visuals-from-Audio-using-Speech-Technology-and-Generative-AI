@@ -1,0 +1,55 @@
+{
+  "source_file": "2094-142345-0037_320266_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "We can all be servants of God wherever our lot is cast But he gives us different sorts of work according as he fits us for it and calls us to it",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Drip",
+      "Plop",
+      "Water",
+      "Liquid"
+    ],
+    "detections": [
+      {
+        "label": "Drip",
+        "score": 0.6999
+      },
+      {
+        "label": "Plop",
+        "score": 0.267
+      },
+      {
+        "label": "Water",
+        "score": 0.2161
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1597
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.04016071061293284,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

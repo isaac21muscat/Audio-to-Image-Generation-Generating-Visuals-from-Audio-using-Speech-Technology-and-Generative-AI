@@ -1,0 +1,14 @@
+{
+  "source_file": "3536-8226-0004_336425_rock.00095.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A refined 19th-century lady sits in a dimly lit parlor, surrounded by ornate furniture, with a gentleman standing nearby, amidst a subtle, uncertain atmosphere of a rock music performance.",
+  "word_count": 29,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,48 @@
+{
+  "combined_file": "8455-210777-0001_127126_hiphop.00027.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8455-210777-0001.flac",
+    "ground_truth_transcription": "HAD EVA CRASWELLER NOT BEEN GOOD LOOKING HAD JACK BEEN STILL AT COLLEGE HAD SIR KENNINGTON OVAL REMAINED IN ENGLAND HAD MISTER BUNNIT AND THE BAR KEEPER NOT SUCCEEDED IN STOPPING MY CARRIAGE ON THE HILL SHOULD I HAVE SUCCEEDED IN ARRANGING FOR THE FINAL DEPARTURE OF MY OLD FRIEND"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "127126.wav",
+    "ground_truth_labels": [
+      "Wind",
+      "Rain",
+      "Thunderstorm",
+      "Water"
+    ],
+    "ground_truth_mids": [
+      "/m/03m9d0z",
+      "/m/06mb1",
+      "/m/0jb2l",
+      "/m/0838f"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00027.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 18.125,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.125,
+    "sfx_looped": true,
+    "music_source_seconds": 30.132,
+    "music_looped": false,
+    "peak_normalisation_db": -0.676
+  }
+}

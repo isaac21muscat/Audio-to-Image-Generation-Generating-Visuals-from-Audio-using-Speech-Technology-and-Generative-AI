@@ -1,0 +1,66 @@
+{
+  "source_file": "5536-43358-0018_364356_rock.00076.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In his own thought, he wrote a superior to them, he formed them even as lofty spirit absorbs in its stern task rejects the soft beds to their cleanest food, the pleasure worshipping the allureans of the rich neighbor.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Water",
+      "Trickle, dribble",
+      "Liquid",
+      "Pour"
+    ],
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.291
+      },
+      {
+        "label": "Trickle, dribble",
+        "score": 0.1697
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1279
+      },
+      {
+        "label": "Pour",
+        "score": 0.12
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5675240953763326,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.49668779969215393,
+    "entropy": 1.6922902012600136,
+    "all_scores": {
+      "country": 0.49668779969215393,
+      "rock": 0.3891635239124298,
+      "blues": 0.03675663471221924,
+      "metal": 0.02186327800154686,
+      "classical": 0.01519318949431181,
+      "pop": 0.014771191403269768,
+      "disco": 0.009064946323633194,
+      "reggae": 0.007955231703817844,
+      "hiphop": 0.005618647672235966,
+      "jazz": 0.002925441600382328
+    }
+  }
+}

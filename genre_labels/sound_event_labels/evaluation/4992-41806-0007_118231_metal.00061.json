@@ -1,0 +1,29 @@
+{
+  "source_file": "4992-41806-0007_118231_metal.00061.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Machine gun",
+      "score": 0.2051
+    },
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.1568
+    },
+    {
+      "label": "Fusillade",
+      "score": 0.145
+    }
+  ],
+  "keywords": [
+    "Machine gun",
+    "Gunshot, gunfire",
+    "Fusillade"
+  ],
+  "reference": [
+    "Door",
+    "Slam"
+  ]
+}

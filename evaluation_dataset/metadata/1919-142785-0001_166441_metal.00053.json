@@ -1,0 +1,58 @@
+{
+  "combined_file": "1919-142785-0001_166441_metal.00053.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "1919-142785-0001.flac",
+    "ground_truth_transcription": "LONG PEPPER THIS IS THE PRODUCE OF A DIFFERENT PLANT FROM THAT WHICH PRODUCES THE BLACK IT CONSISTING OF THE HALF RIPE FLOWER HEADS OF WHAT NATURALISTS CALL PIPER LONGUM AND CHABA"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "166441.wav",
+    "ground_truth_labels": [
+      "Car_passing_by",
+      "Toilet_flush",
+      "Vehicle_horn_and_car_horn_and_honking",
+      "Door",
+      "Alarm",
+      "Car",
+      "Motor_vehicle_(road)",
+      "Vehicle",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/t/dd00134",
+      "/m/01jt3m",
+      "/m/0912c9",
+      "/m/02dgv",
+      "/m/07pp_mv",
+      "/m/0k4j",
+      "/m/012f08",
+      "/m/07yv9",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00053.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 7
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.05,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 16.509,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

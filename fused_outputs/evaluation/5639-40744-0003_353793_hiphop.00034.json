@@ -1,0 +1,51 @@
+{
+  "source_file": "5639-40744-0003_353793_hiphop.00034.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In a moment he communicated his thoughts to his companions and in the next moment they resolved to turn back and carry her off to freeze with all. For the rich who are open-handed always find parasites ready to encourage their bad propensities and thus to conceive this wicked design to communicate it, approve it, resolve unwrapped visually okay to carry that design into effect, plus the work of a movie.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chink, clink"
+    ],
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.1393
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4161929289499919,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8467731475830078,
+    "entropy": 0.9609742547332008,
+    "all_scores": {
+      "hiphop": 0.8467731475830078,
+      "reggae": 0.07949630916118622,
+      "blues": 0.0270669125020504,
+      "disco": 0.015278066508471966,
+      "jazz": 0.007548188790678978,
+      "metal": 0.006601411383599043,
+      "country": 0.006350362207740545,
+      "rock": 0.005746056791394949,
+      "pop": 0.0029590807389467955,
+      "classical": 0.002180405892431736
+    }
+  }
+}

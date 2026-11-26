@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0031.flac",
+  "model": "Whisper base",
+  "transcription": "So persuasive were her entreaties, and so strong her assurances that no harm whatever could result to them from the information she sought. They were induced to confess that one summer's night, the same she had mentioned, themselves and another friend being out on a stroll with Rodolfo. They had been concerned in the adduction of a girl whom Rodolfo carried off, whilst the rest of them detained her family, who made a great outcry and would have defended her if they could.",
+  "combined_file": "5639-40744-0031_434634_metal.00051.wav",
+  "condition": "clean",
+  "reference": "SO PERSUASIVE WERE HER ENTREATIES AND SO STRONG HER ASSURANCES THAT NO HARM WHATEVER COULD RESULT TO THEM FROM THE INFORMATION SHE SOUGHT THEY WERE INDUCED TO CONFESS THAT ONE SUMMER'S NIGHT THE SAME SHE HAD MENTIONED THEMSELVES AND ANOTHER FRIEND BEING OUT ON A STROLL WITH RODOLFO THEY HAD BEEN CONCERNED IN THE ABDUCTION OF A GIRL WHOM RODOLFO CARRIED OFF WHILST THE REST OF THEM DETAINED HER FAMILY WHO MADE A GREAT OUTCRY AND WOULD HAVE DEFENDED HER IF THEY COULD",
+  "wer": 0.011904761904761904,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 83,
+  "reference_words": 84,
+  "utterance_id": "5639-40744-0031",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

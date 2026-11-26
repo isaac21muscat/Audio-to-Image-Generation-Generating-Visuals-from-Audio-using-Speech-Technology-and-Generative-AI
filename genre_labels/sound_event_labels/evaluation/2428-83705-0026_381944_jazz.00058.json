@@ -1,0 +1,39 @@
+{
+  "source_file": "2428-83705-0026_381944_jazz.00058.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Bleat",
+      "score": 0.2699
+    },
+    {
+      "label": "Sheep",
+      "score": 0.2057
+    },
+    {
+      "label": "Goat",
+      "score": 0.1508
+    },
+    {
+      "label": "Animal",
+      "score": 0.132
+    },
+    {
+      "label": "Baby cry, infant cry",
+      "score": 0.1057
+    }
+  ],
+  "keywords": [
+    "Bleat",
+    "Sheep",
+    "Goat",
+    "Animal",
+    "Baby cry, infant cry"
+  ],
+  "reference": [
+    "Screaming",
+    "Shout"
+  ]
+}

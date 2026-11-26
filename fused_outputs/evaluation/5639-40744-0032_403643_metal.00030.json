@@ -1,0 +1,61 @@
+{
+  "source_file": "5639-40744-0032_403643_metal.00030.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "God's sake my lady mother, give me a wife who would be an agreeable companion. Not one who will disgust me so that they both bear even the mutual goodwill, the yolk imposed on us by heaven, instead of pulling this way and that way and fretting each other to death.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Crunch",
+      "Crumpling, crinkling",
+      "Crack"
+    ],
+    "detections": [
+      {
+        "label": "Crunch",
+        "score": 0.2531
+      },
+      {
+        "label": "Crumpling, crinkling",
+        "score": 0.1858
+      },
+      {
+        "label": "Crack",
+        "score": 0.1108
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5801634589831034,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7866243124008179,
+    "entropy": 1.239111020234301,
+    "all_scores": {
+      "hiphop": 0.7866243124008179,
+      "reggae": 0.10739590227603912,
+      "metal": 0.02912066876888275,
+      "disco": 0.026028066873550415,
+      "blues": 0.01755877584218979,
+      "rock": 0.013468051329255104,
+      "country": 0.008287409320473671,
+      "jazz": 0.004750527441501617,
+      "pop": 0.003944999538362026,
+      "classical": 0.002821221249178052
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122617-0001_394731_pop.00057.wav",
+  "model": "Whisper base",
+  "transcription": "In his return to the camp, his acute and practiced intellects were intently engaged in devising means to counteract a watchfulness and suspicion on the part of his enemies that he knew were in no degree inferior to his own.",
+  "combined_file": "1320-122617-0001_394731_pop.00057.wav",
+  "condition": "evaluation",
+  "reference": "IN HIS RETURN TO THE CAMP HIS ACUTE AND PRACTISED INTELLECTS WERE INTENTLY ENGAGED IN DEVISING MEANS TO COUNTERACT A WATCHFULNESS AND SUSPICION ON THE PART OF HIS ENEMIES THAT HE KNEW WERE IN NO DEGREE INFERIOR TO HIS OWN",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 40,
+  "utterance_id": "1320-122617-0001",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

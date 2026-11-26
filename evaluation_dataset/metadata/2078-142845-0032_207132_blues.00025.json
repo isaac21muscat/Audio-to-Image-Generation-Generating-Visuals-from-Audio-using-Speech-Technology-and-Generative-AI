@@ -1,0 +1,50 @@
+{
+  "combined_file": "2078-142845-0032_207132_blues.00025.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2078-142845-0032.flac",
+    "ground_truth_transcription": "SOYER RECOMMENDS THAT EACH SLICE SHOULD BE CUT INTO PIECES AS SOON AS IT IS BUTTERED AND WHEN ALL ARE READY THAT THEY SHOULD BE PILED LIGHTLY ON THE DISH THEY ARE INTENDED TO BE SERVED ON"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "207132.wav",
+    "ground_truth_labels": [
+      "Chirp_and_tweet",
+      "Bird_vocalization_and_bird_call_and_bird_song",
+      "Bird",
+      "Wild_animals",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07pggtn",
+      "/m/020bb7",
+      "/m/015p6",
+      "/m/01280g",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "blues.00025.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 4
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 12.94,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 7.196,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

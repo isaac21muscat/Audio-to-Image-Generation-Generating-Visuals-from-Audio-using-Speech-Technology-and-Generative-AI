@@ -1,0 +1,20 @@
+{
+  "source_file": "174-168635-0002.flac",
+  "model": "Whisper base",
+  "transcription": "His sister and his sister's children had left him only a vague and far-off memory, which had finally almost completely vanished. He had made every effort to find them, and not having been able to find them, he had forgotten them.",
+  "combined_file": "174-168635-0002_218846_nomusic.wav",
+  "condition": "clean",
+  "reference": "HIS SISTER AND HIS SISTER'S CHILDREN HAD LEFT HIM ONLY A VAGUE AND FAR OFF MEMORY WHICH HAD FINALLY ALMOST COMPLETELY VANISHED HE HAD MADE EVERY EFFORT TO FIND THEM AND NOT HAVING BEEN ABLE TO FIND THEM HE HAD FORGOTTEN THEM",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 43,
+  "utterance_id": "174-168635-0002",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

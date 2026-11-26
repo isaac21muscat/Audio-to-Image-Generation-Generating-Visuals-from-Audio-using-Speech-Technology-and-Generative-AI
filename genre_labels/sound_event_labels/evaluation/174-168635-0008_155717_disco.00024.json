@@ -1,0 +1,11 @@
+{
+  "source_file": "174-168635-0008_155717_disco.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Alarm"
+  ]
+}

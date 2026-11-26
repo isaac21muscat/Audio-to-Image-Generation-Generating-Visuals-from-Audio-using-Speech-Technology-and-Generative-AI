@@ -1,0 +1,14 @@
+{
+  "source_file": "3170-137482-0027_152594_hiphop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, ornate desk at its center, upon which rests a leather-bound book and a small, ornate jar. A bespectacled man sits in a worn, high-backed chair, surrounded by shelves of dusty tomes.",
+  "word_count": 39,
+  "clip_tokens": 59,
+  "fits_clip_limit": true
+}

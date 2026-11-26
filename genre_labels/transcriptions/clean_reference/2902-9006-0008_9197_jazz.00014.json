@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9006-0008.flac",
+  "model": "Whisper base",
+  "transcription": "They brought before the minds of church men a thousand new questions which must be solved, unless the church was to relinquish forever her claims as the great teacher and and its had us fire of the human soul.",
+  "combined_file": "2902-9006-0008_9197_jazz.00014.wav",
+  "condition": "clean",
+  "reference": "THEY BROUGHT BEFORE THE MINDS OF CHURCHMEN A THOUSAND NEW QUESTIONS WHICH MUST BE SOLVED UNLESS THE CHURCH WAS TO RELINQUISH FOR EVER HER CLAIMS AS THE GREAT TEACHER AND SATISFIER OF THE HUMAN SOUL",
+  "wer": 0.2571428571428571,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 5,
+  "hits": 31,
+  "reference_words": 35,
+  "utterance_id": "2902-9006-0008",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

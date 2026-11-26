@@ -1,0 +1,37 @@
+{
+  "source_file": "1221-135767-0006_159500_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chirp, tweet",
+      "score": 0.6258
+    },
+    {
+      "label": "Bird vocalization, bird call, bird song",
+      "score": 0.544
+    },
+    {
+      "label": "Bird",
+      "score": 0.3598
+    },
+    {
+      "label": "Environmental noise",
+      "score": 0.1353
+    }
+  ],
+  "keywords": [
+    "Chirp, tweet",
+    "Bird vocalization, bird call, bird song",
+    "Bird",
+    "Environmental noise"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Wild animals"
+  ]
+}

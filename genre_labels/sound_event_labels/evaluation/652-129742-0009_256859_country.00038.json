@@ -1,0 +1,48 @@
+{
+  "source_file": "652-129742-0009_256859_country.00038.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.6246
+    },
+    {
+      "label": "Filing (rasp)",
+      "score": 0.2887
+    },
+    {
+      "label": "Pant",
+      "score": 0.2188
+    },
+    {
+      "label": "Wood",
+      "score": 0.207
+    },
+    {
+      "label": "Animal",
+      "score": 0.1456
+    },
+    {
+      "label": "Sanding",
+      "score": 0.1194
+    },
+    {
+      "label": "Dog",
+      "score": 0.1106
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Filing (rasp)",
+    "Pant",
+    "Wood",
+    "Animal",
+    "Sanding",
+    "Dog"
+  ],
+  "reference": [
+    "Writing"
+  ]
+}

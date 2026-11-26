@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0008.flac",
+  "model": "Whisper base",
+  "transcription": "Turn it then onto a paste board or very clean dresser, and with a large sharp knife divided in two. Make it up quickly into loaves and dispatch it to the oven. Make one or two incisions across the top of the loaves as they will rise more easily if this be done.",
+  "combined_file": "2078-142845-0008_338932_nomusic.wav",
+  "condition": "clean",
+  "reference": "TURN IT THEN ON TO A PASTE BOARD OR VERY CLEAN DRESSER AND WITH A LARGE SHARP KNIFE DIVIDE IT IN TWO MAKE IT UP QUICKLY INTO LOAVES AND DISPATCH IT TO THE OVEN MAKE ONE OR TWO INCISIONS ACROSS THE TOPS OF THE LOAVES AS THEY WILL RISE MORE EASILY IF THIS BE DONE",
+  "wer": 0.09090909090909091,
+  "substitutions": 3,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 50,
+  "reference_words": 55,
+  "utterance_id": "2078-142845-0008",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

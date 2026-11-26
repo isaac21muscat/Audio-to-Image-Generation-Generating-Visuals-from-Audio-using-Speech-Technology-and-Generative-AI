@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122617-0002_414357_disco.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits in a dimly lit room, surrounded by books and papers, with a skeptical expression on his face, as a faintly lit cityscape glows through a window behind him, with a faint hint of a city street in the background.",
+  "word_count": 42,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

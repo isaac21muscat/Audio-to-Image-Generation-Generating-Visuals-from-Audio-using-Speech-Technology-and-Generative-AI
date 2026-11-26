@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9006-0016.flac",
+  "model": "Whisper base",
+  "transcription": "That extraordinary reform in morals, which, according to Salvian and his contemporaries, the Vandal Conquerors worked in North Africa, availed them nothing. They lost more than they gave.",
+  "combined_file": "2902-9006-0016_178399_rock.00046.wav",
+  "condition": "clean",
+  "reference": "THAT EXTRAORDINARY REFORM IN MORALS WHICH ACCORDING TO SALVIAN AND HIS CONTEMPORARIES THE VANDAL CONQUERORS WORKED IN NORTH AFRICA AVAILED THEM NOTHING THEY LOST MORE THAN THEY GAVE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 28,
+  "utterance_id": "2902-9006-0016",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

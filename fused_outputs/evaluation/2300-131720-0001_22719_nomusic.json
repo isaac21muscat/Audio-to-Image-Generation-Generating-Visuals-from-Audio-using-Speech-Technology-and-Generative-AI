@@ -1,0 +1,45 @@
+{
+  "source_file": "2300-131720-0001_22719_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The London plant was less temporary, but not permanent. Supplying before it was torn out, no fewer than 3,000 lamps in hotels, churches, stores and dwellings in the vicinity of Holborn Viada.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Train whistle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2176
+      },
+      {
+        "label": "Train whistle",
+        "score": 0.1134
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.007166979523996512,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

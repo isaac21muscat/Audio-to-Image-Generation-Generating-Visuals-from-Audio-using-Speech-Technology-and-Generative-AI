@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13754-0010_108466_blues.00098.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned bathroom with a sink, water tap, and a person pouring liquid from a container, surrounded by a faintly visible, urban cityscape at dusk.",
+  "word_count": 27,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

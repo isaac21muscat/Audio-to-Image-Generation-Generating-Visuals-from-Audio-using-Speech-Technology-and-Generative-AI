@@ -1,0 +1,40 @@
+{
+  "source_file": "1188-133604-0028_377083_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "While then last, here is Turner's, Greek School of the Highest Class, and you define his art absolutely as firstly displaying intensely and with the sternest intellect of natural form as it is, and then the involvement of it with cloud and fire.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cash register"
+    ],
+    "detections": [
+      {
+        "label": "Cash register",
+        "score": 0.3531
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005987134917328755,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

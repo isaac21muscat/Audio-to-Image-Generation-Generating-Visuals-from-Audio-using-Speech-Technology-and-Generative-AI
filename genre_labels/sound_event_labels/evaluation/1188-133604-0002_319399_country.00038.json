@@ -1,0 +1,24 @@
+{
+  "source_file": "1188-133604-0002_319399_country.00038.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Whip",
+      "score": 0.2538
+    },
+    {
+      "label": "Cap gun",
+      "score": 0.139
+    }
+  ],
+  "keywords": [
+    "Whip",
+    "Cap gun"
+  ],
+  "reference": [
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "4992-23283-0012_123748_disco.00010.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Independent of her fortune, she has beauty to captivate the fight of any man and with all her follies, she has a frankness in her manner, an unaffected wisdom in her thoughts, a vivacity in her conversation, and with all, a softness in her demeanor, that might alone engage the effections of a man of the nicest sentiment, and the strongest understanding.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.49395042657852173,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.2477317750453949,
+    "entropy": 2.780705006684516,
+    "all_scores": {
+      "hiphop": 0.2477317750453949,
+      "rock": 0.20080076158046722,
+      "country": 0.19192755222320557,
+      "blues": 0.1439748853445053,
+      "reggae": 0.08549360185861588,
+      "disco": 0.05338474363088608,
+      "metal": 0.03191221132874489,
+      "pop": 0.018670115619897842,
+      "jazz": 0.015986569225788116,
+      "classical": 0.010117738507688046
+    }
+  }
+}

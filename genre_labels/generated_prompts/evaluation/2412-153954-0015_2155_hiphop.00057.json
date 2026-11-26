@@ -1,0 +1,14 @@
+{
+  "source_file": "2412-153954-0015_2155_hiphop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit apartment with two other people, a man and a woman, standing near a stove where a pan is sizzling with food, a spatula lies nearby.",
+  "word_count": 28,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

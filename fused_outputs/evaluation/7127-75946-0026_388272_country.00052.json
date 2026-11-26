@@ -1,0 +1,51 @@
+{
+  "source_file": "7127-75946-0026_388272_country.00052.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When the music by its bursts of melody carried away these illustrious dancers, when the simple, untudored pantomime of that period only the more natural on account of the very indifferent acting of the August actors had reached its culminating point of triumph, the theater shook with tumultuous applause.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Ding"
+    ],
+    "detections": [
+      {
+        "label": "Ding",
+        "score": 0.1098
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3761315941810608,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.5478963255882263,
+    "entropy": 1.8042290040188809,
+    "all_scores": {
+      "blues": 0.5478963255882263,
+      "country": 0.2838135063648224,
+      "rock": 0.06596007943153381,
+      "reggae": 0.05318308621644974,
+      "hiphop": 0.01939922384917736,
+      "disco": 0.008486873470246792,
+      "jazz": 0.005843031220138073,
+      "pop": 0.005620598327368498,
+      "metal": 0.005613650660961866,
+      "classical": 0.004183565266430378
+    }
+  }
+}

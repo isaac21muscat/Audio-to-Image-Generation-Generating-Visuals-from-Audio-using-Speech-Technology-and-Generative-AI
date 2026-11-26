@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28241-0018_121193_reggae.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits at a desk, surrounded by a barren ocean landscape with a dredged bottom, still and quiet, with a faint sound of Chink, clink in the distance, amidst a reggae music scene with a guitar or other instrument in the foreground.",
+  "word_count": 43,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

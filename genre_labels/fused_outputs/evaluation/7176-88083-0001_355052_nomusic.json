@@ -1,0 +1,49 @@
+{
+  "source_file": "7176-88083-0001_355052_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The Morgantzer had a crested head of iridescent green black, a broad collar of lustrous white, black back, black and white wings, white belly, sides finely penciled in black and white, and a breast of rich chestnut red streaked with black.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Crumpling, crinkling",
+        "score": 0.3802
+      },
+      {
+        "label": "Crunch",
+        "score": 0.3693
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.2323
+      }
+    ],
+    "keywords": [
+      "Crumpling, crinkling",
+      "Crunch",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.003787563027193149,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

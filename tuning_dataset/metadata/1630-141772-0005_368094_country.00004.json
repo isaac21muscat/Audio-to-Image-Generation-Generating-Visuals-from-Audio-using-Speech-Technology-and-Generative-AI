@@ -1,0 +1,50 @@
+{
+  "combined_file": "1630-141772-0005_368094_country.00004.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "1630-141772-0005.flac",
+    "ground_truth_transcription": "PRINCE ANDREW REMEMBERED NOTHING MORE HE LOST CONSCIOUSNESS FROM THE TERRIBLE PAIN OF BEING LIFTED ONTO THE STRETCHER THE JOLTING WHILE BEING MOVED AND THE PROBING OF HIS WOUND AT THE DRESSING STATION"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "368094.wav",
+    "ground_truth_labels": [
+      "Squeak",
+      "Slam",
+      "Wood",
+      "Door",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/07q6cd_",
+      "/m/07rjzl8",
+      "/m/083vt",
+      "/m/02dgv",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "country.00004.wav",
+    "ground_truth_genre": "country",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 12.685,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.131,
+    "sfx_looped": true,
+    "music_source_seconds": 29.996,
+    "music_looped": true,
+    "peak_normalisation_db": 0.0
+  }
+}

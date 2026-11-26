@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0042.flac",
+  "model": "Whisper base",
+  "transcription": "As a married woman, you will get on better. As my wife, you will be allowed to come to me if I need you. And as my... He stopped here for he could not add. As my widow, you will have my pension to support you.",
+  "combined_file": "3853-163249-0042_356312_country.00085.wav",
+  "condition": "clean",
+  "reference": "AS A MARRIED WOMAN YOU WILL GET ON BETTER AS MY WIFE YOU WILL BE ALLOWED TO COME TO ME IF I NEED YOU AND AS MY HE STOPPED THERE FOR HE COULD NOT ADD AS MY WIDOW YOU WILL HAVE MY PENSION TO SUPPORT YOU",
+  "wer": 0.021739130434782608,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 46,
+  "utterance_id": "3853-163249-0042",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

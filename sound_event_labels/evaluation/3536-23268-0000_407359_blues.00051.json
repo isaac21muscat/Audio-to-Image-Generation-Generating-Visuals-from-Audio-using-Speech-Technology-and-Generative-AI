@@ -1,0 +1,17 @@
+{
+  "source_file": "3536-23268-0000_407359_blues.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Breathing",
+    "Chirp, tweet",
+    "Sigh",
+    "Wild animals"
+  ]
+}

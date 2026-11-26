@@ -1,0 +1,20 @@
+{
+  "source_file": "260-123288-0013.flac",
+  "model": "Whisper base",
+  "transcription": "The piled up vapors condensed into water and the air put into violent action to supply the vacuum left by the condensation of the mist rouses itself into a whirlwind.",
+  "combined_file": "260-123288-0013_107188_jazz.00013.wav",
+  "condition": "clean",
+  "reference": "THE PILED UP VAPOURS CONDENSE INTO WATER AND THE AIR PUT INTO VIOLENT ACTION TO SUPPLY THE VACUUM LEFT BY THE CONDENSATION OF THE MISTS ROUSES ITSELF INTO A WHIRLWIND",
+  "wer": 0.06666666666666667,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 30,
+  "utterance_id": "260-123288-0013",
+  "speaker_id": "260",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

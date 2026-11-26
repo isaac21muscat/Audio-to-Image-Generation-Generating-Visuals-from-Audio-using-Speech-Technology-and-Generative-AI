@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135767-0004_328814_rock.00005.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman with a bright complexion, intense eyes, and deep, glossy brown hair stands in a serene, possibly outdoor setting, with a distant figure in the background, possibly screaming or yelling, while a rock band plays in the foreground.",
+  "word_count": 39,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

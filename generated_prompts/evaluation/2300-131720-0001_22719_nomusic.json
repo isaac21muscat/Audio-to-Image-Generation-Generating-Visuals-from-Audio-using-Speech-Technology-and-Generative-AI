@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0001_22719_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit street scene with a lone vehicle in the distance, a train whistle echoing in the background, and a historic London building in the foreground, with a faint glow of lamps illuminating the surrounding area.",
+  "word_count": 37,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "4992-41806-0002_24003_hiphop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A family stands in a rain-soaked landscape, with a thunderstorm brewing in the background, amidst a reggae soundtrack.",
+  "word_count": 18,
+  "clip_tokens": 25,
+  "fits_clip_limit": true
+}

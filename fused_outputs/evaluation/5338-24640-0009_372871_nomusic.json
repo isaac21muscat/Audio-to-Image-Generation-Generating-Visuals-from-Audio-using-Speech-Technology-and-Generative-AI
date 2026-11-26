@@ -1,0 +1,45 @@
+{
+  "source_file": "5338-24640-0009_372871_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Since that time, their numbers have gradually diminished. But a good many are still to be found in the Western counties and several with a better temper than in 1707 have now taken arms for government.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Ice cream truck, ice cream van",
+      "Doorbell"
+    ],
+    "detections": [
+      {
+        "label": "Ice cream truck, ice cream van",
+        "score": 0.2598
+      },
+      {
+        "label": "Doorbell",
+        "score": 0.1366
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.05347964415947596,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

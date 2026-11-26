@@ -1,0 +1,39 @@
+{
+  "source_file": "121-123852-0003_317533_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toot",
+      "score": 0.5268
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.3539
+    },
+    {
+      "label": "Vehicle horn, car horn, honking",
+      "score": 0.2857
+    },
+    {
+      "label": "Car",
+      "score": 0.1681
+    }
+  ],
+  "keywords": [
+    "Toot",
+    "Vehicle",
+    "Vehicle horn, car horn, honking",
+    "Car"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Engine",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle",
+    "Vehicle horn, car horn, honking"
+  ]
+}

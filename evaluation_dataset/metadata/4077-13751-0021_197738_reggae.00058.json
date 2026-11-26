@@ -1,0 +1,48 @@
+{
+  "combined_file": "4077-13751-0021_197738_reggae.00058.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "4077-13751-0021.flac",
+    "ground_truth_transcription": "IT WILL BE OBSERVED THAT AN ORGANIZED MOB AIDED BY MANY OF THE CIVIL AND MILITARY OFFICERS OF MISSOURI WITH GOVERNOR BOGGS AT THEIR HEAD HAVE BEEN THE PROMINENT ACTORS IN THIS BUSINESS INCITED TOO IT APPEARS AGAINST THE MORMONS BY POLITICAL HATRED AND BY THE ADDITIONAL MOTIVES OF PLUNDER AND REVENGE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "197738.wav",
+    "ground_truth_labels": [
+      "Thunder",
+      "Rain",
+      "Water",
+      "Thunderstorm"
+    ],
+    "ground_truth_mids": [
+      "/m/0ngt1",
+      "/m/06mb1",
+      "/m/0838f",
+      "/m/0jb2l"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "reggae.00058.wav",
+    "ground_truth_genre": "reggae",
+    "reuse_index": 2
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 19.705,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 29.29,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -0.365
+  }
+}

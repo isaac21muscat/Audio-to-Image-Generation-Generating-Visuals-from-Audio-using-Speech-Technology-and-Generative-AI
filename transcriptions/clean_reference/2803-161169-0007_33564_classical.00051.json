@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0007.flac",
+  "model": "Whisper base",
+  "transcription": "CBN's your feet is the marking of great tree trunks lying a slant across the floor, and the forms of gigantic palm leaves strode among them.",
+  "combined_file": "2803-161169-0007_33564_classical.00051.wav",
+  "condition": "clean",
+  "reference": "SEE BENEATH YOUR FEET IS THE MARKING OF GREAT TREE TRUNKS LYING ASLANT ACROSS THE FLOOR AND THE FORMS OF GIGANTIC PALM LEAVES STREWED AMONG THEM",
+  "wer": 0.19230769230769232,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 22,
+  "reference_words": 26,
+  "utterance_id": "2803-161169-0007",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

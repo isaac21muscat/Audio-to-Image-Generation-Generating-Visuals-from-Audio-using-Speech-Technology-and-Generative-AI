@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-85628-0007.flac",
+  "model": "Whisper base",
+  "transcription": "And she took Anders' hand and walked with him up the broad marble stairs, where soldiers were posted at every third step, and through the magnificent halls where courtiers in When silk and velvet stood bowing wherever he went.",
+  "combined_file": "7021-85628-0007_138049_jazz.00055.wav",
+  "condition": "clean",
+  "reference": "AND SHE TOOK ANDERS HAND AND WALKED WITH HIM UP THE BROAD MARBLE STAIRS WHERE SOLDIERS WERE POSTED AT EVERY THIRD STEP AND THROUGH THE MAGNIFICENT HALLS WHERE COURTIERS IN SILK AND VELVET STOOD BOWING WHEREVER HE WENT",
+  "wer": 0.02631578947368421,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 38,
+  "reference_words": 38,
+  "utterance_id": "7021-85628-0007",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

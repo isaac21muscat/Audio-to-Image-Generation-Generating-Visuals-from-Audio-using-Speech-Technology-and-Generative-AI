@@ -1,0 +1,20 @@
+{
+  "source_file": "652-129742-0009.flac",
+  "model": "Whisper base",
+  "transcription": "celery and nut salad. Cut enough celery fine to measure two cups. Add one cup of finely shredded or shaved cabbage and one and one half cups of walnut meats broken in small pieces but not chopped.",
+  "combined_file": "652-129742-0009_256859_country.00038.wav",
+  "condition": "clean",
+  "reference": "CELERY AND NUT SALAD CUT ENOUGH CELERY FINE TO MEASURE TWO CUPS ADD ONE CUP OF FINELY SHREDDED OR SHAVED CABBAGE AND ONE AND ONE HALF CUPS OF WALNUT MEATS BROKEN IN SMALL PIECES BUT NOT CHOPPED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 37,
+  "utterance_id": "652-129742-0009",
+  "speaker_id": "652",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

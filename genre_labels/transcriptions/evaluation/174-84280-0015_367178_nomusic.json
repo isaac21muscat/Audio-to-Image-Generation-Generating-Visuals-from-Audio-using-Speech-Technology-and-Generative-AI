@@ -1,0 +1,20 @@
+{
+  "source_file": "174-84280-0015_367178_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "She was destroyed, not merely by the unconsidered, undisciplined passions of her husband and her lover, but by the vast tradition that sustains and enforces the subjugation of her sex.",
+  "combined_file": "174-84280-0015_367178_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "SHE WAS DESTROYED NOT MERELY BY THE UNCONSIDERED UNDISCIPLINED PASSIONS OF HER HUSBAND AND HER LOVER BUT BY THE VAST TRADITION THAT SUSTAINS AND ENFORCES THE SUBJUGATION OF HER SEX",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 30,
+  "utterance_id": "174-84280-0015",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

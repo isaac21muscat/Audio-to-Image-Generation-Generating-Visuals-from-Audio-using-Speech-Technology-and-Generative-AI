@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0037_410572_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A reggae-inspired scene unfolds: a fainting lady, dressed in period attire, lies on a lavish couch, surrounded by opulent furnishings, with a gentleman, likely her suitor, standing beside her, both set against a warm, golden background.",
+  "word_count": 36,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

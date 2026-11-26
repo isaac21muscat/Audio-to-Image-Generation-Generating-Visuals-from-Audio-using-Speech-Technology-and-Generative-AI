@@ -1,0 +1,50 @@
+{
+  "source_file": "1221-135767-0006_159500_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The mother herself, as if the red ignominy were so deeply scorched into her brain that all her conceptions assumed its form, had carefully wrought out the similitude, lavishing many hours of morbid ingenuity to create an analogy between the object of her affection and the emblem of her guilt and torture.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird"
+    ],
+    "detections": [
+      {
+        "label": "Chirp, tweet",
+        "score": 0.6258
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.544
+      },
+      {
+        "label": "Bird",
+        "score": 0.3598
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.014716635613391796,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

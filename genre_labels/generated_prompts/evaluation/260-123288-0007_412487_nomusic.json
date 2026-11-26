@@ -1,0 +1,14 @@
+{
+  "source_file": "260-123288-0007_412487_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a closed door, a faint sound of a door creaking in the background, and a person standing near a wall, with a vast bank of heavy clouds looming outside through a window.",
+  "word_count": 38,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,65 @@
+{
+  "source_file": "8555-284447-0017_330025_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When this had been accomplished, the Bluelele leaned over to try to discover why the frame rolled away, seemingly what it's on the core. And he was the more puzzled because it had never done such a thing before.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)",
+      "Drip",
+      "Liquid",
+      "Fill (with liquid)"
+    ],
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.5332
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.4063
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.3634
+      },
+      {
+        "label": "Drip",
+        "score": 0.3259
+      },
+      {
+        "label": "Liquid",
+        "score": 0.3255
+      },
+      {
+        "label": "Fill (with liquid)",
+        "score": 0.2262
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0040524624443302555,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

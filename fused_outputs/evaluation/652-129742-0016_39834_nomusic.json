@@ -1,0 +1,40 @@
+{
+  "source_file": "652-129742-0016_39834_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Tomato baskets. Tomato baskets are charming accessories for holding vegetable salad, chicken, shrimps, cold beans, asparagus tips, shredded celery, cucumbers cut in cubes and minced peppers.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1588
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.006634305774544676,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

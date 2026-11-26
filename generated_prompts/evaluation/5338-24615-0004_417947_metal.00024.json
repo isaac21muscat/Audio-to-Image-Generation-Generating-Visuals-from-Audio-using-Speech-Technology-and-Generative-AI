@@ -1,0 +1,14 @@
+{
+  "source_file": "5338-24615-0004_417947_metal.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young woman with intelligent, rough features and a nervous demeanor stands in a dimly lit, possibly rural setting, surrounded by people with similar characteristics, amidst a faintly blues-infused atmosphere.",
+  "word_count": 30,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

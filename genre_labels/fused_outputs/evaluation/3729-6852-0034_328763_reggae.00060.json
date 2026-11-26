@@ -1,0 +1,43 @@
+{
+  "source_file": "3729-6852-0034_328763_reggae.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Let a man run and everybody will run after him. The crowd will not stop unless a man is proved to be mad. But to prove it is indeed a difficult task. Because we have a crowd of men who, mad from their birth, are still considered wise. Why am I being mean? Won't you get to see me? These songs are freedom",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3863678773244222,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.6684411764144897,
+    "entropy": 1.765308568251733,
+    "all_scores": {
+      "reggae": 0.6684411764144897,
+      "blues": 0.08443177491426468,
+      "hiphop": 0.07838806509971619,
+      "rock": 0.06453466415405273,
+      "disco": 0.05670403316617012,
+      "country": 0.025483986362814903,
+      "jazz": 0.0076691219583153725,
+      "metal": 0.006358601618558168,
+      "pop": 0.005601263605058193,
+      "classical": 0.0023873038589954376
+    }
+  }
+}

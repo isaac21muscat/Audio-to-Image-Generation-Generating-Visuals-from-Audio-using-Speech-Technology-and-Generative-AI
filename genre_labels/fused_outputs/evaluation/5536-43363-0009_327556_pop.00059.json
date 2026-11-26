@@ -1,0 +1,50 @@
+{
+  "source_file": "5536-43363-0009_327556_pop.00059.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It is well known that the American Indian had somehow developed a cold power and although in the latter days there have been many imposter and allowing for the vanity and weakness of human nature, it is fair to assume that there must have been some even in the old days yet there are well-attested instances of remarkable processes and other mystic practice.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Coin (dropping)",
+        "score": 0.1471
+      }
+    ],
+    "keywords": [
+      "Coin (dropping)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.466405322154363,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7801706790924072,
+    "entropy": 1.29560321716512,
+    "all_scores": {
+      "hiphop": 0.7801706790924072,
+      "reggae": 0.09380839020013809,
+      "blues": 0.04774851351976395,
+      "disco": 0.020619552582502365,
+      "country": 0.01807105354964733,
+      "rock": 0.014435690827667713,
+      "metal": 0.012421642430126667,
+      "jazz": 0.00607419665902853,
+      "pop": 0.003802371211349964,
+      "classical": 0.002848087577149272
+    }
+  }
+}

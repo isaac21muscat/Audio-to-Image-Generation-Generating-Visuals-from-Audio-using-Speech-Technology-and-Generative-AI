@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-154328-0018_409102_metal.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "In a dimly lit, abandoned mine, two figures in worn, earth-stained clothing work together, their tools and headlamps casting eerie shadows on the walls, as a distant, heavy metal band plays in the background.",
+  "word_count": 34,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

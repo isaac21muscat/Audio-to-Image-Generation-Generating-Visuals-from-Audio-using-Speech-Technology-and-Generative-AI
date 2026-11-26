@@ -1,0 +1,26 @@
+{
+  "source_file": "8297-275156-0013_198846_metal.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2964
+    },
+    {
+      "label": "Car",
+      "score": 0.1913
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Bus",
+    "Engine",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "4970-29095-0031_342733_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a cricket and an insect in a lush green meadow, set against a warm and sunny sky with a few wispy clouds.",
+  "word_count": 26,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

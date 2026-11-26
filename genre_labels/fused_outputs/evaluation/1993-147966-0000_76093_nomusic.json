@@ -1,0 +1,54 @@
+{
+  "source_file": "1993-147966-0000_76093_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The week following Christmas brought in a thaw, and by New Year's Day all the world about us was a broth of grey slush, and the guttered slope between the windmill and the barn was running black water.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cap gun",
+        "score": 0.7679
+      },
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.7086
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1248
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.1213
+      }
+    ],
+    "keywords": [
+      "Cap gun",
+      "Gunshot, gunfire",
+      "Inside, small room",
+      "Machine gun"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005386356885234515,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

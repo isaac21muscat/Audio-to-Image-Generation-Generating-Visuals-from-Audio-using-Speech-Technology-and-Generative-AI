@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153947-0008.flac",
+  "model": "Whisper base",
+  "transcription": "It was written in the Upper Rangatata District of the Canabary Province as it then was of New Zealand, an appeared at Christchurch in the Press newspaper, June 13, 1863.",
+  "combined_file": "2412-153947-0008_272237_classical.00028.wav",
+  "condition": "clean",
+  "reference": "IT WAS WRITTEN IN THE UPPER RANGITATA DISTRICT OF THE CANTERBURY PROVINCE AS IT THEN WAS OF NEW ZEALAND AND APPEARED AT CHRISTCHURCH IN THE PRESS NEWSPAPER JUNE THIRTEENTH EIGHTEEN SIXTY THREE",
+  "wer": 0.13333333333333333,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 30,
+  "utterance_id": "2412-153947-0008",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

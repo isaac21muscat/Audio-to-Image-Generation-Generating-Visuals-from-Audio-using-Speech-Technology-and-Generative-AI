@@ -1,0 +1,55 @@
+{
+  "source_file": "2078-142845-0004_377148_blues.00045.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Mode. Put the flower into a large earthenware bowl or deep pan. Then with a strong metal or wooden spoon hollow out the middle. But do not clear it entirely away from the bottom of the pan, as in that case the sponge or a lemon, as it was formerly termed, would stick to it, which it ought not to do.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2363
+      },
+      {
+        "label": "Car",
+        "score": 0.2098
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5498601198196411,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.6115741729736328,
+    "entropy": 1.7063675676308612,
+    "all_scores": {
+      "country": 0.6115741729736328,
+      "rock": 0.2105303406715393,
+      "blues": 0.10988406836986542,
+      "metal": 0.012960892170667648,
+      "reggae": 0.012135428376495838,
+      "classical": 0.012125699780881405,
+      "pop": 0.010858750902116299,
+      "hiphop": 0.009465946815907955,
+      "disco": 0.0062813120894134045,
+      "jazz": 0.004183387849479914
+    }
+  }
+}

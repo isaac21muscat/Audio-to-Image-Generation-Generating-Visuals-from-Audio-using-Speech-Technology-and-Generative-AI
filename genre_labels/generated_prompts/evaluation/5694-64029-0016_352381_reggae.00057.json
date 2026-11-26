@@ -1,0 +1,14 @@
+{
+  "source_file": "5694-64029-0016_352381_reggae.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A Lieutenant Colonel stands in a doorway, with a door creaking shut behind him, set against a backdrop of a reggae-inspired scene with a hint of a cityscape in the distance.",
+  "word_count": 31,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

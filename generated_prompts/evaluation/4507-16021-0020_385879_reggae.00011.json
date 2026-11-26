@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0020_385879_reggae.00011.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a dimly lit room, surrounded by books and papers, with a faintly visible reggae music poster on the wall. A faint reggae beat resonates in the background. In the foreground, a person discreetly lets out a quiet fart, followed by a subtle burp.",
+  "word_count": 47,
+  "clip_tokens": 63,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9008-0002_121944_rock.00078.wav",
+  "model": "Whisper base",
+  "transcription": "But at most probably had any of us at that room that morning, we should not have been able to spare a look either for the furniture or the general effect or the museum gardens or the sparkling Mediterranean beyond. But we should have agreed that the room was quite rich enough for human eyes, for the sake of one treasure which is possessed, and beside which, not taking to work a moment to class.",
+  "combined_file": "2902-9008-0002_121944_rock.00078.wav",
+  "condition": "evaluation",
+  "reference": "BUT MOST PROBABLY HAD ANY OF US ENTERED THAT ROOM THAT MORNING WE SHOULD NOT HAVE BEEN ABLE TO SPARE A LOOK EITHER FOR THE FURNITURE OR THE GENERAL EFFECT OR THE MUSEUM GARDENS OR THE SPARKLING MEDITERRANEAN BEYOND BUT WE SHOULD HAVE AGREED THAT THE ROOM WAS QUITE RICH ENOUGH FOR HUMAN EYES FOR THE SAKE OF ONE TREASURE WHICH IT POSSESSED AND BESIDE WHICH NOTHING WAS WORTH A MOMENT'S GLANCE",
+  "wer": 0.1232876712328767,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 66,
+  "reference_words": 73,
+  "utterance_id": "2902-9008-0002",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

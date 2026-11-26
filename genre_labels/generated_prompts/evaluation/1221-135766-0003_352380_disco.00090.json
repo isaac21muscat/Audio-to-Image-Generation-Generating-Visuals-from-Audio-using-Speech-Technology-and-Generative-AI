@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135766-0003_352380_disco.00090.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A child stands in a serene outdoor setting, surrounded by lush greenery, with a worn tire lying nearby, its faded colors blending into the natural surroundings.",
+  "word_count": 26,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

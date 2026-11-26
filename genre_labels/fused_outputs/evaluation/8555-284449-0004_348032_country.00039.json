@@ -1,0 +1,50 @@
+{
+  "source_file": "8555-284449-0004_348032_country.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Since last Thursday, I, this is all, have been the local guru of the blue country, but now that you are conquered by pulling short, I suppose I am conquered too, and you have no guru at all.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Machine gun",
+        "score": 0.1041
+      }
+    ],
+    "keywords": [
+      "Machine gun"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.41274813810984295,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.791881799697876,
+    "entropy": 1.2444766625469388,
+    "all_scores": {
+      "hiphop": 0.791881799697876,
+      "disco": 0.08400703221559525,
+      "reggae": 0.051898758858442307,
+      "metal": 0.020926304161548615,
+      "blues": 0.015481955371797085,
+      "jazz": 0.013489832170307636,
+      "rock": 0.009566444903612137,
+      "pop": 0.007174644619226456,
+      "classical": 0.002940804697573185,
+      "country": 0.0026324123609811068
+    }
+  }
+}

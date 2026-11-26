@@ -1,0 +1,28 @@
+{
+  "source_file": "3576-138058-0004_168825_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Beep, bleep",
+      "score": 0.7519
+    },
+    {
+      "label": "Telephone dialing, DTMF",
+      "score": 0.5016
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1982
+    }
+  ],
+  "keywords": [
+    "Beep, bleep",
+    "Telephone dialing, DTMF",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Alarm"
+  ]
+}

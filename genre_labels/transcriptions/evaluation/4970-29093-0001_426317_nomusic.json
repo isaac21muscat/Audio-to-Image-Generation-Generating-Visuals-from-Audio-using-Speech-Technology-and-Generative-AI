@@ -1,0 +1,20 @@
+{
+  "source_file": "4970-29093-0001_426317_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "To the young American, here or elsewhere, the paths to fortune are innumerable and all open. There is invitation in the air and success in all his wide horizon.",
+  "combined_file": "4970-29093-0001_426317_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "TO THE YOUNG AMERICAN HERE OR ELSEWHERE THE PATHS TO FORTUNE ARE INNUMERABLE AND ALL OPEN THERE IS INVITATION IN THE AIR AND SUCCESS IN ALL HIS WIDE HORIZON",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "4970-29093-0001",
+  "speaker_id": "4970",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

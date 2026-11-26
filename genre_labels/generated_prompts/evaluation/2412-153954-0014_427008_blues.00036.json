@@ -1,0 +1,14 @@
+{
+  "source_file": "2412-153954-0014_427008_blues.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lone traveler stands in front of a considerable town, surrounded by the gentle sounds of a reggae melody, with a village in the background and a few scattered trees.",
+  "word_count": 30,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

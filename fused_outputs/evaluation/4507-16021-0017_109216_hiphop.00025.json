@@ -1,0 +1,51 @@
+{
+  "source_file": "4507-16021-0017_109216_hiphop.00025.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He would be like a philologist refusing to examine a fact in language. A philosopher hesitating to scrutinize a fact in humanity.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Ice cream truck, ice cream van"
+    ],
+    "detections": [
+      {
+        "label": "Ice cream truck, ice cream van",
+        "score": 0.5329
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5123601754506429,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.3967733681201935,
+    "entropy": 2.1442324282588405,
+    "all_scores": {
+      "hiphop": 0.3967733681201935,
+      "reggae": 0.31646814942359924,
+      "disco": 0.1712070107460022,
+      "blues": 0.039167407900094986,
+      "rock": 0.02505394257605076,
+      "pop": 0.013203264214098454,
+      "country": 0.010781833902001381,
+      "jazz": 0.01075198408216238,
+      "metal": 0.009762462228536606,
+      "classical": 0.006830623839050531
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "4970-29095-0001_340865_disco.00046.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0015_250122_metal.00006.wav",
+  "model": "Whisper base",
+  "transcription": "It was only a trouble for gas makers who had no use for it and even threw it away until someone more thoughtful than others found out that water would not pass through it.",
+  "combined_file": "2803-161169-0015_250122_metal.00006.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS ONLY A TROUBLE TO THE GAS MAKERS WHO HAD NO USE FOR IT AND EVEN THREW IT AWAY UNTIL SOME ONE MORE THOUGHTFUL THAN THE OTHERS FOUND OUT THAT WATER WOULD NOT PASS THROUGH IT",
+  "wer": 0.13513513513513514,
+  "substitutions": 2,
+  "deletions": 3,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 37,
+  "utterance_id": "2803-161169-0015",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

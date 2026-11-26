@@ -1,0 +1,70 @@
+{
+  "source_file": "8842-302196-0005_427772_reggae.00011.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Often would he avail himself of any special grace of his own idiom and epoch if only his will belonged to him. Often would some cadence serve him, but for his author's structure, some structure but for his author's cadence. Often the beautiful turn of a stanza must be weakened to adopt some rhyme which will tally, and he sees the poet reveling in abundance of language where himself is scantily supplied.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chirp, tweet",
+        "score": 0.474
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.3552
+      },
+      {
+        "label": "Bird",
+        "score": 0.3085
+      },
+      {
+        "label": "Whistling",
+        "score": 0.2749
+      },
+      {
+        "label": "Whistle",
+        "score": 0.1668
+      }
+    ],
+    "keywords": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Whistling",
+      "Whistle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5212468107541403,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8148038983345032,
+    "entropy": 1.0295707620934644,
+    "all_scores": {
+      "hiphop": 0.8148038983345032,
+      "reggae": 0.12100259959697723,
+      "disco": 0.023009557276964188,
+      "blues": 0.014126291498541832,
+      "rock": 0.006211346480995417,
+      "metal": 0.0058817183598876,
+      "country": 0.005703794304281473,
+      "jazz": 0.004222023766487837,
+      "pop": 0.0032607759349048138,
+      "classical": 0.0017780512571334839
+    }
+  }
+}

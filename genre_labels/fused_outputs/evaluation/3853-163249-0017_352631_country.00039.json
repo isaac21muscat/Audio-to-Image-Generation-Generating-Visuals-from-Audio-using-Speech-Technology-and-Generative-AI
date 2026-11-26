@@ -1,0 +1,60 @@
+{
+  "source_file": "3853-163249-0017_352631_country.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The boys bless their brave hearts, have done nobly. But older men are needed now. We cannot sacrifice all the gallant lads, and we who have more to lose than they must take our turn and try to do as well.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.3802
+      },
+      {
+        "label": "Car",
+        "score": 0.1783
+      },
+      {
+        "label": "Train",
+        "score": 0.1096
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car",
+      "Train"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4577763577302297,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5310353636741638,
+    "entropy": 1.706611003743178,
+    "all_scores": {
+      "country": 0.5310353636741638,
+      "rock": 0.35336631536483765,
+      "pop": 0.02429928258061409,
+      "blues": 0.021802760660648346,
+      "disco": 0.01610395312309265,
+      "reggae": 0.014952215366065502,
+      "classical": 0.013882406055927277,
+      "metal": 0.010642416775226593,
+      "hiphop": 0.009125986136496067,
+      "jazz": 0.004789214115589857
+    }
+  }
+}

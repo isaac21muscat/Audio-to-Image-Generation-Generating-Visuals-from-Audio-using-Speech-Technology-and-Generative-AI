@@ -1,0 +1,14 @@
+{
+  "source_file": "8555-292519-0006_249146_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene graveyard scene unfolds, with a stroll and meditation in the background. A sewing machine hums quietly in a small, dimly lit room, while a pigeon perches nearby. A distant cityscape looms in the background, with a faint hint of a hiphop beat emanating from the atmosphere.",
+  "word_count": 48,
+  "clip_tokens": 62,
+  "fits_clip_limit": true
+}

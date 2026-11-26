@@ -1,0 +1,66 @@
+{
+  "source_file": "7850-73752-0018_54820_country.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In exactly ten minutes, it is in the power of every man to free himself from all the tumult of the world, pains of love, the throbs of ambition, the wear and tear of play, the recriminating Boudoir, the conspiring club, the rattling house, and find himself in a sublime Sylvan solitude superior to the Seaters of Lebanon, an inferior only in extent to the Chestnut forced to the metola.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Whistling",
+      "Chirp, tweet",
+      "Bird",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Whistling",
+        "score": 0.271
+      },
+      {
+        "label": "Chirp, tweet",
+        "score": 0.1397
+      },
+      {
+        "label": "Bird",
+        "score": 0.1126
+      },
+      {
+        "label": "Animal",
+        "score": 0.1027
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4756619135538737,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7177512049674988,
+    "entropy": 1.463575479733437,
+    "all_scores": {
+      "hiphop": 0.7177512049674988,
+      "reggae": 0.15102335810661316,
+      "blues": 0.04256804659962654,
+      "disco": 0.040607646107673645,
+      "rock": 0.013759688474237919,
+      "country": 0.011066523380577564,
+      "metal": 0.007866076193749905,
+      "jazz": 0.007786874193698168,
+      "pop": 0.005097382701933384,
+      "classical": 0.002473123837262392
+    }
+  }
+}

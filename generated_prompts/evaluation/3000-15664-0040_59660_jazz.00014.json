@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0040_59660_jazz.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a winding river, where a vehicle and a train are approaching in the distance, set against a backdrop of rolling hills and a clear blue sky.",
+  "word_count": 30,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

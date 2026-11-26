@@ -1,0 +1,58 @@
+{
+  "combined_file": "422-122949-0009_155147_pop.00074.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "422-122949-0009.flac",
+    "ground_truth_transcription": "OR HE WILL EVEN SAY FOR MANY REASONS I CAN DELIGHT IN THE GOOD OPINION OF OTHERS PERHAPS BECAUSE I LOVE AND HONOUR THEM AND REJOICE IN ALL THEIR JOYS PERHAPS ALSO BECAUSE THEIR GOOD OPINION ENDORSES AND STRENGTHENS MY BELIEF IN MY OWN GOOD OPINION PERHAPS BECAUSE THE GOOD OPINION OF OTHERS EVEN IN CASES WHERE I DO NOT SHARE IT IS USEFUL TO ME OR GIVES PROMISE OF USEFULNESS ALL THIS HOWEVER IS NOT VANITY"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "155147.wav",
+    "ground_truth_labels": [
+      "Thunder",
+      "Chirp_and_tweet",
+      "Rain",
+      "Water",
+      "Thunderstorm",
+      "Bird_vocalization_and_bird_call_and_bird_song",
+      "Bird",
+      "Wild_animals",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/0ngt1",
+      "/m/07pggtn",
+      "/m/06mb1",
+      "/m/0838f",
+      "/m/0jb2l",
+      "/m/020bb7",
+      "/m/015p6",
+      "/m/01280g",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "pop.00074.wav",
+    "ground_truth_genre": "pop",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 24.365,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 18.637,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -0.009
+  }
+}

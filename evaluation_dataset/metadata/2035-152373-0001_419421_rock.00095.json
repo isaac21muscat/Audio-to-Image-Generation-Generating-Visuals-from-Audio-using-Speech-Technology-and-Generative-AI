@@ -1,0 +1,48 @@
+{
+  "combined_file": "2035-152373-0001_419421_rock.00095.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2035-152373-0001.flac",
+    "ground_truth_transcription": "THE ANCESTORS OF THE PRESENT PRETENDER CONGAL SURNAMED THE SQUINT EYED HAD TWICE RECEIVED AND CHERISHED THE LICENTIOUS BARDS WHEN UNDER THE BAN OF TARA AND HIS POPULARITY WITH THAT STILL POWERFUL ORDER WAS ONE PROP OF HIS AMBITION"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "419421.wav",
+    "ground_truth_labels": [
+      "Chatter",
+      "Crying_and_sobbing",
+      "Human_voice",
+      "Human_group_actions"
+    ],
+    "ground_truth_mids": [
+      "/m/07rkbfh",
+      "/m/0463cq4",
+      "/m/09l8g",
+      "/t/dd00012"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00095.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 2
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 16.67,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 13.422,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.436
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "source_file": "7850-286674-0016_94775_hiphop.00034.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He began to draw his legs very very slowly and just this is great part. Lowell shall touch the mud the last larva crawled out under his tail.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sanding",
+        "score": 0.761
+      },
+      {
+        "label": "Rub",
+        "score": 0.6216
+      }
+    ],
+    "keywords": [
+      "Sanding",
+      "Rub"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5022050042947134,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8830468058586121,
+    "entropy": 0.8444544867369963,
+    "all_scores": {
+      "hiphop": 0.8830468058586121,
+      "reggae": 0.03634578362107277,
+      "disco": 0.01973576657474041,
+      "metal": 0.01696278154850006,
+      "blues": 0.014136753045022488,
+      "jazz": 0.012764448300004005,
+      "rock": 0.005477163475006819,
+      "pop": 0.004611470736563206,
+      "country": 0.003598596202209592,
+      "classical": 0.003320510732010007
+    }
+  }
+}

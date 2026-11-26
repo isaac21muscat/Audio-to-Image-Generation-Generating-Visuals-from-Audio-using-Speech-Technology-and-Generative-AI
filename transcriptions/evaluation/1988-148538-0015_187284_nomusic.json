@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-148538-0015_187284_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "These persons then, displayed toward each other, precisely the same pure all jealousies which animate the men of democracies. The same eagerness to snatch the smallest advantages which are equals contested. And the same desire to parade ostentatiously, those of which they were in possession.",
+  "combined_file": "1988-148538-0015_187284_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THESE PERSONS THEN DISPLAYED TOWARDS EACH OTHER PRECISELY THE SAME PUERILE JEALOUSIES WHICH ANIMATE THE MEN OF DEMOCRACIES THE SAME EAGERNESS TO SNATCH THE SMALLEST ADVANTAGES WHICH THEIR EQUALS CONTESTED AND THE SAME DESIRE TO PARADE OSTENTATIOUSLY THOSE OF WHICH THEY WERE IN POSSESSION",
+  "wer": 0.09090909090909091,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 41,
+  "reference_words": 44,
+  "utterance_id": "1988-148538-0015",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

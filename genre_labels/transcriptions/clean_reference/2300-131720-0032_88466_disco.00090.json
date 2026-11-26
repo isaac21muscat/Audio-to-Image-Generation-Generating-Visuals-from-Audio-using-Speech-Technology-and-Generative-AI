@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0032.flac",
+  "model": "Whisper base",
+  "transcription": "The standard Edison meter practice was to remove the cells once a month to the meter room of the Central Station Company for examination. Another set being substituted.",
+  "combined_file": "2300-131720-0032_88466_disco.00090.wav",
+  "condition": "clean",
+  "reference": "THE STANDARD EDISON METER PRACTICE WAS TO REMOVE THE CELLS ONCE A MONTH TO THE METER ROOM OF THE CENTRAL STATION COMPANY FOR EXAMINATION ANOTHER SET BEING SUBSTITUTED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 28,
+  "utterance_id": "2300-131720-0032",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,50 @@
+{
+  "source_file": "6319-64726-0007_85694_hiphop.00067.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One said it was an enchanted castle, another that witches lived there. But most believed that it was occupied by a great ogre, which carried liver all the children could catch and ache them up one at a time, for nobody could get out and chew them Oh!",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Coin (dropping)",
+        "score": 0.1072
+      }
+    ],
+    "keywords": [
+      "Coin (dropping)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43254566192626953,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.9233482480049133,
+    "entropy": 0.5999378646441826,
+    "all_scores": {
+      "hiphop": 0.9233482480049133,
+      "reggae": 0.027102308347821236,
+      "disco": 0.012150414288043976,
+      "metal": 0.010701923631131649,
+      "blues": 0.00720598129555583,
+      "jazz": 0.006954881362617016,
+      "rock": 0.003755659330636263,
+      "pop": 0.003201061161234975,
+      "country": 0.00289904628880322,
+      "classical": 0.0026804059743881226
+    }
+  }
+}

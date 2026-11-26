@@ -1,0 +1,43 @@
+{
+  "source_file": "3081-166546-0031_22973_pop.00059.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Meow",
+      "score": 0.5513
+    },
+    {
+      "label": "Cat",
+      "score": 0.4912
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.3899
+    },
+    {
+      "label": "Animal",
+      "score": 0.3343
+    },
+    {
+      "label": "Caterwaul",
+      "score": 0.2239
+    }
+  ],
+  "keywords": [
+    "Meow",
+    "Cat",
+    "Domestic animals, pets",
+    "Animal",
+    "Caterwaul"
+  ],
+  "reference": [
+    "Animal",
+    "Bark",
+    "Cat",
+    "Dog",
+    "Domestic animals, pets",
+    "Meow"
+  ]
+}

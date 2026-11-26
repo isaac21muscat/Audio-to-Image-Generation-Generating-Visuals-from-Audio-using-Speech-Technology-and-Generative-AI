@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-147956-0000_342658_hiphop.00054.wav",
+  "model": "Whisper base",
+  "transcription": "Fooks brought up a sack of potatoes and a piece of cured pork from the seller. And a grandmother packed some loaves of Saturday's bread, a jar of butter, and several pumpkin pies in the straw of the wagon box.",
+  "combined_file": "1988-147956-0000_342658_hiphop.00054.wav",
+  "condition": "evaluation",
+  "reference": "FUCHS BROUGHT UP A SACK OF POTATOES AND A PIECE OF CURED PORK FROM THE CELLAR AND GRANDMOTHER PACKED SOME LOAVES OF SATURDAY'S BREAD A JAR OF BUTTER AND SEVERAL PUMPKIN PIES IN THE STRAW OF THE WAGON BOX",
+  "wer": 0.075,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 38,
+  "reference_words": 40,
+  "utterance_id": "1988-147956-0000",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2094-142345-0011_262583_reggae.00060.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman with a fair complexion and sandy hair, dressed in attire from the early 19th century, walks light-footed in a lush, green landscape with a distant, hilly horizon, under a clear blue sky with a few puffy white clouds.",
+  "word_count": 40,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

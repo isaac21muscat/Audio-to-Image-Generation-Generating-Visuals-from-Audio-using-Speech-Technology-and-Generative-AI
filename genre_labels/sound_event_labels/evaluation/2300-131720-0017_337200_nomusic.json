@@ -1,0 +1,31 @@
+{
+  "source_file": "2300-131720-0017_337200_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Purr",
+      "score": 0.3772
+    },
+    {
+      "label": "Stomach rumble",
+      "score": 0.3185
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1004
+    }
+  ],
+  "keywords": [
+    "Purr",
+    "Stomach rumble",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Animal",
+    "Cat",
+    "Domestic animals, pets",
+    "Purr"
+  ]
+}

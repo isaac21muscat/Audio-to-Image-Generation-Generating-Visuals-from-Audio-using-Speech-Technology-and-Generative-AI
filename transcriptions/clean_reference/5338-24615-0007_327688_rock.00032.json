@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-24615-0007.flac",
+  "model": "Whisper base",
+  "transcription": "The house, which seemed to consist of two or three high narrow and steep-roofed buildings, projecting from each other at right angles, formed one side of the enclosure.",
+  "combined_file": "5338-24615-0007_327688_rock.00032.wav",
+  "condition": "clean",
+  "reference": "THE HOUSE WHICH SEEMED TO CONSIST OF TWO OR THREE HIGH NARROW AND STEEP ROOFED BUILDINGS PROJECTING FROM EACH OTHER AT RIGHT ANGLES FORMED ONE SIDE OF THE INCLOSURE",
+  "wer": 0.034482758620689655,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 29,
+  "utterance_id": "5338-24615-0007",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "237-134493-0003_403890_classical.00035.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene countryside scene unfolds with a big red barn in the distance, its gilded weather veins glinting in the sunlight. A dozen farmhouses, their galley-painted facades a mix of green, brown, and yellow, stand amidst the rolling fields. Birds perch on the barn's roof, their chirps and tweets filling the air.",
+  "word_count": 52,
+  "clip_tokens": 72,
+  "fits_clip_limit": true
+}

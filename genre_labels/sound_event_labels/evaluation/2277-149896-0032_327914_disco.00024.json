@@ -1,0 +1,13 @@
+{
+  "source_file": "2277-149896-0032_327914_disco.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Chuckle, chortle",
+    "Giggle",
+    "Laughter"
+  ]
+}

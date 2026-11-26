@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0020_272389_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a room with a sink, water running from the faucet, and a stove in the background where food is being fried, with a sizzling pan.",
+  "word_count": 29,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

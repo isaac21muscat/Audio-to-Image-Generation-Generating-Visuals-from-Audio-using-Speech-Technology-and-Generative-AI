@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122617-0028_192104_pop.00074.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, 18th-century-style gentleman sits in a lush garden, surrounded by tall trees and a tranquil pond, with a faint reggae melody drifting in the air, a subtle hint of a distant cityscape visible through the foliage.",
+  "word_count": 37,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

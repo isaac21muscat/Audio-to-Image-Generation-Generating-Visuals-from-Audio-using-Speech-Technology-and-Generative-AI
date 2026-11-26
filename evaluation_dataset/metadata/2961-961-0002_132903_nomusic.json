@@ -1,0 +1,40 @@
+{
+  "combined_file": "2961-961-0002_132903_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "2961-961-0002.flac",
+    "ground_truth_transcription": "AND THEREFORE TO YOU I TURN TIMAEUS CITIZEN OF LOCRIS WHO ARE AT ONCE A PHILOSOPHER AND A STATESMAN AND TO YOU CRITIAS WHOM ALL ATHENIANS KNOW TO BE SIMILARLY ACCOMPLISHED AND TO HERMOCRATES WHO IS ALSO FITTED BY NATURE AND EDUCATION TO SHARE IN OUR DISCOURSE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "132903.wav",
+    "ground_truth_labels": [
+      "Fart",
+      "Laughter",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/02_nn",
+      "/m/01j3sz",
+      "/m/09l8g"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 19.99,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 3.5,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -4.809
+  }
+}

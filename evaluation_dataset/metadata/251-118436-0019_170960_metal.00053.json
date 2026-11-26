@@ -1,0 +1,44 @@
+{
+  "combined_file": "251-118436-0019_170960_metal.00053.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "251-118436-0019.flac",
+    "ground_truth_transcription": "THERE THEY STROVE TO BREAK THE SILVER CORD OF LIFE AND THRUST MY SOUL INTO THE BODY OF A FOUL NIGHT WEIRD THEIR SORCERY SUMMONED UP FROM HELL AH"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "170960.wav",
+    "ground_truth_labels": [
+      "Cough",
+      "Respiratory_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/01b_21",
+      "/m/09hlz4"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00053.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.475,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.765,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

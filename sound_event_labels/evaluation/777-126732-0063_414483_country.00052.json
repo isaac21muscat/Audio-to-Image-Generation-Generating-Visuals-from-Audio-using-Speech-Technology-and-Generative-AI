@@ -1,0 +1,19 @@
+{
+  "source_file": "777-126732-0063_414483_country.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2394
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Mechanical fan",
+    "Mechanisms"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "422-122949-0019_183627_metal.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The noble soul accepts the fact of his egoism without question and also without consciousness of harshness, constraint or arbitraryness therein, but rather is something that may have its basis in the primary law of things. If he sought a designation for it, he would say it is just as itself.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5000228186448415,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "metal",
+    "confidence": 0.3698338270187378,
+    "entropy": 2.531392791098033,
+    "all_scores": {
+      "metal": 0.3698338270187378,
+      "blues": 0.2135876715183258,
+      "hiphop": 0.18120518326759338,
+      "rock": 0.08757760375738144,
+      "country": 0.046353280544281006,
+      "classical": 0.026589950546622276,
+      "jazz": 0.023138394579291344,
+      "disco": 0.020552657544612885,
+      "reggae": 0.01996309496462345,
+      "pop": 0.011198468506336212
+    }
+  }
+}

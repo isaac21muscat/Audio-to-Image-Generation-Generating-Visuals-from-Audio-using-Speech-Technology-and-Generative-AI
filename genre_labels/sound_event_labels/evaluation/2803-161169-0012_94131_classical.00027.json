@@ -1,0 +1,19 @@
+{
+  "source_file": "2803-161169-0012_94131_classical.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sewing machine",
+      "score": 0.1768
+    }
+  ],
+  "keywords": [
+    "Sewing machine"
+  ],
+  "reference": [
+    "Mechanisms",
+    "Ratchet, pawl"
+  ]
+}

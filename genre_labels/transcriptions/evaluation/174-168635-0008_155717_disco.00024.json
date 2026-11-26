@@ -1,0 +1,20 @@
+{
+  "source_file": "174-168635-0008_155717_disco.00024.wav",
+  "model": "Whisper base",
+  "transcription": "Nature, a difference of 50 years, had set a profound goal between Jean-Fauljon and Couset. Death to be filled in this goal.",
+  "combined_file": "174-168635-0008_155717_disco.00024.wav",
+  "condition": "evaluation",
+  "reference": "NATURE A DIFFERENCE OF FIFTY YEARS HAD SET A PROFOUND GULF BETWEEN JEAN VALJEAN AND COSETTE DESTINY FILLED IN THIS GULF",
+  "wer": 0.3333333333333333,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 16,
+  "reference_words": 21,
+  "utterance_id": "174-168635-0008",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

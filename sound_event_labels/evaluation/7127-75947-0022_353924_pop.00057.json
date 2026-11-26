@@ -1,0 +1,12 @@
+{
+  "source_file": "7127-75947-0022_353924_pop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Breathing",
+    "Gasp"
+  ]
+}

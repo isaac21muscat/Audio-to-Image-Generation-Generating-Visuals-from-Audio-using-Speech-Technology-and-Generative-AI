@@ -1,0 +1,14 @@
+{
+  "source_file": "8842-302196-0005_427772_reggae.00011.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest glade with a bird perched on a branch, surrounded by lush greenery, with a subtle hint of a whistling figure in the distance, set against a warm, sunny sky.",
+  "word_count": 32,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

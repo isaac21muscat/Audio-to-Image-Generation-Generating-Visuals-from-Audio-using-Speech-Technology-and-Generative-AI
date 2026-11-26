@@ -1,0 +1,54 @@
+{
+  "source_file": "1188-133604-0016_408742_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "This at once compels you to understand that the work is to be imaginative and decorative that it represents beautiful things in the clearest way, but not under existing conditions. And that, in fact, you are producing jewelers' work rather than pictures.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Baby laughter",
+        "score": 0.4146
+      },
+      {
+        "label": "Laughter",
+        "score": 0.3024
+      },
+      {
+        "label": "Giggle",
+        "score": 0.2459
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.2095
+      }
+    ],
+    "keywords": [
+      "Baby laughter",
+      "Laughter",
+      "Giggle",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.0027236895014842353,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

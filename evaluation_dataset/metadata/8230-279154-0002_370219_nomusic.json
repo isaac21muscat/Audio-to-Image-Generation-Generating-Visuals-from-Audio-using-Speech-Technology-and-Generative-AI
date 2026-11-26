@@ -1,0 +1,40 @@
+{
+  "combined_file": "8230-279154-0002_370219_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8230-279154-0002.flac",
+    "ground_truth_transcription": "WHETHER OR NOT THIS PRINCIPLE IS LIABLE TO EXCEPTIONS EVERYONE WOULD AGREE THAT IS HAS A BROAD MEASURE OF TRUTH THOUGH THE WORD EXACTLY MIGHT SEEM AN OVERSTATEMENT AND IT MIGHT SEEM MORE CORRECT TO SAY THAT IDEAS APPROXIMATELY REPRESENT IMPRESSIONS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "370219.wav",
+    "ground_truth_labels": [
+      "Gunshot_and_gunfire",
+      "Boom",
+      "Explosion"
+    ],
+    "ground_truth_mids": [
+      "/m/032s66",
+      "/m/07qqyl4",
+      "/m/014zdl"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 16.475,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.933,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.505
+  }
+}

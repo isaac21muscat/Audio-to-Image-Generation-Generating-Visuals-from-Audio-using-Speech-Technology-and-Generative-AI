@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0007.flac",
+  "model": "Whisper base",
+  "transcription": "The Book of Mormon had taught the people the true origin and destiny of the American Indians. And toward this dark-skinned remnant of a once mighty people, the missionaries of Mormonism early turned their eyes, and with their eyes went their hearts and their hopes.",
+  "combined_file": "4077-13751-0007_99690_blues.00061.wav",
+  "condition": "clean",
+  "reference": "THE BOOK OF MORMON HAD TAUGHT THE PEOPLE THE TRUE ORIGIN AND DESTINY OF THE AMERICAN INDIANS AND TOWARD THIS DARK SKINNED REMNANT OF A ONCE MIGHTY PEOPLE THE MISSIONARIES OF MORMONISM EARLY TURNED THEIR EYES AND WITH THEIR EYES WENT THEIR HEARTS AND THEIR HOPES",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 46,
+  "utterance_id": "4077-13751-0007",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

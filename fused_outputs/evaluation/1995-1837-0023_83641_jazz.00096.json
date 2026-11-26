@@ -1,0 +1,51 @@
+{
+  "source_file": "1995-1837-0023_83641_jazz.00096.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The net and whale of endless things had been crawling and creeping around her. She had struggled in dumb speechless terror against some mighty grasping that stroll for her life, with gnarled and creeping fingers, but now at last, Quickly, she opened her eyes and questioned.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Mosquito"
+    ],
+    "detections": [
+      {
+        "label": "Mosquito",
+        "score": 0.1027
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4512394567330678,
+    "music_detected": true,
+    "top_genre": "jazz",
+    "raw_top_genre": "jazz",
+    "confidence": 0.8233261108398438,
+    "entropy": 1.0750684164534527,
+    "all_scores": {
+      "jazz": 0.8233261108398438,
+      "blues": 0.079109326004982,
+      "reggae": 0.041904497891664505,
+      "hiphop": 0.024993211030960083,
+      "classical": 0.008152016438543797,
+      "pop": 0.006573311053216457,
+      "disco": 0.005442563910037279,
+      "country": 0.004721236880868673,
+      "rock": 0.0039366683922708035,
+      "metal": 0.0018410393968224525
+    }
+  }
+}

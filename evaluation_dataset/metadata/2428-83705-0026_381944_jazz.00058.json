@@ -1,0 +1,46 @@
+{
+  "combined_file": "2428-83705-0026_381944_jazz.00058.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2428-83705-0026.flac",
+    "ground_truth_transcription": "OF COURSE THERE ARE SOME PEOPLE WITH WHOM YOU CAN'T BE PERFECTLY PLAIN BUT I SHALL BE AS PLAIN AS I CAN THERE'S A WAY AND A MANNER OF DOING THAT KIND OF THING"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "381944.wav",
+    "ground_truth_labels": [
+      "Screaming",
+      "Shout",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/03qc9zr",
+      "/m/07p6fty",
+      "/m/09l8g"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00058.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.205,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.988,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.7
+  }
+}

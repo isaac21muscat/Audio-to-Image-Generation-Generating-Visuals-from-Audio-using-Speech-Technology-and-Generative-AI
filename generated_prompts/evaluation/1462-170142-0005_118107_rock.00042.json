@@ -1,0 +1,14 @@
+{
+  "source_file": "1462-170142-0005_118107_rock.00042.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a room, with a telephone on a table behind her. A telephone bell rings in the background, and a telephone sits on the table, its receiver off the hook. The atmosphere is calm, with a subtle hip-hop vibe.",
+  "word_count": 42,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

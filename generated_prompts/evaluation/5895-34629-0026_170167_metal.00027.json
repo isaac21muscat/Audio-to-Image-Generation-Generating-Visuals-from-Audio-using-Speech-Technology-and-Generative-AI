@@ -1,0 +1,14 @@
+{
+  "source_file": "5895-34629-0026_170167_metal.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A public plaza with a crowd, set against a backdrop of cloudy skies, with a distant figure leading the public, while in the foreground, a person stands near a machine gun, with a nearby gunshot victim lying on the ground.",
+  "word_count": 40,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

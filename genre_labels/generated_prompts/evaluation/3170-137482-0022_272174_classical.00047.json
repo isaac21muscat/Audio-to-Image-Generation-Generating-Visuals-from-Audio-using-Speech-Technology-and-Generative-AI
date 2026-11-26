@@ -1,0 +1,14 @@
+{
+  "source_file": "3170-137482-0022_272174_classical.00047.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A gondola sits on a serene canal, surrounded by historic architecture, with a cityscape in the background. In the foreground, a man stands, looking around, with a coffee house nearby.",
+  "word_count": 30,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

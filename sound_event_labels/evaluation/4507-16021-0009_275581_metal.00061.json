@@ -1,0 +1,32 @@
+{
+  "source_file": "4507-16021-0009_275581_metal.00061.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Breaking",
+      "score": 0.4156
+    },
+    {
+      "label": "Chink, clink",
+      "score": 0.2521
+    },
+    {
+      "label": "Shatter",
+      "score": 0.1649
+    }
+  ],
+  "keywords": [
+    "Breaking",
+    "Chink, clink",
+    "Shatter"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Cutlery, silverware",
+    "Door",
+    "Glass",
+    "Knock"
+  ]
+}

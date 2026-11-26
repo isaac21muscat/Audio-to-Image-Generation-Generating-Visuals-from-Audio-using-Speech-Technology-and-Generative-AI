@@ -1,0 +1,49 @@
+{
+  "source_file": "3576-138058-0037_235591_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The captain showed plainly the concern they felt. The regents lady was downcast, and the pilgrims did not at all enjoy seeing their property confiscated.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Screaming",
+        "score": 0.8265
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.5409
+      },
+      {
+        "label": "Crying, sobbing",
+        "score": 0.1031
+      }
+    ],
+    "keywords": [
+      "Screaming",
+      "Inside, small room",
+      "Crying, sobbing"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.017643454484641552,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

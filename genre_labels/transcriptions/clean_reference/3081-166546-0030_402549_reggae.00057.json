@@ -1,0 +1,20 @@
+{
+  "source_file": "3081-166546-0030.flac",
+  "model": "Whisper base",
+  "transcription": "Their greeting was cordial and the lines on the latter's face relaxed a little as he met the still bright eye of the man upon whose instinct and judgment so much reliance had always been placed.",
+  "combined_file": "3081-166546-0030_402549_reggae.00057.wav",
+  "condition": "clean",
+  "reference": "THEIR GREETING WAS CORDIAL AND THE LINES ON THE LATTER'S FACE RELAXED A LITTLE AS HE MET THE STILL BRIGHT EYE OF THE MAN UPON WHOSE INSTINCT AND JUDGMENT SO MUCH RELIANCE HAD ALWAYS BEEN PLACED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 37,
+  "utterance_id": "3081-166546-0030",
+  "speaker_id": "3081",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "5683-32866-0010.flac",
+  "model": "Whisper base",
+  "transcription": "While you know, Rady, women like wicked fellows. It is contrast, I suppose, but they do, and I'm sure from what Braxton has said to me, I know him intimately that Dorcas likes him, and I can't conceive why they are not married.",
+  "combined_file": "5683-32866-0010_399272_hiphop.00026.wav",
+  "condition": "clean",
+  "reference": "WELL YOU KNOW RADIE WOMEN LIKE WICKED FELLOWS IT IS CONTRAST I SUPPOSE BUT THEY DO AND I'M SURE FROM WHAT BRACTON HAS SAID TO ME I KNOW HIM INTIMATELY THAT DORCAS LIKES HIM AND I CAN'T CONCEIVE WHY THEY ARE NOT MARRIED",
+  "wer": 0.06666666666666667,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 45,
+  "utterance_id": "5683-32866-0010",
+  "speaker_id": "5683",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

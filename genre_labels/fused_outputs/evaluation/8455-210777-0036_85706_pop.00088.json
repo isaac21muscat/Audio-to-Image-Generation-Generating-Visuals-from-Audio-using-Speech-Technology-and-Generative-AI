@@ -1,0 +1,60 @@
+{
+  "source_file": "8455-210777-0036_85706_pop.00088.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I can afford to smile because I am absolutely powerless before you. But I do not, the less, feel that in a matter of which the progress of the world is concerned, I, or rather we, have been put down by brute force.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cutlery, silverware",
+        "score": 0.3611
+      },
+      {
+        "label": "Dishes, pots, and pans",
+        "score": 0.2537
+      },
+      {
+        "label": "Chink, clink",
+        "score": 0.1137
+      }
+    ],
+    "keywords": [
+      "Cutlery, silverware",
+      "Dishes, pots, and pans",
+      "Chink, clink"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.40800438324610394,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.442290723323822,
+    "entropy": 2.1354599938522525,
+    "all_scores": {
+      "reggae": 0.442290723323822,
+      "blues": 0.26262637972831726,
+      "hiphop": 0.16838422417640686,
+      "disco": 0.04428854212164879,
+      "rock": 0.031112436205148697,
+      "country": 0.025196759030222893,
+      "metal": 0.009765280410647392,
+      "jazz": 0.007819647900760174,
+      "pop": 0.005003063939511776,
+      "classical": 0.0035128663294017315
+    }
+  }
+}

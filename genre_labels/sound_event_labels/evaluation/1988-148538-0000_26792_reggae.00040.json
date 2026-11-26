@@ -1,0 +1,22 @@
+{
+  "source_file": "1988-148538-0000_26792_reggae.00040.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1506
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Car",
+    "Car passing by",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle"
+  ]
+}

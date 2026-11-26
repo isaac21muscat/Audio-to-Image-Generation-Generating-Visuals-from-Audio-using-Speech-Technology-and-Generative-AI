@@ -1,0 +1,20 @@
+{
+  "source_file": "3081-166546-0031.flac",
+  "model": "Whisper base",
+  "transcription": "This is very good of you, he began glancing down at the aged detectives bundled up legs and gently pushing a chair towards him.",
+  "combined_file": "3081-166546-0031_22973_pop.00059.wav",
+  "condition": "clean",
+  "reference": "THIS IS VERY GOOD OF YOU HE BEGAN GLANCING DOWN AT THE AGED DETECTIVE'S BUNDLED UP LEGS AND GENTLY PUSHING A CHAIR TOWARDS HIM",
+  "wer": 0.08,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 23,
+  "reference_words": 25,
+  "utterance_id": "3081-166546-0031",
+  "speaker_id": "3081",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

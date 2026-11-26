@@ -1,0 +1,28 @@
+{
+  "source_file": "3752-4944-0020_264523_hiphop.00054.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Snoring",
+      "score": 0.625
+    },
+    {
+      "label": "Burping, eructation",
+      "score": 0.487
+    },
+    {
+      "label": "Animal",
+      "score": 0.116
+    }
+  ],
+  "keywords": [
+    "Snoring",
+    "Burping, eructation",
+    "Animal"
+  ],
+  "reference": [
+    "Burping, eructation"
+  ]
+}

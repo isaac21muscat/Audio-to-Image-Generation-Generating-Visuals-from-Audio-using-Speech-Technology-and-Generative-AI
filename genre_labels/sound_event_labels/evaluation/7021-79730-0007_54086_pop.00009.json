@@ -1,0 +1,32 @@
+{
+  "source_file": "7021-79730-0007_54086_pop.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Smoke detector, smoke alarm",
+      "score": 0.186
+    },
+    {
+      "label": "Buzzer",
+      "score": 0.1643
+    },
+    {
+      "label": "Fire alarm",
+      "score": 0.1313
+    }
+  ],
+  "keywords": [
+    "Smoke detector, smoke alarm",
+    "Buzzer",
+    "Fire alarm"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Motor vehicle (road)",
+    "Vehicle",
+    "Vehicle horn, car horn, honking"
+  ]
+}

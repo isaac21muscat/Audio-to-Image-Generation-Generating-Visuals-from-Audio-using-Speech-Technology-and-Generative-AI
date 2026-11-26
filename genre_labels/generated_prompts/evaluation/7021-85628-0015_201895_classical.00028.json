@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-85628-0015_201895_classical.00028.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A princess in a lavish setting, surrounded by cakes and a heavy gold chain, bends down to kiss a young man, with a glass nearby and a coin lying on the ground, amidst a disco dance party atmosphere.",
+  "word_count": 38,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

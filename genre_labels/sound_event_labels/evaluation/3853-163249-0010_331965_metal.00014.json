@@ -1,0 +1,30 @@
+{
+  "source_file": "3853-163249-0010_331965_metal.00014.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chink, clink",
+      "score": 0.1305
+    },
+    {
+      "label": "Coin (dropping)",
+      "score": 0.1157
+    },
+    {
+      "label": "Keys jangling",
+      "score": 0.1002
+    }
+  ],
+  "keywords": [
+    "Chink, clink",
+    "Coin (dropping)",
+    "Keys jangling"
+  ],
+  "reference": [
+    "Chink, clink",
+    "Cutlery, silverware",
+    "Glass"
+  ]
+}

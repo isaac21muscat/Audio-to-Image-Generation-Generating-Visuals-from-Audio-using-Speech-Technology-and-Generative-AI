@@ -1,0 +1,60 @@
+{
+  "source_file": "5639-40744-0027_394296_jazz.00094.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Thus saying, and pressing the crucifix to her breast, she fell fainting into the arms of Donna Estafania, who as a gentle woman, to whose sex pity is a natural as cruelty as to man, instantly pressed her lips to those of the fainting girl, shedding over her so many tears that there needed no other sprinkling of water to recover Le Okaria from her soon.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Computer keyboard",
+        "score": 0.7495
+      },
+      {
+        "label": "Typing",
+        "score": 0.7481
+      },
+      {
+        "label": "Typewriter",
+        "score": 0.2579
+      }
+    ],
+    "keywords": [
+      "Computer keyboard",
+      "Typing",
+      "Typewriter"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3084426025549571,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.7621024250984192,
+    "entropy": 1.2208630229785884,
+    "all_scores": {
+      "reggae": 0.7621024250984192,
+      "hiphop": 0.14426729083061218,
+      "blues": 0.04895566776394844,
+      "disco": 0.01734975352883339,
+      "jazz": 0.010609890334308147,
+      "rock": 0.005599236581474543,
+      "country": 0.004684764426201582,
+      "metal": 0.0024977736175060272,
+      "pop": 0.002157984534278512,
+      "classical": 0.00177517079282552
+    }
+  }
+}

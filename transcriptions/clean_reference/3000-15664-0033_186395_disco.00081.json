@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0033.flac",
+  "model": "Whisper base",
+  "transcription": "They were broad, rugged, crevast, cloud-like masses of downgrinding ice, pouring forth streams of muddy water as measures of the work they are doing and sculpturing the rocks beneath them. Very unlike the long majestic glaciers of Alaska, that river-like go winding down the valleys through the forests to the sea.",
+  "combined_file": "3000-15664-0033_186395_disco.00081.wav",
+  "condition": "clean",
+  "reference": "THEY ARE BROAD RUGGED CREVASSED CLOUDLIKE MASSES OF DOWN GRINDING ICE POURING FORTH STREAMS OF MUDDY WATER AS MEASURES OF THE WORK THEY ARE DOING IN SCULPTURING THE ROCKS BENEATH THEM VERY UNLIKE THE LONG MAJESTIC GLACIERS OF ALASKA THAT RIVERLIKE GO WINDING DOWN THE VALLEYS THROUGH THE FORESTS TO THE SEA",
+  "wer": 0.17307692307692307,
+  "substitutions": 6,
+  "deletions": 1,
+  "insertions": 2,
+  "hits": 45,
+  "reference_words": 52,
+  "utterance_id": "3000-15664-0033",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,44 @@
+{
+  "combined_file": "5895-34629-0030_119853_rock.00032.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "5895-34629-0030.flac",
+    "ground_truth_transcription": "ONE EVENING URSUS WAS IN THE SIDE SCENE WHICH WAS THE KITCHEN DOOR OF THE GREEN BOX SEEING MASTER NICLESS STANDING BY HIM SHOWED HIM THIS MAN IN THE CROWD AND ASKED HIM"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "119853.wav",
+    "ground_truth_labels": [
+      "Scissors",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/01lsmm",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00032.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 2
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.16,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 13.056,
+    "sfx_looped": true,
+    "music_source_seconds": 30.401,
+    "music_looped": false,
+    "peak_normalisation_db": -7.044
+  }
+}

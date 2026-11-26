@@ -1,0 +1,46 @@
+{
+  "source_file": "1988-147956-0001_60930_reggae.00011.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Insect",
+      "score": 0.6048
+    },
+    {
+      "label": "Cricket",
+      "score": 0.5744
+    },
+    {
+      "label": "Outside, rural or natural",
+      "score": 0.1411
+    },
+    {
+      "label": "Environmental noise",
+      "score": 0.1221
+    },
+    {
+      "label": "Animal",
+      "score": 0.1074
+    }
+  ],
+  "keywords": [
+    "Insect",
+    "Cricket",
+    "Outside, rural or natural",
+    "Environmental noise",
+    "Animal"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chatter",
+    "Chirp, tweet",
+    "Cricket",
+    "Insect",
+    "Walk, footsteps",
+    "Wild animals"
+  ]
+}

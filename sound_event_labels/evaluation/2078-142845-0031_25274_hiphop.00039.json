@@ -1,0 +1,19 @@
+{
+  "source_file": "2078-142845-0031_25274_hiphop.00039.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crowd",
+      "score": 0.1062
+    }
+  ],
+  "keywords": [
+    "Crowd"
+  ],
+  "reference": [
+    "Cheering",
+    "Crowd"
+  ]
+}

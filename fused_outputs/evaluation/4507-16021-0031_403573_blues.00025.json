@@ -1,0 +1,61 @@
+{
+  "source_file": "4507-16021-0031_403573_blues.00025.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "And then we insist upon it the study of social deformities and infirmities and the task of pointing them out with the view to remedy is not a business in which choice is permitted.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Coin (dropping)",
+      "Jackhammer",
+      "Rattle"
+    ],
+    "detections": [
+      {
+        "label": "Coin (dropping)",
+        "score": 0.7387
+      },
+      {
+        "label": "Jackhammer",
+        "score": 0.3899
+      },
+      {
+        "label": "Rattle",
+        "score": 0.1969
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48274550835291546,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7871572375297546,
+    "entropy": 1.192297568449062,
+    "all_scores": {
+      "hiphop": 0.7871572375297546,
+      "reggae": 0.11962787061929703,
+      "disco": 0.036977969110012054,
+      "metal": 0.013886803761124611,
+      "blues": 0.013275527395308018,
+      "jazz": 0.009644999168813229,
+      "rock": 0.00930560752749443,
+      "pop": 0.004783651791512966,
+      "country": 0.0033086109906435013,
+      "classical": 0.0020318073220551014
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "6241-61943-0027.flac",
+  "model": "Whisper base",
+  "transcription": "The men appeared robust but heavy, fair-haired like Germans, but of pensive mean, exiles of a higher scale in the latter of humanity than the Eskimos, but I thought much more unhappy, since with superior perceptions they are compelled to live within the limits of the polar circle.",
+  "combined_file": "6241-61943-0027_186473_metal.00030.wav",
+  "condition": "clean",
+  "reference": "THE MEN APPEARED ROBUST BUT HEAVY FAIR HAIRED LIKE GERMANS BUT OF PENSIVE MIEN EXILES OF A HIGHER SCALE IN THE LADDER OF HUMANITY THAN THE ESKIMOS BUT I THOUGHT MUCH MORE UNHAPPY SINCE WITH SUPERIOR PERCEPTIONS THEY ARE COMPELLED TO LIVE WITHIN THE LIMITS OF THE POLAR CIRCLE",
+  "wer": 0.04081632653061224,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 49,
+  "utterance_id": "6241-61943-0027",
+  "speaker_id": "6241",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

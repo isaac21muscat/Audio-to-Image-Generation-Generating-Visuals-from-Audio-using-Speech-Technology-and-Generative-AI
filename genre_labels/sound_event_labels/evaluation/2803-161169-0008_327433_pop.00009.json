@@ -1,0 +1,12 @@
+{
+  "source_file": "2803-161169-0008_327433_pop.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Finger snapping",
+    "Hands"
+  ]
+}

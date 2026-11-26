@@ -1,0 +1,59 @@
+{
+  "source_file": "1462-170138-0011_196672_country.00038.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sheep",
+      "score": 0.6378
+    },
+    {
+      "label": "Goat",
+      "score": 0.3611
+    },
+    {
+      "label": "Animal",
+      "score": 0.3501
+    },
+    {
+      "label": "Bleat",
+      "score": 0.3145
+    },
+    {
+      "label": "Electric shaver, electric razor",
+      "score": 0.2062
+    },
+    {
+      "label": "Livestock, farm animals, working animals",
+      "score": 0.2006
+    },
+    {
+      "label": "Rattle",
+      "score": 0.1896
+    },
+    {
+      "label": "Bicycle",
+      "score": 0.1635
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.1005
+    }
+  ],
+  "keywords": [
+    "Sheep",
+    "Goat",
+    "Animal",
+    "Bleat",
+    "Electric shaver, electric razor",
+    "Livestock, farm animals, working animals",
+    "Rattle",
+    "Bicycle",
+    "Vehicle"
+  ],
+  "reference": [
+    "Animal",
+    "Livestock, farm animals, working animals"
+  ]
+}

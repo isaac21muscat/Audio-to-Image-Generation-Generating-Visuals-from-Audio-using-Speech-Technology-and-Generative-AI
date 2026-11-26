@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75946-0028_75403_rock.00095.wav",
+  "model": "Whisper base",
+  "transcription": "By degrees all his happiness, all his brilliancy, subsided into regret and uneasiness, so that his limbs lost their power, his arms hung heavily by his sides, and his head grouped as though he was stupified.",
+  "combined_file": "7127-75946-0028_75403_rock.00095.wav",
+  "condition": "evaluation",
+  "reference": "BY DEGREES ALL HIS HAPPINESS ALL HIS BRILLIANCY SUBSIDED INTO REGRET AND UNEASINESS SO THAT HIS LIMBS LOST THEIR POWER HIS ARMS HUNG HEAVILY BY HIS SIDES AND HIS HEAD DROOPED AS THOUGH HE WAS STUPEFIED",
+  "wer": 0.05555555555555555,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "7127-75946-0028",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0047_178413_rock.00034.wav",
+  "model": "Whisper base",
+  "transcription": "You need not think of the future, think only of enjoying yourself and take me as your advisor in everything that may happen to you. In everything you may wish to undertake and you may be certain of always fighting me your friend.",
+  "combined_file": "3170-137482-0047_178413_rock.00034.wav",
+  "condition": "evaluation",
+  "reference": "YOU NEED NOT THINK OF THE FUTURE THINK ONLY OF ENJOYING YOURSELF AND TAKE ME AS YOUR ADVISER IN EVERYTHING THAT MAY HAPPEN TO YOU IN EVERYTHING YOU MAY WISH TO UNDERTAKE AND YOU MAY BE CERTAIN OF ALWAYS FINDING ME YOUR FRIEND",
+  "wer": 0.046511627906976744,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 43,
+  "utterance_id": "3170-137482-0047",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

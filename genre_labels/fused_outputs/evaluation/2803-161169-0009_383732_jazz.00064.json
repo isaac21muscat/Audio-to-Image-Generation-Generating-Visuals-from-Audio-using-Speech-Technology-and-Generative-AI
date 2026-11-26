@@ -1,0 +1,55 @@
+{
+  "source_file": "2803-161169-0009_383732_jazz.00064.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Burn and calm, mossy, and trees and animals, all perfect, all beautiful, and yet all hidden away under this hill, and burn into shining black coal. Now, I can very well remember when I first saw a coal fire, and how odd it looked to see what seemed to be burning stone.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Pink noise",
+        "score": 0.5038
+      },
+      {
+        "label": "Waterfall",
+        "score": 0.118
+      }
+    ],
+    "keywords": [
+      "Pink noise",
+      "Waterfall"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.509608248869578,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.4071955680847168,
+    "entropy": 2.127422014942446,
+    "all_scores": {
+      "rock": 0.4071955680847168,
+      "country": 0.3060823380947113,
+      "metal": 0.1304202377796173,
+      "classical": 0.09744706004858017,
+      "blues": 0.022915272042155266,
+      "pop": 0.01889023184776306,
+      "disco": 0.0059907203540205956,
+      "jazz": 0.004912142176181078,
+      "hiphop": 0.0031675228383392096,
+      "reggae": 0.0029790366534143686
+    }
+  }
+}

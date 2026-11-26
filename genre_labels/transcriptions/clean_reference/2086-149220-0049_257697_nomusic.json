@@ -1,0 +1,20 @@
+{
+  "source_file": "2086-149220-0049.flac",
+  "model": "Whisper base",
+  "transcription": "At some uncertain period in the depths of night, and as it were through the thin veil of a dream, she was conscious of a footstep mounting the stairs heavily, but not with force and decision.",
+  "combined_file": "2086-149220-0049_257697_nomusic.wav",
+  "condition": "clean",
+  "reference": "AT SOME UNCERTAIN PERIOD IN THE DEPTHS OF NIGHT AND AS IT WERE THROUGH THE THIN VEIL OF A DREAM SHE WAS CONSCIOUS OF A FOOTSTEP MOUNTING THE STAIRS HEAVILY BUT NOT WITH FORCE AND DECISION",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 36,
+  "utterance_id": "2086-149220-0049",
+  "speaker_id": "2086",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

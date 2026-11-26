@@ -1,0 +1,50 @@
+{
+  "source_file": "1988-148538-0005_238561_rock.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I do not believe in such republics anymore than in that of Plato. Or, if the things we read off really happened, I do not hesitate to affirm that these supposed democracies were composed of very different elements from ours, and that they had nothing and coming with a letter except their name.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Alarm clock",
+        "score": 0.1183
+      }
+    ],
+    "keywords": [
+      "Alarm clock"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44473029176394147,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5241239070892334,
+    "entropy": 2.3066900639451164,
+    "all_scores": {
+      "rock": 0.5241239070892334,
+      "country": 0.1475917100906372,
+      "blues": 0.08409925550222397,
+      "reggae": 0.0706307664513588,
+      "disco": 0.06887011975049973,
+      "classical": 0.02645816281437874,
+      "metal": 0.025341520085930824,
+      "hiphop": 0.025276724249124527,
+      "pop": 0.019262582063674927,
+      "jazz": 0.008345245383679867
+    }
+  }
+}

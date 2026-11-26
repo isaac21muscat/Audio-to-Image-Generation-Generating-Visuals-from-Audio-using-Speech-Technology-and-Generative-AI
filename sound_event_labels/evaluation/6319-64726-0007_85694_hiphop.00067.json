@@ -1,0 +1,18 @@
+{
+  "source_file": "6319-64726-0007_85694_hiphop.00067.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.1072
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)"
+  ],
+  "reference": [
+    "Tearing"
+  ]
+}

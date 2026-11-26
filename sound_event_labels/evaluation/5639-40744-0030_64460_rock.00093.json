@@ -1,0 +1,44 @@
+{
+  "source_file": "5639-40744-0030_64460_rock.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.6412
+    },
+    {
+      "label": "Machine gun",
+      "score": 0.3024
+    },
+    {
+      "label": "Artillery fire",
+      "score": 0.293
+    },
+    {
+      "label": "Fusillade",
+      "score": 0.2204
+    }
+  ],
+  "keywords": [
+    "Gunshot, gunfire",
+    "Machine gun",
+    "Artillery fire",
+    "Fusillade"
+  ],
+  "reference": [
+    "Animal",
+    "Bark",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Dog",
+    "Domestic animals, pets",
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Water",
+    "Wild animals"
+  ]
+}

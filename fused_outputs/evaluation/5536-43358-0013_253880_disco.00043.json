@@ -1,0 +1,56 @@
+{
+  "source_file": "5536-43358-0013_253880_disco.00043.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "From the sun, as the universal father proceeds the quickening fiscal in nature, and in the patient and fruitful womb of our mother, the Earth, are hidden embryos and plants and men.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Spray",
+      "Hiss"
+    ],
+    "detections": [
+      {
+        "label": "Spray",
+        "score": 0.1971
+      },
+      {
+        "label": "Hiss",
+        "score": 0.1092
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4809266924858093,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5235211849212646,
+    "entropy": 2.028327871597966,
+    "all_scores": {
+      "rock": 0.5235211849212646,
+      "country": 0.2183961719274521,
+      "metal": 0.13710962235927582,
+      "blues": 0.03460107743740082,
+      "classical": 0.0320022851228714,
+      "pop": 0.022037826478481293,
+      "disco": 0.015318688936531544,
+      "hiphop": 0.006418250035494566,
+      "reggae": 0.00618349714204669,
+      "jazz": 0.004411488771438599
+    }
+  }
+}

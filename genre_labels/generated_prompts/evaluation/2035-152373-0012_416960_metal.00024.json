@@ -1,0 +1,14 @@
+{
+  "source_file": "2035-152373-0012_416960_metal.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A missionary stands in a dimly lit, possibly 19th-century, outdoor setting, with a distant echo of a ping in the background, amidst a faintly reggae-influenced atmosphere.",
+  "word_count": 26,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1988-147956-0001_60930_reggae.00011.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A horse grazes in a lush, rural landscape with a cricket perched on a nearby plant, surrounded by environmental noise and a faint insect buzzing in the air, set against a warm, sunny sky.",
+  "word_count": 34,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

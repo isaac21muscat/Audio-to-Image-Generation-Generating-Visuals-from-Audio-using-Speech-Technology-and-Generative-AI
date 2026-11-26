@@ -1,0 +1,71 @@
+{
+  "source_file": "5338-24615-0007_327688_rock.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The house, which seemed to consist of two or three high-nero and steep-roofed buildings, projecting from each other at right angles, formed one side of the enclosure.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Bow-wow",
+      "Dog",
+      "Animal",
+      "Yip",
+      "Domestic animals, pets"
+    ],
+    "detections": [
+      {
+        "label": "Bow-wow",
+        "score": 0.4359
+      },
+      {
+        "label": "Dog",
+        "score": 0.1999
+      },
+      {
+        "label": "Animal",
+        "score": 0.1517
+      },
+      {
+        "label": "Yip",
+        "score": 0.1335
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.1069
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.40929211179415387,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5415564179420471,
+    "entropy": 2.1735946358694607,
+    "all_scores": {
+      "rock": 0.5415564179420471,
+      "country": 0.18467506766319275,
+      "blues": 0.07571449875831604,
+      "disco": 0.05733099207282066,
+      "reggae": 0.046416979283094406,
+      "pop": 0.03459024801850319,
+      "metal": 0.027937842532992363,
+      "classical": 0.011601036414504051,
+      "jazz": 0.010741593316197395,
+      "hiphop": 0.009435340762138367
+    }
+  }
+}

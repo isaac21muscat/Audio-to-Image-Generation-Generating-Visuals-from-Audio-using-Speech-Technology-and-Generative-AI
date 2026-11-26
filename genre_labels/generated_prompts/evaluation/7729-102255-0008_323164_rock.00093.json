@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0008_323164_rock.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dignified gathering in a formal setting, with a dignitary at the podium, surrounded by a few people, including a governor and a chief justice, with a faintly visible coin lying on the ground nearby, set against a backdrop of a rock concert.",
+  "word_count": 43,
+  "clip_tokens": 55,
+  "fits_clip_limit": true
+}

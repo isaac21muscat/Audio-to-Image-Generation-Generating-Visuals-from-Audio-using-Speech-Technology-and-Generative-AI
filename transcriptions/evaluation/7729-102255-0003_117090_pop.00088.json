@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0003_117090_pop.00088.wav",
+  "model": "Whisper base",
+  "transcription": "For general service, therefore, requiring no special effort, the numerical strength of the factions was about equal. While on extraordinary occasions, the 2000 border-ruffian reserve, lying a little farther back from the state line, could it any time easily turn to scale?",
+  "combined_file": "7729-102255-0003_117090_pop.00088.wav",
+  "condition": "evaluation",
+  "reference": "FOR GENERAL SERVICE THEREFORE REQUIRING NO SPECIAL EFFORT THE NUMERICAL STRENGTH OF THE FACTIONS WAS ABOUT EQUAL WHILE ON EXTRAORDINARY OCCASIONS THE TWO THOUSAND BORDER RUFFIAN RESERVE LYING A LITTLE FARTHER BACK FROM THE STATE LINE COULD AT ANY TIME EASILY TURN THE SCALE",
+  "wer": 0.046511627906976744,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 43,
+  "utterance_id": "7729-102255-0003",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

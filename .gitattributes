@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Treat media as binary (no line-ending conversion or text diffs)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.wav binary
+*.flac binary
+*.mp3 binary
+*.pdf binary

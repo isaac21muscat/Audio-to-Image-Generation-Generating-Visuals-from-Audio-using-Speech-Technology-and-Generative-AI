@@ -1,0 +1,14 @@
+{
+  "source_file": "3853-163249-0053_428668_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits alone in a small, intimate room, her arms wrapped around an empty chair, her face a picture of sorrow, as a faint groan echoes through the space.",
+  "word_count": 30,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

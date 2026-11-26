@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0016.flac",
+  "model": "Whisper base",
+  "transcription": "David held it close in both of his, saying gratefully, thank you, mother. Then fixing his eyes on the younger, yet not dearer women, he added with a ring in his voice that made their hearts answer with a prompt, I, I, in spite of love or fear.",
+  "combined_file": "3853-163249-0016_192003_country.00076.wav",
+  "condition": "clean",
+  "reference": "DAVID HELD IT CLOSE IN BOTH OF HIS SAYING GRATEFULLY THANK YOU MOTHER THEN FIXING HIS EYES ON THE YOUNGER YET NOT DEARER WOMEN HE ADDED WITH A RING IN HIS VOICE THAT MADE THEIR HEARTS ANSWER WITH A PROMPT AY AY IN SPITE OF LOVE OR FEAR",
+  "wer": 0.041666666666666664,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 48,
+  "utterance_id": "3853-163249-0016",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

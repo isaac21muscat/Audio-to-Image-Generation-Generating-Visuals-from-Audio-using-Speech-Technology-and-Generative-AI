@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274384-0012_253606_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A marching procession accompanied by a vehicle, a jackhammer, an engine, and a helicopter, with people in the background, set against a backdrop of a city or industrial landscape.",
+  "word_count": 29,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

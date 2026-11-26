@@ -1,0 +1,14 @@
+{
+  "source_file": "7176-92135-0025_210613_classical.00047.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small dog sits with a person on a serene landscape, confiding in the dog's sorrows and hopes. In the distance, a tame bear roams freely, while a falcon soars overhead, and a few mongos forage in the underbrush.",
+  "word_count": 39,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

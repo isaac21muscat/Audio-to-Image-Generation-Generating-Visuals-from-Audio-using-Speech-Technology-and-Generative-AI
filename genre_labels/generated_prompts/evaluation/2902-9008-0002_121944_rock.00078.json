@@ -1,0 +1,14 @@
+{
+  "source_file": "2902-9008-0002_121944_rock.00078.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A room with rich, lavish decor, a sparkling Mediterranean view, and a treasure in the foreground, surrounded by a serene, rainy landscape with a gentle stream and a distant vehicle.",
+  "word_count": 30,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

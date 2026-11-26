@@ -1,0 +1,70 @@
+{
+  "source_file": "1089-134686-0011_383777_hiphop.00068.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "On Saturday mornings when the sodality met in the chapel to recite the little office, his place was a cushioned kneeling desk at the right of the altar from which he led his wing of boys through the responses.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Cat",
+        "score": 0.8802
+      },
+      {
+        "label": "Animal",
+        "score": 0.8557
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.8546
+      },
+      {
+        "label": "Meow",
+        "score": 0.838
+      },
+      {
+        "label": "Caterwaul",
+        "score": 0.4479
+      }
+    ],
+    "keywords": [
+      "Cat",
+      "Animal",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5027260979016622,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7921872735023499,
+    "entropy": 1.220759352476785,
+    "all_scores": {
+      "hiphop": 0.7921872735023499,
+      "reggae": 0.08037968724966049,
+      "blues": 0.06764834374189377,
+      "disco": 0.01628934033215046,
+      "country": 0.012268705293536186,
+      "jazz": 0.00843176431953907,
+      "metal": 0.008230015635490417,
+      "rock": 0.008128014393150806,
+      "pop": 0.003809645539149642,
+      "classical": 0.0026273182593286037
+    }
+  }
+}

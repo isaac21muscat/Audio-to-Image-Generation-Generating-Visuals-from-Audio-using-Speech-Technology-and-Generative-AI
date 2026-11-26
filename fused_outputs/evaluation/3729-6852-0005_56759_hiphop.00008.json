@@ -1,0 +1,44 @@
+{
+  "source_file": "3729-6852-0005_56759_hiphop.00008.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Sylvia was the adoration of France, and her talent was the real support of all the comedies which the greatest authors wrote for her, especially the plays of Marrival. or without her, his comedies would never have gone to posterity.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4755938748518626,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7790238261222839,
+    "entropy": 1.2684863502173536,
+    "all_scores": {
+      "hiphop": 0.7790238261222839,
+      "disco": 0.08931062370538712,
+      "reggae": 0.0717589259147644,
+      "metal": 0.012308110482990742,
+      "rock": 0.012192591093480587,
+      "pop": 0.011653633788228035,
+      "blues": 0.008196596056222916,
+      "jazz": 0.007831702940165997,
+      "country": 0.004444351885467768,
+      "classical": 0.0032796296291053295
+    }
+  }
+}

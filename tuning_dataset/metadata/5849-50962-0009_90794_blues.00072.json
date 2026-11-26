@@ -1,0 +1,48 @@
+{
+  "combined_file": "5849-50962-0009_90794_blues.00072.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "5849-50962-0009.flac",
+    "ground_truth_transcription": "MISSUS BOBBSEY MISSUS MINTURN NELLIE AND HER MOTHER BESIDES DOROTHY AND NAN WERE ALL THERE FLOSSIE AND FREDDIE BEING OBLIGED TO STAY HOME WITH DINAH AND SUSAN"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "90794.wav",
+    "ground_truth_labels": [
+      "Sink_(filling_or_washing)",
+      "Gurgling",
+      "Domestic_sounds_and_home_sounds",
+      "Water"
+    ],
+    "ground_truth_mids": [
+      "/m/0130jx",
+      "/m/07swgks",
+      "/t/dd00071",
+      "/m/0838f"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "blues.00072.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.59,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 5.632,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

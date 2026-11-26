@@ -1,0 +1,38 @@
+{
+  "combined_file": "3752-4944-0027_124032_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3752-4944-0027.flac",
+    "ground_truth_transcription": "BEFORE THE TWO CLERGYMEN HAD GOT HALF WAY DOWN THE STEEP PATH THAT LED FROM THE COMMANDANT'S HOUSE TO THE FLAT ON WHICH THE COTTAGES OF THE DOCTOR AND CHAPLAIN WERE BUILT MACKLEWAIN REJOINED THEM"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "124032.wav",
+    "ground_truth_labels": [
+      "Camera",
+      "Mechanisms"
+    ],
+    "ground_truth_mids": [
+      "/m/0dv5r",
+      "/t/dd00077"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 11.39,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 11.108,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -6.156
+  }
+}

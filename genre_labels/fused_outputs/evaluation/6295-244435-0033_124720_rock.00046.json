@@ -1,0 +1,75 @@
+{
+  "source_file": "6295-244435-0033_124720_rock.00046.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was afternoon when he reached the<|nn|>",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.4113
+      },
+      {
+        "label": "Pour",
+        "score": 0.286
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.1982
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.1584
+      },
+      {
+        "label": "Trickle, dribble",
+        "score": 0.1309
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1183
+      }
+    ],
+    "keywords": [
+      "Water",
+      "Pour",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Trickle, dribble",
+      "Liquid"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42565937836964923,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.45069620013237,
+    "entropy": 2.1658233510803635,
+    "all_scores": {
+      "metal": 0.45069620013237,
+      "rock": 0.2867104113101959,
+      "disco": 0.10265538096427917,
+      "hiphop": 0.06480229645967484,
+      "country": 0.03354721888899803,
+      "pop": 0.02524956688284874,
+      "classical": 0.014428247697651386,
+      "reggae": 0.010234452784061432,
+      "blues": 0.009173707105219364,
+      "jazz": 0.0025024949572980404
+    }
+  }
+}

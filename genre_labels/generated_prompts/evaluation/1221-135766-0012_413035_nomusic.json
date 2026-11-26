@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135766-0012_413035_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A mother stands in a serene, possibly nautical-themed setting, with a single-lens reflex camera nearby, as she contemplates a mysterious, incomprehensible intelligence.",
+  "word_count": 22,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

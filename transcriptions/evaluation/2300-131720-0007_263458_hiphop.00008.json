@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0007_263458_hiphop.00008.wav",
+  "model": "Whisper base",
+  "transcription": "Brought as the prairies and free and thought is the winds that swept up. He is idiosyncratically opposed to lose some voice for matters. The plans of Empower that neglect the poor at the gate.",
+  "combined_file": "2300-131720-0007_263458_hiphop.00008.wav",
+  "condition": "evaluation",
+  "reference": "BROAD AS THE PRAIRIES AND FREE IN THOUGHT AS THE WINDS THAT SWEEP THEM HE IS IDIOSYNCRATICALLY OPPOSED TO LOOSE AND WASTEFUL METHODS TO PLANS OF EMPIRE THAT NEGLECT THE POOR AT THE GATE",
+  "wer": 0.35294117647058826,
+  "substitutions": 11,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 23,
+  "reference_words": 34,
+  "utterance_id": "2300-131720-0007",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

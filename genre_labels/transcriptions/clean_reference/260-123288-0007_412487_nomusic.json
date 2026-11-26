@@ -1,0 +1,20 @@
+{
+  "source_file": "260-123288-0007.flac",
+  "model": "Whisper base",
+  "transcription": "The wind never lulls, but to acquire increased strength. The vast bank of heavy clouds is a huge reservoir of fearful, windy gusts and rushing storms.",
+  "combined_file": "260-123288-0007_412487_nomusic.wav",
+  "condition": "clean",
+  "reference": "THE WIND NEVER LULLS BUT TO ACQUIRE INCREASED STRENGTH THE VAST BANK OF HEAVY CLOUDS IS A HUGE RESERVOIR OF FEARFUL WINDY GUSTS AND RUSHING STORMS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 26,
+  "utterance_id": "260-123288-0007",
+  "speaker_id": "260",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

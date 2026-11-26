@@ -1,0 +1,13 @@
+{
+  "source_file": "4507-16021-0023_48235_hiphop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Chink, clink",
+    "Cutlery, silverware",
+    "Glass"
+  ]
+}

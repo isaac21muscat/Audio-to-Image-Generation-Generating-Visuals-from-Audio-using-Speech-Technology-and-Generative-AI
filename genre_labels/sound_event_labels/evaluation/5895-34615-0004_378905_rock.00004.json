@@ -1,0 +1,30 @@
+{
+  "source_file": "5895-34615-0004_378905_rock.00004.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Bicycle",
+      "score": 0.2988
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.2972
+    },
+    {
+      "label": "Jackhammer",
+      "score": 0.1034
+    }
+  ],
+  "keywords": [
+    "Bicycle",
+    "Vehicle",
+    "Jackhammer"
+  ],
+  "reference": [
+    "Bicycle",
+    "Mechanisms",
+    "Vehicle"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "source_file": "777-126732-0041_392257_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.4896
+    },
+    {
+      "label": "Traffic noise, roadway noise",
+      "score": 0.406
+    },
+    {
+      "label": "Car",
+      "score": 0.2304
+    },
+    {
+      "label": "Outside, urban or manmade",
+      "score": 0.1364
+    },
+    {
+      "label": "Motor vehicle (road)",
+      "score": 0.1085
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Traffic noise, roadway noise",
+    "Car",
+    "Outside, urban or manmade",
+    "Motor vehicle (road)"
+  ],
+  "reference": [
+    "Alarm",
+    "Bus",
+    "Car",
+    "Chatter",
+    "Engine",
+    "Motor vehicle (road)",
+    "Vehicle",
+    "Vehicle horn, car horn, honking"
+  ]
+}

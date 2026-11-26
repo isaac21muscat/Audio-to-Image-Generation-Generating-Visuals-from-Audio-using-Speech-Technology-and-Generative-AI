@@ -1,0 +1,59 @@
+{
+  "source_file": "3729-6852-0033_427700_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "You are now in the only country in the world where wit can make a fortune by selling either a genuine or a false article. In the first case, it receives the welcome of intelligent and talented people. And in the second, fools are always ready to reward it. For silliness is truly a characteristic of the people here. And however wonderful it may appear, silliness is the daughter of wit.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Giggle",
+        "score": 0.2373
+      },
+      {
+        "label": "Laughter",
+        "score": 0.2004
+      },
+      {
+        "label": "Baby laughter",
+        "score": 0.1476
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.137
+      },
+      {
+        "label": "Chuckle, chortle",
+        "score": 0.1073
+      }
+    ],
+    "keywords": [
+      "Giggle",
+      "Laughter",
+      "Baby laughter",
+      "Inside, small room",
+      "Chuckle, chortle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.006058811442926526,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

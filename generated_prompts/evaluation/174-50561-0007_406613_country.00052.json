@@ -1,0 +1,14 @@
+{
+  "source_file": "174-50561-0007_406613_country.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands on a beach, with a cat in the foreground, meowing softly. The cat is domestic, with a calm demeanor. In the background, a singer is performing a country song, with a gentle, soothing melody.",
+  "word_count": 37,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

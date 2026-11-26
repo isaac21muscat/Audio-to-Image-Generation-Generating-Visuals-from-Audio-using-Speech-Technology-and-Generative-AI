@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0003_336792_hiphop.00067.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.288
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Crackle",
+    "Door",
+    "Fire"
+  ]
+}

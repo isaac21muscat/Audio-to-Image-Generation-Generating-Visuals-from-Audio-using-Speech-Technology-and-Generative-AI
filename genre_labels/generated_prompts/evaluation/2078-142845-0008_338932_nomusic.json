@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0008_338932_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a small, tidy kitchen, surrounded by wooden utensils and a large, clean dresser. She holds a large, sharp knife and a loaf of bread, with a few crumbs and a torn piece of paper on the counter nearby.",
+  "word_count": 42,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

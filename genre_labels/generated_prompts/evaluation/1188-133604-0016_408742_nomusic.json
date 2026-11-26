@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0016_408742_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A smiling baby sits in a cozy, dimly lit small room, surrounded by joyful laughter and giggles, amidst a quiet, music-free atmosphere.",
+  "word_count": 22,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

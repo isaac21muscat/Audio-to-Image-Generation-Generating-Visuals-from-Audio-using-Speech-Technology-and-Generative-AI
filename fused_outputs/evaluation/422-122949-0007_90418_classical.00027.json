@@ -1,0 +1,66 @@
+{
+  "source_file": "422-122949-0007_90418_classical.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "According to slave morality, therefore, the evil man arouses fear. According to Master morality, it is precisely the good man who arouses fear and seeks to arouse it, while the bad man is regarded as the despicable being.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Wild animals",
+      "Animal",
+      "Roar",
+      "Roaring cats (lions, tigers)"
+    ],
+    "detections": [
+      {
+        "label": "Wild animals",
+        "score": 0.3364
+      },
+      {
+        "label": "Animal",
+        "score": 0.2088
+      },
+      {
+        "label": "Roar",
+        "score": 0.1872
+      },
+      {
+        "label": "Roaring cats (lions, tigers)",
+        "score": 0.1461
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48158260186513263,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.43203312158584595,
+    "entropy": 1.8473433429083204,
+    "all_scores": {
+      "rock": 0.43203312158584595,
+      "country": 0.41249045729637146,
+      "classical": 0.061822205781936646,
+      "metal": 0.029199115931987762,
+      "blues": 0.024010436609387398,
+      "pop": 0.017839349806308746,
+      "disco": 0.008554019033908844,
+      "reggae": 0.005469121038913727,
+      "hiphop": 0.004495278932154179,
+      "jazz": 0.004086933098733425
+    }
+  }
+}

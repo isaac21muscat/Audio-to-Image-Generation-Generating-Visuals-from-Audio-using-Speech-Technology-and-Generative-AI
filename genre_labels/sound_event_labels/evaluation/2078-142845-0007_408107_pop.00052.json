@@ -1,0 +1,24 @@
+{
+  "source_file": "2078-142845-0007_408107_pop.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cough",
+      "score": 0.7549
+    },
+    {
+      "label": "Throat clearing",
+      "score": 0.4045
+    }
+  ],
+  "keywords": [
+    "Cough",
+    "Throat clearing"
+  ],
+  "reference": [
+    "Breathing",
+    "Cough"
+  ]
+}

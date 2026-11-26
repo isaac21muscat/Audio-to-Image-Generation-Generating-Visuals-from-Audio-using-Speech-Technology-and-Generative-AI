@@ -1,0 +1,14 @@
+{
+  "source_file": "6295-244435-0033_124720_rock.00046.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands near a sink, with a water tap in the background, as water trickles into a basin.",
+  "word_count": 19,
+  "clip_tokens": 25,
+  "fits_clip_limit": true
+}

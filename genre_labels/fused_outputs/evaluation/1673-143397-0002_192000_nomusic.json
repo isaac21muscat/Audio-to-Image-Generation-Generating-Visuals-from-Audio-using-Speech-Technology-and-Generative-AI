@@ -1,0 +1,39 @@
+{
+  "source_file": "1673-143397-0002_192000_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Such crimes would have deserved the animated version of the magistrate, but in this promiscuous outrage, the innocent were confronted with the guilty, and Alexandria was encouraged by the loss of a wealthy and industrious colony.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Applause",
+        "score": 0.6896
+      }
+    ],
+    "keywords": [
+      "Applause"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.009797954931855202,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

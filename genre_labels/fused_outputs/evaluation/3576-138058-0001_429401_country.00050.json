@@ -1,0 +1,50 @@
+{
+  "source_file": "3576-138058-0001_429401_country.00050.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But don't kio te, in this thoughts far more than hunger kept awake could not close an eye and Roamed in fancy to and fro through all sorts of places",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.1389
+      }
+    ],
+    "keywords": [
+      "Chink, clink"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4212021629015605,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.5720561146736145,
+    "entropy": 1.9549711616716001,
+    "all_scores": {
+      "disco": 0.5720561146736145,
+      "pop": 0.13935886323451996,
+      "rock": 0.11363980174064636,
+      "metal": 0.10624442994594574,
+      "hiphop": 0.037619698792696,
+      "reggae": 0.01292552798986435,
+      "country": 0.00724435318261385,
+      "classical": 0.00587712274864316,
+      "jazz": 0.00270365783944726,
+      "blues": 0.0023304412607103586
+    }
+  }
+}

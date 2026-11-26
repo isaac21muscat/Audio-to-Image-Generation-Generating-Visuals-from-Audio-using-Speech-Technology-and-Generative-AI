@@ -1,0 +1,20 @@
+{
+  "source_file": "5142-36377-0022.flac",
+  "model": "Whisper base",
+  "transcription": "I wish you good night. She laid her bony hands on the back of Mr. Metacross' invalid chair, cut him short in his farewell soluteation to me, and wheeled him out to his bed as if she were wheeling him out to his grave.",
+  "combined_file": "5142-36377-0022_198397_nomusic.wav",
+  "condition": "clean",
+  "reference": "I WISH YOU GOOD NIGHT SHE LAID HER BONY HANDS ON THE BACK OF MISTER MEADOWCROFT'S INVALID CHAIR CUT HIM SHORT IN HIS FAREWELL SALUTATION TO ME AND WHEELED HIM OUT TO HIS BED AS IF SHE WERE WHEELING HIM OUT TO HIS GRAVE",
+  "wer": 0.06666666666666667,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 45,
+  "utterance_id": "5142-36377-0022",
+  "speaker_id": "5142",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

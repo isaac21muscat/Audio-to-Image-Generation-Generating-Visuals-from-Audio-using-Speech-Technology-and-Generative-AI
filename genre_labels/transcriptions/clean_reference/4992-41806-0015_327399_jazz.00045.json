@@ -1,0 +1,20 @@
+{
+  "source_file": "4992-41806-0015.flac",
+  "model": "Whisper base",
+  "transcription": "Mrs. Harmon thought he sang too much and told her husband privately that if he was a Canary Bird she should want to keep a table cover of his ad most of the time, but he was immensely popular with the rest of his audience.",
+  "combined_file": "4992-41806-0015_327399_jazz.00045.wav",
+  "condition": "clean",
+  "reference": "MISSUS HARMON THOUGHT HE SANG TOO MUCH AND TOLD HER HUSBAND PRIVATELY THAT IF HE WAS A CANARY BIRD SHE SHOULD WANT TO KEEP A TABLE COVER OVER HIS HEAD MOST OF THE TIME BUT HE WAS IMMENSELY POPULAR WITH THE REST OF HIS AUDIENCE",
+  "wer": 0.044444444444444446,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 45,
+  "utterance_id": "4992-41806-0015",
+  "speaker_id": "4992",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

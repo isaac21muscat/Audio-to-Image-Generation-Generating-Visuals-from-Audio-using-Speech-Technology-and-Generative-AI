@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28240-0008.flac",
+  "model": "Whisper base",
+  "transcription": "A narrow channel formed a passage through the ridge of rocks that protected it from the open sea, and which, even in the roughest weather, would ensure the calmness of its waters.",
+  "combined_file": "5105-28240-0008_188089_classical.00036.wav",
+  "condition": "clean",
+  "reference": "A NARROW CHANNEL FORMED A PASSAGE THROUGH THE RIDGE OF ROCKS THAT PROTECTED IT FROM THE OPEN SEA AND WHICH EVEN IN THE ROUGHEST WEATHER WOULD ENSURE THE CALMNESS OF ITS WATERS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "5105-28240-0008",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

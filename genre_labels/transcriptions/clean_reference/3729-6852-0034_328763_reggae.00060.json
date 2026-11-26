@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0034.flac",
+  "model": "Whisper base",
+  "transcription": "Let a man run and everybody will run after him. The crowd will not stop unless the man is proved to be mad. But to prove it is indeed a difficult task. Because we have a crowd of men who, mad from their birth, are still considered wise.",
+  "combined_file": "3729-6852-0034_328763_reggae.00060.wav",
+  "condition": "clean",
+  "reference": "LET A MAN RUN AND EVERYBODY WILL RUN AFTER HIM THE CROWD WILL NOT STOP UNLESS THE MAN IS PROVED TO BE MAD BUT TO PROVE IT IS INDEED A DIFFICULT TASK BECAUSE WE HAVE A CROWD OF MEN WHO MAD FROM THEIR BIRTH ARE STILL CONSIDERED WISE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 48,
+  "reference_words": 48,
+  "utterance_id": "3729-6852-0034",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

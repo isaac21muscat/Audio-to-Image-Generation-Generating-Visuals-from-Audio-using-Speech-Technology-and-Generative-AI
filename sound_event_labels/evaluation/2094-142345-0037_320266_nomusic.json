@@ -1,0 +1,39 @@
+{
+  "source_file": "2094-142345-0037_320266_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Drip",
+      "score": 0.6999
+    },
+    {
+      "label": "Plop",
+      "score": 0.267
+    },
+    {
+      "label": "Water",
+      "score": 0.2161
+    },
+    {
+      "label": "Liquid",
+      "score": 0.1597
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.137
+    }
+  ],
+  "keywords": [
+    "Drip",
+    "Plop",
+    "Water",
+    "Liquid",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Liquid",
+    "Splash, splatter"
+  ]
+}

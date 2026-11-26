@@ -1,0 +1,14 @@
+{
+  "source_file": "422-122949-0026_411664_jazz.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene countryside setting with a dog standing in a lush green meadow, surrounded by wildflowers, with a distant rolling hill in the background, under a clear blue sky with a few puffy white clouds.",
+  "word_count": 35,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

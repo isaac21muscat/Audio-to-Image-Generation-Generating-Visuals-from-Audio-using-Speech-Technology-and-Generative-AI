@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-292519-0000.flac",
+  "model": "Whisper base",
+  "transcription": "Brighter than early dawns most brilliant dye are blown clear bands of color through the sky. That swirl and sweep and meet. To break and foam like rainbow veils upon a bubble's dome.",
+  "combined_file": "8555-292519-0000_394840_reggae.00049.wav",
+  "condition": "clean",
+  "reference": "BRIGHTER THAN EARLY DAWN'S MOST BRILLIANT DYE ARE BLOWN CLEAR BANDS OF COLOR THROUGH THE SKY THAT SWIRL AND SWEEP AND MEET TO BREAK AND FOAM LIKE RAINBOW VEILS UPON A BUBBLE'S DOME",
+  "wer": 0.05714285714285714,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 35,
+  "utterance_id": "8555-292519-0000",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

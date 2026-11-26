@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-93302-0005_380760_pop.00074.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene woman stands in a lush orchard, surrounded by dim, desolate winter weather, with a plain-faced traveler in the background, amidst the gentle tick of a clock.",
+  "word_count": 28,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

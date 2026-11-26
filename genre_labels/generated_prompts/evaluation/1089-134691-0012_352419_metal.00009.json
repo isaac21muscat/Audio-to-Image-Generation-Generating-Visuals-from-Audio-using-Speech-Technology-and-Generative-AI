@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134691-0012_352419_metal.00009.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lone figure stands beneath a rainy sky, surrounded by a pigeon or dove perched on a wet surface, with raindrops glistening on the ground.",
+  "word_count": 25,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,45 @@
+{
+  "source_file": "2300-131720-0017_337200_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Edison had installed his historic first great Central Station system in New York on the multiple arc system covered by his feeder and main invention, which resulted in a notable saving in the cost of conductors as against a straight two-wire system throughout of the tree kind.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Purr",
+      "Stomach rumble"
+    ],
+    "detections": [
+      {
+        "label": "Purr",
+        "score": 0.3772
+      },
+      {
+        "label": "Stomach rumble",
+        "score": 0.3185
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.006937359847749273,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "combined_file": "8224-274384-0012_253606_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8224-274384-0012.flac",
+    "ground_truth_transcription": "IF ANY STILL RETAINED RANCOR AGAINST HIM IN HIS PRESENT CONDITION THEY PASSED IN SILENCE WHILE HIS WELL WISHERS MORE GENEROUS THAN PRUDENT ACCOMPANIED HIS MARCH WITH TEARS WITH ACCLAMATIONS AND WITH PRAYERS FOR HIS SAFETY"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "253606.wav",
+    "ground_truth_labels": [
+      "Chatter",
+      "Engine",
+      "Ocean",
+      "Boat_and_Water_vehicle",
+      "Human_group_actions",
+      "Water",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/07rkbfh",
+      "/m/02mk9",
+      "/m/05kq4",
+      "/m/019jd",
+      "/t/dd00012",
+      "/m/0838f",
+      "/m/07yv9"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 18.73,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 26.715,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "source_file": "8230-279154-0010_416064_country.00076.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "We sometimes have images that are by no means peculiarly hidden, which yet we do not trust. For example, under the influence of fatigue, we may see a france face vividly and clearly, but horribly distorting.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1936
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4248906373977661,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.847195565700531,
+    "entropy": 0.9641180509157816,
+    "all_scores": {
+      "metal": 0.847195565700531,
+      "rock": 0.0815330371260643,
+      "classical": 0.015932995826005936,
+      "disco": 0.015287814661860466,
+      "hiphop": 0.011847440153360367,
+      "country": 0.011014487594366074,
+      "pop": 0.007961052469909191,
+      "blues": 0.0044936793856322765,
+      "reggae": 0.002731768414378166,
+      "jazz": 0.002002114662900567
+    }
+  }
+}

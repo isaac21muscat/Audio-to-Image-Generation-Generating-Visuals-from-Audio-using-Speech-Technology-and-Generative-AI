@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0004_168825_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a single figure, a person of indeterminate age and gender, standing with their back to the viewer, receiving lashes from an unseen hand, amidst a faint beep and the distant sound of a telephone dialing.",
+  "word_count": 41,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

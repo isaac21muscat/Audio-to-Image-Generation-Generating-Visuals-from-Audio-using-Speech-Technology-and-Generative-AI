@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0007_81179_metal.00009.wav",
+  "model": "Whisper base",
+  "transcription": "But in truth, Pearl was the one as well as the other, and only in consequence of that identity had Hester contrived so perfectly to represent the scarlet letter in her appearance.",
+  "combined_file": "1221-135767-0007_81179_metal.00009.wav",
+  "condition": "evaluation",
+  "reference": "BUT IN TRUTH PEARL WAS THE ONE AS WELL AS THE OTHER AND ONLY IN CONSEQUENCE OF THAT IDENTITY HAD HESTER CONTRIVED SO PERFECTLY TO REPRESENT THE SCARLET LETTER IN HER APPEARANCE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "1221-135767-0007",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

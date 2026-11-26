@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0010.flac",
+  "model": "Whisper base",
+  "transcription": "But the rashness of these concessions has encouraged a milder sentiment of those of the dosi, who taught not that Christ was a phantom, but that he was clothed with an impassable and incorruptible body.",
+  "combined_file": "1673-143396-0010_76732_metal.00030.wav",
+  "condition": "clean",
+  "reference": "BUT THE RASHNESS OF THESE CONCESSIONS HAS ENCOURAGED A MILDER SENTIMENT OF THOSE OF THE DOCETES WHO TAUGHT NOT THAT CHRIST WAS A PHANTOM BUT THAT HE WAS CLOTHED WITH AN IMPASSIBLE AND INCORRUPTIBLE BODY",
+  "wer": 0.05714285714285714,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 35,
+  "utterance_id": "1673-143396-0010",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

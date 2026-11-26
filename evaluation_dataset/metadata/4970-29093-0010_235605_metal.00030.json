@@ -1,0 +1,46 @@
+{
+  "combined_file": "4970-29093-0010_235605_metal.00030.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "4970-29093-0010.flac",
+    "ground_truth_transcription": "HE HAD NO FRIEND WISE ENOUGH TO TELL HIM TO STEP INTO THE DORKING CONVENTION THEN IN SESSION MAKE A SKETCH OF THE MEN AND WOMEN ON THE PLATFORM AND TAKE IT TO THE EDITOR OF THE DAILY GRAPEVINE AND SEE WHAT HE COULD GET A LINE FOR IT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "235605.wav",
+    "ground_truth_labels": [
+      "Chink_and_clink",
+      "Wood",
+      "Glass"
+    ],
+    "ground_truth_mids": [
+      "/m/07q7njn",
+      "/m/083vt",
+      "/m/039jq"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00030.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 7
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 14.3,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.204,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -2.989
+  }
+}

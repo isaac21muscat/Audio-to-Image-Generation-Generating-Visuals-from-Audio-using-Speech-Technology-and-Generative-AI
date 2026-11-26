@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0035.flac",
+  "model": "Whisper base",
+  "transcription": "She reflected how near she stood to the crisis, which was to determine whether she was to be blessed or unhappy forever, and racked by the intensity of her emotions, she suddenly changed color. Her head dropped and she fell forward in a swoon into the arms of the dismayed Estaphania.",
+  "combined_file": "5639-40744-0035_155513_nomusic.wav",
+  "condition": "clean",
+  "reference": "SHE REFLECTED HOW NEAR SHE STOOD TO THE CRISIS WHICH WAS TO DETERMINE WHETHER SHE WAS TO BE BLESSED OR UNHAPPY FOR EVER AND RACKED BY THE INTENSITY OF HER EMOTIONS SHE SUDDENLY CHANGED COLOUR HER HEAD DROPPED AND SHE FELL FORWARD IN A SWOON INTO THE ARMS OF THE DISMAYED ESTAFANIA",
+  "wer": 0.057692307692307696,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 52,
+  "utterance_id": "5639-40744-0035",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

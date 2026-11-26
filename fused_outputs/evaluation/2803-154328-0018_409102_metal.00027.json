@@ -1,0 +1,44 @@
+{
+  "source_file": "2803-154328-0018_409102_metal.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Their fingers are led, but still they worked down after a half an hour they had gone 3 feet deep. They perceived by the increased sharpness of the sounds that only a thin layer of earth prevented immediate communication.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.408063143491745,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.4449200928211212,
+    "entropy": 2.1971142306838165,
+    "all_scores": {
+      "metal": 0.4449200928211212,
+      "hiphop": 0.3082687556743622,
+      "blues": 0.08453668653964996,
+      "rock": 0.0461907684803009,
+      "country": 0.03545183688402176,
+      "reggae": 0.0192911047488451,
+      "disco": 0.018993547186255455,
+      "classical": 0.018732339143753052,
+      "jazz": 0.01345637533813715,
+      "pop": 0.010158499702811241
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "source_file": "6829-68771-0001_167507_country.00050.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crunch",
+      "score": 0.3193
+    }
+  ],
+  "keywords": [
+    "Crunch"
+  ],
+  "reference": [
+    "Chewing, mastication"
+  ]
+}

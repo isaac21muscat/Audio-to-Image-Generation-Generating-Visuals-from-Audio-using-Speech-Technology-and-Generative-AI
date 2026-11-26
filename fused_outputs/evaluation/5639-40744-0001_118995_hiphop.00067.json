@@ -1,0 +1,51 @@
+{
+  "source_file": "5639-40744-0001_118995_hiphop.00067.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Secure as he thought, and the careful administration of justice in that city, and the character of its well-disposed inhabitants. The good Hidalgo was far from thinking that any disaster could befall this family.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2062
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3777216672897339,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7710912227630615,
+    "entropy": 1.409865335462887,
+    "all_scores": {
+      "hiphop": 0.7710912227630615,
+      "reggae": 0.07241017371416092,
+      "blues": 0.04563189670443535,
+      "disco": 0.02555743232369423,
+      "metal": 0.02519942633807659,
+      "rock": 0.019437920302152634,
+      "country": 0.015712877735495567,
+      "jazz": 0.013162591494619846,
+      "pop": 0.006480890326201916,
+      "classical": 0.005315548740327358
+    }
+  }
+}

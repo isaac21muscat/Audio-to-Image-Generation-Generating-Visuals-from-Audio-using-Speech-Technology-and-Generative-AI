@@ -1,0 +1,48 @@
+{
+  "source_file": "5105-28241-0002_118077_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.8642
+    },
+    {
+      "label": "Engine starting",
+      "score": 0.8368
+    },
+    {
+      "label": "Car",
+      "score": 0.6387
+    },
+    {
+      "label": "Engine",
+      "score": 0.3613
+    },
+    {
+      "label": "Idling",
+      "score": 0.1693
+    },
+    {
+      "label": "Medium engine (mid frequency)",
+      "score": 0.1661
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Engine starting",
+    "Car",
+    "Engine",
+    "Idling",
+    "Medium engine (mid frequency)"
+  ],
+  "reference": [
+    "Car",
+    "Engine",
+    "Engine starting",
+    "Idling",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

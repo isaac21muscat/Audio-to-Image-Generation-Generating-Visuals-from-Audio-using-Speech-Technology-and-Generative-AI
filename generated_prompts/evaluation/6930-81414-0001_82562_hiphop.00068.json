@@ -1,0 +1,14 @@
+{
+  "source_file": "6930-81414-0001_82562_hiphop.00068.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dark alleyway scene unfolds, with a menacing figure, a cafer, standing tall, his black eyes shining, a gleaming knife held high. In the background, a person pours a drink, amidst a hiphop music backdrop, with a cityscape or urban environment in the distance.",
+  "word_count": 44,
+  "clip_tokens": 61,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,22 @@
+{
+  "source_file": "1993-147149-0028_264376_disco.00081.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crowd",
+      "score": 0.1032
+    }
+  ],
+  "keywords": [
+    "Crowd"
+  ],
+  "reference": [
+    "Breathing",
+    "Cheering",
+    "Crowd",
+    "Gasp",
+    "Laughter"
+  ]
+}

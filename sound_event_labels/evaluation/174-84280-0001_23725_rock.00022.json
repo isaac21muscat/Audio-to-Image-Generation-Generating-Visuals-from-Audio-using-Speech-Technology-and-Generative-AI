@@ -1,0 +1,36 @@
+{
+  "source_file": "174-84280-0001_23725_rock.00022.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sheep",
+      "score": 0.7032
+    },
+    {
+      "label": "Bleat",
+      "score": 0.6331
+    },
+    {
+      "label": "Animal",
+      "score": 0.1335
+    },
+    {
+      "label": "Goat",
+      "score": 0.1198
+    }
+  ],
+  "keywords": [
+    "Sheep",
+    "Bleat",
+    "Animal",
+    "Goat"
+  ],
+  "reference": [
+    "Animal",
+    "Chatter",
+    "Laughter",
+    "Livestock, farm animals, working animals"
+  ]
+}

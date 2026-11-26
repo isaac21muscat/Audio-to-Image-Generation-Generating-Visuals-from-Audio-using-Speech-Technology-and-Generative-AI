@@ -1,0 +1,14 @@
+{
+  "source_file": "6319-275224-0006_426333_hiphop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene garden scene unfolds, with a large white lily standing tall against a rustic wooden stake, as a skateboarder glides by in the distance, set against a warm, hazy sky.",
+  "word_count": 31,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

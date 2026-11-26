@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274381-0015_133829_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a partially open drawer, a closed door, and a sliding door in the background, with a faint, unidentifiable object making a \"thunk\" sound on a nearby surface.",
+  "word_count": 33,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

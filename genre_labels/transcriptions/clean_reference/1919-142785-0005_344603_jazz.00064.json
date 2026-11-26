@@ -1,0 +1,20 @@
+{
+  "source_file": "1919-142785-0005.flac",
+  "model": "Whisper base",
+  "transcription": "Mode. Pair and slice the cucumbers as for the table. Sprinkle well with salt and let them remain for 24 hours. Strain off the liquor, pack in jars, a thick layer of cucumbers and salt alternately. Tie down closely and when wanted for use take out the quantity required.",
+  "combined_file": "1919-142785-0005_344603_jazz.00064.wav",
+  "condition": "clean",
+  "reference": "MODE PARE AND SLICE THE CUCUMBERS AS FOR THE TABLE SPRINKLE WELL WITH SALT AND LET THEM REMAIN FOR TWENTY FOUR HOURS STRAIN OFF THE LIQUOR PACK IN JARS A THICK LAYER OF CUCUMBERS AND SALT ALTERNATELY TIE DOWN CLOSELY AND WHEN WANTED FOR USE TAKE OUT THE QUANTITY REQUIRED",
+  "wer": 0.02040816326530612,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 48,
+  "reference_words": 49,
+  "utterance_id": "1919-142785-0005",
+  "speaker_id": "1919",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

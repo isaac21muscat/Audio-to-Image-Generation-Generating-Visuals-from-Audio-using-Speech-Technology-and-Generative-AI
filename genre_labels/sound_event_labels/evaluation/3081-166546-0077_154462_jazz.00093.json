@@ -1,0 +1,37 @@
+{
+  "source_file": "3081-166546-0077_154462_jazz.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Helicopter",
+      "score": 0.3542
+    },
+    {
+      "label": "Drill",
+      "score": 0.1506
+    },
+    {
+      "label": "Power tool",
+      "score": 0.104
+    },
+    {
+      "label": "Aircraft",
+      "score": 0.1037
+    }
+  ],
+  "keywords": [
+    "Helicopter",
+    "Drill",
+    "Power tool",
+    "Aircraft"
+  ],
+  "reference": [
+    "Animal",
+    "Buzz",
+    "Engine",
+    "Insect",
+    "Wild animals"
+  ]
+}

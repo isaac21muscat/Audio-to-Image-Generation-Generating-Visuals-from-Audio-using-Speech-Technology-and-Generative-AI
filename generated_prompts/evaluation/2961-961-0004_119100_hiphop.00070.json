@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-961-0004_119100_hiphop.00070.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A wise old man sits in a quiet, dimly lit room, surrounded by the gentle sounds of a person rubbing and sanding, with a faint reggae melody playing softly in the background.",
+  "word_count": 32,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

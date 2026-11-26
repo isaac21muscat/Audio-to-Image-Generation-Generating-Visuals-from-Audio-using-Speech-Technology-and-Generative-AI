@@ -1,0 +1,45 @@
+{
+  "source_file": "8224-274381-0001_395239_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Among other persons of distinction who united themselves to him was Lord Napier of Merchiston, son of the famous inventor of the logarithms, the person to whom the title of a great man is more justly due than to any other whom his country ever produced.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Typing",
+      "Computer keyboard"
+    ],
+    "detections": [
+      {
+        "label": "Typing",
+        "score": 0.8948
+      },
+      {
+        "label": "Computer keyboard",
+        "score": 0.8298
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.008808075916022062,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

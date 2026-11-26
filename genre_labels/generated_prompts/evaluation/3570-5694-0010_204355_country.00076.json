@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0010_204355_country.00076.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, worn armchair sits in the center, surrounded by stacks of dusty books and papers. A faint, antique desk lamp casts a warm glow on the cluttered workspace.",
+  "word_count": 35,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

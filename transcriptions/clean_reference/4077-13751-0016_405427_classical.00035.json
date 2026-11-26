@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0016.flac",
+  "model": "Whisper base",
+  "transcription": "Be it said to the honor of some of the officers entrusted with a terrible commission, that when they learned its true significance, they resigned their authority rather than have anything to do with what they designated a cold-blooded butchery.",
+  "combined_file": "4077-13751-0016_405427_classical.00035.wav",
+  "condition": "clean",
+  "reference": "BE IT SAID TO THE HONOR OF SOME OF THE OFFICERS ENTRUSTED WITH THE TERRIBLE COMMISSION THAT WHEN THEY LEARNED ITS TRUE SIGNIFICANCE THEY RESIGNED THEIR AUTHORITY RATHER THAN HAVE ANYTHING TO DO WITH WHAT THEY DESIGNATED A COLD BLOODED BUTCHERY",
+  "wer": 0.024390243902439025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 41,
+  "utterance_id": "4077-13751-0016",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,51 @@
+{
+  "source_file": "1673-143397-0011_275471_classical.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Nistorius, who depended on the near approach of his Eastern friends, persisted, like his predecessor Chrysostom, to disclaim the jurisdiction and to disobey the summons of his enemies. They hastened his trial, and his accuser presided in the sea of judgment.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.1816
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.46313565969467163,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.4944135546684265,
+    "entropy": 2.017280899303766,
+    "all_scores": {
+      "reggae": 0.4944135546684265,
+      "hiphop": 0.25954529643058777,
+      "blues": 0.1200808510184288,
+      "disco": 0.06369104981422424,
+      "rock": 0.020447341725230217,
+      "jazz": 0.017650656402111053,
+      "country": 0.012118274345993996,
+      "pop": 0.0051623559556901455,
+      "metal": 0.0047509209252893925,
+      "classical": 0.0021396633237600327
+    }
+  }
+}

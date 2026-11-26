@@ -1,0 +1,66 @@
+{
+  "source_file": "2803-154328-0015_23299_reggae.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Wilson and Obernette joined their companions and all united to dig through the wall. John was the dagger, the others were stung taking from the ground, or was her nail while while Warrattie stretched along the ground, watched the native guard for a credit of the matty.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Stir",
+      "Dishes, pots, and pans",
+      "Cutlery, silverware",
+      "Sizzle"
+    ],
+    "detections": [
+      {
+        "label": "Stir",
+        "score": 0.5495
+      },
+      {
+        "label": "Dishes, pots, and pans",
+        "score": 0.4069
+      },
+      {
+        "label": "Cutlery, silverware",
+        "score": 0.3836
+      },
+      {
+        "label": "Sizzle",
+        "score": 0.1104
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3259497086207072,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.5017780661582947,
+    "entropy": 1.8654492136517802,
+    "all_scores": {
+      "blues": 0.5017780661582947,
+      "reggae": 0.31132370233535767,
+      "hiphop": 0.10357526689767838,
+      "country": 0.023243168368935585,
+      "rock": 0.018754547461867332,
+      "disco": 0.01727381907403469,
+      "jazz": 0.013972610235214233,
+      "metal": 0.0045862658880651,
+      "pop": 0.0029363762587308884,
+      "classical": 0.002556228544563055
+    }
+  }
+}

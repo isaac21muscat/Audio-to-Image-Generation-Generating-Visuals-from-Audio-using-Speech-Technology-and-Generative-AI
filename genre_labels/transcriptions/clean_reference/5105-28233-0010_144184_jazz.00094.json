@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28233-0010.flac",
+  "model": "Whisper base",
+  "transcription": "A mic is master, he made no pretension to any gift of poetic power, but his inexhaustible memory made him a living encyclopedia, and for his stock of anecdotes and troopers' tales he was matchless.",
+  "combined_file": "5105-28233-0010_144184_jazz.00094.wav",
+  "condition": "clean",
+  "reference": "UNLIKE HIS MASTER HE MADE NO PRETENSION TO ANY GIFT OF POETIC POWER BUT HIS INEXHAUSTIBLE MEMORY MADE HIM A LIVING ENCYCLOPAEDIA AND FOR HIS STOCK OF ANECDOTES AND TROOPER'S TALES HE WAS MATCHLESS",
+  "wer": 0.14285714285714285,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 31,
+  "reference_words": 35,
+  "utterance_id": "5105-28233-0010",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

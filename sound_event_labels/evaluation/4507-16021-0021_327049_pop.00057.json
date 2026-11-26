@@ -1,0 +1,42 @@
+{
+  "source_file": "4507-16021-0021_327049_pop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Car",
+      "score": 0.4853
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.4437
+    },
+    {
+      "label": "Tire squeal",
+      "score": 0.2784
+    },
+    {
+      "label": "Blender",
+      "score": 0.2604
+    },
+    {
+      "label": "Race car, auto racing",
+      "score": 0.2153
+    }
+  ],
+  "keywords": [
+    "Car",
+    "Vehicle",
+    "Tire squeal",
+    "Blender",
+    "Race car, auto racing"
+  ],
+  "reference": [
+    "Accelerating, revving, vroom",
+    "Car",
+    "Engine",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "8455-210777-0027_127725_reggae.00007.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene English countryside setting with a small, rustic farm in the distance, surrounded by lush greenery and a tranquil atmosphere, with a lone figure standing in the foreground, reading a book.",
+  "word_count": 32,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,38 @@
+{
+  "source_file": "3853-163249-0018_368798_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Snicker",
+      "score": 0.605
+    },
+    {
+      "label": "Laughter",
+      "score": 0.4812
+    },
+    {
+      "label": "Baby laughter",
+      "score": 0.3299
+    },
+    {
+      "label": "Chuckle, chortle",
+      "score": 0.2261
+    },
+    {
+      "label": "Belly laugh",
+      "score": 0.1593
+    }
+  ],
+  "keywords": [
+    "Snicker",
+    "Laughter",
+    "Baby laughter",
+    "Chuckle, chortle",
+    "Belly laugh"
+  ],
+  "reference": [
+    "Laughter"
+  ]
+}

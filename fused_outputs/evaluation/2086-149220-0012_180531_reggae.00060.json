@@ -1,0 +1,56 @@
+{
+  "source_file": "2086-149220-0012_180531_reggae.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The chicken crept through the pales of the coop and ran with some show of liveliness to her feet While Shantikler and the ladies of this household regarded her with queer side-long glances and then croaked one to another as It's communicating their sage opinions of her character",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Fireworks",
+      "Firecracker"
+    ],
+    "detections": [
+      {
+        "label": "Fireworks",
+        "score": 0.4382
+      },
+      {
+        "label": "Firecracker",
+        "score": 0.3297
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48152267932891846,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.44282788038253784,
+    "entropy": 2.192929141334918,
+    "all_scores": {
+      "hiphop": 0.44282788038253784,
+      "reggae": 0.25347650051116943,
+      "blues": 0.15363100171089172,
+      "country": 0.05597991496324539,
+      "rock": 0.0380769707262516,
+      "disco": 0.0267301257699728,
+      "jazz": 0.011739319190382957,
+      "metal": 0.008930387906730175,
+      "pop": 0.005260381381958723,
+      "classical": 0.003347533755004406
+    }
+  }
+}

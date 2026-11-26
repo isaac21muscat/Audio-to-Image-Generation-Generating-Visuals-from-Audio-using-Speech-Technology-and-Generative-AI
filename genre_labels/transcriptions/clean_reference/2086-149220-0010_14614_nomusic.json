@@ -1,0 +1,20 @@
+{
+  "source_file": "2086-149220-0010.flac",
+  "model": "Whisper base",
+  "transcription": "They kept themselves alive unquestionably and laid now and then an egg and hatched at chicken, not for any pleasure of their own, but that the world might not absolutely lose what had once been so admirable a breed of fowls.",
+  "combined_file": "2086-149220-0010_14614_nomusic.wav",
+  "condition": "clean",
+  "reference": "THEY KEPT THEMSELVES ALIVE UNQUESTIONABLY AND LAID NOW AND THEN AN EGG AND HATCHED A CHICKEN NOT FOR ANY PLEASURE OF THEIR OWN BUT THAT THE WORLD MIGHT NOT ABSOLUTELY LOSE WHAT HAD ONCE BEEN SO ADMIRABLE A BREED OF FOWLS",
+  "wer": 0.024390243902439025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 41,
+  "utterance_id": "2086-149220-0010",
+  "speaker_id": "2086",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

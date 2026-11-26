@@ -1,0 +1,43 @@
+{
+  "source_file": "84-121123-0002_144902_reggae.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "At this moment, the whole soul of the old man seemed centered in his eyes which became bloodshot. The veins of the throat swelled. His cheeks and temples became purple as though he was struck with epilepsy. Nothing was wanting to complete this but the utterance of a cry.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4980650246143341,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.5814979672431946,
+    "entropy": 1.4379878491530471,
+    "all_scores": {
+      "reggae": 0.5814979672431946,
+      "hiphop": 0.3416137099266052,
+      "disco": 0.03893332928419113,
+      "blues": 0.014950514771044254,
+      "jazz": 0.006615879479795694,
+      "rock": 0.00609006080776453,
+      "country": 0.0031147401314228773,
+      "metal": 0.002825321163982153,
+      "pop": 0.002814479637891054,
+      "classical": 0.0015439713606610894
+    }
+  }
+}

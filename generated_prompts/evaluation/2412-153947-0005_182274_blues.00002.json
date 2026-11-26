@@ -1,0 +1,14 @@
+{
+  "source_file": "2412-153947-0005_182274_blues.00002.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, possibly abandoned, outdoor setting with a lone figure, likely a male, sitting on a bench or steps, surrounded by a cityscape or urban environment, with a faint, distant sound of a gunshot or artillery fire echoing in the background.",
+  "word_count": 42,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

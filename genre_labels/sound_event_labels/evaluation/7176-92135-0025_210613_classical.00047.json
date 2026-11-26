@@ -1,0 +1,23 @@
+{
+  "source_file": "7176-92135-0025_210613_classical.00047.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Artillery fire",
+      "score": 0.1949
+    },
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.127
+    }
+  ],
+  "keywords": [
+    "Artillery fire",
+    "Gunshot, gunfire"
+  ],
+  "reference": [
+    "Explosion"
+  ]
+}

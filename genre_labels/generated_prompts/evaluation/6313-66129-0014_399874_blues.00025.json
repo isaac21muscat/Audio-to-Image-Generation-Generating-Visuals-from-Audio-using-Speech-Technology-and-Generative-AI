@@ -1,0 +1,14 @@
+{
+  "source_file": "6313-66129-0014_399874_blues.00025.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A campfire gathering at sunset, with a lone figure, Sacy, standing near his tent, surrounded by trees in a serene wilderness setting, under a starry night sky.",
+  "word_count": 27,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

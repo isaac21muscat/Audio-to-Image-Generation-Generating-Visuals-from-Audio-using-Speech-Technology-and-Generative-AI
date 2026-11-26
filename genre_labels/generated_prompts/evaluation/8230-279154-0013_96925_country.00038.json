@@ -1,0 +1,14 @@
+{
+  "source_file": "8230-279154-0013_96925_country.00038.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by a well-known face, with a typewriter on a desk in the foreground, and a faintly visible rock music band on a stage in the background.",
+  "word_count": 34,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

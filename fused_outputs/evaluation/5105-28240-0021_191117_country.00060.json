@@ -1,0 +1,61 @@
+{
+  "source_file": "5105-28240-0021_191117_country.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Before starting, it was indispensable that the engine of the Dobrinas should be repaired. To sail under canvas only wood in contrary winds and rough seas be both tedious and difficult.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Car",
+      "Basketball bounce"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1632
+      },
+      {
+        "label": "Car",
+        "score": 0.1135
+      },
+      {
+        "label": "Basketball bounce",
+        "score": 0.1017
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4105919599533081,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5949705839157104,
+    "entropy": 1.5611721976969035,
+    "all_scores": {
+      "country": 0.5949705839157104,
+      "rock": 0.306519091129303,
+      "classical": 0.02845533937215805,
+      "metal": 0.01859562285244465,
+      "pop": 0.01655309647321701,
+      "blues": 0.01506137102842331,
+      "disco": 0.0067511675879359245,
+      "reggae": 0.005367135629057884,
+      "hiphop": 0.0051794531755149364,
+      "jazz": 0.0025471521075814962
+    }
+  }
+}

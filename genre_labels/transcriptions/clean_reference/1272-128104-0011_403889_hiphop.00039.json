@@ -1,0 +1,20 @@
+{
+  "source_file": "1272-128104-0011.flac",
+  "model": "Whisper base",
+  "transcription": "In fact, he is quite severe on Mr. Ruskin for not recognizing that a picture should denote the frailty of man, and remarks with pleasing courtesy and felicitous grace that many phases of feeling.",
+  "combined_file": "1272-128104-0011_403889_hiphop.00039.wav",
+  "condition": "clean",
+  "reference": "IN FACT HE IS QUITE SEVERE ON MISTER RUSKIN FOR NOT RECOGNISING THAT A PICTURE SHOULD DENOTE THE FRAILTY OF MAN AND REMARKS WITH PLEASING COURTESY AND FELICITOUS GRACE THAT MANY PHASES OF FEELING",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 34,
+  "utterance_id": "1272-128104-0011",
+  "speaker_id": "1272",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

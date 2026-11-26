@@ -1,0 +1,20 @@
+{
+  "source_file": "908-31957-0022.flac",
+  "model": "Whisper base",
+  "transcription": "Then I, long tried by natural eels, received the comfort fast, while budding, at thy sight my pilgrim's staff gave out green leaves with morning dues, imperiled.",
+  "combined_file": "908-31957-0022_181904_blues.00082.wav",
+  "condition": "clean",
+  "reference": "THEN I LONG TRIED BY NATURAL ILLS RECEIVED THE COMFORT FAST WHILE BUDDING AT THY SIGHT MY PILGRIM'S STAFF GAVE OUT GREEN LEAVES WITH MORNING DEWS IMPEARLED",
+  "wer": 0.10714285714285714,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 28,
+  "utterance_id": "908-31957-0022",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

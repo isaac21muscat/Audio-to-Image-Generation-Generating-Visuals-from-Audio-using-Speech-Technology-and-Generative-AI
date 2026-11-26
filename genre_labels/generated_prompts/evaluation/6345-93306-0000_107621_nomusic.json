@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-93306-0000_107621_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a housemaid at the window, a house opposite, and two babies next door, amidst a scene of chaos with a machine gun, a jackhammer, and a gunshot in the background, set against a backdrop of a hiphop music scene with a cityscape.",
+  "word_count": 48,
+  "clip_tokens": 61,
+  "fits_clip_limit": true
+}

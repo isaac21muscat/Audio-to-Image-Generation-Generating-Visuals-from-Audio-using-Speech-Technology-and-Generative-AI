@@ -1,0 +1,66 @@
+{
+  "source_file": "5338-24615-0006_64459_jazz.00096.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was one of those effects which a painter loves to represent and mingled well with the struggling line Which found its way between the bowels of the shady arc that bolted the broad green alley",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Thunder",
+      "Thunderstorm",
+      "Rain",
+      "Rain on surface"
+    ],
+    "detections": [
+      {
+        "label": "Thunder",
+        "score": 0.6467
+      },
+      {
+        "label": "Thunderstorm",
+        "score": 0.4639
+      },
+      {
+        "label": "Rain",
+        "score": 0.2939
+      },
+      {
+        "label": "Rain on surface",
+        "score": 0.1301
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3145490487416585,
+    "music_detected": true,
+    "top_genre": "jazz",
+    "raw_top_genre": "jazz",
+    "confidence": 0.9290966391563416,
+    "entropy": 0.5590247840264597,
+    "all_scores": {
+      "jazz": 0.9290966391563416,
+      "classical": 0.0231837946921587,
+      "pop": 0.012732526287436485,
+      "blues": 0.011441878043115139,
+      "reggae": 0.009913180023431778,
+      "hiphop": 0.004241778049618006,
+      "disco": 0.003383382223546505,
+      "rock": 0.0025735623203217983,
+      "country": 0.0022764019668102264,
+      "metal": 0.0011568065965548158
+    }
+  }
+}

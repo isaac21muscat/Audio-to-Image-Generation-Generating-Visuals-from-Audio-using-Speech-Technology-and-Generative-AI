@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0002_232357_rock.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest scene unfolds, with a small cottage in the distance, surrounded by lush greenery and wild strawberries. A gentle stream runs through the woods, and rain falls from the sky, with raindrops glistening on the forest floor.",
+  "word_count": 39,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

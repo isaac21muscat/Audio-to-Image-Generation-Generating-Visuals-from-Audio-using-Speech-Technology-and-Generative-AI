@@ -1,0 +1,35 @@
+{
+  "source_file": "672-122797-0067_232257_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tick",
+      "score": 0.1595
+    },
+    {
+      "label": "Clock",
+      "score": 0.1411
+    },
+    {
+      "label": "Camera",
+      "score": 0.1095
+    },
+    {
+      "label": "Tick-tock",
+      "score": 0.1079
+    }
+  ],
+  "keywords": [
+    "Tick",
+    "Clock",
+    "Camera",
+    "Tick-tock"
+  ],
+  "reference": [
+    "Clock",
+    "Mechanisms",
+    "Tick-tock"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "8230-279154-0010.flac",
+  "model": "Whisper base",
+  "transcription": "We sometimes have images that are by no means peculiarly vague, which yet we do not trust. For example, under the influence of fatigue, we may see a france face vividly and clearly, but horribly distorted.",
+  "combined_file": "8230-279154-0010_416064_country.00076.wav",
+  "condition": "clean",
+  "reference": "WE SOMETIMES HAVE IMAGES THAT ARE BY NO MEANS PECULIARLY VAGUE WHICH YET WE DO NOT TRUST FOR EXAMPLE UNDER THE INFLUENCE OF FATIGUE WE MAY SEE A FRIEND'S FACE VIVIDLY AND CLEARLY BUT HORRIBLY DISTORTED",
+  "wer": 0.05405405405405406,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "8230-279154-0010",
+  "speaker_id": "8230",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

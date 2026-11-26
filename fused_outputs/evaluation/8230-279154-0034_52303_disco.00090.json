@@ -1,0 +1,56 @@
+{
+  "source_file": "8230-279154-0034_52303_disco.00090.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Whenever the sense of familiarity occurs without a definite option, it leaves us to search the environment until we are satisfied that we have found the appropriate option, which leads us to the judgment. This is familiar.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.3556
+      },
+      {
+        "label": "Car",
+        "score": 0.2079
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5313466389973959,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.37312594056129456,
+    "entropy": 2.3274760242673147,
+    "all_scores": {
+      "rock": 0.37312594056129456,
+      "metal": 0.3346778154373169,
+      "country": 0.08502925932407379,
+      "blues": 0.0790325328707695,
+      "disco": 0.04706842824816704,
+      "hiphop": 0.029344497248530388,
+      "pop": 0.018744545057415962,
+      "classical": 0.013979118317365646,
+      "reggae": 0.012761155143380165,
+      "jazz": 0.006236746441572905
+    }
+  }
+}

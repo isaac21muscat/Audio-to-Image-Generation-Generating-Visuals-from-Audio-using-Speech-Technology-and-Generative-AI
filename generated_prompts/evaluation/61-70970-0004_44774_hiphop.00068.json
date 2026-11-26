@@ -1,0 +1,14 @@
+{
+  "source_file": "61-70970-0004_44774_hiphop.00068.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a Dutch landscape, wearing shades, with a vehicle or car in the background, under a brave and sunny sky.",
+  "word_count": 23,
+  "clip_tokens": 29,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0033_341043_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a kitchen, surrounded by sliced bread, with a butter knife in hand, near a counter with a fat liquid pool.",
+  "word_count": 24,
+  "clip_tokens": 30,
+  "fits_clip_limit": true
+}

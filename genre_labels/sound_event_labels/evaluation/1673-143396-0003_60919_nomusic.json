@@ -1,0 +1,40 @@
+{
+  "source_file": "1673-143396-0003_60919_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Slosh",
+      "score": 0.256
+    },
+    {
+      "label": "Water",
+      "score": 0.167
+    },
+    {
+      "label": "Liquid",
+      "score": 0.159
+    },
+    {
+      "label": "Drip",
+      "score": 0.1453
+    },
+    {
+      "label": "Splash, splatter",
+      "score": 0.1391
+    }
+  ],
+  "keywords": [
+    "Slosh",
+    "Water",
+    "Liquid",
+    "Drip",
+    "Splash, splatter"
+  ],
+  "reference": [
+    "Liquid",
+    "Splash, splatter",
+    "Water"
+  ]
+}

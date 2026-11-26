@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0004.flac",
+  "model": "Whisper base",
+  "transcription": "We have spoken of Pearl's rich and luxuriant beauty, a beauty that's shown with deep and vivid tints, a bright complexion, eyes possessing intensity both of depth and glow, and hair already of a deep glossy brown, and which in after years would be nearly akin to black.",
+  "combined_file": "1221-135767-0004_328814_rock.00005.wav",
+  "condition": "clean",
+  "reference": "WE HAVE SPOKEN OF PEARL'S RICH AND LUXURIANT BEAUTY A BEAUTY THAT SHONE WITH DEEP AND VIVID TINTS A BRIGHT COMPLEXION EYES POSSESSING INTENSITY BOTH OF DEPTH AND GLOW AND HAIR ALREADY OF A DEEP GLOSSY BROWN AND WHICH IN AFTER YEARS WOULD BE NEARLY AKIN TO BLACK",
+  "wer": 0.04081632653061224,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 48,
+  "reference_words": 49,
+  "utterance_id": "1221-135767-0004",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0017.flac",
+  "model": "Whisper base",
+  "transcription": "The boys bless their brave hearts, have done nobly, but older men are needed now. We cannot sacrifice all the gallant lads, and we who have more to lose than they must take our turn and try to do as well.",
+  "combined_file": "3853-163249-0017_352631_country.00039.wav",
+  "condition": "clean",
+  "reference": "THE BOYS BLESS THEIR BRAVE HEARTS HAVE DONE NOBLY BUT OLDER MEN ARE NEEDED NOW WE CANNOT SACRIFICE ALL THE GALLANT LADS AND WE WHO HAVE MORE TO LOSE THAN THEY MUST TAKE OUR TURN AND TRY TO DO AS WELL",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 41,
+  "utterance_id": "3853-163249-0017",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

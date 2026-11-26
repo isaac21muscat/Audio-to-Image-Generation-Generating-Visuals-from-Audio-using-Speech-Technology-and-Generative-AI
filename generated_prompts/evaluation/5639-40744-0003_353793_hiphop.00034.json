@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0003_353793_hiphop.00034.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic cabin setting with a lone figure, likely a man, sitting at a wooden table, surrounded by the faint sounds of clinking glasses and a distant, hiphop-inspired melody, with a faint hint of a cityscape in the background.",
+  "word_count": 41,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

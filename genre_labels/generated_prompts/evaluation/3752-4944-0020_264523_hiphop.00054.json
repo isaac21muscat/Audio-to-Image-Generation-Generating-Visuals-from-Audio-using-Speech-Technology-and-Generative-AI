@@ -1,0 +1,14 @@
+{
+  "source_file": "3752-4944-0020_264523_hiphop.00054.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, smoke-filled room with a man sitting on a worn couch, snoring softly, a half-empty glass of brandy on a nearby table, and a clay pipe on the floor beside him. In the background, a faint image of a dog is visible, and a faint sound of burping echoes through the air.",
+  "word_count": 54,
+  "clip_tokens": 70,
+  "fits_clip_limit": true
+}

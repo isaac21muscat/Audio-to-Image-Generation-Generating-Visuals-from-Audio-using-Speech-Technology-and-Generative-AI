@@ -1,0 +1,43 @@
+{
+  "source_file": "422-122949-0006_96147_rock.00080.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Here is the seat of the origin of the famous antithesis good and evil. Power and dangerousness are assumed to reside in the evil, a certain redfulness subtlety and strength, which do not admit it being despised.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4698438147703807,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.447810560464859,
+    "entropy": 1.7532235033422547,
+    "all_scores": {
+      "rock": 0.447810560464859,
+      "country": 0.4298899471759796,
+      "metal": 0.029612163081765175,
+      "blues": 0.024206144735217094,
+      "pop": 0.01827324368059635,
+      "classical": 0.01693747378885746,
+      "disco": 0.012274924665689468,
+      "reggae": 0.009109617210924625,
+      "hiphop": 0.009033267386257648,
+      "jazz": 0.0028526950627565384
+    }
+  }
+}

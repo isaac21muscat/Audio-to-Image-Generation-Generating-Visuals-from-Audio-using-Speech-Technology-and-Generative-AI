@@ -1,0 +1,20 @@
+{
+  "source_file": "1580-141083-0029_382736_rock.00032.wav",
+  "model": "Whisper base",
+  "transcription": "He was in the midst of that when your return caused him to make a very hurried retreat. Very hurried, since he had not time to replace the papers which would tell you that he had been there.",
+  "combined_file": "1580-141083-0029_382736_rock.00032.wav",
+  "condition": "evaluation",
+  "reference": "HE WAS IN THE MIDST OF THAT WHEN YOUR RETURN CAUSED HIM TO MAKE A VERY HURRIED RETREAT VERY HURRIED SINCE HE HAD NOT TIME TO REPLACE THE PAPERS WHICH WOULD TELL YOU THAT HE HAD BEEN THERE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 38,
+  "utterance_id": "1580-141083-0029",
+  "speaker_id": "1580",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0047.flac",
+  "model": "Whisper base",
+  "transcription": "When we take into account that the Arabians are fond of lizards and locusts as articles of food, their cuisine altogether is scarcely attempting one.",
+  "combined_file": "2078-142845-0047_376503_rock.00093.wav",
+  "condition": "clean",
+  "reference": "WHEN WE TAKE INTO ACCOUNT THAT THE ARABIANS ARE FOND OF LIZARDS AND LOCUSTS AS ARTICLES OF FOOD THEIR CUISINE ALTOGETHER IS SCARCELY A TEMPTING ONE",
+  "wer": 0.07692307692307693,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 26,
+  "utterance_id": "2078-142845-0047",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

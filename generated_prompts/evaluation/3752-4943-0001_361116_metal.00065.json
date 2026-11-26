@@ -1,0 +1,14 @@
+{
+  "source_file": "3752-4943-0001_361116_metal.00065.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, industrial-style cellblock with a solitary figure, Rufus Dawes, walking down a long corridor, set against a backdrop of a cityscape at dusk, with a faint, hazy outline of a city in the background.",
+  "word_count": 36,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

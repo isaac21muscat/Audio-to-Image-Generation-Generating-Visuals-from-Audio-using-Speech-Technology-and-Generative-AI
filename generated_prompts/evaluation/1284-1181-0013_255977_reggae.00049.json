@@ -1,0 +1,14 @@
+{
+  "source_file": "1284-1181-0013_255977_reggae.00049.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic dish sits on a worn wooden table, with a small, ornate box and a steaming bowl nearby. A nervous, elderly man with a kind face stands beside the table, looking uneasy. In the background, a distant vehicle drives by, its headlights casting a faint glow.",
+  "word_count": 49,
+  "clip_tokens": 63,
+  "fits_clip_limit": true
+}

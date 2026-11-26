@@ -1,0 +1,20 @@
+{
+  "source_file": "5683-32866-0009.flac",
+  "model": "Whisper base",
+  "transcription": "I don't know and can't say how you find gentlemen to find wickedness. Only as an obscure female, I speak according to my lights, and he is generally thought the wickedest man in this county.",
+  "combined_file": "5683-32866-0009_71523_nomusic.wav",
+  "condition": "clean",
+  "reference": "I DON'T KNOW AND CAN'T SAY HOW YOU FINE GENTLEMEN DEFINE WICKEDNESS ONLY AS AN OBSCURE FEMALE I SPEAK ACCORDING TO MY LIGHTS AND HE IS GENERALLY THOUGHT THE WICKEDEST MAN IN THIS COUNTY",
+  "wer": 0.08333333333333333,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "5683-32866-0009",
+  "speaker_id": "5683",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

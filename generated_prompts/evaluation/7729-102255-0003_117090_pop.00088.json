@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0003_117090_pop.00088.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a distant state line, a 2000 border-ruffian reserve in the background, and a subtle reggae vibe.",
+  "word_count": 20,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

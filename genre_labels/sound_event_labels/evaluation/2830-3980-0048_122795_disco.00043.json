@@ -1,0 +1,34 @@
+{
+  "source_file": "2830-3980-0048_122795_disco.00043.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.37
+    },
+    {
+      "label": "Outside, urban or manmade",
+      "score": 0.1275
+    },
+    {
+      "label": "Run",
+      "score": 0.1208
+    },
+    {
+      "label": "Car",
+      "score": 0.1141
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Outside, urban or manmade",
+    "Run",
+    "Car"
+  ],
+  "reference": [
+    "Rain",
+    "Water"
+  ]
+}

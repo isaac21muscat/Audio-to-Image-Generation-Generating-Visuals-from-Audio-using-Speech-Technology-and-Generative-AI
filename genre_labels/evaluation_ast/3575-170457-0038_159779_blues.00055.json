@@ -1,0 +1,32 @@
+{
+  "source_file": "3575-170457-0038_159779_blues.00055.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "uncertain",
+  "music_presence": 0.37284865975379944,
+  "music_detected": true,
+  "top_genre": null,
+  "raw_top_genre": "blues",
+  "confidence": 0.2605620380651766,
+  "entropy": 2.7737003974873855,
+  "all_scores": {
+    "blues": 0.2605620380651766,
+    "rock": 0.20162338550391967,
+    "country": 0.1671776681933163,
+    "jazz": 0.14308305199280333,
+    "reggae": 0.09026477552327873,
+    "pop": 0.053841408640116224,
+    "metal": 0.0482770825527421,
+    "disco": 0.019720887524508093,
+    "hiphop": 0.010765191096485785,
+    "classical": 0.004684510907653184
+  },
+  "true_is_music": true,
+  "true_genre": "blues"
+}

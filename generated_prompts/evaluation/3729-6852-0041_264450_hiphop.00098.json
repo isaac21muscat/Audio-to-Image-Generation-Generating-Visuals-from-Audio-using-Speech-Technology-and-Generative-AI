@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0041_264450_hiphop.00098.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books, with a faint image of a bird in flight visible through a window, a distant vehicle passing by, and a duck standing on a nearby table.",
+  "word_count": 36,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

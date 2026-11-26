@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43359-0011.flac",
+  "model": "Whisper base",
+  "transcription": "Whenever in the course of the Daily Hunt, the red hunter comes upon a scene that is strikingly beautiful or sublime, a black thunder cloud with the rainbows glowing arch above the mountain. A white waterfall in the heart of the green gorge, a vast prairie tinged with the blood red of sunset, he pauses for an instant in the attitude of worship.",
+  "combined_file": "5536-43359-0011_119088_nomusic.wav",
+  "condition": "clean",
+  "reference": "WHENEVER IN THE COURSE OF THE DAILY HUNT THE RED HUNTER COMES UPON A SCENE THAT IS STRIKINGLY BEAUTIFUL OR SUBLIME A BLACK THUNDERCLOUD WITH THE RAINBOW'S GLOWING ARCH ABOVE THE MOUNTAIN A WHITE WATERFALL IN THE HEART OF A GREEN GORGE A VAST PRAIRIE TINGED WITH THE BLOOD RED OF SUNSET HE PAUSES FOR AN INSTANT IN THE ATTITUDE OF WORSHIP",
+  "wer": 0.07936507936507936,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 59,
+  "reference_words": 63,
+  "utterance_id": "5536-43359-0011",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

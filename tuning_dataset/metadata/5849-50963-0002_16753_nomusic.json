@@ -1,0 +1,36 @@
+{
+  "combined_file": "5849-50963-0002_16753_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "5849-50963-0002.flac",
+    "ground_truth_transcription": "THE NEPTUNE THE VESSEL THAT HAD STRUCK ON THE SAND BAR WAS NOW SAFELY ANCHORED NEAR SHORE AND THE SAILORS CAME IN AND OUT IN ROW BOATS BACK AND FORTH TO LAND JUST AS THEY WISHED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "16753.wav",
+    "ground_truth_labels": [
+      "Burping_and_eructation"
+    ],
+    "ground_truth_mids": [
+      "/m/03q5_w"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 13.065,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.7,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

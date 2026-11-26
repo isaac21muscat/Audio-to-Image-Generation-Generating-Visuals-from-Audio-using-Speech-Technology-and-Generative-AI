@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0012.flac",
+  "model": "Whisper base",
+  "transcription": "It may be that a great colorless will use his utmost force of color as a singer his full power of voice. But loud or low, the virtue is in both cases always in refinement, never in loudness.",
+  "combined_file": "1188-133604-0012_210901_country.00050.wav",
+  "condition": "clean",
+  "reference": "IT MAY BE THAT A GREAT COLORIST WILL USE HIS UTMOST FORCE OF COLOR AS A SINGER HIS FULL POWER OF VOICE BUT LOUD OR LOW THE VIRTUE IS IN BOTH CASES ALWAYS IN REFINEMENT NEVER IN LOUDNESS",
+  "wer": 0.02631578947368421,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 38,
+  "utterance_id": "1188-133604-0012",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

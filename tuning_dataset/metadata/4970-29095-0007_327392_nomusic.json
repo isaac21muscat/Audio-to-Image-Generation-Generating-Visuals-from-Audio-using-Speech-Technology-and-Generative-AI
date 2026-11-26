@@ -1,0 +1,40 @@
+{
+  "combined_file": "4970-29095-0007_327392_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "4970-29095-0007.flac",
+    "ground_truth_transcription": "I HAVE NOT ASKED HIM RUTH REPLIED WITH A LOOK THAT MIGHT IMPLY THAT SHE WAS ONE OF THOSE DETERMINED LITTLE BODIES WHO FIRST MADE UP HER OWN MIND AND THEN COMPELLED OTHERS TO MAKE UP THEIRS IN ACCORDANCE WITH HERS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "327392.wav",
+    "ground_truth_labels": [
+      "Tick-tock",
+      "Clock",
+      "Mechanisms"
+    ],
+    "ground_truth_mids": [
+      "/m/07qjznl",
+      "/m/01x3z",
+      "/t/dd00077"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 14.81,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 16.5,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

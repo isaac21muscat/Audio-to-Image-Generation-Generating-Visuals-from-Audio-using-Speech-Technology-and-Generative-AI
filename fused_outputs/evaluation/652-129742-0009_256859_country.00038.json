@@ -1,0 +1,81 @@
+{
+  "source_file": "652-129742-0009_256859_country.00038.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "celery and nut salad. Cut enough celery fine to measure two cups and one cup of finely shredded or shaved cabbage and one and one half cups of walnut meats broken in small pieces but not chopped.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Rub",
+      "Filing (rasp)",
+      "Pant",
+      "Wood",
+      "Animal",
+      "Sanding",
+      "Dog"
+    ],
+    "detections": [
+      {
+        "label": "Rub",
+        "score": 0.6246
+      },
+      {
+        "label": "Filing (rasp)",
+        "score": 0.2887
+      },
+      {
+        "label": "Pant",
+        "score": 0.2188
+      },
+      {
+        "label": "Wood",
+        "score": 0.207
+      },
+      {
+        "label": "Animal",
+        "score": 0.1456
+      },
+      {
+        "label": "Sanding",
+        "score": 0.1194
+      },
+      {
+        "label": "Dog",
+        "score": 0.1106
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5081681509812673,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.607639491558075,
+    "entropy": 1.7770585329018442,
+    "all_scores": {
+      "hiphop": 0.607639491558075,
+      "reggae": 0.16030919551849365,
+      "blues": 0.14515021443367004,
+      "disco": 0.03617959842085838,
+      "jazz": 0.014391523785889149,
+      "rock": 0.011109677143394947,
+      "metal": 0.009652990847826004,
+      "country": 0.009144830517470837,
+      "pop": 0.0041370815597474575,
+      "classical": 0.0022853477858006954
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_file": "8555-284447-0021_350317_reggae.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Cupboard open or close"
+  ]
+}

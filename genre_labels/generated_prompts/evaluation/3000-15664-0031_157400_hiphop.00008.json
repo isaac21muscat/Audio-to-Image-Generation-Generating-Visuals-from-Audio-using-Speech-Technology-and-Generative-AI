@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0031_157400_hiphop.00008.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged, rocky landscape with a distant motor stronghold, a group of men in the foreground, and a faint, hazy atmosphere, with a subtle, atmospheric presence of a hiphop music scene in the background.",
+  "word_count": 34,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

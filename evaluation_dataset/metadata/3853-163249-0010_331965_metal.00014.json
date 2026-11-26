@@ -1,0 +1,48 @@
+{
+  "combined_file": "3853-163249-0010_331965_metal.00014.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3853-163249-0010.flac",
+    "ground_truth_transcription": "EXCELLENTLY I LIKE PRIDE OF YOUR SORT IMPETUOSITY BECOMES YOU FOR YOU HAVE LEARNED TO CONTROL IT IF NEED BE AND THE AMBITION IS BEST OF ALL"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "331965.wav",
+    "ground_truth_labels": [
+      "Cutlery_and_silverware",
+      "Chink_and_clink",
+      "Domestic_sounds_and_home_sounds",
+      "Glass"
+    ],
+    "ground_truth_mids": [
+      "/m/023pjk",
+      "/m/07q7njn",
+      "/t/dd00071",
+      "/m/039jq"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00014.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 10.18,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 7.758,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -0.767
+  }
+}

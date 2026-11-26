@@ -1,0 +1,28 @@
+{
+  "source_file": "5639-40744-0019_198977_hiphop.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.3034
+    },
+    {
+      "label": "Keys jangling",
+      "score": 0.2255
+    },
+    {
+      "label": "Shatter",
+      "score": 0.1069
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)",
+    "Keys jangling",
+    "Shatter"
+  ],
+  "reference": [
+    "Rattle"
+  ]
+}

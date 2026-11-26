@@ -1,0 +1,33 @@
+{
+  "source_file": "7176-88083-0013_94989_metal.00063.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2212
+    },
+    {
+      "label": "Fart",
+      "score": 0.1857
+    },
+    {
+      "label": "Car",
+      "score": 0.1374
+    },
+    {
+      "label": "Mosquito",
+      "score": 0.105
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Fart",
+    "Car",
+    "Mosquito"
+  ],
+  "reference": [
+    "Fart"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "source_file": "6241-66616-0012_257435_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The children proved themselves unusually bright pupils, and by the time Wabi was 16 and Minotaki 12, one would not have known from their manner of speech that Indian blood ran in their veins.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Smoke detector, smoke alarm",
+        "score": 0.5135
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.1262
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1236
+      },
+      {
+        "label": "Alarm",
+        "score": 0.1208
+      },
+      {
+        "label": "Buzzer",
+        "score": 0.1037
+      }
+    ],
+    "keywords": [
+      "Smoke detector, smoke alarm",
+      "Vehicle",
+      "Inside, small room",
+      "Alarm",
+      "Buzzer"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.01242134254425764,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

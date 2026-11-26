@@ -1,0 +1,14 @@
+{
+  "source_file": "237-134493-0016_205598_country.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene countryside scene unfolds, with Osage orange hedges standing tall along a winding road, their glossy greens contrasting with the vibrant yellow fields. In the distance, a domestic animal grazes peacefully.",
+  "word_count": 32,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

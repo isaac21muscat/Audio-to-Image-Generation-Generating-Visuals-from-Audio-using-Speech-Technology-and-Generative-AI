@@ -1,0 +1,75 @@
+{
+  "source_file": "1320-122617-0004_400075_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The ingenious Hawkeye, who recalled the hasty manner in which the other had abandoned his post at the bedside of the sick woman, was not without his suspicions concerning the subject of so much solemn deliberation.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Hiss",
+      "Train",
+      "Snake",
+      "Rail transport",
+      "Railroad car, train wagon",
+      "Vehicle",
+      "Steam",
+      "Breathing"
+    ],
+    "detections": [
+      {
+        "label": "Hiss",
+        "score": 0.3448
+      },
+      {
+        "label": "Train",
+        "score": 0.2464
+      },
+      {
+        "label": "Snake",
+        "score": 0.2153
+      },
+      {
+        "label": "Rail transport",
+        "score": 0.2065
+      },
+      {
+        "label": "Railroad car, train wagon",
+        "score": 0.1549
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.1492
+      },
+      {
+        "label": "Steam",
+        "score": 0.1447
+      },
+      {
+        "label": "Breathing",
+        "score": 0.1132
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.023396897905816633,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

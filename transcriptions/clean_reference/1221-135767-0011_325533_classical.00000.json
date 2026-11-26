@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0011.flac",
+  "model": "Whisper base",
+  "transcription": "It was further decorated with strange and seemingly cabalistic figures and diagrams, suitable to the quaint taste of the age which had been drawn in the stucco when newly laid on, and had now grown hard and durable for the admiration of after times.",
+  "combined_file": "1221-135767-0011_325533_classical.00000.wav",
+  "condition": "clean",
+  "reference": "IT WAS FURTHER DECORATED WITH STRANGE AND SEEMINGLY CABALISTIC FIGURES AND DIAGRAMS SUITABLE TO THE QUAINT TASTE OF THE AGE WHICH HAD BEEN DRAWN IN THE STUCCO WHEN NEWLY LAID ON AND HAD NOW GROWN HARD AND DURABLE FOR THE ADMIRATION OF AFTER TIMES",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 44,
+  "utterance_id": "1221-135767-0011",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

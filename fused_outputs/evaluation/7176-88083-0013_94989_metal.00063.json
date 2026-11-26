@@ -1,0 +1,66 @@
+{
+  "source_file": "7176-88083-0013_94989_metal.00063.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Like his unfortunate little cousin, Matiel, he too had felt a fear of death smitten into his heart, and was heading desperately for the refuge of some dark over-hanging bank, deep-slooming with weeds, for the dreadful eye of the hop should not discern him.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Fart",
+      "Car",
+      "Mosquito"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2212
+      },
+      {
+        "label": "Fart",
+        "score": 0.1857
+      },
+      {
+        "label": "Car",
+        "score": 0.1374
+      },
+      {
+        "label": "Mosquito",
+        "score": 0.105
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4595332245031993,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.494340181350708,
+    "entropy": 2.2318910160127623,
+    "all_scores": {
+      "hiphop": 0.494340181350708,
+      "metal": 0.23787760734558105,
+      "disco": 0.0649404525756836,
+      "jazz": 0.057624462991952896,
+      "reggae": 0.050350677222013474,
+      "rock": 0.034000054001808167,
+      "classical": 0.02005883678793907,
+      "blues": 0.018169913440942764,
+      "pop": 0.01700577884912491,
+      "country": 0.005631979554891586
+    }
+  }
+}

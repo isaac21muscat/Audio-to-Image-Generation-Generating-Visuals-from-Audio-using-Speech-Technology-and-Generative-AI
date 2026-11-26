@@ -1,0 +1,66 @@
+{
+  "source_file": "2300-131720-0004_84396_pop.00082.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Owing to his insistence on low pressure, direct current for use in densely populated districts as the only safe and truly universal, profitable way of delivering electrical energy to the consumers. Edison has been frequently spoken of as an opponent of the alternating curve.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Animal",
+      "Roaring cats (lions, tigers)",
+      "Wild animals",
+      "Domestic animals, pets"
+    ],
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.2169
+      },
+      {
+        "label": "Roaring cats (lions, tigers)",
+        "score": 0.1277
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.119
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.1077
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.507951557636261,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4352441132068634,
+    "entropy": 1.951455626518485,
+    "all_scores": {
+      "hiphop": 0.4352441132068634,
+      "blues": 0.3537902235984802,
+      "reggae": 0.12455479800701141,
+      "country": 0.025686640292406082,
+      "jazz": 0.019128791987895966,
+      "disco": 0.013971352018415928,
+      "rock": 0.011807200498878956,
+      "metal": 0.008293341845273972,
+      "pop": 0.004135169554501772,
+      "classical": 0.0033883722499012947
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-79730-0008_347944_hiphop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Knock",
+      "score": 0.1635
+    }
+  ],
+  "keywords": [
+    "Knock"
+  ],
+  "reference": [
+    "Door",
+    "Knock",
+    "Wood"
+  ]
+}

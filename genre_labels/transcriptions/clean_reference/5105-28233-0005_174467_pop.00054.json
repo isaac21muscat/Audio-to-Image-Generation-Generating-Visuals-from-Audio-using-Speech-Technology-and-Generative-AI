@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28233-0005.flac",
+  "model": "Whisper base",
+  "transcription": "Sometimes he would wander on foot upon the sandy shore, and sometimes he would enjoy a ride along the summit of the cliff. Altogether being in no hurry at all to bring his task to an end.",
+  "combined_file": "5105-28233-0005_174467_pop.00054.wav",
+  "condition": "clean",
+  "reference": "SOMETIMES HE WOULD WANDER ON FOOT UPON THE SANDY SHORE AND SOMETIMES HE WOULD ENJOY A RIDE ALONG THE SUMMIT OF THE CLIFF ALTOGETHER BEING IN NO HURRY AT ALL TO BRING HIS TASK TO AN END",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 37,
+  "utterance_id": "5105-28233-0005",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

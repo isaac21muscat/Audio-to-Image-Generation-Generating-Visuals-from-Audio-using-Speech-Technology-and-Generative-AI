@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28240-0021_191117_country.00060.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A vintage sailing vessel, with a wooden hull, sails through rough seas under a cloudy sky, as a vehicle drives by on a distant shore, with a basketball bouncing in the foreground.",
+  "word_count": 32,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

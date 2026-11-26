@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0037.flac",
+  "model": "Whisper base",
+  "transcription": "No, then, son of my heart, that this fainting lady is your real bride. I say real, because she is the one whom your father and I have chosen for you, and the portrait was a pretense.",
+  "combined_file": "5639-40744-0037_410572_nomusic.wav",
+  "condition": "clean",
+  "reference": "KNOW THEN SON OF MY HEART THAT THIS FAINTING LADY IS YOUR REAL BRIDE I SAY REAL BECAUSE SHE IS THE ONE WHOM YOUR FATHER AND I HAVE CHOSEN FOR YOU AND THE PORTRAIT WAS A PRETENCE",
+  "wer": 0.02702702702702703,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 37,
+  "utterance_id": "5639-40744-0037",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

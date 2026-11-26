@@ -1,0 +1,20 @@
+{
+  "source_file": "174-84280-0002_278186_country.00038.wav",
+  "model": "Whisper base",
+  "transcription": "It is the expression of life under Cruder at more rigid conditions that are. Lived by people who loved and hated more naively. Aged sooner and died younger than we do.",
+  "combined_file": "174-84280-0002_278186_country.00038.wav",
+  "condition": "evaluation",
+  "reference": "IT IS THE EXPRESSION OF LIFE UNDER CRUDER AND MORE RIGID CONDITIONS THAN OURS LIVED BY PEOPLE WHO LOVED AND HATED MORE NAIVELY AGED SOONER AND DIED YOUNGER THAN WE DO",
+  "wer": 0.0967741935483871,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 31,
+  "utterance_id": "174-84280-0002",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

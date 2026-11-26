@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274381-0014_107842_classical.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit workshop with a drill and tools on a wooden workbench, a power tool and wooden planks in the background, and a faint, uncertain presence of a metal band in the air.",
+  "word_count": 34,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

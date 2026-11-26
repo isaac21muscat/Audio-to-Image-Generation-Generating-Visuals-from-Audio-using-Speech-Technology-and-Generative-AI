@@ -1,0 +1,13 @@
+{
+  "source_file": "3081-166546-0074_243786_metal.00030.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Door",
+    "Knock",
+    "Wood"
+  ]
+}

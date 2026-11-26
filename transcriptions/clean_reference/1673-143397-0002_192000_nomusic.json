@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143397-0002.flac",
+  "model": "Whisper base",
+  "transcription": "Such crimes would have deserved the animate version of the magistrate, but in this promiscuous outrage, the innocent were confounded with the guilty, and Alexandria was impoverished by the loss of a wealthy and industrious colony.",
+  "combined_file": "1673-143397-0002_192000_nomusic.wav",
+  "condition": "clean",
+  "reference": "SUCH CRIMES WOULD HAVE DESERVED THE ANIMADVERSION OF THE MAGISTRATE BUT IN THIS PROMISCUOUS OUTRAGE THE INNOCENT WERE CONFOUNDED WITH THE GUILTY AND ALEXANDRIA WAS IMPOVERISHED BY THE LOSS OF A WEALTHY AND INDUSTRIOUS COLONY",
+  "wer": 0.05714285714285714,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 34,
+  "reference_words": 35,
+  "utterance_id": "1673-143397-0002",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "6345-93306-0000_107621_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The last strains of the ill-treated, ill-fated, intermezzo had died away, and after them had died away also the rumbling of the wheels of the murderous Barrow organ that had so galley executed that, along with the nine other tunes of its repertoire, to the admiration of the housemaid at the window of the house opposite, and the crowing delight of the two babies next door.",
+  "combined_file": "6345-93306-0000_107621_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE LAST STRAINS OF THE ILL TREATED ILL FATED INTERMEZZO HAD DIED AWAY AND AFTER THEM HAD DIED AWAY ALSO THE RUMBLING OF THE WHEELS OF THE MURDEROUS BARREL ORGAN THAT HAD SO GAILY EXECUTED THAT ALONG WITH THE NINE OTHER TUNES OF ITS REPERTORY TO THE ADMIRATION OF THE HOUSEMAID AT THE WINDOW OF THE HOUSE OPPOSITE AND THE CROWING DELIGHT OF THE TWO BABIES NEXT DOOR",
+  "wer": 0.04411764705882353,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 65,
+  "reference_words": 68,
+  "utterance_id": "6345-93306-0000",
+  "speaker_id": "6345",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

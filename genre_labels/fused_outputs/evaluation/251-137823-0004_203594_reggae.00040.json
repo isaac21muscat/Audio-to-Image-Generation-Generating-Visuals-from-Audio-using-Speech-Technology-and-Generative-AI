@@ -1,0 +1,60 @@
+{
+  "source_file": "251-137823-0004_203594_reggae.00040.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Electronic equipment cascaded from the wall shelves and a heavy duty chain hoist came loose from its overhead track plunging to the floor with a terrifying crash.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Groan",
+        "score": 0.4257
+      },
+      {
+        "label": "Screaming",
+        "score": 0.1426
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1094
+      }
+    ],
+    "keywords": [
+      "Groan",
+      "Screaming",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.433504859606425,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7683374881744385,
+    "entropy": 1.2476821082492984,
+    "all_scores": {
+      "hiphop": 0.7683374881744385,
+      "disco": 0.12486855685710907,
+      "reggae": 0.04995506629347801,
+      "metal": 0.023269161581993103,
+      "rock": 0.014236108399927616,
+      "pop": 0.007627185434103012,
+      "blues": 0.004220654256641865,
+      "country": 0.0034670806489884853,
+      "jazz": 0.0022757716942578554,
+      "classical": 0.0017428173450753093
+    }
+  }
+}

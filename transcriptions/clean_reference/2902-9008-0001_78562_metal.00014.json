@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9008-0001.flac",
+  "model": "Whisper base",
+  "transcription": "The room had neither carpet nor fireplace, and the only movables in it were a sofa bed, a table, and an armchair. All of such delicate and graceful forms as may be seen on ancient vases of a far earlier period than that whereof we write.",
+  "combined_file": "2902-9008-0001_78562_metal.00014.wav",
+  "condition": "clean",
+  "reference": "THE ROOM HAD NEITHER CARPET NOR FIREPLACE AND THE ONLY MOVABLES IN IT WERE A SOFA BED A TABLE AND AN ARM CHAIR ALL OF SUCH DELICATE AND GRACEFUL FORMS AS MAY BE SEEN ON ANCIENT VASES OF A FAR EARLIER PERIOD THAN THAT WHEREOF WE WRITE",
+  "wer": 0.0425531914893617,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 47,
+  "utterance_id": "2902-9008-0001",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

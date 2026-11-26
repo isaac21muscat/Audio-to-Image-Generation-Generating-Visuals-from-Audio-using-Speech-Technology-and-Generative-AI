@@ -1,0 +1,54 @@
+{
+  "combined_file": "2412-153948-0000_62628_blues.00045.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2412-153948-0000.flac",
+    "ground_truth_transcription": "IF THE READER WILL EXCUSE ME I WILL SAY NOTHING OF MY ANTECEDENTS NOR OF THE CIRCUMSTANCES WHICH LED ME TO LEAVE MY NATIVE COUNTRY THE NARRATIVE WOULD BE TEDIOUS TO HIM AND PAINFUL TO MYSELF"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "62628.wav",
+    "ground_truth_labels": [
+      "Slam",
+      "Wind",
+      "Car",
+      "Motor_vehicle_(road)",
+      "Vehicle",
+      "Door",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/07rjzl8",
+      "/m/03m9d0z",
+      "/m/0k4j",
+      "/m/012f08",
+      "/m/07yv9",
+      "/m/02dgv",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "blues.00045.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 2
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.66,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.86,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -6.518
+  }
+}

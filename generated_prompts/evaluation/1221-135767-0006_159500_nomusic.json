@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135767-0006_159500_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest glade with a bird perched on a branch, surrounded by lush greenery, with a subtle hint of environmental noise in the background, set against a soft, muted sky.",
+  "word_count": 31,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

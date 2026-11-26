@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0005.flac",
+  "model": "Whisper base",
+  "transcription": "I'm not a talker, you know, and, as the laws of gravitation forbid my soaring aloft anywhere, I can only express my joyfully uplifted state of mind by prancing, as you call it.",
+  "combined_file": "3853-163249-0005_19858_rock.00072.wav",
+  "condition": "clean",
+  "reference": "I'M NOT A TALKER YOU KNOW AND AS THE LAWS OF GRAVITATION FORBID MY SOARING ALOFT ANYWHERE I CAN ONLY EXPRESS MY JOYFULLY UPLIFTED STATE OF MIND BY PRANCING AS YOU CALL IT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 34,
+  "utterance_id": "3853-163249-0005",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

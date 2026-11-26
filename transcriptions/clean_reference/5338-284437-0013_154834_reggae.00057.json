@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-284437-0013.flac",
+  "model": "Whisper base",
+  "transcription": "She smiled, a little sadly at trot, seemed to approve of button-bright's open Frank face, and was quite surprised because Capembel was so much bigger than her own people.",
+  "combined_file": "5338-284437-0013_154834_reggae.00057.wav",
+  "condition": "clean",
+  "reference": "SHE SMILED A LITTLE SADLY AT TROT SEEMED TO APPROVE BUTTON BRIGHT'S OPEN FRANK FACE AND WAS QUITE SURPRISED BECAUSE CAP'N BILL WAS SO MUCH BIGGER THAN HER OWN PEOPLE",
+  "wer": 0.125,
+  "substitutions": 1,
+  "deletions": 2,
+  "insertions": 1,
+  "hits": 29,
+  "reference_words": 32,
+  "utterance_id": "5338-284437-0013",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

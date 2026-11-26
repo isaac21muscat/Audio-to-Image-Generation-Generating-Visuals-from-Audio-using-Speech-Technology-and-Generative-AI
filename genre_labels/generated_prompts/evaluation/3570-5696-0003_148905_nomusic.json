@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5696-0003_148905_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small, dimly lit room with a sliding door, a cat sitting on a windowsill, and a person standing near a door, with a few objects and a person in the background.",
+  "word_count": 32,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

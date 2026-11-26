@@ -1,0 +1,14 @@
+{
+  "source_file": "6319-64726-0009_433584_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A figure walks through a dense thicket of trees and thorns, with a subtle background of a hiphop-inspired cityscape in the distance, featuring a few silhouetted skyscrapers and a distant highway.",
+  "word_count": 31,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0035_155513_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a small room, her head dropped and her body slumped forward, as if in a faint. Nearby, an electric shaver and an electric toothbrush sit on a countertop, while a drill lies on the floor.",
+  "word_count": 39,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

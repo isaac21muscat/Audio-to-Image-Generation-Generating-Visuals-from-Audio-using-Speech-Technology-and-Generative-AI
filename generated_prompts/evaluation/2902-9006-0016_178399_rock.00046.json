@@ -1,0 +1,14 @@
+{
+  "source_file": "2902-9006-0016_178399_rock.00046.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a small room, surrounded by a drill, power tool, blender, and hair dryer, with tools scattered around them.",
+  "word_count": 22,
+  "clip_tokens": 30,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "908-157963-0015_433539_metal.00021.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval woman stands in a lush garden, surrounded by a small pond and a few flowers, with a faint image of a metal band playing in the background, a faint sound of a glass clinking in the distance.",
+  "word_count": 39,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

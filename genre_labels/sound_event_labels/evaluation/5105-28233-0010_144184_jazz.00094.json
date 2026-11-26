@@ -1,0 +1,28 @@
+{
+  "source_file": "5105-28233-0010_144184_jazz.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.3824
+    },
+    {
+      "label": "Filing (rasp)",
+      "score": 0.3149
+    },
+    {
+      "label": "Wood",
+      "score": 0.1261
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Filing (rasp)",
+    "Wood"
+  ],
+  "reference": [
+    "Dishes, pots, and pans"
+  ]
+}

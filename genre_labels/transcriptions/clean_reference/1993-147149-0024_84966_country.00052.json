@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147149-0024.flac",
+  "model": "Whisper base",
+  "transcription": "I cannot think what possesses me, that I must always be wanting to comfort him when he's downcast, and that I must go meddling with him tonight, when sure enough it was his aunt's place to speak to him.",
+  "combined_file": "1993-147149-0024_84966_country.00052.wav",
+  "condition": "clean",
+  "reference": "I CANNOT THINK WHAT POSSESSES ME THAT I MUST ALWAYS BE WANTING TO COMFORT HIM WHEN HE'S DOWNCAST AND THAT I MUST GO MEDDLING WI HIM TO NIGHT WHEN SURE ENOUGH IT WAS HIS AUNT'S PLACE TO SPEAK TO HIM",
+  "wer": 0.07142857142857142,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 42,
+  "utterance_id": "1993-147149-0024",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

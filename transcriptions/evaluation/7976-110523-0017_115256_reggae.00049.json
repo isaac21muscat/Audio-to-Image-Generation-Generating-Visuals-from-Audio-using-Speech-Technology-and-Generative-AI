@@ -1,0 +1,20 @@
+{
+  "source_file": "7976-110523-0017_115256_reggae.00049.wav",
+  "model": "Whisper base",
+  "transcription": "Creep ends at the witch and see if it is hot enough and then we will put in the bread But she intended when Greta got in to shut up the oven and let her bake so that she might eat her as well as an angel",
+  "combined_file": "7976-110523-0017_115256_reggae.00049.wav",
+  "condition": "evaluation",
+  "reference": "CREEP IN SAID THE WITCH AND SEE IF IT IS HOT ENOUGH AND THEN WE WILL PUT IN THE BREAD BUT SHE INTENDED WHEN GRETHEL GOT IN TO SHUT UP THE OVEN AND LET HER BAKE SO THAT SHE MIGHT EAT HER AS WELL AS HANSEL",
+  "wer": 0.10869565217391304,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 42,
+  "reference_words": 46,
+  "utterance_id": "7976-110523-0017",
+  "speaker_id": "7976",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,12 @@
+{
+  "source_file": "3536-23268-0011_217804_blues.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Mechanisms",
+    "Wind"
+  ]
+}

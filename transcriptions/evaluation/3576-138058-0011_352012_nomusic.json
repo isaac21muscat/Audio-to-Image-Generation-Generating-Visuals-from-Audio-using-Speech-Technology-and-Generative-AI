@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0011_352012_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "He trembled with fear and made for another tree where the very same thing happened to him and he fell a shouting Calling upon Dongkyo to come and protect him",
+  "combined_file": "3576-138058-0011_352012_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "HE TREMBLED WITH FEAR AND MADE FOR ANOTHER TREE WHERE THE VERY SAME THING HAPPENED TO HIM AND HE FELL A SHOUTING CALLING UPON DON QUIXOTE TO COME AND PROTECT HIM",
+  "wer": 0.06451612903225806,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "3576-138058-0011",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

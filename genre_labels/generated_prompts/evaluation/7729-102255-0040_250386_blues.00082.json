@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0040_250386_blues.00082.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dignified, middle-aged man stands in a dimly lit, old-fashioned room, surrounded by faint echoes of a lone figure snapping their fingers in rhythmic applause, set against a backdrop of a cityscape at dusk, with a faint, distant rock concert in the background.",
+  "word_count": 43,
+  "clip_tokens": 58,
+  "fits_clip_limit": true
+}

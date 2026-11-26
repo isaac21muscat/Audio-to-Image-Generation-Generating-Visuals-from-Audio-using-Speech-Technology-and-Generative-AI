@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0010_59622_country.00052.wav",
+  "model": "Whisper base",
+  "transcription": "Italian Melat or Great Indian Melat is cultivated in Egypt and Newvia where it is called Dura and is used as human food as well as for the fermentation of beer.",
+  "combined_file": "2078-142845-0010_59622_country.00052.wav",
+  "condition": "evaluation",
+  "reference": "ITALIAN MILLET OR GREAT INDIAN MILLET IS CULTIVATED IN EGYPT AND NUBIA WHERE IT IS CALLED DHOURRA AND IS USED AS HUMAN FOOD AS WELL AS FOR THE FERMENTATION OF BEER",
+  "wer": 0.12903225806451613,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 31,
+  "utterance_id": "2078-142845-0010",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

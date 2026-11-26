@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0012.flac",
+  "model": "Whisper base",
+  "transcription": "These forests were of trees different in some ways from those we have now. Great ferns is tall as this house, and mosses is high as little trees and palm leaves of enormous size.",
+  "combined_file": "2803-161169-0012_94131_classical.00027.wav",
+  "condition": "clean",
+  "reference": "THESE FORESTS WERE OF TREES DIFFERENT IN SOME WAYS FROM THOSE WE HAVE NOW GREAT FERNS AS TALL AS THIS HOUSE AND MOSSES AS HIGH AS LITTLE TREES AND PALM LEAVES OF ENORMOUS SIZE",
+  "wer": 0.058823529411764705,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "2803-161169-0012",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

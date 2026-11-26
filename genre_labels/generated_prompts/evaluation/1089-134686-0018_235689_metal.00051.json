@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134686-0018_235689_metal.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, Gothic-inspired study with a lone figure sitting at a wooden desk, surrounded by dusty tomes and flickering candles, as a metal band's energetic performance takes center stage in the background.",
+  "word_count": 33,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

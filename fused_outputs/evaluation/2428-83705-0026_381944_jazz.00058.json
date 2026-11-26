@@ -1,0 +1,71 @@
+{
+  "source_file": "2428-83705-0026_381944_jazz.00058.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Of course, there are some people with whom you can't be perfectly playing, but I shall be as plain as I can. There's a way and a manner of doing that kind of thing.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Bleat",
+      "Sheep",
+      "Goat",
+      "Animal",
+      "Baby cry, infant cry"
+    ],
+    "detections": [
+      {
+        "label": "Bleat",
+        "score": 0.2699
+      },
+      {
+        "label": "Sheep",
+        "score": 0.2057
+      },
+      {
+        "label": "Goat",
+        "score": 0.1508
+      },
+      {
+        "label": "Animal",
+        "score": 0.132
+      },
+      {
+        "label": "Baby cry, infant cry",
+        "score": 0.1057
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5843307773272196,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "country",
+    "confidence": 0.2870810925960541,
+    "entropy": 2.4845573148624793,
+    "all_scores": {
+      "country": 0.2870810925960541,
+      "rock": 0.26963457465171814,
+      "blues": 0.25232765078544617,
+      "classical": 0.05961564928293228,
+      "jazz": 0.035033438354730606,
+      "reggae": 0.02697804570198059,
+      "hiphop": 0.021335260942578316,
+      "metal": 0.01883881725370884,
+      "pop": 0.016054723411798477,
+      "disco": 0.013100787065923214
+    }
+  }
+}

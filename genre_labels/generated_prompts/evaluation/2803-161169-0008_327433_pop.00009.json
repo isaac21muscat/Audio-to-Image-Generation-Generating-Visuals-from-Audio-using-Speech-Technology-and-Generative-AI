@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-161169-0008_327433_pop.00009.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet, possibly natural setting, with a rounded object resembling a nut shell in front of them. The object has a split, revealing a line that echoes the shape of a test nut.",
+  "word_count": 37,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

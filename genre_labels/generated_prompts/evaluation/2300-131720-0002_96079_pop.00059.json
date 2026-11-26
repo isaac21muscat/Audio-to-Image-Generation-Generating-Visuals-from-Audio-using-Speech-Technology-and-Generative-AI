@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0002_96079_pop.00059.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A New York street scene with a parked car and a vehicle passing by, set against a backdrop of a cityscape with a hip-hop music influence, featuring a person standing near the vehicle, with a city street and skyscrapers in the background.",
+  "word_count": 42,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

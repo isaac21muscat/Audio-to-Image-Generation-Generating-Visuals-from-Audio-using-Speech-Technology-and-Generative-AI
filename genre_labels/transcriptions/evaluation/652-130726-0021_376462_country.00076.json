@@ -1,0 +1,20 @@
+{
+  "source_file": "652-130726-0021_376462_country.00076.wav",
+  "model": "Whisper base",
+  "transcription": "One can almost imagine himself in one of the famous lraths' scullers of old Heidelberg. Not at the Schloss, of course. For here you cannot look down on the visor as it flows beneath the windows of the great winech through the hill.",
+  "combined_file": "652-130726-0021_376462_country.00076.wav",
+  "condition": "evaluation",
+  "reference": "ONE CAN ALMOST IMAGINE HIMSELF IN ONE OF THE FAMOUS RATHSKELLERS OF OLD HEIDELBERG NOT AT THE SCHLOSS OF COURSE FOR HERE YOU CANNOT LOOK DOWN ON THE WEISER AS IT FLOWS BENEATH THE WINDOWS OF THE GREAT WINE STUBE ON THE HILL",
+  "wer": 0.13953488372093023,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 38,
+  "reference_words": 43,
+  "utterance_id": "652-130726-0021",
+  "speaker_id": "652",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

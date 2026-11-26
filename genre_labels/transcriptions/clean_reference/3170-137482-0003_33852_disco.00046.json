@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0003.flac",
+  "model": "Whisper base",
+  "transcription": "Besides, I was of opinion that a man's profession, whatever it might be, ought to supply him with enough money to satisfy all his wants. And the very poor pay of an officer would never have been sufficient to cover my expenses, because my education had given me greater wants than those of officers in general.",
+  "combined_file": "3170-137482-0003_33852_disco.00046.wav",
+  "condition": "clean",
+  "reference": "BESIDES I WAS OF OPINION THAT A MAN'S PROFESSION WHATEVER IT MIGHT BE OUGHT TO SUPPLY HIM WITH ENOUGH MONEY TO SATISFY ALL HIS WANTS AND THE VERY POOR PAY OF AN OFFICER WOULD NEVER HAVE BEEN SUFFICIENT TO COVER MY EXPENSES BECAUSE MY EDUCATION HAD GIVEN ME GREATER WANTS THAN THOSE OF OFFICERS IN GENERAL",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 57,
+  "reference_words": 57,
+  "utterance_id": "3170-137482-0003",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

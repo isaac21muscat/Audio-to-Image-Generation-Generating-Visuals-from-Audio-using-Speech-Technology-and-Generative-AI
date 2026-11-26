@@ -1,0 +1,29 @@
+{
+  "source_file": "3575-170457-0008_232868_hiphop.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.4683
+    },
+    {
+      "label": "Machine gun",
+      "score": 0.2825
+    },
+    {
+      "label": "Fusillade",
+      "score": 0.1767
+    }
+  ],
+  "keywords": [
+    "Gunshot, gunfire",
+    "Machine gun",
+    "Fusillade"
+  ],
+  "reference": [
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

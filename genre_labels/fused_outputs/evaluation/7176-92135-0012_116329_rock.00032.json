@@ -1,0 +1,50 @@
+{
+  "source_file": "7176-92135-0012_116329_rock.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Indeed, he was released to name the keynote of him, so literally, a clever player could, to some extent, indicate the whole 30 lines by a silent working of the job. But at the same time, it would be idle to deny that he would miss the finer show of the drama just made me...",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Shatter",
+        "score": 0.1925
+      }
+    ],
+    "keywords": [
+      "Shatter"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.408429354429245,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6029691696166992,
+    "entropy": 2.071618511971373,
+    "all_scores": {
+      "hiphop": 0.6029691696166992,
+      "metal": 0.08599573373794556,
+      "rock": 0.08263235539197922,
+      "blues": 0.06265800446271896,
+      "reggae": 0.0614834688603878,
+      "country": 0.04554788023233414,
+      "disco": 0.03747472167015076,
+      "pop": 0.007672427222132683,
+      "classical": 0.007268837653100491,
+      "jazz": 0.006297491490840912
+    }
+  }
+}

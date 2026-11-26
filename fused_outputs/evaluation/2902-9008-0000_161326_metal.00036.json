@@ -1,0 +1,44 @@
+{
+  "source_file": "2902-9008-0000_161326_metal.00036.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The place seemed fragrant with all the riches of Greek thought and song since the days when Tolemieta La Delphis walked there with Euclid and The Aquinas, Kalamakis and Lycafron.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.35826905568440753,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.4663478434085846,
+    "entropy": 2.2948628655444736,
+    "all_scores": {
+      "metal": 0.4663478434085846,
+      "blues": 0.1901167780160904,
+      "rock": 0.11521606892347336,
+      "country": 0.11048845201730728,
+      "classical": 0.05748454108834267,
+      "hiphop": 0.01936199516057968,
+      "pop": 0.013945968821644783,
+      "jazz": 0.011175863444805145,
+      "disco": 0.008988901041448116,
+      "reggae": 0.006873646751046181
+    }
+  }
+}

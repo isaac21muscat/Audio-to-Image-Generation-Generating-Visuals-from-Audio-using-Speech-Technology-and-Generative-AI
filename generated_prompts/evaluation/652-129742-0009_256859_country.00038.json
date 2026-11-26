@@ -1,0 +1,14 @@
+{
+  "source_file": "652-129742-0009_256859_country.00038.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A kitchen scene with a wooden table, a bowl of celery, a bowl of cabbage, and a bowl of walnuts, with a dog sitting nearby, surrounded by a faint urban backdrop.",
+  "word_count": 31,
+  "clip_tokens": 39,
+  "fits_clip_limit": true
+}

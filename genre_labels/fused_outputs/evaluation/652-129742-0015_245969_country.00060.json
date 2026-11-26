@@ -1,0 +1,60 @@
+{
+  "source_file": "652-129742-0015_245969_country.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Put the pulp into a basin with two ounces of melted butter, two tablespoonfuls of lemon juice, half a pound of chestnuts poiled and grated, and seasoning of salt and white pepper to taste.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.6489
+      },
+      {
+        "label": "Thump, thud",
+        "score": 0.1589
+      },
+      {
+        "label": "Tap",
+        "score": 0.1471
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Thump, thud",
+      "Tap"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5280425250530243,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "country",
+    "confidence": 0.3793695867061615,
+    "entropy": 2.001967810206157,
+    "all_scores": {
+      "country": 0.3793695867061615,
+      "blues": 0.37869012355804443,
+      "rock": 0.15422004461288452,
+      "reggae": 0.03579174727201462,
+      "hiphop": 0.013105161488056183,
+      "disco": 0.009407228790223598,
+      "metal": 0.008802799507975578,
+      "classical": 0.007809614297002554,
+      "pop": 0.007482950109988451,
+      "jazz": 0.0053209043107926846
+    }
+  }
+}

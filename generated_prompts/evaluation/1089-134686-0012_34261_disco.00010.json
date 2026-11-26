@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134686-0012_34261_disco.00010.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, dimly lit chamber with a frail, elderly woman sitting on a throne, her gentle face illuminated by a soft, ethereal glow. In the background, a skateboarder glides effortlessly across a concrete floor.",
+  "word_count": 34,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

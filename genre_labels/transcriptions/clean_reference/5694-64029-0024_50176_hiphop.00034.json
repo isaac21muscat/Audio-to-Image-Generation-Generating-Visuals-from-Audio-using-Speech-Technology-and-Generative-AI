@@ -1,0 +1,20 @@
+{
+  "source_file": "5694-64029-0024.flac",
+  "model": "Whisper base",
+  "transcription": "I saw and felt that he was not fighting for glory, but that he was fighting for his country because he loved that country, and he was willing to give his life for his country and the success of our cause.",
+  "combined_file": "5694-64029-0024_50176_hiphop.00034.wav",
+  "condition": "clean",
+  "reference": "I SAW AND FELT THAT HE WAS NOT FIGHTING FOR GLORY BUT THAT HE WAS FIGHTING FOR HIS COUNTRY BECAUSE HE LOVED THAT COUNTRY AND HE WAS WILLING TO GIVE HIS LIFE FOR HIS COUNTRY AND THE SUCCESS OF OUR CAUSE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 41,
+  "utterance_id": "5694-64029-0024",
+  "speaker_id": "5694",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

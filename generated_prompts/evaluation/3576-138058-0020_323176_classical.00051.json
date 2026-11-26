@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0020_323176_classical.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval-style man, likely a noble, sits in a grand setting, surrounded by opulent furnishings, with a stern expression, as he speaks to a companion, with a nearby servant or lackey standing by, in a dimly lit, ornate room.",
+  "word_count": 39,
+  "clip_tokens": 56,
+  "fits_clip_limit": true
+}

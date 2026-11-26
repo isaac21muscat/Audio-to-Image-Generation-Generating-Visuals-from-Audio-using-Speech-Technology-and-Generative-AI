@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0010.flac",
+  "model": "Whisper base",
+  "transcription": "Every crystal dances responsive to the touches of the sun, and the currents of sap in the growing cells of all the vegetation are ever in a vital whirl and rush, and though many feet and wings are folded, how many are a stir?",
+  "combined_file": "3000-15664-0010_389761_hiphop.00025.wav",
+  "condition": "clean",
+  "reference": "EVERY CRYSTAL DANCES RESPONSIVE TO THE TOUCHES OF THE SUN AND CURRENTS OF SAP IN THE GROWING CELLS OF ALL THE VEGETATION ARE EVER IN A VITAL WHIRL AND RUSH AND THOUGH MANY FEET AND WINGS ARE FOLDED HOW MANY ARE ASTIR",
+  "wer": 0.07142857142857142,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 41,
+  "reference_words": 42,
+  "utterance_id": "3000-15664-0010",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

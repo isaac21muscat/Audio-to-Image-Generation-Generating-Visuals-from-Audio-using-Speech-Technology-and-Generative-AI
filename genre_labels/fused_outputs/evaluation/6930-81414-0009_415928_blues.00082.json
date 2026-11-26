@@ -1,0 +1,60 @@
+{
+  "source_file": "6930-81414-0009_415928_blues.00082.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I awoke to consciousness fighting at first it seemed as if I was fighting with the phantom but gradually my opponent became more real to me. It was caffer.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Run",
+        "score": 0.5386
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.3552
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.1862
+      }
+    ],
+    "keywords": [
+      "Run",
+      "Vehicle",
+      "Outside, urban or manmade"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42363109191258747,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5027164220809937,
+    "entropy": 1.6821516659999112,
+    "all_scores": {
+      "country": 0.5027164220809937,
+      "rock": 0.386555016040802,
+      "classical": 0.02658511884510517,
+      "metal": 0.022149471566081047,
+      "pop": 0.021468469873070717,
+      "blues": 0.014569276943802834,
+      "disco": 0.010488728992640972,
+      "hiphop": 0.0067018913105130196,
+      "reggae": 0.006445588544011116,
+      "jazz": 0.002319940598681569
+    }
+  }
+}

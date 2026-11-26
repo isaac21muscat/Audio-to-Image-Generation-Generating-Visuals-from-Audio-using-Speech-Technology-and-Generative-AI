@@ -1,0 +1,40 @@
+{
+  "combined_file": "8455-210777-0045_162817_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8455-210777-0045.flac",
+    "ground_truth_transcription": "THEN THE REPUBLIC OF BRITANNULA WAS TO BE DECLARED AS NON EXISTENT AND THE BRITISH FLAG WAS TO BE EXALTED AND A BRITISH GOVERNOR INSTALLED IN THE EXECUTIVE CHAMBERS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "162817.wav",
+    "ground_truth_labels": [
+      "Train",
+      "Rail_transport",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/07jdr",
+      "/m/06d_3",
+      "/m/07yv9"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 11.285,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.665,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

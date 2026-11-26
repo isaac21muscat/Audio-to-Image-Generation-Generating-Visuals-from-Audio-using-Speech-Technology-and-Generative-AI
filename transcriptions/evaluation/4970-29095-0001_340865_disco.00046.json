@@ -1,0 +1,20 @@
+{
+  "source_file": "4970-29095-0001_340865_disco.00046.wav",
+  "model": "Whisper base",
+  "transcription": "She tried this morning an arrow to upon the piano, saying a simple song in a sweet but slightly metallic voice, and then, seating herself by the open window, read Philip's letter.",
+  "combined_file": "4970-29095-0001_340865_disco.00046.wav",
+  "condition": "evaluation",
+  "reference": "SHE TRIED THIS MORNING AN AIR OR TWO UPON THE PIANO SANG A SIMPLE SONG IN A SWEET BUT SLIGHTLY METALLIC VOICE AND THEN SEATING HERSELF BY THE OPEN WINDOW READ PHILIP'S LETTER",
+  "wer": 0.11764705882352941,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 34,
+  "utterance_id": "4970-29095-0001",
+  "speaker_id": "4970",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

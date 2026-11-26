@@ -1,0 +1,24 @@
+{
+  "source_file": "1320-122612-0010_366070_rock.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.4203
+    },
+    {
+      "label": "Sanding",
+      "score": 0.3572
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Sanding"
+  ],
+  "reference": [
+    "Scissors",
+    "Tearing"
+  ]
+}

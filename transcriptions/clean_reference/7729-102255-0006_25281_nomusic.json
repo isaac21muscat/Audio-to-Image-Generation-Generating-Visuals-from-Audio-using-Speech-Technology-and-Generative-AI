@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0006.flac",
+  "model": "Whisper base",
+  "transcription": "Common by way of the Missouri River towns, he fell first among Border Refian companionship and influences, and perhaps having his inclinations already molded by his Washington instructions, his early impressions were decidedly adverse to the free state cause.",
+  "combined_file": "7729-102255-0006_25281_nomusic.wav",
+  "condition": "clean",
+  "reference": "COMING BY WAY OF THE MISSOURI RIVER TOWNS HE FELL FIRST AMONG BORDER RUFFIAN COMPANIONSHIP AND INFLUENCES AND PERHAPS HAVING HIS INCLINATIONS ALREADY MOLDED BY HIS WASHINGTON INSTRUCTIONS HIS EARLY IMPRESSIONS WERE DECIDEDLY ADVERSE TO THE FREE STATE CAUSE",
+  "wer": 0.05128205128205128,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 39,
+  "utterance_id": "7729-102255-0006",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

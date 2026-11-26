@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0005.flac",
+  "model": "Whisper base",
+  "transcription": "Sylvia was the adoration of France, and her talent was the real support of all the comedies which the greatest authors wrote for her, especially of the plays of Marivot. For without her, his comedies would never have gone to prostarity.",
+  "combined_file": "3729-6852-0005_56759_hiphop.00008.wav",
+  "condition": "clean",
+  "reference": "SILVIA WAS THE ADORATION OF FRANCE AND HER TALENT WAS THE REAL SUPPORT OF ALL THE COMEDIES WHICH THE GREATEST AUTHORS WROTE FOR HER ESPECIALLY OF THE PLAYS OF MARIVAUX FOR WITHOUT HER HIS COMEDIES WOULD NEVER HAVE GONE TO POSTERITY",
+  "wer": 0.07317073170731707,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 41,
+  "utterance_id": "3729-6852-0005",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0005_39858_country.00060.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man in a struggle, gripping another person with his arms, with one knee pressed into their chest, lies on a ground surface, surrounded by a dimly lit, possibly outdoor setting with a distant, hiphop-influenced cityscape.",
+  "word_count": 36,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

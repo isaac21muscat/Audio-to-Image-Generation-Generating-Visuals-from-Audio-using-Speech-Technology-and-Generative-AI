@@ -1,0 +1,23 @@
+{
+  "source_file": "3000-15664-0017_327015_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Owl",
+      "score": 0.5961
+    }
+  ],
+  "keywords": [
+    "Owl"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Domestic animals, pets",
+    "Squeak",
+    "Wild animals"
+  ]
+}

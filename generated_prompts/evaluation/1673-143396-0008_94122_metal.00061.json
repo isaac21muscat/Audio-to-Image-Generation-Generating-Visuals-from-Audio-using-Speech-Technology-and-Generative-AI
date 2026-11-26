@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0008_94122_metal.00061.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ancient library setting with a lone, robed figure seated at a wooden desk, surrounded by dusty tomes and illuminated manuscripts, as a faint, reggae-inspired melody drifts through the air, accompanied by a faint, unseen crowd murmuring in the background.",
+  "word_count": 42,
+  "clip_tokens": 60,
+  "fits_clip_limit": true
+}

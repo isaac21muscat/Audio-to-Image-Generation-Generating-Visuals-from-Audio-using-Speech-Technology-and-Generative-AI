@@ -1,0 +1,43 @@
+{
+  "source_file": "7976-110523-0017_115256_reggae.00049.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Creep ends at the witch and see if it is hot enough and then we will put in the bread But she intended when Greta got in to shut up the oven and let her bake so that she might eat her as well as an angel",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4232621987660726,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "reggae",
+    "confidence": 0.4050995707511902,
+    "entropy": 2.509925010294355,
+    "all_scores": {
+      "reggae": 0.4050995707511902,
+      "disco": 0.14268437027931213,
+      "rock": 0.12384109944105148,
+      "blues": 0.10758475214242935,
+      "hiphop": 0.09432568401098251,
+      "country": 0.09229347109794617,
+      "pop": 0.018790660426020622,
+      "jazz": 0.006968548055738211,
+      "metal": 0.005770491436123848,
+      "classical": 0.0026413602754473686
+    }
+  }
+}

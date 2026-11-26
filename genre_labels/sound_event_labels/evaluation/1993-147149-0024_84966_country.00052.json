@@ -1,0 +1,23 @@
+{
+  "source_file": "1993-147149-0024_84966_country.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Keys jangling",
+      "score": 0.2259
+    },
+    {
+      "label": "Rattle",
+      "score": 0.1016
+    }
+  ],
+  "keywords": [
+    "Keys jangling",
+    "Rattle"
+  ],
+  "reference": [
+    "Keys jangling"
+  ]
+}

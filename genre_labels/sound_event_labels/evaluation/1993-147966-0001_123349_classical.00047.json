@@ -1,0 +1,23 @@
+{
+  "source_file": "1993-147966-0001_123349_classical.00047.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Alarm clock",
+      "score": 0.6403
+    },
+    {
+      "label": "Alarm",
+      "score": 0.4183
+    }
+  ],
+  "keywords": [
+    "Alarm clock",
+    "Alarm"
+  ],
+  "reference": [
+    "Alarm"
+  ]
+}

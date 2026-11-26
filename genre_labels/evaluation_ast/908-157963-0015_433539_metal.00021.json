@@ -1,0 +1,32 @@
+{
+  "source_file": "908-157963-0015_433539_metal.00021.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "uncertain",
+  "music_presence": 0.3463785449663798,
+  "music_detected": true,
+  "top_genre": null,
+  "raw_top_genre": "rock",
+  "confidence": 0.38234378121764667,
+  "entropy": 2.3278985910952823,
+  "all_scores": {
+    "rock": 0.38234378121764667,
+    "metal": 0.2673278448142807,
+    "pop": 0.18713542620676565,
+    "blues": 0.04313755777196354,
+    "disco": 0.038000639898894434,
+    "jazz": 0.03620982085597528,
+    "country": 0.018058003422055904,
+    "hiphop": 0.014540131792744632,
+    "reggae": 0.008925902506455922,
+    "classical": 0.004320891513217175
+  },
+  "true_is_music": true,
+  "true_genre": "metal"
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "5338-24615-0003_366604_jazz.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a gentleman sitting at a wooden desk, surrounded by dusty tomes and papers, with a pig in the background, possibly in a nearby enclosure or field, and a faint, uncertain disco-inspired atmosphere.",
+  "word_count": 38,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

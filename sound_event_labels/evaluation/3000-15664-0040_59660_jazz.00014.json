@@ -1,0 +1,30 @@
+{
+  "source_file": "3000-15664-0040_59660_jazz.00014.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.149
+    },
+    {
+      "label": "Train",
+      "score": 0.136
+    },
+    {
+      "label": "Rail transport",
+      "score": 0.1213
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Train",
+    "Rail transport"
+  ],
+  "reference": [
+    "Animal",
+    "Insect",
+    "Wild animals"
+  ]
+}

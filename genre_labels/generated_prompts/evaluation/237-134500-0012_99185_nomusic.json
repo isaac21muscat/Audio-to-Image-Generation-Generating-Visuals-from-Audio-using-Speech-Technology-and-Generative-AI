@@ -1,0 +1,14 @@
+{
+  "source_file": "237-134500-0012_99185_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A boy swings a long, even stroke in a garden, surrounded by trees, with a dog nearby, its tail wagging, as it lets out a loud bark.",
+  "word_count": 27,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

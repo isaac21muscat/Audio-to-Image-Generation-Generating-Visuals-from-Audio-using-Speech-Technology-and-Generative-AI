@@ -1,0 +1,28 @@
+{
+  "source_file": "4992-41806-0008_341550_blues.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.3627
+    },
+    {
+      "label": "Car",
+      "score": 0.1635
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Bus",
+    "Chatter",
+    "Engine",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle"
+  ]
+}

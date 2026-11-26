@@ -1,0 +1,14 @@
+{
+  "source_file": "8230-279154-0001_412507_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books and papers, with a faint image of a person in the background, possibly a reflection. In the foreground, a person is burping, with a look of slight discomfort on their face.",
+  "word_count": 41,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

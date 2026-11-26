@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0031.flac",
+  "model": "Whisper base",
+  "transcription": "Two or three miles farther on is the main stronghold of the motox, held by them so long and defiantly against all the soldiers that could be brought to the attack.",
+  "combined_file": "3000-15664-0031_157400_hiphop.00008.wav",
+  "condition": "clean",
+  "reference": "TWO OR THREE MILES FARTHER ON IS THE MAIN STRONGHOLD OF THE MODOCS HELD BY THEM SO LONG AND DEFIANTLY AGAINST ALL THE SOLDIERS THAT COULD BE BROUGHT TO THE ATTACK",
+  "wer": 0.03225806451612903,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 31,
+  "utterance_id": "3000-15664-0031",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

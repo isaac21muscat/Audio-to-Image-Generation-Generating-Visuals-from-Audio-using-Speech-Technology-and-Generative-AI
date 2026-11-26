@@ -1,0 +1,56 @@
+{
+  "source_file": "3000-15664-0038_334393_hiphop.00070.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A splenium, hippolobium, huchera, hazel, dogwood, and alder make a luxurious fringe and setting. And the forests of Douglas Bruce along the banks are the finest I have ever seen in this year.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cap gun",
+      "Whip"
+    ],
+    "detections": [
+      {
+        "label": "Cap gun",
+        "score": 0.2217
+      },
+      {
+        "label": "Whip",
+        "score": 0.1306
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.37965182463328045,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.4713488221168518,
+    "entropy": 1.8812785149964335,
+    "all_scores": {
+      "reggae": 0.4713488221168518,
+      "hiphop": 0.31373029947280884,
+      "blues": 0.1442623883485794,
+      "disco": 0.024035699665546417,
+      "country": 0.014935375191271305,
+      "rock": 0.012934468686580658,
+      "jazz": 0.008718577213585377,
+      "metal": 0.00502287270501256,
+      "pop": 0.003014778485521674,
+      "classical": 0.001996626378968358
+    }
+  }
+}

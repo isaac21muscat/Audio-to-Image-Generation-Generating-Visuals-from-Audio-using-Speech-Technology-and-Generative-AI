@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0029_218464_pop.00002.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman, likely Claudia, stands in a room, surrounded by opulent decorations, with a tearful pimp in the background, amidst a disco dance floor scene, with flashing lights and a lively atmosphere.",
+  "word_count": 32,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

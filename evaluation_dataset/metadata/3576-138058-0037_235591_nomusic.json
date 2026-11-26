@@ -1,0 +1,44 @@
+{
+  "combined_file": "3576-138058-0037_235591_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3576-138058-0037.flac",
+    "ground_truth_transcription": "THE CAPTAINS SHOWED PLAINLY THE CONCERN THEY FELT THE REGENT'S LADY WAS DOWNCAST AND THE PILGRIMS DID NOT AT ALL ENJOY SEEING THEIR PROPERTY CONFISCATED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "235591.wav",
+    "ground_truth_labels": [
+      "Screaming",
+      "Gasp",
+      "Human_voice",
+      "Breathing",
+      "Respiratory_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/03qc9zr",
+      "/m/07s0dtb",
+      "/m/09l8g",
+      "/m/0lyf6",
+      "/m/09hlz4"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.36,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 3.37,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "source_file": "1284-134647-0005_192002_hiphop.00093.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "They asserted with confidence and almost with exaltation that the Apostle's succession was interrupted, that all the bishops of Europe and Asia were infected by the contagion of guilt and schism, and that the prerogatives of the Catholic Church were confined to the chosen portion of the African believers who alone had preserved in violet the integrity of their faith and discipline.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Applause",
+        "score": 0.2234
+      }
+    ],
+    "keywords": [
+      "Applause"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4634373684724172,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.9022262096405029,
+    "entropy": 0.708206369947883,
+    "all_scores": {
+      "hiphop": 0.9022262096405029,
+      "reggae": 0.04235938563942909,
+      "blues": 0.014531510882079601,
+      "disco": 0.014204572886228561,
+      "jazz": 0.007450510747730732,
+      "metal": 0.006024531554430723,
+      "rock": 0.004411682952195406,
+      "country": 0.003882625140249729,
+      "pop": 0.002842716407030821,
+      "classical": 0.00206625834107399
+    }
+  }
+}

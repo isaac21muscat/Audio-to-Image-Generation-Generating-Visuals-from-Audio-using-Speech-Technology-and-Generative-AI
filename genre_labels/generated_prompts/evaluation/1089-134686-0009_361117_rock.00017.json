@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134686-0009_361117_rock.00017.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene pond scene with a frog sitting on a lily pad, its throat open in a deep croak, surrounded by lush greenery and a misty atmosphere, with a distant, rugged mountain range in the background.",
+  "word_count": 36,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,35 @@
+{
+  "source_file": "7976-110523-0000_96937_country.00060.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chatter",
+      "score": 0.4887
+    },
+    {
+      "label": "Inside, public space",
+      "score": 0.2562
+    },
+    {
+      "label": "Inside, large room or hall",
+      "score": 0.1945
+    },
+    {
+      "label": "Crowd",
+      "score": 0.1295
+    }
+  ],
+  "keywords": [
+    "Chatter",
+    "Inside, public space",
+    "Inside, large room or hall",
+    "Crowd"
+  ],
+  "reference": [
+    "Chatter",
+    "Crowd",
+    "Laughter"
+  ]
+}

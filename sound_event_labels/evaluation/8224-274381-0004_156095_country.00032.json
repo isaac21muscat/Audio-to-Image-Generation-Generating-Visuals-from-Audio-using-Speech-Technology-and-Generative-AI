@@ -1,0 +1,36 @@
+{
+  "source_file": "8224-274381-0004_156095_country.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.3393
+    },
+    {
+      "label": "Bicycle",
+      "score": 0.2443
+    },
+    {
+      "label": "Car",
+      "score": 0.131
+    },
+    {
+      "label": "Motorcycle",
+      "score": 0.1009
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Bicycle",
+    "Car",
+    "Motorcycle"
+  ],
+  "reference": [
+    "Engine",
+    "Motor vehicle (road)",
+    "Motorcycle",
+    "Vehicle"
+  ]
+}

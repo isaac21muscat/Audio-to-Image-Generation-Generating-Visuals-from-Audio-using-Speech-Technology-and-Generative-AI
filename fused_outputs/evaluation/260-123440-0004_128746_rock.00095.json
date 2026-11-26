@@ -1,0 +1,66 @@
+{
+  "source_file": "260-123440-0004_128746_rock.00095.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Alice took up the fan and gloves and as the haul was very hot she kept fanning herself all the time she went on talking. Dear, dear, how clear everything is today.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Toilet flush",
+      "Water",
+      "Pour",
+      "Liquid"
+    ],
+    "detections": [
+      {
+        "label": "Toilet flush",
+        "score": 0.639
+      },
+      {
+        "label": "Water",
+        "score": 0.4105
+      },
+      {
+        "label": "Pour",
+        "score": 0.1456
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1071
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43151189883550006,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5709514021873474,
+    "entropy": 1.8995923070834873,
+    "all_scores": {
+      "rock": 0.5709514021873474,
+      "country": 0.2075730413198471,
+      "metal": 0.1170201525092125,
+      "classical": 0.026977157220244408,
+      "pop": 0.0223055649548769,
+      "blues": 0.020739734172821045,
+      "disco": 0.01837272010743618,
+      "hiphop": 0.007343080826103687,
+      "reggae": 0.005458545871078968,
+      "jazz": 0.003258570097386837
+    }
+  }
+}

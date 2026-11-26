@@ -1,0 +1,23 @@
+{
+  "source_file": "1320-122617-0016_347226_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.6052
+    },
+    {
+      "label": "Car",
+      "score": 0.2328
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Engine"
+  ]
+}

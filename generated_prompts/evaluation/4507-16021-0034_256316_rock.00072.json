@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0034_256316_rock.00072.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a small room, surrounded by a sink, a bathtub, and a water tap, with a glass of water on a nearby surface.",
+  "word_count": 26,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

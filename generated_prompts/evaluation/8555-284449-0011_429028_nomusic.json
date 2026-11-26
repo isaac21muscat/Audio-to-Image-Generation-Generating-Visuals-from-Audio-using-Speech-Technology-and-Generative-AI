@@ -1,0 +1,14 @@
+{
+  "source_file": "8555-284449-0011_429028_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "In a grand, ornate throne room, a goat and a bull are led before a seated queen, amidst the sound of clinking glass and a nearby glass object.",
+  "word_count": 28,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

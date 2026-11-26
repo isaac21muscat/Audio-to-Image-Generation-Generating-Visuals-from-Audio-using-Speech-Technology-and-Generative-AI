@@ -1,0 +1,14 @@
+{
+  "source_file": "2094-142345-0009_153231_rock.00078.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rustic barn scene with a large wooden door thrown wide open, men in the background mending harnesses under the supervision of a suited gentleman, with a dog standing nearby, a wooden door creaking in the distance.",
+  "word_count": 37,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

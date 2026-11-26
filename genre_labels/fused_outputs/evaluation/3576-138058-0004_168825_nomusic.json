@@ -1,0 +1,49 @@
+{
+  "source_file": "3576-138058-0004_168825_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Dossenea is perishing. Thou art living on regardless. I am dying of hope deferred. Therefore, untrust thyself with a goodwill. For mine it is, here, in this retired spot, to give thee at least 2,000 lashes.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Beep, bleep",
+        "score": 0.7519
+      },
+      {
+        "label": "Telephone dialing, DTMF",
+        "score": 0.5016
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.1982
+      }
+    ],
+    "keywords": [
+      "Beep, bleep",
+      "Telephone dialing, DTMF",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.00981992824623982,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

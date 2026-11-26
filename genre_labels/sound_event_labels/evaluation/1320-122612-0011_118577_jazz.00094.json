@@ -1,0 +1,51 @@
+{
+  "source_file": "1320-122612-0011_118577_jazz.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chirp, tweet",
+      "score": 0.6204
+    },
+    {
+      "label": "Bird vocalization, bird call, bird song",
+      "score": 0.597
+    },
+    {
+      "label": "Bird",
+      "score": 0.5217
+    },
+    {
+      "label": "Outside, rural or natural",
+      "score": 0.1292
+    },
+    {
+      "label": "Environmental noise",
+      "score": 0.1284
+    }
+  ],
+  "keywords": [
+    "Chirp, tweet",
+    "Bird vocalization, bird call, bird song",
+    "Bird",
+    "Outside, rural or natural",
+    "Environmental noise"
+  ],
+  "reference": [
+    "Alarm",
+    "Animal",
+    "Bark",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Car",
+    "Chirp, tweet",
+    "Dog",
+    "Domestic animals, pets",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle",
+    "Vehicle horn, car horn, honking",
+    "Wild animals"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1580-141083-0001_327922_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a state of agitation, surrounded by a zipper sound, in a dimly lit room with a faint, distant sound of a zipper in the background.",
+  "word_count": 29,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

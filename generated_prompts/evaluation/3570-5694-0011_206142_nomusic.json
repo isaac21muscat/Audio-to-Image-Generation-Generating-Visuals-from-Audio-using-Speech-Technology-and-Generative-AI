@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0011_206142_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a small room, surrounded by a computer keyboard and a typewriter, with fingers poised over the keyboard as if about to type.",
+  "word_count": 26,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

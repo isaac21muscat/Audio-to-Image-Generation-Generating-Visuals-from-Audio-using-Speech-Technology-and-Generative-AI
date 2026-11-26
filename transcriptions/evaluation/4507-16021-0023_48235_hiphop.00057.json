@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0023_48235_hiphop.00057.wav",
+  "model": "Whisper base",
+  "transcription": "The Sugar Manufacturer who says, Loaf clarified, lumps, faster, common, burnt. This honest manufacturer talks to me.",
+  "combined_file": "4507-16021-0023_48235_hiphop.00057.wav",
+  "condition": "evaluation",
+  "reference": "THE SUGAR MANUFACTURER WHO SAYS LOAF CLARIFIED LUMPS BASTARD COMMON BURNT THIS HONEST MANUFACTURER TALKS SLANG",
+  "wer": 0.1875,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 14,
+  "reference_words": 16,
+  "utterance_id": "4507-16021-0023",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

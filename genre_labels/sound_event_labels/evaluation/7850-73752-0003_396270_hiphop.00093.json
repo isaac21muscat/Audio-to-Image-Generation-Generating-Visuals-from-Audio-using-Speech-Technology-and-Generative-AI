@@ -1,0 +1,32 @@
+{
+  "source_file": "7850-73752-0003_396270_hiphop.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Shatter",
+      "score": 0.1813
+    },
+    {
+      "label": "Smash, crash",
+      "score": 0.1687
+    },
+    {
+      "label": "Crack",
+      "score": 0.1381
+    }
+  ],
+  "keywords": [
+    "Shatter",
+    "Smash, crash",
+    "Crack"
+  ],
+  "reference": [
+    "Boom",
+    "Explosion",
+    "Fire",
+    "Glass",
+    "Shatter"
+  ]
+}

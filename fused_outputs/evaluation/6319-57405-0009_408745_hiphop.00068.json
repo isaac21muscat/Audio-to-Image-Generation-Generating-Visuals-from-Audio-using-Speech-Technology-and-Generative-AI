@@ -1,0 +1,51 @@
+{
+  "source_file": "6319-57405-0009_408745_hiphop.00068.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Go on down the mountain, set an artillery. And as you go, cast the bones of your mother over your shoulders behind you. And with these words, he leapt into the air and was seen no more.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Skateboard"
+    ],
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.1158
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5595322648684183,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.832385241985321,
+    "entropy": 0.9914045197200915,
+    "all_scores": {
+      "hiphop": 0.832385241985321,
+      "reggae": 0.09698298573493958,
+      "disco": 0.03138051927089691,
+      "blues": 0.009866105392575264,
+      "rock": 0.007310313638299704,
+      "metal": 0.0068829795345664024,
+      "jazz": 0.004748753271996975,
+      "country": 0.004491250962018967,
+      "pop": 0.004208783153444529,
+      "classical": 0.001743004540912807
+    }
+  }
+}

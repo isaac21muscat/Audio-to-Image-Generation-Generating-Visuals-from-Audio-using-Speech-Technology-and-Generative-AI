@@ -1,0 +1,56 @@
+{
+  "source_file": "672-122797-0006_367999_metal.00065.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "to grow and grow to get older and be tall. Got the tree? That, after all, is the most delightful thing in the world.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Electric shaver, electric razor",
+      "Electric toothbrush"
+    ],
+    "detections": [
+      {
+        "label": "Electric shaver, electric razor",
+        "score": 0.4149
+      },
+      {
+        "label": "Electric toothbrush",
+        "score": 0.1034
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44334431489308673,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.8107793927192688,
+    "entropy": 1.2150521440213984,
+    "all_scores": {
+      "metal": 0.8107793927192688,
+      "hiphop": 0.06351905316114426,
+      "rock": 0.04328974708914757,
+      "classical": 0.019371014088392258,
+      "blues": 0.014355744235217571,
+      "disco": 0.013412914238870144,
+      "country": 0.011397367343306541,
+      "pop": 0.00967998057603836,
+      "jazz": 0.00809552427381277,
+      "reggae": 0.006099323276430368
+    }
+  }
+}

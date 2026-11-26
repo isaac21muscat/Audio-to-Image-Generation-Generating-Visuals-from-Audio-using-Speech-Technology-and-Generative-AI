@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0016_203111_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Can one imagine a naturalist refusing to study the viper, the bat, the scorpion, the centipede, the tarantula, and one who would cast them back into their darkness, saying, oh, how ugly that is? I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing.",
+  "combined_file": "4507-16021-0016_203111_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "CAN ONE IMAGINE A NATURALIST REFUSING TO STUDY THE VIPER THE BAT THE SCORPION THE CENTIPEDE THE TARANTULA AND ONE WHO WOULD CAST THEM BACK INTO THEIR DARKNESS SAYING OH HOW UGLY THAT IS",
+  "wer": 2.4705882352941178,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 84,
+  "hits": 34,
+  "reference_words": 34,
+  "utterance_id": "4507-16021-0016",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

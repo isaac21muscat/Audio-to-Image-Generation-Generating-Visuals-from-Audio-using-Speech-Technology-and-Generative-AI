@@ -1,0 +1,28 @@
+{
+  "source_file": "5639-40744-0036_401604_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tearing",
+      "score": 0.2843
+    },
+    {
+      "label": "Scrape",
+      "score": 0.1694
+    },
+    {
+      "label": "Zipper (clothing)",
+      "score": 0.1128
+    }
+  ],
+  "keywords": [
+    "Tearing",
+    "Scrape",
+    "Zipper (clothing)"
+  ],
+  "reference": [
+    "Tearing"
+  ]
+}

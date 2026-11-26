@@ -1,0 +1,31 @@
+{
+  "source_file": "1221-135767-0023_366855_disco.00081.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Animal",
+      "score": 0.3408
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.2881
+    },
+    {
+      "label": "Dog",
+      "score": 0.216
+    }
+  ],
+  "keywords": [
+    "Animal",
+    "Domestic animals, pets",
+    "Dog"
+  ],
+  "reference": [
+    "Animal",
+    "Cat",
+    "Domestic animals, pets",
+    "Meow"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "source_file": "5639-40744-0026_210362_hiphop.00070.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.5879
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Mechanisms",
+    "Printer"
+  ]
+}

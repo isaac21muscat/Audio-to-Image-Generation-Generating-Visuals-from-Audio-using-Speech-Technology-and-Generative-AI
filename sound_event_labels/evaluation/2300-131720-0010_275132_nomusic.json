@@ -1,0 +1,30 @@
+{
+  "source_file": "2300-131720-0010_275132_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tick-tock",
+      "score": 0.5526
+    },
+    {
+      "label": "Tick",
+      "score": 0.4491
+    },
+    {
+      "label": "Clock",
+      "score": 0.1567
+    }
+  ],
+  "keywords": [
+    "Tick-tock",
+    "Tick",
+    "Clock"
+  ],
+  "reference": [
+    "Clock",
+    "Mechanisms",
+    "Tick-tock"
+  ]
+}

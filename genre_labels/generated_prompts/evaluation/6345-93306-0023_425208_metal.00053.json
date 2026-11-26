@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-93306-0023_425208_metal.00053.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a dimly lit room, surrounded by the faint glow of a guitar, with a char woman in the background, amidst a quiet, ordinary house with a faint sound of a person burping in the distance.",
+  "word_count": 39,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

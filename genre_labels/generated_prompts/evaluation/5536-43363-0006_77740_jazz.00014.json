@@ -1,0 +1,14 @@
+{
+  "source_file": "5536-43363-0006_77740_jazz.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A seated figure, facing a rugged rock formation, sits in defiance, set against a backdrop of a serene landscape with distant hills and a clear blue sky.",
+  "word_count": 27,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

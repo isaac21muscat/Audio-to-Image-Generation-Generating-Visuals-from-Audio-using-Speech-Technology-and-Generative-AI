@@ -1,0 +1,50 @@
+{
+  "combined_file": "5105-28241-0011_94813_rock.00078.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5105-28241-0011.flac",
+    "ground_truth_transcription": "ALL THE IMAGES OF HIS PAST LIFE FLOATED UPON HIS MEMORY HIS THOUGHTS SPED AWAY TO HIS NATIVE FRANCE ONLY TO RETURN AGAIN TO WONDER WHETHER THE DEPTHS OF OCEAN WOULD REVEAL ANY TRACES OF THE ALGERIAN METROPOLIS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "94813.wav",
+    "ground_truth_labels": [
+      "Meow",
+      "Purr",
+      "Cat",
+      "Domestic_animals_and_pets",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07qrkrw",
+      "/m/02yds9",
+      "/m/01yrx",
+      "/m/068hy",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00078.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.71,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 19.325,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -4.389
+  }
+}

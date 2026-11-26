@@ -1,0 +1,20 @@
+{
+  "source_file": "7176-92135-0025_210613_classical.00047.wav",
+  "model": "Whisper base",
+  "transcription": "It is to let him let if that happened to be the name of your character, and you're with a small dog, pet falcon, mongos, tame bear, or whatever animal is most in keeping with the part, and confide in this animal such sorrows, hopes, or secret history as the audience has got to know.",
+  "combined_file": "7176-92135-0025_210613_classical.00047.wav",
+  "condition": "evaluation",
+  "reference": "IT IS TO LET HAMLET IF THAT HAPPEN TO BE THE NAME OF YOUR CHARACTER ENTER WITH A SMALL DOG PET FALCON MONGOOSE TAME BEAR OR WHATEVER ANIMAL IS MOST IN KEEPING WITH THE PART AND CONFIDE IN THIS ANIMAL SUCH SORROWS HOPES OR SECRET HISTORY AS THE AUDIENCE HAS GOT TO KNOW",
+  "wer": 0.1320754716981132,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 3,
+  "hits": 49,
+  "reference_words": 53,
+  "utterance_id": "7176-92135-0025",
+  "speaker_id": "7176",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

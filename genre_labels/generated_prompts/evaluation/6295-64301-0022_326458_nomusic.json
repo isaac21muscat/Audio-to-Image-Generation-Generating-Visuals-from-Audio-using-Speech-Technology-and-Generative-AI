@@ -1,0 +1,14 @@
+{
+  "source_file": "6295-64301-0022_326458_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, dimly lit study with a grandfather clock stands tall in the corner, its gentle tick-tock echoing softly. A single, leather-bound book lies open on a nearby desk, its pages filled with elegant, handwritten script.",
+  "word_count": 36,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

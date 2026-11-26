@@ -1,0 +1,30 @@
+{
+  "source_file": "1993-147149-0003_154753_jazz.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.4224
+    },
+    {
+      "label": "Power windows, electric windows",
+      "score": 0.1618
+    },
+    {
+      "label": "Door",
+      "score": 0.1167
+    }
+  ],
+  "keywords": [
+    "Thunk",
+    "Power windows, electric windows",
+    "Door"
+  ],
+  "reference": [
+    "Car",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

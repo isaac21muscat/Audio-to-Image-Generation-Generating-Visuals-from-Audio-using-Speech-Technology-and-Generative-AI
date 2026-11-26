@@ -1,0 +1,43 @@
+{
+  "source_file": "8455-210777-0003_408561_hiphop.00026.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "As I spoke, I made him a gracious bow, and I think I showed him by my mode of address that I did not bear any grudge as to my individual self.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48724199334780377,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8998283743858337,
+    "entropy": 0.7103545921778731,
+    "all_scores": {
+      "hiphop": 0.8998283743858337,
+      "reggae": 0.048424240201711655,
+      "disco": 0.015439355745911598,
+      "blues": 0.010298972018063068,
+      "metal": 0.007867754437029362,
+      "jazz": 0.005434026010334492,
+      "rock": 0.004046791233122349,
+      "country": 0.0034584971144795418,
+      "pop": 0.0029621291905641556,
+      "classical": 0.002239873167127371
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0028_413451_metal.00021.wav",
+  "model": "Whisper base",
+  "transcription": "Quaddea told him she meant to go to a monastery of which an antipers was a base where she intended to pass her life with a better and everlasting spouse.",
+  "combined_file": "3576-138058-0028_413451_metal.00021.wav",
+  "condition": "evaluation",
+  "reference": "CLAUDIA TOLD HIM SHE MEANT TO GO TO A MONASTERY OF WHICH AN AUNT OF HERS WAS ABBESS WHERE SHE INTENDED TO PASS HER LIFE WITH A BETTER AND EVERLASTING SPOUSE",
+  "wer": 0.1935483870967742,
+  "substitutions": 5,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 31,
+  "utterance_id": "3576-138058-0028",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3536-23268-0027_52239_hiphop.00098.wav",
+  "model": "Whisper base",
+  "transcription": "What he said he looked with so much sincerity that had she been burning with rage at his late behavior She must have forgiven him for the regret which he so forcibly expressed",
+  "combined_file": "3536-23268-0027_52239_hiphop.00098.wav",
+  "condition": "evaluation",
+  "reference": "WHAT HE SAID HE LOOKED WITH SO MUCH SINCERITY THAT HAD SHE BEEN BURNING WITH RAGE AT HIS LATE BEHAVIOUR SHE MUST HAVE FORGIVEN HIM FOR THE REGRET WHICH HE SO FORCIBLY EXPREST",
+  "wer": 0.030303030303030304,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 33,
+  "utterance_id": "3536-23268-0027",
+  "speaker_id": "3536",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,19 @@
+{
+  "source_file": "1089-134691-0017_235524_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chopping (food)",
+      "score": 0.1184
+    }
+  ],
+  "keywords": [
+    "Chopping (food)"
+  ],
+  "reference": [
+    "Squeak",
+    "Walk, footsteps"
+  ]
+}

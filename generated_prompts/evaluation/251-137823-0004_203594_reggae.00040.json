@@ -1,0 +1,14 @@
+{
+  "source_file": "251-137823-0004_203594_reggae.00040.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A heavy-duty chain hoist lies on the floor of a small, dimly lit room, amidst scattered electronic equipment, with a faint image of a person in the background, possibly groaning in distress.",
+  "word_count": 32,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

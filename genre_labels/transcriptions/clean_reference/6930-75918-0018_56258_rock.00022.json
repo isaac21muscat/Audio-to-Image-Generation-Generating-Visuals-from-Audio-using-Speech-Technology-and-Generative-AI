@@ -1,0 +1,20 @@
+{
+  "source_file": "6930-75918-0018.flac",
+  "model": "Whisper base",
+  "transcription": "The night was clear, starlet and splendid. The tempest had passed away and the sweet influences of the evening had restored life, peace and security everywhere.",
+  "combined_file": "6930-75918-0018_56258_rock.00022.wav",
+  "condition": "clean",
+  "reference": "THE NIGHT WAS CLEAR STARLIT AND SPLENDID THE TEMPEST HAD PASSED AWAY AND THE SWEET INFLUENCES OF THE EVENING HAD RESTORED LIFE PEACE AND SECURITY EVERYWHERE",
+  "wer": 0.038461538461538464,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 26,
+  "utterance_id": "6930-75918-0018",
+  "speaker_id": "6930",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,21 @@
+{
+  "source_file": "2902-9006-0014_17314_nomusic.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "no_music",
+  "music_presence": 0.05109290204321345,
+  "music_detected": false,
+  "top_genre": null,
+  "raw_top_genre": null,
+  "confidence": null,
+  "entropy": null,
+  "all_scores": {},
+  "true_is_music": false,
+  "true_genre": null
+}

@@ -1,0 +1,43 @@
+{
+  "source_file": "1284-1181-0006_154777_metal.00024.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Well, that may be true, agreed Mark a lot. But on the commentary, a servant with too much brains is sure to become independent and high in mighty and feel above her work.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48301442464192706,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.49761590361595154,
+    "entropy": 2.3906662686862052,
+    "all_scores": {
+      "blues": 0.49761590361595154,
+      "jazz": 0.1410582810640335,
+      "hiphop": 0.09985113143920898,
+      "country": 0.07003752887248993,
+      "metal": 0.06808318942785263,
+      "rock": 0.051512058824300766,
+      "reggae": 0.030882148072123528,
+      "classical": 0.01878497749567032,
+      "pop": 0.013126946985721588,
+      "disco": 0.009047850035130978
+    }
+  }
+}

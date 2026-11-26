@@ -1,0 +1,19 @@
+{
+  "source_file": "8230-279154-0013_96925_country.00038.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Typewriter",
+      "score": 0.3203
+    }
+  ],
+  "keywords": [
+    "Typewriter"
+  ],
+  "reference": [
+    "Typewriter",
+    "Typing"
+  ]
+}

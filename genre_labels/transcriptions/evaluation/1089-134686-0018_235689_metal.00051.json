@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134686-0018_235689_metal.00051.wav",
+  "model": "Whisper base",
+  "transcription": "It was strange too that he found an arid pleasure in following up to the end the rigid lines of the doctrines of the church and penetrating into obscure silences only to hear and feel the more deeply his own condemnation.",
+  "combined_file": "1089-134686-0018_235689_metal.00051.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS STRANGE TOO THAT HE FOUND AN ARID PLEASURE IN FOLLOWING UP TO THE END THE RIGID LINES OF THE DOCTRINES OF THE CHURCH AND PENETRATING INTO OBSCURE SILENCES ONLY TO HEAR AND FEEL THE MORE DEEPLY HIS OWN CONDEMNATION",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 41,
+  "utterance_id": "1089-134686-0018",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

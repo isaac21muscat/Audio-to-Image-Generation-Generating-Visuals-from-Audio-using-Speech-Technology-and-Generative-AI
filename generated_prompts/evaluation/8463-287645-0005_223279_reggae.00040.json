@@ -1,0 +1,14 @@
+{
+  "source_file": "8463-287645-0005_223279_reggae.00040.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, cold winter night coachbox scene with a coachman, a frozen corpse in the background, and a distant ocean with waves crashing against the shore, set against a backdrop of a pink noise-filled, starry night sky.",
+  "word_count": 38,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

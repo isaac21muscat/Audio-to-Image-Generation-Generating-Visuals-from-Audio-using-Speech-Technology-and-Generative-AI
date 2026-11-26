@@ -1,0 +1,29 @@
+{
+  "source_file": "174-168635-0003_338324_metal.00072.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.6805
+    },
+    {
+      "label": "Machine gun",
+      "score": 0.389
+    },
+    {
+      "label": "Artillery fire",
+      "score": 0.1888
+    }
+  ],
+  "keywords": [
+    "Gunshot, gunfire",
+    "Machine gun",
+    "Artillery fire"
+  ],
+  "reference": [
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

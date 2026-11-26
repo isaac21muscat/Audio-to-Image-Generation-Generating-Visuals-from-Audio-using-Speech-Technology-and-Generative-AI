@@ -1,0 +1,51 @@
+{
+  "source_file": "3576-138058-0002_268148_jazz.00045.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "At one moment it seemed to him that he was in the cave of Maltesinos, and Saul dosanéa transformed into a country wench, skipping and mounting upon her she asks. Again that the words of the sage Merlin were sounding in his ears, setting forth the conditions to be observed and the exertions to be made for the disenchantment of dosanéa.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Foghorn"
+    ],
+    "detections": [
+      {
+        "label": "Foghorn",
+        "score": 0.1137
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.3397783140341441,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.3939727544784546,
+    "entropy": 2.264512789524118,
+    "all_scores": {
+      "disco": 0.3939727544784546,
+      "reggae": 0.252231240272522,
+      "pop": 0.17200636863708496,
+      "hiphop": 0.1064026728272438,
+      "rock": 0.028600158169865608,
+      "jazz": 0.016873277723789215,
+      "blues": 0.012446588836610317,
+      "country": 0.007916441187262535,
+      "metal": 0.006150531116873026,
+      "classical": 0.0034001071471720934
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source_file": "4970-29095-0028_70083_metal.00063.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1197
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Mechanical fan",
+    "Mechanisms"
+  ]
+}

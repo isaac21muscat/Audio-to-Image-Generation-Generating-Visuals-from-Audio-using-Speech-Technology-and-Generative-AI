@@ -1,0 +1,56 @@
+{
+  "source_file": "237-134500-0015_366973_classical.00016.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "That summer the reins had been so many and opportune that it was almost more than Shabbata and his man could do to keep up with the corn. The orchard was an exalted wilderness.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Crack",
+      "Camera"
+    ],
+    "detections": [
+      {
+        "label": "Crack",
+        "score": 0.3314
+      },
+      {
+        "label": "Camera",
+        "score": 0.1279
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43159182866414386,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.4034781754016876,
+    "entropy": 2.147588219305675,
+    "all_scores": {
+      "blues": 0.4034781754016876,
+      "country": 0.33556854724884033,
+      "rock": 0.10367771983146667,
+      "reggae": 0.07849102467298508,
+      "hiphop": 0.03448529914021492,
+      "disco": 0.015982825309038162,
+      "pop": 0.009445474483072758,
+      "jazz": 0.00827767327427864,
+      "metal": 0.006378301419317722,
+      "classical": 0.004214983433485031
+    }
+  }
+}

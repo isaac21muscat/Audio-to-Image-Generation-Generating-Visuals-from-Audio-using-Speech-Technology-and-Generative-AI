@@ -1,0 +1,157 @@
+{
+  "dataset": {
+    "clips": 1000,
+    "with_music": 800,
+    "speakers": 80,
+    "speakers_female": 40,
+    "speakers_male": 40,
+    "clips_female": 468,
+    "clips_male": 532,
+    "dialogue_per_subset": {
+      "test-clean": 516,
+      "dev-clean": 484
+    },
+    "unique_music_recordings": 100,
+    "music_clips_per_genre": {
+      "blues": 80,
+      "classical": 72,
+      "country": 64,
+      "disco": 48,
+      "hiphop": 104,
+      "jazz": 72,
+      "metal": 112,
+      "pop": 72,
+      "reggae": 56,
+      "rock": 120
+    },
+    "min_clips_per_genre": 48,
+    "max_clips_per_genre": 120,
+    "sfx_shorter_than_1s": 75
+  },
+  "asr_by_music": {
+    "with_music": {
+      "clips": 800,
+      "reference_words": 31762,
+      "corpus_wer": 0.10679428247591462,
+      "sub_rate": 0.07124866192305271,
+      "del_rate": 0.009319312385869907,
+      "ins_rate": 0.026226308166992004,
+      "S": 2263,
+      "D": 296,
+      "I": 833
+    },
+    "without_music": {
+      "clips": 200,
+      "reference_words": 7761,
+      "corpus_wer": 0.11338745007086716,
+      "sub_rate": 0.044195335652622084,
+      "del_rate": 0.005153975003221235,
+      "ins_rate": 0.06403813941502384,
+      "S": 343,
+      "D": 40,
+      "I": 497
+    }
+  },
+  "asr_mixed_extra": {
+    "clips_wer_zero": 156,
+    "max_wer": 4.63265306122449,
+    "median_wer": 0.06896551724137931
+  },
+  "asr_clean_vs_mixed": {
+    "pairs": 1000,
+    "mixed_worse": 562,
+    "equal": 354,
+    "mixed_better": 84,
+    "wilcoxon_statistic": 15706.0,
+    "wilcoxon_p": 4.083753096908847e-78,
+    "rank_biserial": 0.8496896847081792,
+    "nonzero_pairs": 646
+  },
+  "asr_worst_clips": [
+    {
+      "file": "1919-142785-0005_344603_jazz.00064.wav",
+      "utterance": "1919-142785-0005",
+      "music": "jazz",
+      "sound_event": "Squeak",
+      "reference_words": 49,
+      "mixed_wer": 4.63265306122449,
+      "clean_wer": 0.02040816326530612,
+      "S_D_I": [
+        3,
+        1,
+        223
+      ],
+      "reference": "MODE PARE AND SLICE THE CUCUMBERS AS FOR THE TABLE SPRINKLE WELL WITH SALT AND LET THEM REMAIN FOR TWENTY FOUR HOURS STRAIN OFF THE LIQUOR PACK IN JARS A THICK LAYER OF CUCUMBERS AND SALT ALTERNATELY TIE DOWN CLOSELY AND WHEN WANTED FOR USE TAKE OUT THE QUANTITY REQUIRED",
+      "mixed_hypothesis": "Mode. Parent slice a cucumbers as for the table. Sprinkle well with salt and let them remain for 24 hours. Strain off the liquor, pack in jars, a thick layer of cucumbers and salt, ultimately. Tie down closely and when wanted for use, take out the quantity required. I'm not sure if I can get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to",
+      "clean_hypothesis": "Mode. Pair and slice the cucumbers as for the table. Sprinkle well with salt and let them remain for 24 hours. Strain off the liquor, pack in jars, a thick layer of cucumbers and salt alternately. Tie down closely and when wanted for use take out the quantity required."
+    },
+    {
+      "file": "2300-131720-0017_337200_nomusic.wav",
+      "utterance": "2300-131720-0017",
+      "music": "none",
+      "sound_event": "Purr, Cat, Domestic_animals_and_pets, Animal",
+      "reference_words": 48,
+      "mixed_wer": 3.5,
+      "clean_wer": 0.0,
+      "S_D_I": [
+        0,
+        0,
+        168
+      ],
+      "reference": "EDISON HAD INSTALLED HIS HISTORIC FIRST GREAT CENTRAL STATION SYSTEM IN NEW YORK ON THE MULTIPLE ARC SYSTEM COVERED BY HIS FEEDER AND MAIN INVENTION WHICH RESULTED IN A NOTABLE SAVING IN THE COST OF CONDUCTORS AS AGAINST A STRAIGHT TWO WIRE SYSTEM THROUGHOUT OF THE TREE KIND",
+      "mixed_hypothesis": "Edison had installed his historic first great Central Station system in New York on the multiple arc system covered by his feeder and main invention, which resulted in a notable saving in the cost of conductors as against a straight two-wire system throughout of the tree kind. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head.",
+      "clean_hypothesis": "Edison had installed his historic first great Central Station system in New York on the multiple arc system covered by his feeder and main invention, which resulted in a notable saving in the cost of conductors as against a straight two-wire system throughout of the tree kind."
+    },
+    {
+      "file": "3536-23268-0017_154431_nomusic.wav",
+      "utterance": "3536-23268-0017",
+      "music": "none",
+      "sound_event": "Writing, Domestic_sounds_and_home_sounds",
+      "reference_words": 57,
+      "mixed_wer": 3.017543859649123,
+      "clean_wer": 0.05263157894736842,
+      "S_D_I": [
+        3,
+        1,
+        168
+      ],
+      "reference": "AT THE USUAL HOUR MISTER DORRIFORTH AND HIS WARD WERE SUMMONED TO TEA HE ENTERED WITH A COUNTENANCE WHICH EVINCED THE REMAINS OF ANGER HIS EYE GAVE TESTIMONY OF HIS ABSENT THOUGHTS AND THOUGH HE TOOK UP A PAMPHLET AFFECTING TO READ IT WAS PLAIN TO DISCERN THAT HE SCARCELY KNEW HE HELD IT IN HIS HAND",
+      "mixed_hypothesis": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance which evins the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head.",
+      "clean_hypothesis": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance, which evinced the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand."
+    },
+    {
+      "file": "4507-16021-0016_203111_nomusic.wav",
+      "utterance": "4507-16021-0016",
+      "music": "none",
+      "sound_event": "Scissors, Domestic_sounds_and_home_sounds",
+      "reference_words": 34,
+      "mixed_wer": 2.4705882352941178,
+      "clean_wer": 0.0,
+      "S_D_I": [
+        0,
+        0,
+        84
+      ],
+      "reference": "CAN ONE IMAGINE A NATURALIST REFUSING TO STUDY THE VIPER THE BAT THE SCORPION THE CENTIPEDE THE TARANTULA AND ONE WHO WOULD CAST THEM BACK INTO THEIR DARKNESS SAYING OH HOW UGLY THAT IS",
+      "mixed_hypothesis": "Can one imagine a naturalist refusing to study the viper, the bat, the scorpion, the centipede, the tarantula, and one who would cast them back into their darkness, saying, oh, how ugly that is? I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing.",
+      "clean_hypothesis": "Can one imagine a naturalist refusing to study the Viper, the Bat, the Scorpion, the Centipede, the Tarantula, and one who would cast them back into their darkness, saying, oh, how ugly that is?"
+    },
+    {
+      "file": "8463-294825-0002_360649_reggae.00011.wav",
+      "utterance": "8463-294825-0002",
+      "music": "reggae",
+      "sound_event": "Cutlery_and_silverware, Domestic_sounds_and_home_sounds",
+      "reference_words": 22,
+      "mixed_wer": 1.8636363636363635,
+      "clean_wer": 0.09090909090909091,
+      "S_D_I": [
+        1,
+        0,
+        40
+      ],
+      "reference": "FIRST AS A PARIS STOCKBROKER LATER AS A CELEBRATED AUTHOR AND YACHTSMAN HE WENT ON FREQUENT VOYAGES TO BRITAIN AMERICA THE MEDITERRANEAN",
+      "mixed_hypothesis": "First as a Paris stockbroker, later as a celebrated author and yachtsman, he went on frequent forages to Britain, America, the Mediterranean. Once my goal is over, you're all right. Don't drop mine, I'm gonna get it in that hole. Oh, oh, oh, oh, oh. I like it, I like it, I like it. So I can still be laughing at it.",
+      "clean_hypothesis": "First, as a Paris stockbroker, later as a celebrated author and yotsman, he went on frequent forages to Britain, America, the Mediterranean."
+    }
+  ]
+}

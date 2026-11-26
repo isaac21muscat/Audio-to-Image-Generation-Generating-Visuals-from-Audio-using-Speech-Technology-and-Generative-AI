@@ -1,0 +1,11 @@
+{
+  "source_file": "1188-133604-0020_334228_hiphop.00093.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Thump, thud"
+  ]
+}

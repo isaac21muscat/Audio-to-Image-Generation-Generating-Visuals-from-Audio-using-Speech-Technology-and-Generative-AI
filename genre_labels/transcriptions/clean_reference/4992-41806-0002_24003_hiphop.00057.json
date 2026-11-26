@@ -1,0 +1,20 @@
+{
+  "source_file": "4992-41806-0002.flac",
+  "model": "Whisper base",
+  "transcription": "They began with the one in the family sitting room. Colonel Wheeler, Ralph Thurston, Mr. and Mrs. Bill Harmon with Natty and Ruffus. Mr. and Mrs. Popham with Digby and Lallie Joy, all standing in admiring groups and thrilling with delight at the order of events.",
+  "combined_file": "4992-41806-0002_24003_hiphop.00057.wav",
+  "condition": "clean",
+  "reference": "THEY BEGAN WITH THE ONE IN THE FAMILY SITTING ROOM COLONEL WHEELER RALPH THURSTON MISTER AND MISSUS BILL HARMON WITH NATTY AND RUFUS MISTER AND MISSUS POPHAM WITH DIGBY AND LALLIE JOY ALL STANDING IN ADMIRING GROUPS AND THRILLING WITH DELIGHT AT THE ORDER OF EVENTS",
+  "wer": 0.021739130434782608,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 46,
+  "utterance_id": "4992-41806-0002",
+  "speaker_id": "4992",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

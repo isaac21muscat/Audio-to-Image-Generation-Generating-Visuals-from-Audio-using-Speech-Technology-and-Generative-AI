@@ -1,0 +1,24 @@
+{
+  "source_file": "3729-6852-0032_72840_rock.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Applause",
+      "score": 0.5519
+    }
+  ],
+  "keywords": [
+    "Applause"
+  ],
+  "reference": [
+    "Applause",
+    "Cheering",
+    "Clapping",
+    "Crowd",
+    "Dishes, pots, and pans",
+    "Hands",
+    "Shout"
+  ]
+}

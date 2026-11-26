@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153954-0006_143118_blues.00002.wav",
+  "model": "Whisper base",
+  "transcription": "Their expression was divine and as they glanced at me timidly but with parted lips and great bewilderment, I forgot all thoughts of their conversion and feelings that were far more earthly.",
+  "combined_file": "2412-153954-0006_143118_blues.00002.wav",
+  "condition": "evaluation",
+  "reference": "THEIR EXPRESSION WAS DIVINE AND AS THEY GLANCED AT ME TIMIDLY BUT WITH PARTED LIPS IN GREAT BEWILDERMENT I FORGOT ALL THOUGHTS OF THEIR CONVERSION IN FEELINGS THAT WERE FAR MORE EARTHLY",
+  "wer": 0.0625,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 32,
+  "utterance_id": "2412-153954-0006",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0005.flac",
+  "model": "Whisper base",
+  "transcription": "Seeing this, Sancho got up and grappling with his master, he gripped him with all his might in his arms, giving him a trip with the heel, stretched him on the ground on his back, and pressing his right neonist chest held his hands in his own so that he could neither move nor breathe.",
+  "combined_file": "3576-138058-0005_39858_country.00060.wav",
+  "condition": "clean",
+  "reference": "SEEING THIS SANCHO GOT UP AND GRAPPLING WITH HIS MASTER HE GRIPPED HIM WITH ALL HIS MIGHT IN HIS ARMS GIVING HIM A TRIP WITH THE HEEL STRETCHED HIM ON THE GROUND ON HIS BACK AND PRESSING HIS RIGHT KNEE ON HIS CHEST HELD HIS HANDS IN HIS OWN SO THAT HE COULD NEITHER MOVE NOR BREATHE",
+  "wer": 0.05263157894736842,
+  "substitutions": 1,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 54,
+  "reference_words": 57,
+  "utterance_id": "3576-138058-0005",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

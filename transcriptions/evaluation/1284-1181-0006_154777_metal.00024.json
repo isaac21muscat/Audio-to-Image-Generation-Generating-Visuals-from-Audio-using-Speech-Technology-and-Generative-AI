@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-1181-0006_154777_metal.00024.wav",
+  "model": "Whisper base",
+  "transcription": "Well, that may be true, agreed Mark a lot. But on the commentary, a servant with too much brains is sure to become independent and high in mighty and feel above her work.",
+  "combined_file": "1284-1181-0006_154777_metal.00024.wav",
+  "condition": "evaluation",
+  "reference": "WELL THAT MAY BE TRUE AGREED MARGOLOTTE BUT ON THE CONTRARY A SERVANT WITH TOO MUCH BRAINS IS SURE TO BECOME INDEPENDENT AND HIGH AND MIGHTY AND FEEL ABOVE HER WORK",
+  "wer": 0.16129032258064516,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 28,
+  "reference_words": 31,
+  "utterance_id": "1284-1181-0006",
+  "speaker_id": "1284",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

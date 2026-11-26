@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0014.flac",
+  "model": "Whisper base",
+  "transcription": "But by and by the wise men thought about it and said to themselves, we must find out what useful purpose God made the gas for. We know that He does not make anything for harm only.",
+  "combined_file": "2803-161169-0014_215174_metal.00009.wav",
+  "condition": "clean",
+  "reference": "BUT BY AND BY THE WISE MEN THOUGHT ABOUT IT AND SAID TO THEMSELVES WE MUST FIND OUT WHAT USEFUL PURPOSE GOD MADE THE GAS FOR WE KNOW THAT HE DOES NOT MAKE ANY THING FOR HARM ONLY",
+  "wer": 0.05263157894736842,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 38,
+  "utterance_id": "2803-161169-0014",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

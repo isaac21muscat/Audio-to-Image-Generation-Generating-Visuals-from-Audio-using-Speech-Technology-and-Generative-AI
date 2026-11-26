@@ -1,0 +1,50 @@
+{
+  "source_file": "6829-68771-0001_167507_country.00050.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One of Mr. Hopkins' first tasks after calling his faithful henchman around him was to make a careful canvas of the voters of his district to see what was still to be accomplished.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Crunch",
+        "score": 0.3193
+      }
+    ],
+    "keywords": [
+      "Crunch"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3921262224515279,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.6369539499282837,
+    "entropy": 1.7238882106234557,
+    "all_scores": {
+      "reggae": 0.6369539499282837,
+      "hiphop": 0.1398889571428299,
+      "disco": 0.13046632707118988,
+      "rock": 0.03920312225818634,
+      "blues": 0.02250833623111248,
+      "country": 0.01090206392109394,
+      "pop": 0.00696134939789772,
+      "jazz": 0.005427352152764797,
+      "metal": 0.00526981009170413,
+      "classical": 0.002418854273855686
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "174-50561-0010.flac",
+  "model": "Whisper base",
+  "transcription": "But I did once have the luck to hear and see the lady played an entirety. The children had been granted leave to play just one more game before bedtime. And of course they chose the longest and played it without missing a syllable.",
+  "combined_file": "174-50561-0010_132821_reggae.00040.wav",
+  "condition": "clean",
+  "reference": "BUT I DID ONCE HAVE THE LUCK TO HEAR AND SEE THE LADY PLAYED IN ENTIRETY THE CHILDREN HAD BEEN GRANTED LEAVE TO PLAY JUST ONE MORE GAME BEFORE BED TIME AND OF COURSE THEY CHOSE THE LONGEST AND PLAYED IT WITHOUT MISSING A SYLLABLE",
+  "wer": 0.06666666666666667,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 45,
+  "utterance_id": "174-50561-0010",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

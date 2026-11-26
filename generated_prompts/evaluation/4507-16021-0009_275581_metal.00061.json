@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0009_275581_metal.00061.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit room with a table in the center, where a person sits with a glass that is being shattered, as a nearby object breaks, amidst a faintly visible, hip-hop influenced atmosphere.",
+  "word_count": 33,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

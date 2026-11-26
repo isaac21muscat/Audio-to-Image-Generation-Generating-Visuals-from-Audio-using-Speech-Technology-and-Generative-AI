@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13754-0016.flac",
+  "model": "Whisper base",
+  "transcription": "And so the story of Mormonism runs on. Its finale has not yet been written. The current press presents continuously new stages of its progress, new developments of its plan.",
+  "combined_file": "4077-13754-0016_353111_rock.00005.wav",
+  "condition": "clean",
+  "reference": "AND SO THE STORY OF MORMONISM RUNS ON ITS FINALE HAS NOT YET BEEN WRITTEN THE CURRENT PRESS PRESENTS CONTINUOUSLY NEW STAGES OF ITS PROGRESS NEW DEVELOPMENTS OF ITS PLAN",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 30,
+  "utterance_id": "4077-13754-0016",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0025_245891_rock.00042.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A kitchen scene with a rolling pin and a hot dish, featuring a person's hands placing rolls on the dish, with a ratchet and gears in the background.",
+  "word_count": 28,
+  "clip_tokens": 34,
+  "fits_clip_limit": true
+}

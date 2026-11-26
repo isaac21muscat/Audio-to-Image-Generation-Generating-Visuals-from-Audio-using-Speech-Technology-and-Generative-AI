@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28240-0008_188089_classical.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rocky coastline with a calm, sheltered passage, where a vehicle drives by on a winding road, under a clear blue sky.",
+  "word_count": 22,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

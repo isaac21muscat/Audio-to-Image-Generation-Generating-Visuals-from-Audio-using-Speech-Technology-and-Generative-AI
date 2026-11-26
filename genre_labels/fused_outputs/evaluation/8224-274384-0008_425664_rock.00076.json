@@ -1,0 +1,55 @@
+{
+  "source_file": "8224-274384-0008_425664_rock.00076.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The good-natured audience in pity to fallen majesty show for once greater difference to the king than to the minister and sound the sound which the former had called for.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Pant",
+        "score": 0.1768
+      },
+      {
+        "label": "Toothbrush",
+        "score": 0.133
+      }
+    ],
+    "keywords": [
+      "Pant",
+      "Toothbrush"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5120050211747488,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6445885300636292,
+    "entropy": 1.6434496974968829,
+    "all_scores": {
+      "hiphop": 0.6445885300636292,
+      "reggae": 0.17697018384933472,
+      "blues": 0.1036803349852562,
+      "disco": 0.03373199701309204,
+      "rock": 0.01006336696445942,
+      "jazz": 0.009156078100204468,
+      "country": 0.008866592310369015,
+      "metal": 0.006931948941200972,
+      "pop": 0.003817064920440316,
+      "classical": 0.002193884225562215
+    }
+  }
+}

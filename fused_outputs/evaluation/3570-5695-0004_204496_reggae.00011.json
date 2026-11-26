@@ -1,0 +1,51 @@
+{
+  "source_file": "3570-5695-0004_204496_reggae.00011.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "If beauty or comfort is achieved and it is more or less fortuitous circumstance if they are, they must be achieved by means and methods that commend themselves through the great economic law of wasted effort.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Snicker"
+    ],
+    "detections": [
+      {
+        "label": "Snicker",
+        "score": 0.1272
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.44728394349416095,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.5644733905792236,
+    "entropy": 1.5203337370096266,
+    "all_scores": {
+      "reggae": 0.5644733905792236,
+      "hiphop": 0.34234586358070374,
+      "disco": 0.04293244704604149,
+      "jazz": 0.01835542358458042,
+      "blues": 0.016652798280119896,
+      "pop": 0.004431364592164755,
+      "rock": 0.004346614237874746,
+      "metal": 0.002409469336271286,
+      "country": 0.002095936331897974,
+      "classical": 0.0019566433038562536
+    }
+  }
+}

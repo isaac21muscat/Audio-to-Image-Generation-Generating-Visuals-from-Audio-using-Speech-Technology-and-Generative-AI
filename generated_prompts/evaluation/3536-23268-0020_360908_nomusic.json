@@ -1,0 +1,14 @@
+{
+  "source_file": "3536-23268-0020_360908_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a small, quiet room, surrounded by the faint sound of tearing fabric and the faint sound of a coin dropping onto a surface.",
+  "word_count": 27,
+  "clip_tokens": 32,
+  "fits_clip_limit": true
+}

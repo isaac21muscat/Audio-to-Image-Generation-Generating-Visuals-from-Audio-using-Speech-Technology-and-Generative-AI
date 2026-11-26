@@ -1,0 +1,20 @@
+{
+  "source_file": "422-122949-0032.flac",
+  "model": "Whisper base",
+  "transcription": "Probably, but fortunately nothing from my own teeth. Perhaps it betrays the species to which I belong, but not to myself as it is sufficiently agreeable to me. But what has happened to you?",
+  "combined_file": "422-122949-0032_424692_jazz.00064.wav",
+  "condition": "clean",
+  "reference": "PROBABLY BUT FORTUNATELY NOTHING FOR MY OWN TEETH PERHAPS IT BETRAYS THE SPECIES TO WHICH I BELONG BUT NOT TO MYSELF AS IS SUFFICIENTLY AGREEABLE TO ME BUT WHAT HAS HAPPENED TO YOU",
+  "wer": 0.06060606060606061,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 32,
+  "reference_words": 33,
+  "utterance_id": "422-122949-0032",
+  "speaker_id": "422",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

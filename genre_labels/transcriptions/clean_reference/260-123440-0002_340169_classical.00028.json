@@ -1,0 +1,20 @@
+{
+  "source_file": "260-123440-0002.flac",
+  "model": "Whisper base",
+  "transcription": "It was the white rabbit returning, splendidly dressed for the pair of white kid gloves in one hand and a large fan in the other. He came trotting along and a great hurry, muttering to himself as he came. Oh, the Duchess, the Duchess!",
+  "combined_file": "260-123440-0002_340169_classical.00028.wav",
+  "condition": "clean",
+  "reference": "IT WAS THE WHITE RABBIT RETURNING SPLENDIDLY DRESSED WITH A PAIR OF WHITE KID GLOVES IN ONE HAND AND A LARGE FAN IN THE OTHER HE CAME TROTTING ALONG IN A GREAT HURRY MUTTERING TO HIMSELF AS HE CAME OH THE DUCHESS THE DUCHESS",
+  "wer": 0.06818181818181818,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 44,
+  "utterance_id": "260-123440-0002",
+  "speaker_id": "260",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

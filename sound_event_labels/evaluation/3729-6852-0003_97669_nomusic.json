@@ -1,0 +1,24 @@
+{
+  "source_file": "3729-6852-0003_97669_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Glass",
+      "score": 0.1903
+    },
+    {
+      "label": "Chink, clink",
+      "score": 0.156
+    }
+  ],
+  "keywords": [
+    "Glass",
+    "Chink, clink"
+  ],
+  "reference": [
+    "Glass",
+    "Shatter"
+  ]
+}

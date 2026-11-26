@@ -1,0 +1,14 @@
+{
+  "source_file": "174-50561-0016_37928_classical.00000.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, candlelit dance hall with ladies in elegant attire, some slumped in their chairs, others asleep on the floor, as a lone singer stands in the center, a grand piano behind her, and a regal figure, the Emperor's daughter, in the foreground, with a subtle, rustic country music ambiance.",
+  "word_count": 50,
+  "clip_tokens": 67,
+  "fits_clip_limit": true
+}

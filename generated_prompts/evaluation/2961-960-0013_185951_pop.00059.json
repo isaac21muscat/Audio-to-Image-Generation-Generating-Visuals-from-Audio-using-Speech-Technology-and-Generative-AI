@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-960-0013_185951_pop.00059.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by a cityscape, with a vehicle driving by outside. In the background, a rock band plays music with a lead singer.",
+  "word_count": 29,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

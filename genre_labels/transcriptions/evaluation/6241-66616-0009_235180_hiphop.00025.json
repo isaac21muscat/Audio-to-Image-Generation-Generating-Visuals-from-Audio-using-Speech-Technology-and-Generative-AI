@@ -1,0 +1,20 @@
+{
+  "source_file": "6241-66616-0009_235180_hiphop.00025.wav",
+  "model": "Whisper base",
+  "transcription": "While the other hand was an Indian in appearance from his moccasins to the crown of his head, Swarthy, Sinui, and Agile as a Lynx, and with every instinct in him frying for the life of the wild.",
+  "combined_file": "6241-66616-0009_235180_hiphop.00025.wav",
+  "condition": "evaluation",
+  "reference": "WABI ON THE OTHER HAND WAS AN INDIAN IN APPEARANCE FROM HIS MOCCASINS TO THE CROWN OF HIS HEAD SWARTHY SINEWY AS AGILE AS A LYNX AND WITH EVERY INSTINCT IN HIM CRYING FOR THE LIFE OF THE WILD",
+  "wer": 0.1282051282051282,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 39,
+  "utterance_id": "6241-66616-0009",
+  "speaker_id": "6241",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

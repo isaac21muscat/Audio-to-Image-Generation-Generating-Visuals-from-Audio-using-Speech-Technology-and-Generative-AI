@@ -1,0 +1,44 @@
+{
+  "source_file": "1462-170138-0024_337623_reggae.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He leaned forward and he means solicitations as warmly as main hall himself went. At the end of the plane, she came again and again before the curtain, tempting a little in flush. Her eyes ran thin and her eagre nervous for a while, penniless with excitement.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3973822295665741,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5509189367294312,
+    "entropy": 1.416091017721502,
+    "all_scores": {
+      "hiphop": 0.5509189367294312,
+      "reggae": 0.38506993651390076,
+      "disco": 0.020338403061032295,
+      "blues": 0.01839461922645569,
+      "jazz": 0.010896028019487858,
+      "rock": 0.0038816051091998816,
+      "metal": 0.0035094444174319506,
+      "country": 0.002614458790048957,
+      "pop": 0.002570102456957102,
+      "classical": 0.0018063978059217334
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0033_186395_disco.00081.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged, icy landscape unfolds, with massive, cloud-like glaciers pouring forth streams of muddy water. In the distance, a sewing machine hums quietly, its metal body and cord visible against the frozen backdrop.",
+  "word_count": 33,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

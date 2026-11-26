@@ -1,0 +1,56 @@
+{
+  "source_file": "2803-154328-0003_185446_metal.00053.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Fleet which keeps all sorrow in a band. Soon lay down their eyelids. They slept in Overcome by Dachshund and Prolonged Wastin.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Sizzle",
+      "Frying (food)"
+    ],
+    "detections": [
+      {
+        "label": "Sizzle",
+        "score": 0.5352
+      },
+      {
+        "label": "Frying (food)",
+        "score": 0.2913
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3166099488735199,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.7300830483436584,
+    "entropy": 1.5319762443782279,
+    "all_scores": {
+      "metal": 0.7300830483436584,
+      "hiphop": 0.12079010158777237,
+      "blues": 0.03689490631222725,
+      "classical": 0.02581087499856949,
+      "rock": 0.025602269917726517,
+      "country": 0.014869928359985352,
+      "jazz": 0.014438841491937637,
+      "disco": 0.012553916312754154,
+      "pop": 0.010517451912164688,
+      "reggae": 0.008438684046268463
+    }
+  }
+}

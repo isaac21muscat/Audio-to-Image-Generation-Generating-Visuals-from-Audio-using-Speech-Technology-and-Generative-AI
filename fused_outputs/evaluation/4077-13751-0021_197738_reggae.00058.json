@@ -1,0 +1,51 @@
+{
+  "source_file": "4077-13751-0021_197738_reggae.00058.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It will be observed that an organized mob, aided by many of the civil and military officers of Missouri, with governor Boggs at their head, have been the prominent actors in this business. Insighted, too, it appears against the Mormons by political hatred, and by the additional motives of Flunther and Revenge.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chink, clink"
+    ],
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.1266
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.3667978247006734,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "country",
+    "confidence": 0.36535337567329407,
+    "entropy": 2.372545104452826,
+    "all_scores": {
+      "country": 0.36535337567329407,
+      "rock": 0.30246350169181824,
+      "blues": 0.10689711570739746,
+      "reggae": 0.10016074776649475,
+      "disco": 0.04445847496390343,
+      "hiphop": 0.04352877661585808,
+      "pop": 0.014645302668213844,
+      "metal": 0.010732834227383137,
+      "classical": 0.0071500251069664955,
+      "jazz": 0.004609808325767517
+    }
+  }
+}

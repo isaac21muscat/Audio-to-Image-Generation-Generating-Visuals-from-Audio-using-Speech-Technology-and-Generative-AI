@@ -1,0 +1,8 @@
+{
+  "source_file": "Test Clip 2.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": []
+}

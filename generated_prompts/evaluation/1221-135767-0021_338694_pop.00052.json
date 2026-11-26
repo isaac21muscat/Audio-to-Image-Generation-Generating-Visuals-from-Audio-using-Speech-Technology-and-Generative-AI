@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135767-0021_338694_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands at a bow window in a garden, surrounded by closely shaven grass and immature shrubbery, with a cap gun sound effect in the background, set against a hiphop music scene with a cityscape or urban environment in the distance.",
+  "word_count": 42,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

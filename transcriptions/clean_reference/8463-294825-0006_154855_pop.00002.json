@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294825-0006.flac",
+  "model": "Whisper base",
+  "transcription": "His specifications for an open sea submarine and a self-containing diving suit were decades before their time, yet modern technology bears the mount triumphantly.",
+  "combined_file": "8463-294825-0006_154855_pop.00002.wav",
+  "condition": "clean",
+  "reference": "HIS SPECIFICATIONS FOR AN OPEN SEA SUBMARINE AND A SELF CONTAINED DIVING SUIT WERE DECADES BEFORE THEIR TIME YET MODERN TECHNOLOGY BEARS THEM OUT TRIUMPHANTLY",
+  "wer": 0.12,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 22,
+  "reference_words": 25,
+  "utterance_id": "8463-294825-0006",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

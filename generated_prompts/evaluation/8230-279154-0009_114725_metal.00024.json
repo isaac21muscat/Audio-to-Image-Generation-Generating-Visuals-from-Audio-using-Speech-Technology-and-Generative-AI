@@ -1,0 +1,14 @@
+{
+  "source_file": "8230-279154-0009_114725_metal.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, industrial room with a lone figure standing in the shadows, surrounded by metal machinery and a faintly visible, metal music-inspired mural on the wall, with a hint of a cityscape through a distant window.",
+  "word_count": 37,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

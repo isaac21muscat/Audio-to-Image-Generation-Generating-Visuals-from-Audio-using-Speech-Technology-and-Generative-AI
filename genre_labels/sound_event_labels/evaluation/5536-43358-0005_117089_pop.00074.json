@@ -1,0 +1,16 @@
+{
+  "source_file": "5536-43358-0005_117089_pop.00074.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Car",
+    "Door",
+    "Motor vehicle (road)",
+    "Slam",
+    "Thump, thud",
+    "Vehicle"
+  ]
+}

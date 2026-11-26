@@ -1,0 +1,20 @@
+{
+  "source_file": "8224-274384-0010.flac",
+  "model": "Whisper base",
+  "transcription": "Before the settlement of terms, the administration must be possessed entirely by the parliaments of both kingdoms, and how incompatible that scheme with the liberty of the king is easily imagined.",
+  "combined_file": "8224-274384-0010_343098_reggae.00060.wav",
+  "condition": "clean",
+  "reference": "BEFORE THE SETTLEMENT OF TERMS THE ADMINISTRATION MUST BE POSSESSED ENTIRELY BY THE PARLIAMENTS OF BOTH KINGDOMS AND HOW INCOMPATIBLE THAT SCHEME WITH THE LIBERTY OF THE KING IS EASILY IMAGINED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 31,
+  "utterance_id": "8224-274384-0010",
+  "speaker_id": "8224",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

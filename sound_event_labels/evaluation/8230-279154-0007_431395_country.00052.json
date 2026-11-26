@@ -1,0 +1,39 @@
+{
+  "source_file": "8230-279154-0007_431395_country.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Pour",
+      "score": 0.2016
+    },
+    {
+      "label": "Water",
+      "score": 0.174
+    },
+    {
+      "label": "Frying (food)",
+      "score": 0.1159
+    },
+    {
+      "label": "Stream",
+      "score": 0.1082
+    },
+    {
+      "label": "Rain on surface",
+      "score": 0.1018
+    }
+  ],
+  "keywords": [
+    "Pour",
+    "Water",
+    "Frying (food)",
+    "Stream",
+    "Rain on surface"
+  ],
+  "reference": [
+    "Bathtub (filling or washing)",
+    "Water tap, faucet"
+  ]
+}

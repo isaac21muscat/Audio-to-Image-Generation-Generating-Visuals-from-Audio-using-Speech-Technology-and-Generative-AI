@@ -1,0 +1,44 @@
+{
+  "combined_file": "3915-98647-0033_218195_jazz.00004.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "3915-98647-0033.flac",
+    "ground_truth_transcription": "SOMETIMES WITH THE GIFT A MAN IS SENT TO TAKE PART IN THE PROCESSION BUT IF THE GIVER FEELS TOO POOR TO HIRE A MAN THIS BURDEN TOO FALLS UPON THE BEREAVED HOUSEHOLD FOR ETIQUETTE REQUIRES THAT ALL FLOWERS SENT BE BORNE TO THE GRAVE BY UNIFORMED COOLIES WHO MARCH IN THE FUNERAL TRAIN"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "218195.wav",
+    "ground_truth_labels": [
+      "Splash_and_splatter",
+      "Liquid"
+    ],
+    "ground_truth_mids": [
+      "/m/07rrlb6",
+      "/m/04k94"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00004.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 18.21,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 8.559,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

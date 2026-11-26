@@ -1,0 +1,56 @@
+{
+  "source_file": "5895-34615-0021_339849_country.00050.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The operation, whatever it had been, which had deprived his features of harmony and put all their flesh into disorder, had had no effect on the bony structure of his head.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "detections": [
+      {
+        "label": "Camera",
+        "score": 0.6021
+      },
+      {
+        "label": "Single-lens reflex camera",
+        "score": 0.3662
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.41682318846384686,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.30732810497283936,
+    "entropy": 2.5322192016876435,
+    "all_scores": {
+      "disco": 0.30732810497283936,
+      "reggae": 0.2617199718952179,
+      "rock": 0.17195290327072144,
+      "pop": 0.11092430353164673,
+      "country": 0.07002082467079163,
+      "hiphop": 0.0334676094353199,
+      "blues": 0.020441830158233643,
+      "jazz": 0.010749297216534615,
+      "metal": 0.007281910162419081,
+      "classical": 0.0061131990514695644
+    }
+  }
+}

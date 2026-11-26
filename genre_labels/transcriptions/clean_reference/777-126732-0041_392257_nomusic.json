@@ -1,0 +1,20 @@
+{
+  "source_file": "777-126732-0041.flac",
+  "model": "Whisper base",
+  "transcription": "Stevie swallowed the terrifying statement with an audible gulp, and at once, as though it had been swift poison, sank limply in a sitting posture on the steps of the kitchen door.",
+  "combined_file": "777-126732-0041_392257_nomusic.wav",
+  "condition": "clean",
+  "reference": "STEVIE SWALLOWED THE TERRIFYING STATEMENT WITH AN AUDIBLE GULP AND AT ONCE AS THOUGH IT HAD BEEN SWIFT POISON SANK LIMPLY IN A SITTING POSTURE ON THE STEPS OF THE KITCHEN DOOR",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "777-126732-0041",
+  "speaker_id": "777",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

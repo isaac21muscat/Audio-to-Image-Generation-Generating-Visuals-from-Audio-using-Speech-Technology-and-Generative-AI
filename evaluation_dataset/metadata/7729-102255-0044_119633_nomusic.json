@@ -1,0 +1,46 @@
+{
+  "combined_file": "7729-102255-0044_119633_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "7729-102255-0044.flac",
+    "ground_truth_transcription": "HERE HE WAS PLACED IN THE CUSTODY OF CAPTAIN MARTIN OF THE KICKAPOO RANGERS WHO PROVED A KIND JAILER AND MATERIALLY ASSISTED IN PROTECTING HIM FROM THE DANGEROUS INTENTIONS OF THE MOB WHICH AT THAT TIME HELD LEAVENWORTH UNDER A REIGN OF TERROR"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "119633.wav",
+    "ground_truth_labels": [
+      "Crowd",
+      "Gunshot_and_gunfire",
+      "Siren",
+      "Explosion",
+      "Alarm",
+      "Human_group_actions"
+    ],
+    "ground_truth_mids": [
+      "/m/03qtwd",
+      "/m/032s66",
+      "/m/03kmc9",
+      "/m/014zdl",
+      "/m/07pp_mv",
+      "/t/dd00012"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 17.105,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 6.008,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.898
+  }
+}

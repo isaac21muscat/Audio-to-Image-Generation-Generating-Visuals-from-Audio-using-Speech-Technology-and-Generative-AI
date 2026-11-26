@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-24640-0008_135447_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "They held conventions in the open fields and being treated with great violence and cruelty by the Scottish government more than once took arms during those rains.",
+  "combined_file": "5338-24640-0008_135447_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THEY HELD CONVENTICLES IN THE OPEN FIELDS AND BEING TREATED WITH GREAT VIOLENCE AND CRUELTY BY THE SCOTTISH GOVERNMENT MORE THAN ONCE TOOK ARMS DURING THOSE REIGNS",
+  "wer": 0.07407407407407407,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 27,
+  "utterance_id": "5338-24640-0008",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

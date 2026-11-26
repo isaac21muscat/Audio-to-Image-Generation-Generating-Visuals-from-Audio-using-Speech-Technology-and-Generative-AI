@@ -1,0 +1,51 @@
+{
+  "source_file": "174-168635-0010_366751_blues.00098.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When these two souls perceive each other, they recognize each other as necessary to each other and embrace each other closely.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Typewriter"
+    ],
+    "detections": [
+      {
+        "label": "Typewriter",
+        "score": 0.2758
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.49300973614056903,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5118598937988281,
+    "entropy": 2.148228571310531,
+    "all_scores": {
+      "rock": 0.5118598937988281,
+      "country": 0.21544212102890015,
+      "blues": 0.09601398557424545,
+      "reggae": 0.06490713357925415,
+      "disco": 0.05186336860060692,
+      "pop": 0.018541956320405006,
+      "metal": 0.017442546784877777,
+      "hiphop": 0.009730501100420952,
+      "classical": 0.008619138039648533,
+      "jazz": 0.00557938264682889
+    }
+  }
+}

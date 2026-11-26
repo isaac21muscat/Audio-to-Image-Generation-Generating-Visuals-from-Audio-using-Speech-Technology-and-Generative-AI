@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135766-0006_329784_pop.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young child stands in a bright, morning-lit room, surrounded by subtle hints of a hip-hop beat, with a faint, distant cityscape visible through a window.",
+  "word_count": 26,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

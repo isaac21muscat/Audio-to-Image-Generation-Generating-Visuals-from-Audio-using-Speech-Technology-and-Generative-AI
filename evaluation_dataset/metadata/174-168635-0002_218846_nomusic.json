@@ -1,0 +1,46 @@
+{
+  "combined_file": "174-168635-0002_218846_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "174-168635-0002.flac",
+    "ground_truth_transcription": "HIS SISTER AND HIS SISTER'S CHILDREN HAD LEFT HIM ONLY A VAGUE AND FAR OFF MEMORY WHICH HAD FINALLY ALMOST COMPLETELY VANISHED HE HAD MADE EVERY EFFORT TO FIND THEM AND NOT HAVING BEEN ABLE TO FIND THEM HE HAD FORGOTTEN THEM"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "218846.wav",
+    "ground_truth_labels": [
+      "Trickle_and_dribble",
+      "Sink_(filling_or_washing)",
+      "Water_tap_and_faucet",
+      "Pour",
+      "Liquid",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/07pqc89",
+      "/m/0130jx",
+      "/m/02jz0l",
+      "/m/07prgkl",
+      "/m/04k94",
+      "/t/dd00071"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 15.86,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 7.497,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -2.276
+  }
+}

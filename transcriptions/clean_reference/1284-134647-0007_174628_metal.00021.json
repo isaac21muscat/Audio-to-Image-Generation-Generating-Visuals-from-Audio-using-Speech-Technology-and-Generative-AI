@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-134647-0007.flac",
+  "model": "Whisper base",
+  "transcription": "Prescribed by the civil and ecclesiastical powers of the Empire, the Donatists still maintained in some provinces, particularly in Namidia, their superior numbers, and 400 bishops acknowledged the jurisdiction of their primate.",
+  "combined_file": "1284-134647-0007_174628_metal.00021.wav",
+  "condition": "clean",
+  "reference": "PROSCRIBED BY THE CIVIL AND ECCLESIASTICAL POWERS OF THE EMPIRE THE DONATISTS STILL MAINTAINED IN SOME PROVINCES PARTICULARLY IN NUMIDIA THEIR SUPERIOR NUMBERS AND FOUR HUNDRED BISHOPS ACKNOWLEDGED THE JURISDICTION OF THEIR PRIMATE",
+  "wer": 0.0625,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 32,
+  "utterance_id": "1284-134647-0007",
+  "speaker_id": "1284",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

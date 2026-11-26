@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0036_231298_metal.00006.wav",
+  "model": "Whisper base",
+  "transcription": "And now the squires dispatched to make the prize came up, bringing with them two gentlemen on horseback, two pilgrims on foot, and a cultural of women with some six servants on foot and on horseback and attendance on them, and a couple of mule tears from the gentlemen have with them.",
+  "combined_file": "3576-138058-0036_231298_metal.00006.wav",
+  "condition": "evaluation",
+  "reference": "AND NOW THE SQUIRES DESPATCHED TO MAKE THE PRIZE CAME UP BRINGING WITH THEM TWO GENTLEMEN ON HORSEBACK TWO PILGRIMS ON FOOT AND A COACH FULL OF WOMEN WITH SOME SIX SERVANTS ON FOOT AND ON HORSEBACK IN ATTENDANCE ON THEM AND A COUPLE OF MULETEERS WHOM THE GENTLEMEN HAD WITH THEM",
+  "wer": 0.15384615384615385,
+  "substitutions": 6,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 45,
+  "reference_words": 52,
+  "utterance_id": "3576-138058-0036",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3575-170457-0042.flac",
+  "model": "Whisper base",
+  "transcription": "Unfortunately, the fracture cannot be set till 6 o'clock the next morning, as no surgeon was to be had before that time. And she now lies at her house in a very doubtful and dangerous state.",
+  "combined_file": "3575-170457-0042_58198_nomusic.wav",
+  "condition": "clean",
+  "reference": "UNFORTUNATELY THE FRACTURE COULD NOT BE SET TILL SIX O'CLOCK THE NEXT MORNING AS NO SURGEON WAS TO BE HAD BEFORE THAT TIME AND SHE NOW LIES AT OUR HOUSE IN A VERY DOUBTFUL AND DANGEROUS STATE",
+  "wer": 0.08108108108108109,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 37,
+  "utterance_id": "3575-170457-0042",
+  "speaker_id": "3575",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

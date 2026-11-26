@@ -1,0 +1,14 @@
+{
+  "source_file": "260-123440-0002_340169_classical.00028.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A white rabbit, dressed in a suit with white kid gloves and holding a large fan, stands in a lush garden or a grand estate, with a distant, serene landscape behind him, set against a clear blue sky.",
+  "word_count": 38,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

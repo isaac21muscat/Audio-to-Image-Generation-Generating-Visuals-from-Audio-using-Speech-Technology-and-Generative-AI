@@ -1,0 +1,50 @@
+{
+  "source_file": "5105-28241-0018_121193_reggae.00058.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Its depth remained invariable, still 4 or at most 5 feathers. And although its bottom was a situously dredged, it was only to prove it barren of marine production of any type.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.1453
+      }
+    ],
+    "keywords": [
+      "Chink, clink"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4276845653851827,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.6849880814552307,
+    "entropy": 1.5971082580782863,
+    "all_scores": {
+      "reggae": 0.6849880814552307,
+      "blues": 0.1589658260345459,
+      "hiphop": 0.04348907247185707,
+      "disco": 0.041325099766254425,
+      "rock": 0.03105079010128975,
+      "country": 0.022415604442358017,
+      "jazz": 0.007664061617106199,
+      "pop": 0.004420435056090355,
+      "metal": 0.0032710505183786154,
+      "classical": 0.002409933600574732
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0067_232257_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man stands near a tree on a staircase, with a trunk lying on the floor. In the background, a clock and a camera are visible, with a tick-tock sound emanating from them.",
+  "word_count": 33,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

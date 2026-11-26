@@ -1,0 +1,54 @@
+{
+  "source_file": "1188-133604-0004_365043_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Some of the touches, indeed, when the tint has been mixed with much water, have been laid in little drops or ponds, so that the pigment might crystallize hard at the edge.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Bird",
+        "score": 0.2748
+      },
+      {
+        "label": "Coo",
+        "score": 0.2588
+      },
+      {
+        "label": "Pigeon, dove",
+        "score": 0.2039
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.1376
+      }
+    ],
+    "keywords": [
+      "Bird",
+      "Coo",
+      "Pigeon, dove",
+      "Bird vocalization, bird call, bird song"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.005396695962796609,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

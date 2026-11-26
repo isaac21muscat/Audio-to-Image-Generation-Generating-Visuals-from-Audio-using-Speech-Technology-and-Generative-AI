@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0018_14828_metal.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sleek, high-performance race car speeds down a track, surrounded by a cheering crowd, with a rock band performing in the background, their energetic lead singer belting out a powerful tune, while a woman with silvery hair and a gentle voice whispers sweet nothings in the ear of a man standing nearby, both set against a bright, sunny day with a clear blue sky.",
+  "word_count": 64,
+  "clip_tokens": 79,
+  "fits_clip_limit": false
+}

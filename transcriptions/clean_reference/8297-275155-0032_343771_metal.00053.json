@@ -1,0 +1,20 @@
+{
+  "source_file": "8297-275155-0032.flac",
+  "model": "Whisper base",
+  "transcription": "While he was walking up and down the platform, with a mind doubly distressed by anxiety about his brother and anxiety about Sydney, the train from London came in.",
+  "combined_file": "8297-275155-0032_343771_metal.00053.wav",
+  "condition": "clean",
+  "reference": "WHILE HE WAS WALKING UP AND DOWN THE PLATFORM WITH A MIND DOUBLY DISTRESSED BY ANXIETY ABOUT HIS BROTHER AND ANXIETY ABOUT SYDNEY THE TRAIN FROM LONDON CAME IN",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "8297-275155-0032",
+  "speaker_id": "8297",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

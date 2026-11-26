@@ -1,0 +1,55 @@
+{
+  "source_file": "2300-131720-0023_59627_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I think he was perhaps more appreciative that I was of the discipline of the Edison construction department and thought it would be well for us to wait until the morning and the fourth before we started up.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Wood",
+      "Tools",
+      "Sawing",
+      "Rub"
+    ],
+    "detections": [
+      {
+        "label": "Wood",
+        "score": 0.1998
+      },
+      {
+        "label": "Tools",
+        "score": 0.1271
+      },
+      {
+        "label": "Sawing",
+        "score": 0.1227
+      },
+      {
+        "label": "Rub",
+        "score": 0.1081
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.015026103394726912,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

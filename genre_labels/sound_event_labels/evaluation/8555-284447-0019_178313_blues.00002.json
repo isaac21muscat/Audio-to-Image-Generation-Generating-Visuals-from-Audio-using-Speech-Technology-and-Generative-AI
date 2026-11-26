@@ -1,0 +1,38 @@
+{
+  "source_file": "8555-284447-0019_178313_blues.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sheep",
+      "score": 0.4141
+    },
+    {
+      "label": "Bleat",
+      "score": 0.3827
+    },
+    {
+      "label": "Goat",
+      "score": 0.3798
+    },
+    {
+      "label": "Animal",
+      "score": 0.2325
+    },
+    {
+      "label": "Livestock, farm animals, working animals",
+      "score": 0.1223
+    }
+  ],
+  "keywords": [
+    "Sheep",
+    "Bleat",
+    "Goat",
+    "Animal",
+    "Livestock, farm animals, working animals"
+  ],
+  "reference": [
+    "Screaming"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0045_268500_blues.00025.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, worn wooden table stands in a quiet, possibly rural, setting, with a single, worn, leather-bound book lying open on its surface, a hand resting on the page, and a faint, worn, wooden chair in the background, amidst a faint, muted, blues-inspired color palette.",
+  "word_count": 46,
+  "clip_tokens": 67,
+  "fits_clip_limit": true
+}

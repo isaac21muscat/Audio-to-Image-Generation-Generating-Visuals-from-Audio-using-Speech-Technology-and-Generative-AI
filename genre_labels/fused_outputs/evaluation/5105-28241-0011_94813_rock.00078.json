@@ -1,0 +1,70 @@
+{
+  "source_file": "5105-28241-0011_94813_rock.00078.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "All the images of his past life floated upon his memory. His thoughts sped away to his native friends Only to return again to wonder whether the depth of ocean would reveal any traces of the Algerian metropolis",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Animal",
+        "score": 0.7146
+      },
+      {
+        "label": "Cat",
+        "score": 0.6829
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.6232
+      },
+      {
+        "label": "Meow",
+        "score": 0.5129
+      },
+      {
+        "label": "Caterwaul",
+        "score": 0.2652
+      }
+    ],
+    "keywords": [
+      "Animal",
+      "Cat",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4775111178557078,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5507605671882629,
+    "entropy": 1.7956722900567201,
+    "all_scores": {
+      "country": 0.5507605671882629,
+      "blues": 0.27721962332725525,
+      "rock": 0.09160053730010986,
+      "reggae": 0.027373554185032845,
+      "hiphop": 0.020490502938628197,
+      "pop": 0.00797769520431757,
+      "jazz": 0.007552453316748142,
+      "disco": 0.0064812046475708485,
+      "metal": 0.00554884085431695,
+      "classical": 0.004995104856789112
+    }
+  }
+}

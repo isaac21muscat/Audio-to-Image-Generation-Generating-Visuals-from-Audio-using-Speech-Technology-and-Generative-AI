@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0024_233454_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene mountain landscape with a lawn and jagged crags in the background, a toilet flush and a person standing near a water source in the foreground.",
+  "word_count": 27,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0011_236292_rock.00022.wav",
+  "model": "Whisper base",
+  "transcription": "Soon thousands of converts had rented or purchased homes in Missouri, independent of Jackson County, to be in their center. But from the first, they were unpopular among the Missourians.",
+  "combined_file": "4077-13751-0011_236292_rock.00022.wav",
+  "condition": "evaluation",
+  "reference": "SOON THOUSANDS OF CONVERTS HAD RENTED OR PURCHASED HOMES IN MISSOURI INDEPENDENCE JACKSON COUNTY BEING THEIR CENTER BUT FROM THE FIRST THEY WERE UNPOPULAR AMONG THE MISSOURIANS",
+  "wer": 0.18518518518518517,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 3,
+  "hits": 25,
+  "reference_words": 27,
+  "utterance_id": "4077-13751-0011",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

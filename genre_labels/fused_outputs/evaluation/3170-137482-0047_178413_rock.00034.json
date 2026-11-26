@@ -1,0 +1,50 @@
+{
+  "source_file": "3170-137482-0047_178413_rock.00034.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "You need not think of the future, think only of enjoying yourself and take me as your advisor in everything that may happen to you. In everything you may wish to undertake and you may be certain of always fighting me your friend.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Power windows, electric windows",
+        "score": 0.1221
+      }
+    ],
+    "keywords": [
+      "Power windows, electric windows"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.422334760427475,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7248956561088562,
+    "entropy": 1.5939932799411751,
+    "all_scores": {
+      "hiphop": 0.7248956561088562,
+      "reggae": 0.07439564168453217,
+      "disco": 0.05082375928759575,
+      "metal": 0.04856820032000542,
+      "rock": 0.03801649436354637,
+      "blues": 0.029393818229436874,
+      "country": 0.02046574279665947,
+      "pop": 0.005693643353879452,
+      "jazz": 0.003973212093114853,
+      "classical": 0.003773721866309643
+    }
+  }
+}

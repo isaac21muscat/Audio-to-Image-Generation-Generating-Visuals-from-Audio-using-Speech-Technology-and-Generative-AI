@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0030_388764_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands near a sink, with a water tap in the background, amidst a dimly lit, possibly industrial or modern kitchen setting, with a faint, old-fashioned, possibly literary atmosphere.",
+  "word_count": 30,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

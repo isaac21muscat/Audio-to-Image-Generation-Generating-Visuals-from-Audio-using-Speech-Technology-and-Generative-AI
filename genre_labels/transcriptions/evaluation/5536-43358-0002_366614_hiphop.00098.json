@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43358-0002_366614_hiphop.00098.wav",
+  "model": "Whisper base",
+  "transcription": "It was silent because all speech is of necessity feeble and imperfect. Therefore, the souls of my ancestors descend to God in wordless adoration.",
+  "combined_file": "5536-43358-0002_366614_hiphop.00098.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS SILENT BECAUSE ALL SPEECH IS OF NECESSITY FEEBLE AND IMPERFECT THEREFORE THE SOULS OF MY ANCESTORS ASCENDED TO GOD IN WORDLESS ADORATION",
+  "wer": 0.041666666666666664,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 23,
+  "reference_words": 24,
+  "utterance_id": "5536-43358-0002",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

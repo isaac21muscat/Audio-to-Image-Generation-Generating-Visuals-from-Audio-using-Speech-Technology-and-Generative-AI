@@ -1,0 +1,20 @@
+{
+  "source_file": "174-168635-0008.flac",
+  "model": "Whisper base",
+  "transcription": "Nature, a difference of fifty years, had set a profound gulf between Jean-Fauljon and Cousette. Destiny filled in this gulf.",
+  "combined_file": "174-168635-0008_155717_disco.00024.wav",
+  "condition": "clean",
+  "reference": "NATURE A DIFFERENCE OF FIFTY YEARS HAD SET A PROFOUND GULF BETWEEN JEAN VALJEAN AND COSETTE DESTINY FILLED IN THIS GULF",
+  "wer": 0.09523809523809523,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 19,
+  "reference_words": 21,
+  "utterance_id": "174-168635-0008",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

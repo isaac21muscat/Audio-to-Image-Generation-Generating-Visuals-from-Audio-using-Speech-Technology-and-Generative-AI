@@ -1,0 +1,14 @@
+{
+  "source_file": "1462-170138-0000_424619_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, seated man surrounded by stacks of dusty books, a history of dancing and a key to Shakespeare's sonnets lying open on a nearby desk, a faintly lit fireplace in the background.",
+  "word_count": 39,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

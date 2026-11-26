@@ -1,0 +1,38 @@
+{
+  "combined_file": "3752-4943-0007_351777_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3752-4943-0007.flac",
+    "ground_truth_transcription": "KIRKLAND GHASTLY PALE BLEEDING WITH HIS WOOLLEN SHIRT TORN AND HIS BLUE EYES WIDE OPEN WITH TERROR WAS CLINGING TO THE BARS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "351777.wav",
+    "ground_truth_labels": [
+      "Gunshot_and_gunfire",
+      "Explosion"
+    ],
+    "ground_truth_mids": [
+      "/m/032s66",
+      "/m/014zdl"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.0,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 3.971,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

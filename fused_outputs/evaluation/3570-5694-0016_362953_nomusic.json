@@ -1,0 +1,66 @@
+{
+  "source_file": "3570-5694-0016_362953_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Many of these again, and also many of the other aristocracy of Les Degree, have in turn attached to their persons a more or less comprehensive group of bicarious consumers in the persons of their wives and children, their servants, retainers, etc.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets"
+    ],
+    "detections": [
+      {
+        "label": "Cat",
+        "score": 0.7393
+      },
+      {
+        "label": "Meow",
+        "score": 0.6613
+      },
+      {
+        "label": "Animal",
+        "score": 0.6462
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.621
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.27398494879404706,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.889786958694458,
+    "entropy": 0.7680261694512509,
+    "all_scores": {
+      "hiphop": 0.889786958694458,
+      "reggae": 0.053788237273693085,
+      "blues": 0.013703460805118084,
+      "disco": 0.013190962374210358,
+      "metal": 0.007096810732036829,
+      "jazz": 0.00583539018407464,
+      "country": 0.005584483966231346,
+      "rock": 0.005074378103017807,
+      "pop": 0.003550338326022029,
+      "classical": 0.0023890030570328236
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "combined_file": "3575-170457-0039_176338_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "3575-170457-0039.flac",
+    "ground_truth_transcription": "THE CHRISTMAS HOLIDAYS CAME AND SHE AND ANNE RETURNED TO THE PARSONAGE AND TO THAT HAPPY HOME CIRCLE IN WHICH ALONE THEIR NATURES EXPANDED AMONGST ALL OTHER PEOPLE THEY SHRIVELLED UP MORE OR LESS"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "176338.wav",
+    "ground_truth_labels": [
+      "Squeak",
+      "Screech",
+      "Walk_and_footsteps",
+      "Subway_and_metro_and_underground",
+      "Sliding_door",
+      "Hiss",
+      "Door",
+      "Domestic_sounds_and_home_sounds",
+      "Rail_transport",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/07q6cd_",
+      "/m/07q8k13",
+      "/m/07pbtc8",
+      "/m/0195fx",
+      "/m/02y_763",
+      "/m/07rjwbb",
+      "/m/02dgv",
+      "/t/dd00071",
+      "/m/06d_3",
+      "/m/07yv9"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 12.72,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 22.5,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

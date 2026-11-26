@@ -1,0 +1,29 @@
+{
+  "source_file": "8455-210777-0036_85706_pop.00088.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cutlery, silverware",
+      "score": 0.3611
+    },
+    {
+      "label": "Dishes, pots, and pans",
+      "score": 0.2537
+    },
+    {
+      "label": "Chink, clink",
+      "score": 0.1137
+    }
+  ],
+  "keywords": [
+    "Cutlery, silverware",
+    "Dishes, pots, and pans",
+    "Chink, clink"
+  ],
+  "reference": [
+    "Cutlery, silverware",
+    "Dishes, pots, and pans"
+  ]
+}

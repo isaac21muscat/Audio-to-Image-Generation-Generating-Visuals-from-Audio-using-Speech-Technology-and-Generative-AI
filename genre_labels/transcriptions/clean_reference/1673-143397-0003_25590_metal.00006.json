@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143397-0003.flac",
+  "model": "Whisper base",
+  "transcription": "The zeal of Carol exposed him to the penalties of the Julian Law, but in a feeble government and a superstitious age, he was secure of impunity and even of praise.",
+  "combined_file": "1673-143397-0003_25590_metal.00006.wav",
+  "condition": "clean",
+  "reference": "THE ZEAL OF CYRIL EXPOSED HIM TO THE PENALTIES OF THE JULIAN LAW BUT IN A FEEBLE GOVERNMENT AND A SUPERSTITIOUS AGE HE WAS SECURE OF IMPUNITY AND EVEN OF PRAISE",
+  "wer": 0.03225806451612903,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 31,
+  "utterance_id": "1673-143397-0003",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

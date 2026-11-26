@@ -1,0 +1,15 @@
+{
+  "source_file": "7976-110523-0017_115256_reggae.00049.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Rain",
+    "Raindrop",
+    "Thunder",
+    "Thunderstorm",
+    "Water"
+  ]
+}

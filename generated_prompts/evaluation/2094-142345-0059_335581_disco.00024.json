@@ -1,0 +1,14 @@
+{
+  "source_file": "2094-142345-0059_335581_disco.00024.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a dairy, surrounded by milk pans, with a confident expression, set against a backdrop of a disco dance floor, with flashing lights and a lively atmosphere.",
+  "word_count": 30,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

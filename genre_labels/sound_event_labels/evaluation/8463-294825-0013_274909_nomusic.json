@@ -1,0 +1,27 @@
+{
+  "source_file": "8463-294825-0013_274909_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.3131
+    },
+    {
+      "label": "Sewing machine",
+      "score": 0.1263
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Sewing machine"
+  ],
+  "reference": [
+    "Boat, Water vehicle",
+    "Engine",
+    "Engine starting",
+    "Keys jangling",
+    "Vehicle"
+  ]
+}

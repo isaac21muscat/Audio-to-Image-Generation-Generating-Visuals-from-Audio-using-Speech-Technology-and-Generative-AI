@@ -1,0 +1,20 @@
+{
+  "source_file": "8224-274381-0003.flac",
+  "model": "Whisper base",
+  "transcription": "The King's ears were now open to Montrose's councils, who proposed none but the boldest and most daring, agreeably to the desperate state of the Royal cause in Scotland.",
+  "combined_file": "8224-274381-0003_204052_blues.00007.wav",
+  "condition": "clean",
+  "reference": "THE KING'S EARS WERE NOW OPEN TO MONTROSE'S COUNSELS WHO PROPOSED NONE BUT THE BOLDEST AND MOST DARING AGREEABLY TO THE DESPERATE STATE OF THE ROYAL CAUSE IN SCOTLAND",
+  "wer": 0.03225806451612903,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 31,
+  "utterance_id": "8224-274381-0003",
+  "speaker_id": "8224",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

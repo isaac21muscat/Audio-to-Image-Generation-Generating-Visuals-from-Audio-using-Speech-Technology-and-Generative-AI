@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-24615-0006.flac",
+  "model": "Whisper base",
+  "transcription": "It was one of those effects which a painter loves to represent and mingled well with the struggling light which found its way between the bows of the shady arc that vaulted the broad green alley.",
+  "combined_file": "5338-24615-0006_64459_jazz.00096.wav",
+  "condition": "clean",
+  "reference": "IT WAS ONE OF THOSE EFFECTS WHICH A PAINTER LOVES TO REPRESENT AND MINGLED WELL WITH THE STRUGGLING LIGHT WHICH FOUND ITS WAY BETWEEN THE BOUGHS OF THE SHADY ARCH THAT VAULTED THE BROAD GREEN ALLEY",
+  "wer": 0.05555555555555555,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "5338-24615-0006",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

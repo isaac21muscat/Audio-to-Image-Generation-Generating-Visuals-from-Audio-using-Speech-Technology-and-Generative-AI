@@ -1,0 +1,55 @@
+{
+  "source_file": "3570-5696-0003_148905_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.4867
+    },
+    {
+      "label": "Door",
+      "score": 0.3764
+    },
+    {
+      "label": "Cat",
+      "score": 0.3428
+    },
+    {
+      "label": "Meow",
+      "score": 0.2678
+    },
+    {
+      "label": "Animal",
+      "score": 0.222
+    },
+    {
+      "label": "Sliding door",
+      "score": 0.2147
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.2111
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1611
+    }
+  ],
+  "keywords": [
+    "Thunk",
+    "Door",
+    "Cat",
+    "Meow",
+    "Animal",
+    "Sliding door",
+    "Inside, small room",
+    "Domestic animals, pets"
+  ],
+  "reference": [
+    "Door",
+    "Slam",
+    "Squeak"
+  ]
+}

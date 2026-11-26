@@ -1,0 +1,14 @@
+{
+  "source_file": "5895-34622-0009_194926_disco.00010.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A mysterious figure stands in a dimly lit alleyway, with a skateboard leaning against a nearby wall, its wooden surface worn and weathered.",
+  "word_count": 23,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

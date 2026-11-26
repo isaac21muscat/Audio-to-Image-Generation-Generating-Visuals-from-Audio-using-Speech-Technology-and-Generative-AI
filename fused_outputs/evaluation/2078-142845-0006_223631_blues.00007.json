@@ -1,0 +1,44 @@
+{
+  "source_file": "2078-142845-0006_223631_blues.00007.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Look at it from time to time when it has been laid for nearly an hour and when the yeast has risen and broken through the flower So that bubbles appear in it you will know that it is ready to be made up into dull",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.6055494348208109,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.6532548069953918,
+    "entropy": 1.5678907324587126,
+    "all_scores": {
+      "blues": 0.6532548069953918,
+      "reggae": 0.21725019812583923,
+      "country": 0.052924882620573044,
+      "rock": 0.025251153856515884,
+      "hiphop": 0.023579593747854233,
+      "jazz": 0.009978682734072208,
+      "disco": 0.008162496611475945,
+      "metal": 0.004149363376200199,
+      "pop": 0.0027978955768048763,
+      "classical": 0.0026509352028369904
+    }
+  }
+}

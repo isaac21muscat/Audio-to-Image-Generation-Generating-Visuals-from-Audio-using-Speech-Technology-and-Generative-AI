@@ -1,0 +1,56 @@
+{
+  "source_file": "1089-134691-0002_21416_blues.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He set off abruptly for the bull, walking rapidly, lest his father's shrill whistle might call him back. And in a few moments he had rounded the curve and the police barrack. It was safe.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Fireworks",
+      "Firecracker"
+    ],
+    "detections": [
+      {
+        "label": "Fireworks",
+        "score": 0.4853
+      },
+      {
+        "label": "Firecracker",
+        "score": 0.3243
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43821588158607483,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.4325146973133087,
+    "entropy": 2.4061300199543143,
+    "all_scores": {
+      "blues": 0.4325146973133087,
+      "hiphop": 0.22825443744659424,
+      "metal": 0.10876669734716415,
+      "country": 0.06603332608938217,
+      "rock": 0.06416049599647522,
+      "reggae": 0.03934560343623161,
+      "disco": 0.03241819888353348,
+      "jazz": 0.010400542058050632,
+      "classical": 0.009094871580600739,
+      "pop": 0.009011217392981052
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0010.flac",
+  "model": "Whisper base",
+  "transcription": "Excellent! I like pride of your sort, in petuosity becomes you, for you have learned to control it if need be, and the ambition is best of all.",
+  "combined_file": "3853-163249-0010_331965_metal.00014.wav",
+  "condition": "clean",
+  "reference": "EXCELLENTLY I LIKE PRIDE OF YOUR SORT IMPETUOSITY BECOMES YOU FOR YOU HAVE LEARNED TO CONTROL IT IF NEED BE AND THE AMBITION IS BEST OF ALL",
+  "wer": 0.1111111111111111,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 25,
+  "reference_words": 27,
+  "utterance_id": "3853-163249-0010",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

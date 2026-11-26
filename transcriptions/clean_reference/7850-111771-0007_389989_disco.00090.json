@@ -1,0 +1,20 @@
+{
+  "source_file": "7850-111771-0007.flac",
+  "model": "Whisper base",
+  "transcription": "Time wore away, and on 9 April 1865, Grant captured the Confederate Army under Lee, thus virtually ending the war.",
+  "combined_file": "7850-111771-0007_389989_disco.00090.wav",
+  "condition": "clean",
+  "reference": "TIME WORE AWAY AND ON THE NINTH OF APRIL EIGHTEEN SIXTY FIVE GRANT CAPTURED THE CONFEDERATE ARMY UNDER LEE THUS VIRTUALLY ENDING THE WAR",
+  "wer": 0.13636363636363635,
+  "substitutions": 1,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 19,
+  "reference_words": 22,
+  "utterance_id": "7850-111771-0007",
+  "speaker_id": "7850",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

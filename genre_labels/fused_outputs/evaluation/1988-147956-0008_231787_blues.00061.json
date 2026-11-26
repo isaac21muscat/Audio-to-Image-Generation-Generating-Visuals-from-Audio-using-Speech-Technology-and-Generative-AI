@@ -1,0 +1,50 @@
+{
+  "source_file": "1988-147956-0008_231787_blues.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She made Mrs. Shamir to understand the friendly intention of our visit. And the Bohemian woman handled a low spread, and even smelled them. And examined the pies with a lively curiosity, Explaining much good, much thanks!",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Skateboard",
+        "score": 0.4765
+      }
+    ],
+    "keywords": [
+      "Skateboard"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4170013467470805,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.567446768283844,
+    "entropy": 1.9596895956477753,
+    "all_scores": {
+      "rock": 0.567446768283844,
+      "country": 0.23237647116184235,
+      "blues": 0.045626576989889145,
+      "metal": 0.04338890686631203,
+      "disco": 0.041350096464157104,
+      "pop": 0.022647283971309662,
+      "hiphop": 0.018653281033039093,
+      "reggae": 0.015884384512901306,
+      "classical": 0.008573111146688461,
+      "jazz": 0.004053027369081974
+    }
+  }
+}

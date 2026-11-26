@@ -1,0 +1,14 @@
+{
+  "source_file": "5895-34615-0016_397265_rock.00034.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, ornate chair sits in the center, surrounded by dusty bookshelves and a faintly lit fireplace. A faint, bespectacled figure sits in the chair, surrounded by scattered papers and a faint, flickering candle.",
+  "word_count": 40,
+  "clip_tokens": 59,
+  "fits_clip_limit": true
+}

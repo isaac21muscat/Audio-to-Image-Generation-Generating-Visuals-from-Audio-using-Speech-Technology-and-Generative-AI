@@ -1,0 +1,18 @@
+{
+  "source_file": "4507-16021-0017_109216_hiphop.00025.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Ice cream truck, ice cream van",
+      "score": 0.5329
+    }
+  ],
+  "keywords": [
+    "Ice cream truck, ice cream van"
+  ],
+  "reference": [
+    "Alarm"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source_file": "777-126732-0079_235554_pop.00054.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Toilet flush",
+      "score": 0.9475
+    },
+    {
+      "label": "Water",
+      "score": 0.2612
+    }
+  ],
+  "keywords": [
+    "Toilet flush",
+    "Water"
+  ],
+  "reference": [
+    "Drip",
+    "Gurgling",
+    "Liquid",
+    "Toilet flush",
+    "Water"
+  ]
+}

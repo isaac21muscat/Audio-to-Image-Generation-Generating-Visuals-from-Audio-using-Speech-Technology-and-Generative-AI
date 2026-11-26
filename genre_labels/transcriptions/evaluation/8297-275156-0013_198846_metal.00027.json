@@ -1,0 +1,20 @@
+{
+  "source_file": "8297-275156-0013_198846_metal.00027.wav",
+  "model": "Whisper base",
+  "transcription": "But it might perhaps be excusable to infer that the marriage had not yet been decided on, and that the captain's proposals were still waiting for patterns for flight.",
+  "combined_file": "8297-275156-0013_198846_metal.00027.wav",
+  "condition": "evaluation",
+  "reference": "BUT IT MIGHT PERHAPS BE EXCUSABLE TO INFER THAT THE MARRIAGE HAD NOT YET BEEN DECIDED ON AND THAT THE CAPTAIN'S PROPOSALS WERE STILL WAITING FOR CATHERINE'S REPLY",
+  "wer": 0.1,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 30,
+  "utterance_id": "8297-275156-0013",
+  "speaker_id": "8297",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

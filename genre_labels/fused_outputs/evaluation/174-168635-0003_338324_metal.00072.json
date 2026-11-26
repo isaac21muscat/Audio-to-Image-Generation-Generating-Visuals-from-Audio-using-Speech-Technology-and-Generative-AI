@@ -1,0 +1,60 @@
+{
+  "source_file": "174-168635-0003_338324_metal.00072.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He suffered all the pangs of a mother, and he knew not what it meant. For that great and singular movement of a heart which begins to love, it's a very obscure and a very sweet thing.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.6805
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.389
+      },
+      {
+        "label": "Artillery fire",
+        "score": 0.1888
+      }
+    ],
+    "keywords": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Artillery fire"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4273712833722432,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.46725600957870483,
+    "entropy": 2.048693575259884,
+    "all_scores": {
+      "rock": 0.46725600957870483,
+      "metal": 0.21929530799388885,
+      "country": 0.21261358261108398,
+      "classical": 0.034758299589157104,
+      "blues": 0.02034379355609417,
+      "pop": 0.01911088079214096,
+      "disco": 0.01056352537125349,
+      "hiphop": 0.008052597753703594,
+      "reggae": 0.004743020050227642,
+      "jazz": 0.003263017861172557
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9008-0000.flac",
+  "model": "Whisper base",
+  "transcription": "The place seemed fragrant with all the riches of Greek thought and song since the days when And told Amifilodelphus walked there with Euclid and Theocritus, Kalamakis and Lycafron.",
+  "combined_file": "2902-9008-0000_161326_metal.00036.wav",
+  "condition": "clean",
+  "reference": "THE PLACE SEEMED FRAGRANT WITH ALL THE RICHES OF GREEK THOUGHT AND SONG SINCE THE DAYS WHEN PTOLEMY PHILADELPHUS WALKED THERE WITH EUCLID AND THEOCRITUS CALLIMACHUS AND LYCOPHRON",
+  "wer": 0.17857142857142858,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 24,
+  "reference_words": 28,
+  "utterance_id": "2902-9008-0000",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

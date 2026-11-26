@@ -1,0 +1,56 @@
+{
+  "source_file": "2078-142845-0007_408107_pop.00052.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Then place the pan on a strong chair or dresser or table of convenient height. Pour into the sponge the remainder of the warm milk and water. Stir into it as much of the flowers you can with the spoon. Then wipe it out clean with your fingers and lay it aside.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Cough",
+      "Throat clearing"
+    ],
+    "detections": [
+      {
+        "label": "Cough",
+        "score": 0.7549
+      },
+      {
+        "label": "Throat clearing",
+        "score": 0.4045
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5178605516751608,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6463870406150818,
+    "entropy": 1.594053283192366,
+    "all_scores": {
+      "hiphop": 0.6463870406150818,
+      "reggae": 0.21667324006557465,
+      "blues": 0.06364288181066513,
+      "disco": 0.027144547551870346,
+      "country": 0.014012173749506474,
+      "rock": 0.010962750762701035,
+      "jazz": 0.007714913692325354,
+      "metal": 0.006929610390216112,
+      "pop": 0.004359899088740349,
+      "classical": 0.002173029351979494
+    }
+  }
+}

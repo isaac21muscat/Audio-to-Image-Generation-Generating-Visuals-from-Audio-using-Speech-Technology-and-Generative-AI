@@ -1,0 +1,14 @@
+{
+  "source_file": "1221-135767-0001_215572_classical.00000.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, rustic room with a single figure, Hester, sitting on a wooden bench, surrounded by the soft glow of candles, with a faintly visible, snoring person lying on a nearby bed, and a distant, unseen person making a grunt and burping sound in the background.",
+  "word_count": 47,
+  "clip_tokens": 63,
+  "fits_clip_limit": true
+}

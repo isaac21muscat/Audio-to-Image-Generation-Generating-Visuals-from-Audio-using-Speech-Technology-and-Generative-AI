@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122617-0036_118807_rock.00005.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A wise, elderly man stands in a serene, natural setting, surrounded by lush greenery, with a gentle, melancholic atmosphere. In the distance, a lone figure blows a soft, mournful whistle.",
+  "word_count": 30,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

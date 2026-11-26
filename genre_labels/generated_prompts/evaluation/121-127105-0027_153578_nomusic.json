@@ -1,0 +1,14 @@
+{
+  "source_file": "121-127105-0027_153578_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A grand, old family estate in a lush, urban or manmade environment, surrounded by a large house with a big garden, where a gentleman sits in a room filled with the spoils of travel and the trophies of the chase, with a vehicle and a motorcycle parked nearby.",
+  "word_count": 48,
+  "clip_tokens": 57,
+  "fits_clip_limit": true
+}

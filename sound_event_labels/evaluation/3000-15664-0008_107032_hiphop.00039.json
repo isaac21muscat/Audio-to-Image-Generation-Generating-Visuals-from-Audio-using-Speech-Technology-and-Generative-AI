@@ -1,0 +1,23 @@
+{
+  "source_file": "3000-15664-0008_107032_hiphop.00039.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frog",
+      "score": 0.3685
+    },
+    {
+      "label": "Croak",
+      "score": 0.2355
+    }
+  ],
+  "keywords": [
+    "Frog",
+    "Croak"
+  ],
+  "reference": [
+    "Screaming"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "source_file": "5639-40744-0022_76590_blues.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Cat",
+      "score": 0.8532
+    },
+    {
+      "label": "Meow",
+      "score": 0.8212
+    },
+    {
+      "label": "Animal",
+      "score": 0.7938
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.6985
+    },
+    {
+      "label": "Caterwaul",
+      "score": 0.4438
+    }
+  ],
+  "keywords": [
+    "Cat",
+    "Meow",
+    "Animal",
+    "Domestic animals, pets",
+    "Caterwaul"
+  ],
+  "reference": [
+    "Animal",
+    "Cat",
+    "Domestic animals, pets",
+    "Meow",
+    "Tap"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "source_file": "422-122949-0026_411664_jazz.00045.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The highest instinct for purity places him who is affected with it in the most extraordinary and dangerous isolation as a saint. For it is just holding us the highest spiritualization of the instinct in question.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Bow-wow",
+      "Dog",
+      "Animal",
+      "Domestic animals, pets",
+      "Yip",
+      "Whimper (dog)",
+      "Bark",
+      "Canidae, dogs, wolves"
+    ],
+    "detections": [
+      {
+        "label": "Bow-wow",
+        "score": 0.5679
+      },
+      {
+        "label": "Dog",
+        "score": 0.4665
+      },
+      {
+        "label": "Animal",
+        "score": 0.4253
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.3542
+      },
+      {
+        "label": "Yip",
+        "score": 0.2187
+      },
+      {
+        "label": "Whimper (dog)",
+        "score": 0.1598
+      },
+      {
+        "label": "Bark",
+        "score": 0.1439
+      },
+      {
+        "label": "Canidae, dogs, wolves",
+        "score": 0.1033
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.34722750385602313,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5329002141952515,
+    "entropy": 1.93013314265162,
+    "all_scores": {
+      "country": 0.5329002141952515,
+      "blues": 0.23679117858409882,
+      "rock": 0.13513904809951782,
+      "reggae": 0.03059077262878418,
+      "hiphop": 0.02454615943133831,
+      "disco": 0.008507469668984413,
+      "pop": 0.00848944392055273,
+      "metal": 0.007974459789693356,
+      "jazz": 0.007810861803591251,
+      "classical": 0.007250380236655474
+    }
+  }
+}

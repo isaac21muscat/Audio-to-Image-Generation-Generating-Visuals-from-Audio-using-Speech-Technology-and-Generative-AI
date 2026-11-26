@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122617-0010.flac",
+  "model": "Whisper base",
+  "transcription": "The task will not be difficult to return David hesitating, though I greatly fear your presence would rather increase than mitigate his unhappy fortunes.",
+  "combined_file": "1320-122617-0010_23445_country.00038.wav",
+  "condition": "clean",
+  "reference": "THE TASK WILL NOT BE DIFFICULT RETURNED DAVID HESITATING THOUGH I GREATLY FEAR YOUR PRESENCE WOULD RATHER INCREASE THAN MITIGATE HIS UNHAPPY FORTUNES",
+  "wer": 0.08695652173913043,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 22,
+  "reference_words": 23,
+  "utterance_id": "1320-122617-0010",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

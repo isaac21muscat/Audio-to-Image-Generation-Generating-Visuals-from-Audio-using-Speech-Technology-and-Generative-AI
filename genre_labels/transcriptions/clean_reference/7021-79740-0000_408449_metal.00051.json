@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-79740-0000.flac",
+  "model": "Whisper base",
+  "transcription": "To such persons, these indirect modes of training children inhabit of subordination to their will, or rather of yielding to their influence, are especially useful.",
+  "combined_file": "7021-79740-0000_408449_metal.00051.wav",
+  "condition": "clean",
+  "reference": "TO SUCH PERSONS THESE INDIRECT MODES OF TRAINING CHILDREN IN HABITS OF SUBORDINATION TO THEIR WILL OR RATHER OF YIELDING TO THEIR INFLUENCE ARE SPECIALLY USEFUL",
+  "wer": 0.11538461538461539,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 23,
+  "reference_words": 26,
+  "utterance_id": "7021-79740-0000",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

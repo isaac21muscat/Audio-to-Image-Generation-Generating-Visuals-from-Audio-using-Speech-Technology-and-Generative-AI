@@ -1,0 +1,66 @@
+{
+  "source_file": "1993-147149-0006_100783_country.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She opened the door softly. There, sat Mrs. Wilson in the old rocking chair. With one sick, death-like boy lying on her knee, crying without let off all the sudden. But softly, gently, as fearing to disturb the troubled gasping child while behind her, old Alice let her fast-dropping tears fall down on the dead body of the other twin, which she was laying out on a board-place on a sort of sofa-satee in the corner of the room.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chirp, tweet",
+      "Bird",
+      "Bird vocalization, bird call, bird song",
+      "Mouse"
+    ],
+    "detections": [
+      {
+        "label": "Chirp, tweet",
+        "score": 0.4132
+      },
+      {
+        "label": "Bird",
+        "score": 0.367
+      },
+      {
+        "label": "Bird vocalization, bird call, bird song",
+        "score": 0.3252
+      },
+      {
+        "label": "Mouse",
+        "score": 0.1238
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4041451613108317,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.910988986492157,
+    "entropy": 0.693397807665085,
+    "all_scores": {
+      "hiphop": 0.910988986492157,
+      "reggae": 0.01988069899380207,
+      "disco": 0.018460514023900032,
+      "metal": 0.014282339252531528,
+      "blues": 0.009135445579886436,
+      "jazz": 0.008426030166447163,
+      "pop": 0.006057020276784897,
+      "rock": 0.005508165340870619,
+      "country": 0.004196177236735821,
+      "classical": 0.003064533695578575
+    }
+  }
+}

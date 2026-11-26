@@ -1,0 +1,21 @@
+{
+  "source_file": "8297-275155-0004_176021_reggae.00058.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chink, clink",
+      "score": 0.1123
+    }
+  ],
+  "keywords": [
+    "Chink, clink"
+  ],
+  "reference": [
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Water"
+  ]
+}

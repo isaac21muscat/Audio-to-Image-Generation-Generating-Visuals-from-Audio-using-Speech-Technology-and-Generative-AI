@@ -1,0 +1,14 @@
+{
+  "source_file": "1988-148538-0015_187284_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, empty corridor with a person standing at the far end, knocking on a door. In the background, a figure is visible, holding a machine gun. The atmosphere is tense and foreboding.",
+  "word_count": 34,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

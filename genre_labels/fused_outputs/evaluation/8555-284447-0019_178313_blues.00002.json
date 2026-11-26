@@ -1,0 +1,70 @@
+{
+  "source_file": "8555-284447-0019_178313_blues.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Before any good stop, he butted his majesty so furiously that the king said it's farmed to be air and tumbled in a heap among the benches where he lay money and money.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Sheep",
+        "score": 0.4141
+      },
+      {
+        "label": "Bleat",
+        "score": 0.3827
+      },
+      {
+        "label": "Goat",
+        "score": 0.3798
+      },
+      {
+        "label": "Animal",
+        "score": 0.2325
+      },
+      {
+        "label": "Livestock, farm animals, working animals",
+        "score": 0.1223
+      }
+    ],
+    "keywords": [
+      "Sheep",
+      "Bleat",
+      "Goat",
+      "Animal",
+      "Livestock, farm animals, working animals"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48931023478507996,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.6419503092765808,
+    "entropy": 1.6808928749796992,
+    "all_scores": {
+      "disco": 0.6419503092765808,
+      "reggae": 0.19467365741729736,
+      "rock": 0.06756052374839783,
+      "hiphop": 0.03689052537083626,
+      "pop": 0.02579612471163273,
+      "blues": 0.00994071550667286,
+      "metal": 0.007968548685312271,
+      "country": 0.006991815287619829,
+      "jazz": 0.005364749114960432,
+      "classical": 0.0028630525339394808
+    }
+  }
+}

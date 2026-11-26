@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0006_60748_blues.00007.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ancient library with worn stone walls and dusty tomes, a lone figure sits at a wooden desk, surrounded by scrolls and quills, as a reggae band plays in the background, with a drummer tapping on a drum set, a guitarist thunking on a guitar, and a bassist in the distance, amidst a faint haze of smoke.",
+  "word_count": 59,
+  "clip_tokens": 74,
+  "fits_clip_limit": true
+}

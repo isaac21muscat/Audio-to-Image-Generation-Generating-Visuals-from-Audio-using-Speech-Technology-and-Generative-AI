@@ -1,0 +1,14 @@
+{
+  "source_file": "121-123852-0003_317533_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lone figure stands on a desolate, open road, surrounded by vast expanses of earth and water, with a vehicle in the distance, its horn blaring loudly.",
+  "word_count": 27,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

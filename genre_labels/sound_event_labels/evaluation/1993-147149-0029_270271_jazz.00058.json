@@ -1,0 +1,14 @@
+{
+  "source_file": "1993-147149-0029_270271_jazz.00058.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Aircraft",
+    "Engine",
+    "Fixed-wing aircraft, airplane",
+    "Vehicle"
+  ]
+}

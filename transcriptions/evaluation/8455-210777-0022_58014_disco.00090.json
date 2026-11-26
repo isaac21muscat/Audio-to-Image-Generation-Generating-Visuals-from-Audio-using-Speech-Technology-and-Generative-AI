@@ -1,0 +1,20 @@
+{
+  "source_file": "8455-210777-0022_58014_disco.00090.wav",
+  "model": "Whisper base",
+  "transcription": "Of what Mrs. Neverven had gone through in providing birds, beasts, and fishes, not to talk of tarts and jellies for the dinner of that day, no one but myself can have any idea. But it must be admitted that she accomplished her task with thorough success.",
+  "combined_file": "8455-210777-0022_58014_disco.00090.wav",
+  "condition": "evaluation",
+  "reference": "OF WHAT MISSUS NEVERBEND HAD GONE THROUGH IN PROVIDING BIRDS BEASTS AND FISHES NOT TO TALK OF TARTS AND JELLIES FOR THE DINNER OF THAT DAY NO ONE BUT MYSELF CAN HAVE ANY IDEA BUT IT MUST BE ADMITTED THAT SHE ACCOMPLISHED HER TASK WITH THOROUGH SUCCESS",
+  "wer": 0.02127659574468085,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 47,
+  "utterance_id": "8455-210777-0022",
+  "speaker_id": "8455",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

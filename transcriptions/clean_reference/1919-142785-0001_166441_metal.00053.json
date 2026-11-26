@@ -1,0 +1,20 @@
+{
+  "source_file": "1919-142785-0001.flac",
+  "model": "Whisper base",
+  "transcription": "Long pepper. This is the produce of a different plant from that which produces the black. It consisting of the half ripe flower heads have what naturalists call Piper Longum and Chaba.",
+  "combined_file": "1919-142785-0001_166441_metal.00053.wav",
+  "condition": "clean",
+  "reference": "LONG PEPPER THIS IS THE PRODUCE OF A DIFFERENT PLANT FROM THAT WHICH PRODUCES THE BLACK IT CONSISTING OF THE HALF RIPE FLOWER HEADS OF WHAT NATURALISTS CALL PIPER LONGUM AND CHABA",
+  "wer": 0.03125,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 32,
+  "utterance_id": "1919-142785-0001",
+  "speaker_id": "1919",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

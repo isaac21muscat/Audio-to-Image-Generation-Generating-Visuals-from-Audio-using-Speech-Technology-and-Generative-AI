@@ -1,0 +1,59 @@
+{
+  "source_file": "2094-142345-0012_414515_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The family likeness between her and her niece, Dynamores, with a contrast between her keenness and Dynus' Seraphic gentleness of expression, might have served a painter as an excellent suggestion for Amartha and Mary.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Explosion",
+        "score": 0.2459
+      },
+      {
+        "label": "Fireworks",
+        "score": 0.1794
+      },
+      {
+        "label": "Firecracker",
+        "score": 0.1601
+      },
+      {
+        "label": "Burst, pop",
+        "score": 0.1453
+      },
+      {
+        "label": "Artillery fire",
+        "score": 0.1311
+      }
+    ],
+    "keywords": [
+      "Explosion",
+      "Fireworks",
+      "Firecracker",
+      "Burst, pop",
+      "Artillery fire"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.013915860326960683,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

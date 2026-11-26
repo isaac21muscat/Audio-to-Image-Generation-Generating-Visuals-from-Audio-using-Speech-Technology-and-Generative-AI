@@ -1,0 +1,64 @@
+{
+  "combined_file": "5639-40744-0030_64460_rock.00093.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "5639-40744-0030.flac",
+    "ground_truth_transcription": "JUST THEN LEOCADIA CAME TO HERSELF AND EMBRACING THE CROSS SEEMED CHANGED INTO A SEA OF TEARS AND THE GENTLEMAN REMAINED IN UTTER BEWILDERMENT UNTIL HIS WIFE HAD REPEATED TO HIM FROM BEGINNING TO END LEOCADIA'S WHOLE STORY AND HE BELIEVED IT THROUGH THE BLESSED DISPENSATION OF HEAVEN WHICH HAD CONFIRMED IT BY SO MANY CONVINCING TESTIMONIES"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "64460.wav",
+    "ground_truth_labels": [
+      "Bark",
+      "Thunder",
+      "Chirp_and_tweet",
+      "Rain",
+      "Dog",
+      "Domestic_animals_and_pets",
+      "Animal",
+      "Water",
+      "Thunderstorm",
+      "Bird_vocalization_and_bird_call_and_bird_song",
+      "Bird",
+      "Wild_animals"
+    ],
+    "ground_truth_mids": [
+      "/m/05tny_",
+      "/m/0ngt1",
+      "/m/07pggtn",
+      "/m/06mb1",
+      "/m/0bt9lr",
+      "/m/068hy",
+      "/m/0jbk",
+      "/m/0838f",
+      "/m/0jb2l",
+      "/m/020bb7",
+      "/m/015p6",
+      "/m/01280g"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00093.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 1
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 22.285,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 16.897,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -0.242
+  }
+}

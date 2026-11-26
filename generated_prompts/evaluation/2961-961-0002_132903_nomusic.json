@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-961-0002_132903_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A statesman and philosopher, likely in a small, indoor setting, sits amidst a scene of joyful laughter, with a person chuckling, giggling, and snickering nearby, a faint scent of a small, contained flatulence hanging in the air.",
+  "word_count": 37,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

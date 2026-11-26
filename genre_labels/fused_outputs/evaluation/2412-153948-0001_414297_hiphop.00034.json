@@ -1,0 +1,50 @@
+{
+  "source_file": "2412-153948-0001_414297_hiphop.00034.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It will be seen that I did not succeed in my design, and that however much I may have met with that was new and strange. I have been unable to reap any pecuniary advantage.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Door",
+        "score": 0.1233
+      }
+    ],
+    "keywords": [
+      "Door"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4049946963787079,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "country",
+    "confidence": 0.41095656156539917,
+    "entropy": 2.528514600493032,
+    "all_scores": {
+      "country": 0.41095656156539917,
+      "rock": 0.20110659301280975,
+      "pop": 0.13413412868976593,
+      "blues": 0.08394255489110947,
+      "jazz": 0.05860115587711334,
+      "disco": 0.02884393185377121,
+      "classical": 0.026352517306804657,
+      "reggae": 0.020236123353242874,
+      "hiphop": 0.019793866202235222,
+      "metal": 0.01603260077536106
+    }
+  }
+}

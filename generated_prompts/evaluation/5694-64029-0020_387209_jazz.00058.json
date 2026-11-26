@@ -1,0 +1,14 @@
+{
+  "source_file": "5694-64029-0020_387209_jazz.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A Civil War-era soldier stands amidst a chaotic battlefield, with a comrade in the distance frantically dropping a coin, amidst a blues-infused soundscape of distant gunfire and panicked yelling.",
+  "word_count": 29,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

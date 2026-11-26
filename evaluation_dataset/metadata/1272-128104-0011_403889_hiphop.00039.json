@@ -1,0 +1,48 @@
+{
+  "combined_file": "1272-128104-0011_403889_hiphop.00039.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "1272-128104-0011.flac",
+    "ground_truth_transcription": "IN FACT HE IS QUITE SEVERE ON MISTER RUSKIN FOR NOT RECOGNISING THAT A PICTURE SHOULD DENOTE THE FRAILTY OF MAN AND REMARKS WITH PLEASING COURTESY AND FELICITOUS GRACE THAT MANY PHASES OF FEELING"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "403889.wav",
+    "ground_truth_labels": [
+      "Walk_and_footsteps",
+      "Bird",
+      "Wild_animals",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07pbtc8",
+      "/m/015p6",
+      "/m/01280g",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00039.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 15.115,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 20.916,
+    "sfx_looped": true,
+    "music_source_seconds": 30.649,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2830-3980-0054.flac",
+  "model": "Whisper base",
+  "transcription": "that Christ is very God is apparent in that Paul ascribes to him divine powers equally with the Father as for instance the power to dispense grace and peace",
+  "combined_file": "2830-3980-0054_113173_nomusic.wav",
+  "condition": "clean",
+  "reference": "THAT CHRIST IS VERY GOD IS APPARENT IN THAT PAUL ASCRIBES TO HIM DIVINE POWERS EQUALLY WITH THE FATHER AS FOR INSTANCE THE POWER TO DISPENSE GRACE AND PEACE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "2830-3980-0054",
+  "speaker_id": "2830",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

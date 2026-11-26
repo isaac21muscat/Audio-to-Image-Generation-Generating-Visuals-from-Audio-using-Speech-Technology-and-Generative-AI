@@ -1,0 +1,55 @@
+{
+  "source_file": "2300-131720-0031_72577_hiphop.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Associated with this simple form of apparatus, were various ingenious details and refinements to secure regularity of operation, freedom from inaccuracy, and immunity from such tampering as would permit theft of courage or death.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Clapping",
+        "score": 0.1577
+      },
+      {
+        "label": "Applause",
+        "score": 0.1333
+      }
+    ],
+    "keywords": [
+      "Clapping",
+      "Applause"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.49254826704661053,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7348371744155884,
+    "entropy": 1.4188569641510147,
+    "all_scores": {
+      "hiphop": 0.7348371744155884,
+      "reggae": 0.13901248574256897,
+      "disco": 0.046027712523937225,
+      "blues": 0.022808637470006943,
+      "rock": 0.021844398230314255,
+      "metal": 0.012831587344408035,
+      "country": 0.008703355677425861,
+      "jazz": 0.006497661583125591,
+      "pop": 0.004571341909468174,
+      "classical": 0.002865619258955121
+    }
+  }
+}

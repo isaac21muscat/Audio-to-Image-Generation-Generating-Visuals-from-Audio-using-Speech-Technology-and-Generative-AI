@@ -1,0 +1,24 @@
+{
+  "source_file": "3853-163249-0054_342952_disco.00090.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Machine gun",
+      "score": 0.7652
+    },
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.5402
+    }
+  ],
+  "keywords": [
+    "Machine gun",
+    "Gunshot, gunfire"
+  ],
+  "reference": [
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

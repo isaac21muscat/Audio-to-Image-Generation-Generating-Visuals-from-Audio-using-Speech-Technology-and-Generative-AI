@@ -1,0 +1,44 @@
+{
+  "combined_file": "2412-153948-0006_170464_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2412-153948-0006.flac",
+    "ground_truth_transcription": "I WAS TO SEE THE SHEEP NOT NECESSARILY CLOSE AT HAND NOR TO GET THEM IN A SINGLE MOB BUT TO SEE ENOUGH OF THEM HERE AND THERE TO FEEL EASY THAT NOTHING HAD GONE WRONG THIS WAS NO DIFFICULT MATTER FOR THERE WERE NOT ABOVE EIGHT HUNDRED OF THEM AND BEING ALL BREEDING EWES THEY WERE PRETTY QUIET"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "170464.wav",
+    "ground_truth_labels": [
+      "Water",
+      "Alarm",
+      "Train",
+      "Rail_transport",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/0838f",
+      "/m/07pp_mv",
+      "/m/07jdr",
+      "/m/06d_3",
+      "/m/07yv9"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 16.615,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 5.744,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -2.151
+  }
+}

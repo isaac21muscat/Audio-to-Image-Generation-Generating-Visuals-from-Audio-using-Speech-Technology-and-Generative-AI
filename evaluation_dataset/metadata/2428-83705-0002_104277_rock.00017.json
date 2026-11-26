@@ -1,0 +1,54 @@
+{
+  "combined_file": "2428-83705-0002_104277_rock.00017.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "2428-83705-0002.flac",
+    "ground_truth_transcription": "I DO NOT KNOW WHEN IT IS GOING TO BE BUT IT WILL BE EITHER NEXT WEEK OR THE WEEK AFTER CERTAINLY AT THE EARLIEST POSSIBLE MOMENT AND I SHOULDN'T BE AT ALL SURPRISED TO LEARN THAT ALL MARY ANN'S THINGS HAD BEEN ALREADY BOUGHT AND PERHAPS SOME OF THEM MARKED"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "104277.wav",
+    "ground_truth_labels": [
+      "Sliding_door",
+      "Bus",
+      "Engine",
+      "Door",
+      "Domestic_sounds_and_home_sounds",
+      "Motor_vehicle_(road)",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/02y_763",
+      "/m/01bjv",
+      "/m/02mk9",
+      "/m/02dgv",
+      "/t/dd00071",
+      "/m/012f08",
+      "/m/07yv9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00017.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 16.45,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 6.0,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

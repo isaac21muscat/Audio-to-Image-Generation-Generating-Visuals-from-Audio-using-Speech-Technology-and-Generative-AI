@@ -1,0 +1,20 @@
+{
+  "source_file": "5683-32879-0017.flac",
+  "model": "Whisper base",
+  "transcription": "of Mark Wilder, I say this. His name has been for years hateful to me and recently it has become frightful and you will promise me simply this, that you will never ask me to speak again about him.",
+  "combined_file": "5683-32879-0017_121877_disco.00081.wav",
+  "condition": "clean",
+  "reference": "OF MARK WYLDER I SAY THIS HIS NAME HAS BEEN FOR YEARS HATEFUL TO ME AND RECENTLY IT HAS BECOME FRIGHTFUL AND YOU WILL PROMISE ME SIMPLY THIS THAT YOU WILL NEVER ASK ME TO SPEAK AGAIN ABOUT HIM",
+  "wer": 0.02564102564102564,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 39,
+  "utterance_id": "5683-32879-0017",
+  "speaker_id": "5683",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

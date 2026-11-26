@@ -1,0 +1,14 @@
+{
+  "source_file": "8842-304647-0009_340867_rock.00034.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, rolling landscape with a lone cricket, set against a warm, golden sky with a few wispy clouds.",
+  "word_count": 19,
+  "clip_tokens": 26,
+  "fits_clip_limit": true
+}

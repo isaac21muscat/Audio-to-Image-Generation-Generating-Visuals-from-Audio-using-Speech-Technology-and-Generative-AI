@@ -1,0 +1,14 @@
+{
+  "source_file": "3853-163249-0049_19874_rock.00094.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a small room, surrounded by a half-packed trunk and a hospital gown laid out on a table, with an electric toothbrush and shaver nearby, amidst the sizzle of frying food on a stovetop, set against a blues-inspired backdrop.",
+  "word_count": 42,
+  "clip_tokens": 56,
+  "fits_clip_limit": true
+}

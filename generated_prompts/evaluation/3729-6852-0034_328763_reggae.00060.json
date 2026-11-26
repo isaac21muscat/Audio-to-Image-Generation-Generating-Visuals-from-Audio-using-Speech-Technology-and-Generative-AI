@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0034_328763_reggae.00060.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man stands in a crowd, with a reggae song playing in the background, amidst a gathering of people who seem wise beyond their years, with some individuals looking on with curiosity and others with a sense of freedom.",
+  "word_count": 39,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

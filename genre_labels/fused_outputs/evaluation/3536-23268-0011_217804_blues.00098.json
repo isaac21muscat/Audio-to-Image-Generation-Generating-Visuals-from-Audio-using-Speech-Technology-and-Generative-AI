@@ -1,0 +1,43 @@
+{
+  "source_file": "3536-23268-0011_217804_blues.00098.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Her hand fell motionless from that which she held. She appeared motionless herself, tell Mrs. Horton, the teaching her not to be uneasy at the treatment she had received, made her tears flow as if her heart was breaking.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.5815504690011343,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "reggae",
+    "confidence": 0.24443088471889496,
+    "entropy": 2.6838017307268616,
+    "all_scores": {
+      "reggae": 0.24443088471889496,
+      "hiphop": 0.20771081745624542,
+      "jazz": 0.18747982382774353,
+      "disco": 0.1456938087940216,
+      "pop": 0.12481645494699478,
+      "blues": 0.044268298894166946,
+      "rock": 0.022139897570014,
+      "country": 0.011011039838194847,
+      "metal": 0.006439473479986191,
+      "classical": 0.006009476259350777
+    }
+  }
+}

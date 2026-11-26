@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134691-0013_344335_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a quiet room, surrounded by a faintly audible burp and a distant clicking sound, with a book or speech notes in hand, looking introspective.",
+  "word_count": 28,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

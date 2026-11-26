@@ -1,0 +1,55 @@
+{
+  "source_file": "1221-135767-0017_1791_rock.00034.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "On the table, in token that the sentiment of old English hospitality had not been left behind, stood a large pewter tankard, at the bottom of which had hester or pearl peaked into it, they might have seen the frothy remnant of a recent draft of ale.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Chicken, rooster",
+        "score": 0.1328
+      },
+      {
+        "label": "Fowl",
+        "score": 0.1112
+      }
+    ],
+    "keywords": [
+      "Chicken, rooster",
+      "Fowl"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4383390545845032,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.5476158261299133,
+    "entropy": 1.8038267434694164,
+    "all_scores": {
+      "hiphop": 0.5476158261299133,
+      "reggae": 0.2928278148174286,
+      "disco": 0.0596131905913353,
+      "blues": 0.032001037150621414,
+      "rock": 0.029570195823907852,
+      "country": 0.017757166177034378,
+      "metal": 0.006620722357183695,
+      "jazz": 0.006289707031100988,
+      "pop": 0.00573723204433918,
+      "classical": 0.001967039192095399
+    }
+  }
+}

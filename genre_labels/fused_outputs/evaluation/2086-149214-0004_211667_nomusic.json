@@ -1,0 +1,64 @@
+{
+  "source_file": "2086-149214-0004_211667_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He trusts not to be considered as unpartinably offending by laying out a street that infringes upon nobody's private rights, and appropriating a lot of land which had no visible owner, and building a house of materials long and used for constructing castles in the air.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.7856
+      },
+      {
+        "label": "Car",
+        "score": 0.4597
+      },
+      {
+        "label": "Motorcycle",
+        "score": 0.3433
+      },
+      {
+        "label": "Engine starting",
+        "score": 0.1819
+      },
+      {
+        "label": "Accelerating, revving, vroom",
+        "score": 0.1464
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.1219
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car",
+      "Motorcycle",
+      "Engine starting",
+      "Accelerating, revving, vroom",
+      "Outside, urban or manmade"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.00709319378559788,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

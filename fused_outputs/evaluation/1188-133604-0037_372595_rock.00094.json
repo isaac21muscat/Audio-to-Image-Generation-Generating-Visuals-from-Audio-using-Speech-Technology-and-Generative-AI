@@ -1,0 +1,61 @@
+{
+  "source_file": "1188-133604-0037_372595_rock.00094.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Every line in which the master traces it, even where seemingly negligent is loved and set down with a meditative calmness which makes these two etchings capable of being placed beside the mitch of tranquil work of coalbond or dure.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Bee, wasp, etc.",
+      "Blender"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1794
+      },
+      {
+        "label": "Bee, wasp, etc.",
+        "score": 0.1754
+      },
+      {
+        "label": "Blender",
+        "score": 0.1039
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.24403269092241922,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.8034610152244568,
+    "entropy": 1.1919011587513921,
+    "all_scores": {
+      "metal": 0.8034610152244568,
+      "rock": 0.08671079576015472,
+      "classical": 0.0394638292491436,
+      "disco": 0.022625422105193138,
+      "pop": 0.01211392693221569,
+      "hiphop": 0.011494765058159828,
+      "country": 0.010895086452364922,
+      "blues": 0.006440253462642431,
+      "jazz": 0.004027954302728176,
+      "reggae": 0.0027668760158121586
+    }
+  }
+}

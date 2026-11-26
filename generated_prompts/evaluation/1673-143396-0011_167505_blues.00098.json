@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143396-0011_167505_blues.00098.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A pregnant woman stands in a kitchen, surrounded by a sizzling frying pan and a stirring spoon, with a hip-hop music background.",
+  "word_count": 22,
+  "clip_tokens": 29,
+  "fits_clip_limit": true
+}

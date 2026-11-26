@@ -1,0 +1,44 @@
+{
+  "combined_file": "3915-57461-0001_33844_blues.00009.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "3915-57461-0001.flac",
+    "ground_truth_transcription": "TO BE SURE IT SEEMS A SHAME YET IF I COULD STEAL THE MONEY THIS PRIEST IS BOASTING ABOUT I COULD LIVE AT EASE FOR THE REST OF MY DAYS AND SO HE BEGAN CASTING ABOUT HOW BEST HE MIGHT COMPASS HIS PURPOSE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "33844.wav",
+    "ground_truth_labels": [
+      "Frying_(food)",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/0dxrf",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "blues.00009.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 14.335,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 8.046,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": -1.822
+  }
+}

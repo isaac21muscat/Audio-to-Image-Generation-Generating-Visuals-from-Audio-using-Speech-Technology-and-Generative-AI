@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9006-0013.flac",
+  "model": "Whisper base",
+  "transcription": "The Huns, singly their inferior, pressed them from behind with the irresistible weight of numbers. Italy, with her rich cities and fertile lowlands, beckoned them on to plunder. As auxiliary they had learned their own strength and a Roman weakness. A Causa's belly was soon found.",
+  "combined_file": "2902-9006-0013_352386_blues.00007.wav",
+  "condition": "clean",
+  "reference": "THE HUNS SINGLY THEIR INFERIORS PRESSED THEM FROM BEHIND WITH THE IRRESISTIBLE WEIGHT OF NUMBERS ITALY WITH HER RICH CITIES AND FERTILE LOWLANDS BECKONED THEM ON TO PLUNDER AS AUXILIARIES THEY HAD LEARNED THEIR OWN STRENGTH AND ROMAN WEAKNESS A CASUS BELLI WAS SOON FOUND",
+  "wer": 0.13333333333333333,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 41,
+  "reference_words": 45,
+  "utterance_id": "2902-9006-0013",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-79740-0008_398485_metal.00027.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A piazza scene with children's blocks and toys scattered on the floor, set against a backdrop of a metal music concert.",
+  "word_count": 21,
+  "clip_tokens": 26,
+  "fits_clip_limit": true
+}

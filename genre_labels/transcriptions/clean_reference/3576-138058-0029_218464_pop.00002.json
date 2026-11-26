@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0029.flac",
+  "model": "Whisper base",
+  "transcription": "Claudia would not on any account allow him to accompany her, and thanking him for his offers as well as she could, took leave of him in tears.",
+  "combined_file": "3576-138058-0029_218464_pop.00002.wav",
+  "condition": "clean",
+  "reference": "CLAUDIA WOULD NOT ON ANY ACCOUNT ALLOW HIM TO ACCOMPANY HER AND THANKING HIM FOR HIS OFFERS AS WELL AS SHE COULD TOOK LEAVE OF HIM IN TEARS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 28,
+  "utterance_id": "3576-138058-0029",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-161169-0005_341870_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small room with a sloping footpath outside, a little car on one side and an empty car on the other, a person walking carefully, and a nearby buzzer.",
+  "word_count": 29,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "7176-88083-0011_244500_reggae.00049.wav",
+  "model": "Whisper base",
+  "transcription": "In fact, he had just finished it. The last of the trout's tail had just been ash with a spasm down his strained gallot. When the baffled hawk caught sight of him and swooped.",
+  "combined_file": "7176-88083-0011_244500_reggae.00049.wav",
+  "condition": "evaluation",
+  "reference": "IN FACT HE HAD JUST FINISHED IT THE LAST OF THE TROUT'S TAIL HAD JUST VANISHED WITH A SPASM DOWN HIS STRAINED GULLET WHEN THE BAFFLED HAWK CAUGHT SIGHT OF HIM AND SWOOPED",
+  "wer": 0.08823529411764706,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "7176-88083-0011",
+  "speaker_id": "7176",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

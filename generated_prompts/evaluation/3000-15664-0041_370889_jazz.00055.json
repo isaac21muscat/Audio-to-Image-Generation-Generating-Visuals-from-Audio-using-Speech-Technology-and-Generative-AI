@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0041_370889_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape unfolds with a winding road in the distance, a vehicle or car passing by, amidst lush forests of sugar pine, with the distant peaks of the Maccloud and the volcanic region of Lassen's Bute visible in the background.",
+  "word_count": 41,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-64257-0009_376509_blues.00002.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ancient hall with servants in soft attire, carrying away vessels, stands in the background. In the foreground, a woman sits alone, lost in thought, with a hint of a blues melody playing softly in the air.",
+  "word_count": 39,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,44 @@
+{
+  "combined_file": "4077-13754-0011_119558_hiphop.00027.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "4077-13754-0011.flac",
+    "ground_truth_transcription": "FEDERAL JUDGES AND UNITED STATES ATTORNEYS IN UTAH WHO WERE NOT MORMONS NOR LOVERS OF MORMONISM REFUSED TO ENTERTAIN COMPLAINTS OR PROSECUTE CASES UNDER THE LAW BECAUSE OF ITS MANIFEST INJUSTICE AND INADEQUACY"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "119558.wav",
+    "ground_truth_labels": [
+      "Coin_(dropping)",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/0242l",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "hiphop.00027.wav",
+    "ground_truth_genre": "hiphop",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 14.13,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 18.051,
+    "sfx_looped": true,
+    "music_source_seconds": 30.132,
+    "music_looped": false,
+    "peak_normalisation_db": -2.221
+  }
+}

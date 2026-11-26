@@ -1,0 +1,64 @@
+{
+  "source_file": "2412-153948-0006_170464_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I was to see the sheep not necessarily close at hand, or to get them in a single mob, but to see enough of them here and there to feel easy that nothing had gone wrong. This was no difficult matter, for there were not above 800 of them, and being all breeding use they were pretty quiet.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Train",
+        "score": 0.6013
+      },
+      {
+        "label": "Rail transport",
+        "score": 0.5066
+      },
+      {
+        "label": "Train whistle",
+        "score": 0.4783
+      },
+      {
+        "label": "Railroad car, train wagon",
+        "score": 0.4559
+      },
+      {
+        "label": "Train horn",
+        "score": 0.2891
+      },
+      {
+        "label": "Steam whistle",
+        "score": 0.2883
+      }
+    ],
+    "keywords": [
+      "Train",
+      "Rail transport",
+      "Train whistle",
+      "Railroad car, train wagon",
+      "Train horn",
+      "Steam whistle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.004355769061173002,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

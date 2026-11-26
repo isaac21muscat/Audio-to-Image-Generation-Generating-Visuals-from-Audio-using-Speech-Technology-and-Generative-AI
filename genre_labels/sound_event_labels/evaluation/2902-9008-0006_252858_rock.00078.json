@@ -1,0 +1,24 @@
+{
+  "source_file": "2902-9008-0006_252858_rock.00078.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Chink, clink",
+      "score": 0.3306
+    },
+    {
+      "label": "Cutlery, silverware",
+      "score": 0.1716
+    }
+  ],
+  "keywords": [
+    "Chink, clink",
+    "Cutlery, silverware"
+  ],
+  "reference": [
+    "Cutlery, silverware",
+    "Dishes, pots, and pans"
+  ]
+}

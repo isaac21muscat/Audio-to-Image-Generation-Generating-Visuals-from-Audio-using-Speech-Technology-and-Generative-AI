@@ -1,0 +1,56 @@
+{
+  "source_file": "2300-131720-0033_191144_pop.00082.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In December 1888, Mr. W.J. Janks read an interesting paper before the American Institute of Electrical Engineers on the six years of practical experience had up to that time with the media, then more generally in use than any other.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Squeak",
+      "Squawk"
+    ],
+    "detections": [
+      {
+        "label": "Squeak",
+        "score": 0.4064
+      },
+      {
+        "label": "Squawk",
+        "score": 0.2146
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5256497263908386,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.638638973236084,
+    "entropy": 1.6812990468538065,
+    "all_scores": {
+      "hiphop": 0.638638973236084,
+      "reggae": 0.1602656990289688,
+      "blues": 0.12821757793426514,
+      "disco": 0.018338916823267937,
+      "country": 0.015592890791594982,
+      "jazz": 0.013227146118879318,
+      "rock": 0.01032323855906725,
+      "metal": 0.008484880439937115,
+      "pop": 0.00391247496008873,
+      "classical": 0.0029982016421854496
+    }
+  }
+}

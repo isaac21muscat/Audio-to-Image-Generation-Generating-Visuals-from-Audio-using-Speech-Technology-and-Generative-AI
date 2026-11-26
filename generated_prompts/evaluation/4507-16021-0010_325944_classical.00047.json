@@ -1,0 +1,14 @@
+{
+  "source_file": "4507-16021-0010_325944_classical.00047.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits at a desk, surrounded by papers and a pen, in a dimly lit room with a faint disco glow emanating from a distant source.",
+  "word_count": 27,
+  "clip_tokens": 34,
+  "fits_clip_limit": true
+}

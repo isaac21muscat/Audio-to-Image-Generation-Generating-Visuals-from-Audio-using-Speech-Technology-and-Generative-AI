@@ -1,0 +1,51 @@
+{
+  "source_file": "2961-960-0008_426898_blues.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "We do not know how Plato would have arranged his own dialogues, or whether the thought of arranging any of them, besides the two trilogies which he has expressly connected, was ever present to his mind.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Oink"
+    ],
+    "detections": [
+      {
+        "label": "Oink",
+        "score": 0.1837
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4656480352083842,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.4825103282928467,
+    "entropy": 2.0453795072182475,
+    "all_scores": {
+      "rock": 0.4825103282928467,
+      "country": 0.29181599617004395,
+      "blues": 0.10962099581956863,
+      "metal": 0.030269166454672813,
+      "reggae": 0.024408606812357903,
+      "disco": 0.015198876149952412,
+      "classical": 0.014779920689761639,
+      "pop": 0.013158637098968029,
+      "hiphop": 0.011636585928499699,
+      "jazz": 0.006600979249924421
+    }
+  }
+}

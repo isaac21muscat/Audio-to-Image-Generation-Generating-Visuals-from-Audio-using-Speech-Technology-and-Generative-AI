@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0038_334393_hiphop.00070.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene forest landscape with a luxurious fringe of splenium, hippolobium, huchera, hazel, dogwood, and alder trees, and a tranquil riverbank along which stands a majestic Douglas fir, its branches stretching towards a clear blue sky.",
+  "word_count": 36,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

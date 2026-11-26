@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0046_172753_rock.00095.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned house with a stern-looking housekeeper standing in the doorway, surrounded by dusty bookshelves and a faintly lit fireplace, with a faintly visible, middle-aged man sitting in a worn armchair in the background.",
+  "word_count": 36,
+  "clip_tokens": 56,
+  "fits_clip_limit": true
+}

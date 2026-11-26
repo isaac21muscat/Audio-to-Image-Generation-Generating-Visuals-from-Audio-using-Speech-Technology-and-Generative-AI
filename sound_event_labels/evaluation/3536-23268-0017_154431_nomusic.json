@@ -1,0 +1,28 @@
+{
+  "source_file": "3536-23268-0017_154431_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Writing",
+      "score": 0.3855
+    },
+    {
+      "label": "Scratch",
+      "score": 0.2626
+    },
+    {
+      "label": "Pant",
+      "score": 0.1448
+    }
+  ],
+  "keywords": [
+    "Writing",
+    "Scratch",
+    "Pant"
+  ],
+  "reference": [
+    "Writing"
+  ]
+}

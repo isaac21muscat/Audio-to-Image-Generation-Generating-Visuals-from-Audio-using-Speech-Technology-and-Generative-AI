@@ -1,0 +1,14 @@
+{
+  "source_file": "5683-32865-0012_363833_classical.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A gallant captain stands on a lake's edge, looking out at the water, with a grim expression, while a nearby Mrs. Dorothy holds a coin that he has innocently handed back to her, amidst a serene and peaceful landscape.",
+  "word_count": 39,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

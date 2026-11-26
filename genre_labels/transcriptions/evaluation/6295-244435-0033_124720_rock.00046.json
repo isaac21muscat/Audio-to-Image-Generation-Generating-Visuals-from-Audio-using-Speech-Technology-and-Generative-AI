@@ -1,0 +1,20 @@
+{
+  "source_file": "6295-244435-0033_124720_rock.00046.wav",
+  "model": "Whisper base",
+  "transcription": "It was afternoon when he reached the<|nn|>",
+  "combined_file": "6295-244435-0033_124720_rock.00046.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS AFTERNOON WHEN HE REACHED THE LITTLE STATION OF WINTON AND LEFT THE TRAIN A TALL STURDY BOY THE SUPERIOR OF MANY A MAN IN SIZE STRENGTH AND AGILITY",
+  "wer": 0.7666666666666667,
+  "substitutions": 0,
+  "deletions": 23,
+  "insertions": 0,
+  "hits": 7,
+  "reference_words": 30,
+  "utterance_id": "6295-244435-0033",
+  "speaker_id": "6295",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

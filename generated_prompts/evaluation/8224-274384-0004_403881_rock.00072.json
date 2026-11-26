@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274384-0004_403881_rock.00072.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A group of men in ancient Israel attire stand in a desert landscape, with one of them coughing, as a distant figure on a horse rides by in the background, set against a backdrop of a rocky hillside.",
+  "word_count": 38,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

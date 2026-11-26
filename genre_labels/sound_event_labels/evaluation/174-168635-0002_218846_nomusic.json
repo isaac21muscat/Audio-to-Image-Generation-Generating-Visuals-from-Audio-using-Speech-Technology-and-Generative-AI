@@ -1,0 +1,32 @@
+{
+  "source_file": "174-168635-0002_218846_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Water",
+      "score": 0.543
+    },
+    {
+      "label": "Water tap, faucet",
+      "score": 0.3651
+    },
+    {
+      "label": "Sink (filling or washing)",
+      "score": 0.315
+    }
+  ],
+  "keywords": [
+    "Water",
+    "Water tap, faucet",
+    "Sink (filling or washing)"
+  ],
+  "reference": [
+    "Liquid",
+    "Pour",
+    "Sink (filling or washing)",
+    "Trickle, dribble",
+    "Water tap, faucet"
+  ]
+}

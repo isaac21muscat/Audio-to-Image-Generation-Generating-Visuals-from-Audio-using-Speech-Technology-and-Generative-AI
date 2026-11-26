@@ -1,0 +1,55 @@
+{
+  "source_file": "3752-4944-0016_414362_jazz.00064.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He seems to me to be truly penitent for his offenses. A misguided but not a hypocritical man. If my knowledge of human nature goes for anything, I hope he is said more.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Hoot",
+        "score": 0.5999
+      },
+      {
+        "label": "Owl",
+        "score": 0.4378
+      }
+    ],
+    "keywords": [
+      "Hoot",
+      "Owl"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.2871315876642863,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3821660876274109,
+    "entropy": 2.236466368903067,
+    "all_scores": {
+      "rock": 0.3821660876274109,
+      "country": 0.29671019315719604,
+      "blues": 0.15553413331508636,
+      "metal": 0.0920502170920372,
+      "classical": 0.028648531064391136,
+      "pop": 0.010077985934913158,
+      "hiphop": 0.009933218359947205,
+      "reggae": 0.009175095707178116,
+      "disco": 0.007971100509166718,
+      "jazz": 0.0077334255911409855
+    }
+  }
+}

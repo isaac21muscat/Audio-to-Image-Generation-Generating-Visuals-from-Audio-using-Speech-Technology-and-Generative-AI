@@ -1,0 +1,20 @@
+{
+  "source_file": "3081-166546-0051_350324_classical.00016.wav",
+  "model": "Whisper base",
+  "transcription": "Whether he got anything else, it would be impossible to say from his manner as he finally sank into a chair by one of the openings and looked down on the lobby below.",
+  "combined_file": "3081-166546-0051_350324_classical.00016.wav",
+  "condition": "evaluation",
+  "reference": "WHETHER HE GOT ANYTHING ELSE IT WOULD BE IMPOSSIBLE TO SAY FROM HIS MANNER AS HE FINALLY SANK INTO A CHAIR BY ONE OF THE OPENINGS AND LOOKED DOWN ON THE LOBBY BELOW",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "3081-166546-0051",
+  "speaker_id": "3081",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

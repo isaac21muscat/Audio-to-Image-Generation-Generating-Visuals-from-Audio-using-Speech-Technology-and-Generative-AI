@@ -1,0 +1,50 @@
+{
+  "source_file": "4970-29095-0028_70083_metal.00063.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He doesn't say, but it's on the frontier, and on the map, everything beyond it is marked Indians and desert, and looks as desolate as a Wednesday meeting. It was time for him to do something.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.1197
+      }
+    ],
+    "keywords": [
+      "Vehicle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.48037906487782794,
+    "music_detected": true,
+    "top_genre": "pop",
+    "raw_top_genre": "pop",
+    "confidence": 0.4162997305393219,
+    "entropy": 2.3425688139783087,
+    "all_scores": {
+      "pop": 0.4162997305393219,
+      "rock": 0.25215572118759155,
+      "country": 0.11030060052871704,
+      "disco": 0.1095365360379219,
+      "metal": 0.045281052589416504,
+      "hiphop": 0.017821792513132095,
+      "blues": 0.012955805286765099,
+      "classical": 0.012563354335725307,
+      "jazz": 0.012562659569084644,
+      "reggae": 0.010522769764065742
+    }
+  }
+}

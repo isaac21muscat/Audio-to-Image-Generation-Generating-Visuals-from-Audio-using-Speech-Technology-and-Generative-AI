@@ -1,0 +1,20 @@
+{
+  "source_file": "2830-3979-0007_23441_metal.00014.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Beep, bleep",
+      "score": 0.1617
+    }
+  ],
+  "keywords": [
+    "Beep, bleep"
+  ],
+  "reference": [
+    "Alarm",
+    "Ringtone",
+    "Telephone"
+  ]
+}

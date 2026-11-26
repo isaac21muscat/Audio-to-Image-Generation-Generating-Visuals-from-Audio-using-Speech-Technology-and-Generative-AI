@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0006_25281_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits on a riverbank, overlooking the Missouri River, with a faintly visible figure in the distance. In the foreground, a person gasps for air, their face contorted in a mixture of shock and exertion.",
+  "word_count": 36,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

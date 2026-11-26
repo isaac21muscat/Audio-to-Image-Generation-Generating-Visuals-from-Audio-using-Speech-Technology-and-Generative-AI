@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-154328-0015_23299_reggae.00060.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in a kitchen, surrounded by a stir, dishes, pots, and pans, and cutlery, with a sizzling pot on the stovetop. In the background, a person is digging through a wall, with a native guard watching nearby.",
+  "word_count": 39,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

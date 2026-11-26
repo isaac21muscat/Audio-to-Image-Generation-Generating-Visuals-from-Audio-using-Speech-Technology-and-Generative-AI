@@ -1,0 +1,18 @@
+{
+  "source_file": "1673-143396-0013_110658_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Burping, eructation",
+      "score": 0.9516
+    }
+  ],
+  "keywords": [
+    "Burping, eructation"
+  ],
+  "reference": [
+    "Burping, eructation"
+  ]
+}

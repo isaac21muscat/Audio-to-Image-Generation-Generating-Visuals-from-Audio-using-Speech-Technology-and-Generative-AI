@@ -1,0 +1,20 @@
+{
+  "source_file": "6295-64301-0028_194944_metal.00036.wav",
+  "model": "Whisper base",
+  "transcription": "How it happened he never could tell, but he brought down his violin with a crash against the piano That then somehow stumbled and all but fell",
+  "combined_file": "6295-64301-0028_194944_metal.00036.wav",
+  "condition": "evaluation",
+  "reference": "HOW IT HAPPENED HE NEVER COULD TELL BUT HE BROUGHT DOWN HIS VIOLIN WITH A CRASH AGAINST THE PIANO THEN SOMEHOW STUMBLED AND ALL BUT FELL",
+  "wer": 0.038461538461538464,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 26,
+  "reference_words": 26,
+  "utterance_id": "6295-64301-0028",
+  "speaker_id": "6295",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

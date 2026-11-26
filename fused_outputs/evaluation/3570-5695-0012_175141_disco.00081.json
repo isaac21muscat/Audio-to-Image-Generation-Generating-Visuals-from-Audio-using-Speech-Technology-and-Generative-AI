@@ -1,0 +1,71 @@
+{
+  "source_file": "3570-5695-0012_175141_disco.00081.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It is also noticeable that the serviceability of consumption is an means of acute, as well as the insistence on it as an element of decency, is that it's best in those portions of the community with a human contact of the individual's widest and the mobility of the population's greatest.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Stream",
+      "Rain",
+      "Rain on surface",
+      "Raindrop",
+      "Waterfall"
+    ],
+    "detections": [
+      {
+        "label": "Stream",
+        "score": 0.3721
+      },
+      {
+        "label": "Rain",
+        "score": 0.2972
+      },
+      {
+        "label": "Rain on surface",
+        "score": 0.2839
+      },
+      {
+        "label": "Raindrop",
+        "score": 0.1995
+      },
+      {
+        "label": "Waterfall",
+        "score": 0.13
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3878237307071686,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.661192774772644,
+    "entropy": 1.8544074346996775,
+    "all_scores": {
+      "metal": 0.661192774772644,
+      "hiphop": 0.11142377555370331,
+      "disco": 0.056369610130786896,
+      "rock": 0.053592607378959656,
+      "classical": 0.036022115498781204,
+      "jazz": 0.026247484609484673,
+      "pop": 0.018337180837988853,
+      "blues": 0.018016807734966278,
+      "reggae": 0.011092500761151314,
+      "country": 0.007705271244049072
+    }
+  }
+}

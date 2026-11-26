@@ -1,0 +1,28 @@
+{
+  "source_file": "8224-274381-0013_58548_blues.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2526
+    },
+    {
+      "label": "Car",
+      "score": 0.1938
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Accelerating, revving, vroom",
+    "Car",
+    "Engine",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "source_file": "8455-210777-0057_336772_blues.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sizzle",
+      "score": 0.2842
+    },
+    {
+      "label": "Frying (food)",
+      "score": 0.1884
+    }
+  ],
+  "keywords": [
+    "Sizzle",
+    "Frying (food)"
+  ],
+  "reference": [
+    "Crackle",
+    "Fire"
+  ]
+}

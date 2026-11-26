@@ -1,0 +1,14 @@
+{
+  "source_file": "3575-170457-0037_336762_hiphop.00068.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A skateboarder stands on a city street, with a vehicle passing by in the background, amidst a hiphop-inspired urban landscape with graffiti-covered buildings.",
+  "word_count": 23,
+  "clip_tokens": 33,
+  "fits_clip_limit": true
+}

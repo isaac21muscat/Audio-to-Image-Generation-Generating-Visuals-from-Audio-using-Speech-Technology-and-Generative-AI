@@ -1,0 +1,14 @@
+{
+  "source_file": "1462-170138-0011_196672_country.00038.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a sheep grazing near a bicycle, a goat standing in the distance, and a woman sitting on a ditch wall, surrounded by a rural setting under the light of a rising moon.",
+  "word_count": 36,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,21 @@
+{
+  "source_file": "422-122949-0011_117270_blues.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1732
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Aircraft",
+    "Engine",
+    "Fixed-wing aircraft, airplane",
+    "Vehicle"
+  ]
+}

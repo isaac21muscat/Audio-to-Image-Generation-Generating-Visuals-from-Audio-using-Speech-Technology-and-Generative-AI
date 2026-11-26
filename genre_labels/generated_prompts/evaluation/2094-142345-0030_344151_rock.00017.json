@@ -1,0 +1,14 @@
+{
+  "source_file": "2094-142345-0030_344151_rock.00017.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A white pig with a wobbling run and a succulent appearance stands in a dairy, surrounded by a dimly lit, rustic setting with a hint of a cityscape in the background.",
+  "word_count": 31,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "5683-32879-0002_427893_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "So there came a step and a little rustling of feminine draperies. The small door opened and Rachel entered with her hand extended and a pale smile of welcome.",
+  "combined_file": "5683-32879-0002_427893_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "SO THERE CAME A STEP AND A LITTLE RUSTLING OF FEMININE DRAPERIES THE SMALL DOOR OPENED AND RACHEL ENTERED WITH HER HAND EXTENDED AND A PALE SMILE OF WELCOME",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "5683-32879-0002",
+  "speaker_id": "5683",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

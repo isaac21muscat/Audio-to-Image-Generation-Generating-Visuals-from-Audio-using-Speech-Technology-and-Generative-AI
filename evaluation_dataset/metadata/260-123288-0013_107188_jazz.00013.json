@@ -1,0 +1,48 @@
+{
+  "combined_file": "260-123288-0013_107188_jazz.00013.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "260-123288-0013.flac",
+    "ground_truth_transcription": "THE PILED UP VAPOURS CONDENSE INTO WATER AND THE AIR PUT INTO VIOLENT ACTION TO SUPPLY THE VACUUM LEFT BY THE CONDENSATION OF THE MISTS ROUSES ITSELF INTO A WHIRLWIND"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "107188.wav",
+    "ground_truth_labels": [
+      "Meow",
+      "Cat",
+      "Domestic_animals_and_pets",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/07qrkrw",
+      "/m/01yrx",
+      "/m/068hy",
+      "/m/0jbk"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00013.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 5
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.385,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 21.061,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

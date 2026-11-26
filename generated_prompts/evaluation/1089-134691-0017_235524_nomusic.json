@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134691-0017_235524_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval-style castle lies on a rugged coastline, with a figure in the distance chopping wood on a windswept shore, as a distant sea stretches out to a misty horizon.",
+  "word_count": 30,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

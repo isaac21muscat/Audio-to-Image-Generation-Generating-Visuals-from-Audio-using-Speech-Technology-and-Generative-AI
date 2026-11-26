@@ -1,0 +1,65 @@
+{
+  "source_file": "652-130726-0016_326366_blues.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The flytrap and Charlottes fashion, the first in Sutter Street near Kierley and the other in Market near Sutter serve well-cooked foods especially soup, salads and fish.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Run",
+        "score": 0.5839
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.2316
+      },
+      {
+        "label": "Applause",
+        "score": 0.1719
+      },
+      {
+        "label": "Clapping",
+        "score": 0.1122
+      }
+    ],
+    "keywords": [
+      "Run",
+      "Outside, urban or manmade",
+      "Applause",
+      "Clapping"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4602098961671193,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.48781687021255493,
+    "entropy": 2.1326754944568616,
+    "all_scores": {
+      "metal": 0.48781687021255493,
+      "rock": 0.2791787087917328,
+      "disco": 0.07202973961830139,
+      "hiphop": 0.03597336262464523,
+      "country": 0.034637756645679474,
+      "classical": 0.033459581434726715,
+      "pop": 0.022237101569771767,
+      "blues": 0.021685276180505753,
+      "reggae": 0.008226479403674603,
+      "jazz": 0.004755182657390833
+    }
+  }
+}

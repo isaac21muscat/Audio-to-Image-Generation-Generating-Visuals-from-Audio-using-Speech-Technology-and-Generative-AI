@@ -1,0 +1,12 @@
+{
+  "source_file": "8455-210777-0003_408561_hiphop.00026.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Scissors",
+    "Tap"
+  ]
+}

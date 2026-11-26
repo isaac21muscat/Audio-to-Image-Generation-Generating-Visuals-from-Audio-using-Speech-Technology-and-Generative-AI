@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0000_365562_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A leisurely couple strolls along a fine clear night road, with a person in the background rubbing something, another person in the distance sawing wood, and a third person nearby brushing their teeth.",
+  "word_count": 33,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

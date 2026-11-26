@@ -1,0 +1,55 @@
+{
+  "source_file": "5694-64029-0016_352381_reggae.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I caught a Lieutenant Colonel Fryerson's attention to the Yankees and he remarked, well I don't know whether they are Yankees or not, but if they are they will come out of their mighty quick.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.2605
+      },
+      {
+        "label": "Door",
+        "score": 0.2132
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Door"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5631615519523621,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.6971096992492676,
+    "entropy": 1.564321556823513,
+    "all_scores": {
+      "reggae": 0.6971096992492676,
+      "blues": 0.13929077982902527,
+      "hiphop": 0.0664641335606575,
+      "disco": 0.033084969967603683,
+      "rock": 0.029124146327376366,
+      "country": 0.018208567053079605,
+      "jazz": 0.008107926696538925,
+      "pop": 0.0033139020670205355,
+      "metal": 0.0030817741062492132,
+      "classical": 0.002214143518358469
+    }
+  }
+}

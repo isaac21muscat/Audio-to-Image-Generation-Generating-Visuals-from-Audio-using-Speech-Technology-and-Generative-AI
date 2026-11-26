@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0022_213982_rock.00080.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a worn, wooden desk in the center, a single, flickering candle casting shadows on the walls. A man sits at the desk, a coin drops onto the wooden surface, and a book lies open, its pages rustling in the faint breeze. A faint, hiphop-inspired melody lingers in the air.",
+  "word_count": 55,
+  "clip_tokens": 76,
+  "fits_clip_limit": true
+}

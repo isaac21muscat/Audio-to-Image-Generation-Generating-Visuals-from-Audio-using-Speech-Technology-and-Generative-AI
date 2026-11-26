@@ -1,0 +1,23 @@
+{
+  "source_file": "7176-88083-0011_244500_reggae.00049.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Applause",
+      "score": 0.3323
+    }
+  ],
+  "keywords": [
+    "Applause"
+  ],
+  "reference": [
+    "Applause",
+    "Chatter",
+    "Clapping",
+    "Crowd",
+    "Hands",
+    "Shout"
+  ]
+}

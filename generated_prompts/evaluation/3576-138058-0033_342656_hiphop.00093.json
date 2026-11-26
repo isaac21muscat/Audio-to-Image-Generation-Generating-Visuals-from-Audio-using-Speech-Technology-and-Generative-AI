@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0033_342656_hiphop.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval town square scene unfolds, with a group of sentinels standing watch on the roads, a horse-drawn vehicle in the distance, and a nearby alarm blaring from a car. In the background, a lively hiphop music performance takes place, with a crowd of people dancing and cheering.",
+  "word_count": 48,
+  "clip_tokens": 62,
+  "fits_clip_limit": true
+}

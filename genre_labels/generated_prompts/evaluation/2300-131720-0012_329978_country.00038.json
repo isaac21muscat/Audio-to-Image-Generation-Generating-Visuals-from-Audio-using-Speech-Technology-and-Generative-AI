@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0012_329978_country.00038.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A stormy landscape with a distant thunderstorm, a rugged figure standing in the foreground, and a faintly visible, rock-inspired sculpture in the background, set against a dark, ominous sky with flashes of lightning.",
+  "word_count": 33,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

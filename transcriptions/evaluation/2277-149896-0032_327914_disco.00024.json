@@ -1,0 +1,20 @@
+{
+  "source_file": "2277-149896-0032_327914_disco.00024.wav",
+  "model": "Whisper base",
+  "transcription": "By the time he reached his own street he was keenly alive to the difficulties of his situation and wished over and over that some solution would offer itself that he could see his way out",
+  "combined_file": "2277-149896-0032_327914_disco.00024.wav",
+  "condition": "evaluation",
+  "reference": "BY THE TIME HE REACHED HIS OWN STREET HE WAS KEENLY ALIVE TO THE DIFFICULTIES OF HIS SITUATION AND WISHED OVER AND OVER THAT SOME SOLUTION WOULD OFFER ITSELF THAT HE COULD SEE HIS WAY OUT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 36,
+  "utterance_id": "2277-149896-0032",
+  "speaker_id": "2277",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

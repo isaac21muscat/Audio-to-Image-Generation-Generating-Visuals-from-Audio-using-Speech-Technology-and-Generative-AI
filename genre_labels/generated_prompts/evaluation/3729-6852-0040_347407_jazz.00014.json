@@ -1,0 +1,14 @@
+{
+  "source_file": "3729-6852-0040_347407_jazz.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dignified gentleman stands in a small, dimly lit room, surrounded by the gentle sound of a dripping faucet and the soft gurgle of water flowing from a nearby sink.",
+  "word_count": 30,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

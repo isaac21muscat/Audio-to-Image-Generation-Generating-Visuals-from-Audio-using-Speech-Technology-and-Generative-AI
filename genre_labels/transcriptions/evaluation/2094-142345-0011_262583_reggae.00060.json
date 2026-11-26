@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0011_262583_reggae.00060.wav",
+  "model": "Whisper base",
+  "transcription": "Do not suppose however that Mrs. Poiser was elderly or shrewish in her appearance. She was a good looking woman, not more than 8 and 30, a fair complexion and sandy hair, while shaping light-footed.",
+  "combined_file": "2094-142345-0011_262583_reggae.00060.wav",
+  "condition": "evaluation",
+  "reference": "DO NOT SUPPOSE HOWEVER THAT MISSUS POYSER WAS ELDERLY OR SHREWISH IN HER APPEARANCE SHE WAS A GOOD LOOKING WOMAN NOT MORE THAN EIGHT AND THIRTY OF FAIR COMPLEXION AND SANDY HAIR WELL SHAPEN LIGHT FOOTED",
+  "wer": 0.1111111111111111,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 36,
+  "utterance_id": "2094-142345-0011",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

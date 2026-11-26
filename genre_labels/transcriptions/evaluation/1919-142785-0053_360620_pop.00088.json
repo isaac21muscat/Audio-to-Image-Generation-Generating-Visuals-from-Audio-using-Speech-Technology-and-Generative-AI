@@ -1,0 +1,20 @@
+{
+  "source_file": "1919-142785-0053_360620_pop.00088.wav",
+  "model": "Whisper base",
+  "transcription": "When the three ingredients are properly prepared, pound them all together in a mortar for some time. For the more canals are pounded, the more delicate they are.",
+  "combined_file": "1919-142785-0053_360620_pop.00088.wav",
+  "condition": "evaluation",
+  "reference": "WHEN THE THREE INGREDIENTS ARE PROPERLY PREPARED POUND THEM ALTOGETHER IN A MORTAR FOR SOME TIME FOR THE MORE QUENELLES ARE POUNDED THE MORE DELICATE THEY ARE",
+  "wer": 0.1111111111111111,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 25,
+  "reference_words": 27,
+  "utterance_id": "1919-142785-0053",
+  "speaker_id": "1919",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

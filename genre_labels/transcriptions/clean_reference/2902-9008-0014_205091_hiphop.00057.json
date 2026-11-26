@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9008-0014.flac",
+  "model": "Whisper base",
+  "transcription": "And her voice took a tone which made it somewhat uncertain weather, in spite of all the lofty impassibility which she felt bound to possess, she did not hate Pelagia with a most human and mundane hatred.",
+  "combined_file": "2902-9008-0014_205091_hiphop.00057.wav",
+  "condition": "clean",
+  "reference": "AND HER VOICE TOOK A TONE WHICH MADE IT SOMEWHAT UNCERTAIN WHETHER IN SPITE OF ALL THE LOFTY IMPASSIBILITY WHICH SHE FELT BOUND TO POSSESS SHE DID NOT HATE PELAGIA WITH A MOST HUMAN AND MUNDANE HATRED",
+  "wer": 0.02702702702702703,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 37,
+  "utterance_id": "2902-9008-0014",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

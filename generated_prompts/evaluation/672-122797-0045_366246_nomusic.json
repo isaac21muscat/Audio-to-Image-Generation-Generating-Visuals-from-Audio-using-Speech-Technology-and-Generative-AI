@@ -1,0 +1,14 @@
+{
+  "source_file": "672-122797-0045_366246_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old, cluttered room with a few trunks in the corner, a faint splash sound coming from a nearby puddle or pond, with a sense of stillness and quietness.",
+  "word_count": 31,
+  "clip_tokens": 42,
+  "fits_clip_limit": true
+}

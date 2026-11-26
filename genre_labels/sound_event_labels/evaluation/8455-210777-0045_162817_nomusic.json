@@ -1,0 +1,35 @@
+{
+  "source_file": "8455-210777-0045_162817_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Telephone bell ringing",
+      "score": 0.3019
+    },
+    {
+      "label": "Dial tone",
+      "score": 0.272
+    },
+    {
+      "label": "Telephone",
+      "score": 0.159
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.151
+    }
+  ],
+  "keywords": [
+    "Telephone bell ringing",
+    "Dial tone",
+    "Telephone",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Rail transport",
+    "Train",
+    "Vehicle"
+  ]
+}

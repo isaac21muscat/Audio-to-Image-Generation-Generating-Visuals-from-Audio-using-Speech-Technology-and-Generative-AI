@@ -1,0 +1,14 @@
+{
+  "source_file": "174-168635-0004_162804_country.00076.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person, likely a child, sits amidst a collection of mechanical devices, including a ratchet and pawl, gears, and pulleys, in a dimly lit room with a faint, uncertain rock music presence in the background.",
+  "word_count": 35,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

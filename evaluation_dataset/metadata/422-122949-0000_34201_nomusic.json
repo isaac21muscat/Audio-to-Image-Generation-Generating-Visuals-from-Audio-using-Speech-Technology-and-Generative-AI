@@ -1,0 +1,40 @@
+{
+  "combined_file": "422-122949-0000_34201_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "422-122949-0000.flac",
+    "ground_truth_transcription": "EVERY ELEVATION OF THE TYPE MAN HAS HITHERTO BEEN THE WORK OF AN ARISTOCRATIC SOCIETY AND SO IT WILL ALWAYS BE A SOCIETY BELIEVING IN A LONG SCALE OF GRADATIONS OF RANK AND DIFFERENCES OF WORTH AMONG HUMAN BEINGS AND REQUIRING SLAVERY IN SOME FORM OR OTHER"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "34201.wav",
+    "ground_truth_labels": [
+      "Shatter",
+      "Chink_and_clink",
+      "Glass"
+    ],
+    "ground_truth_mids": [
+      "/m/07rn7sz",
+      "/m/07q7njn",
+      "/m/039jq"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 20.22,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 2.369,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.029
+  }
+}

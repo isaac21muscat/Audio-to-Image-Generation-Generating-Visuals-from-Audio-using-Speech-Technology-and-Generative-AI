@@ -1,0 +1,40 @@
+{
+  "source_file": "3729-6852-0041_264450_hiphop.00098.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Caw",
+      "score": 0.1441
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.1326
+    },
+    {
+      "label": "Quack",
+      "score": 0.122
+    },
+    {
+      "label": "Duck",
+      "score": 0.1141
+    }
+  ],
+  "keywords": [
+    "Caw",
+    "Vehicle",
+    "Quack",
+    "Duck"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Car",
+    "Car passing by",
+    "Crow",
+    "Motor vehicle (road)",
+    "Vehicle",
+    "Wild animals"
+  ]
+}

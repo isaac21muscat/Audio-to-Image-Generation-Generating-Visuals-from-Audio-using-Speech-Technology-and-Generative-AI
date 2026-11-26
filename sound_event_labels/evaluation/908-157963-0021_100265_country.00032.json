@@ -1,0 +1,59 @@
+{
+  "source_file": "908-157963-0021_100265_country.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Train",
+      "score": 0.5618
+    },
+    {
+      "label": "Rail transport",
+      "score": 0.5074
+    },
+    {
+      "label": "Train horn",
+      "score": 0.4661
+    },
+    {
+      "label": "Railroad car, train wagon",
+      "score": 0.4225
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.212
+    },
+    {
+      "label": "Clickety-clack",
+      "score": 0.1821
+    },
+    {
+      "label": "Train whistle",
+      "score": 0.1389
+    }
+  ],
+  "keywords": [
+    "Train",
+    "Rail transport",
+    "Train horn",
+    "Railroad car, train wagon",
+    "Vehicle",
+    "Clickety-clack",
+    "Train whistle"
+  ],
+  "reference": [
+    "Alarm",
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Car",
+    "Chirp, tweet",
+    "Motor vehicle (road)",
+    "Rail transport",
+    "Train",
+    "Vehicle",
+    "Vehicle horn, car horn, honking",
+    "Wild animals"
+  ]
+}

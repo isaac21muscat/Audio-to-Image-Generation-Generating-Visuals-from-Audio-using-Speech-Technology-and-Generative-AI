@@ -1,0 +1,20 @@
+{
+  "source_file": "7176-92135-0000.flac",
+  "model": "Whisper base",
+  "transcription": "He is a welcome figure at the garden parties of the elect who are always ready to encourage him by accepting free seats for his play. Actor managers nod to him, editors allow him to contribute without charge to a symposium on the price of golf balls.",
+  "combined_file": "7176-92135-0000_328053_classical.00051.wav",
+  "condition": "clean",
+  "reference": "HE IS A WELCOME FIGURE AT THE GARDEN PARTIES OF THE ELECT WHO ARE ALWAYS READY TO ENCOURAGE HIM BY ACCEPTING FREE SEATS FOR HIS PLAY ACTOR MANAGERS NOD TO HIM EDITORS ALLOW HIM TO CONTRIBUTE WITHOUT CHARGE TO A SYMPOSIUM ON THE PRICE OF GOLF BALLS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 47,
+  "utterance_id": "7176-92135-0000",
+  "speaker_id": "7176",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

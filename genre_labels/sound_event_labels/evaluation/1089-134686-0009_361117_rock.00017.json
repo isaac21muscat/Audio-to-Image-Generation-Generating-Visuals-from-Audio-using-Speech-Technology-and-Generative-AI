@@ -1,0 +1,25 @@
+{
+  "source_file": "1089-134686-0009_361117_rock.00017.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Frog",
+      "score": 0.8974
+    },
+    {
+      "label": "Croak",
+      "score": 0.8894
+    }
+  ],
+  "keywords": [
+    "Frog",
+    "Croak"
+  ],
+  "reference": [
+    "Animal",
+    "Frog",
+    "Wild animals"
+  ]
+}

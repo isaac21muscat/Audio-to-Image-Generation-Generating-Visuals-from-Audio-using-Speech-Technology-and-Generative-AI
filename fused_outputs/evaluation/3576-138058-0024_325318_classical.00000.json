@@ -1,0 +1,66 @@
+{
+  "source_file": "3576-138058-0024_325318_classical.00000.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "On proceeding this Claudia, when she had convinced herself that her beloved husband was near, he rent the air with her size and made the heavens ring with her lamentations. She tore her hair and scattered it to the wings. She beat her face with her hands and showed all the signs of grief and sorrow that could be conceived to come from an afflicted heart.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Rattle",
+      "Crumpling, crinkling",
+      "Crack",
+      "Crunch"
+    ],
+    "detections": [
+      {
+        "label": "Rattle",
+        "score": 0.4749
+      },
+      {
+        "label": "Crumpling, crinkling",
+        "score": 0.1712
+      },
+      {
+        "label": "Crack",
+        "score": 0.1285
+      },
+      {
+        "label": "Crunch",
+        "score": 0.11
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.46123751997947693,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6624606251716614,
+    "entropy": 1.5380229866779223,
+    "all_scores": {
+      "hiphop": 0.6624606251716614,
+      "reggae": 0.15368379652500153,
+      "disco": 0.13451442122459412,
+      "rock": 0.01627524383366108,
+      "metal": 0.009410548023879528,
+      "pop": 0.007482878398150206,
+      "blues": 0.006218430120497942,
+      "jazz": 0.004310006275773048,
+      "country": 0.00348473503254354,
+      "classical": 0.002159270690754056
+    }
+  }
+}

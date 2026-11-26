@@ -1,0 +1,20 @@
+{
+  "source_file": "6829-68771-0009_266950_rock.00046.wav",
+  "model": "Whisper base",
+  "transcription": "Louise hoped for excellent results from this organization and wished the entertainment to be so effective in winning their goodwill that they would work earnestly for the cause in which they were enlisted.",
+  "combined_file": "6829-68771-0009_266950_rock.00046.wav",
+  "condition": "evaluation",
+  "reference": "LOUISE HOPED FOR EXCELLENT RESULTS FROM THIS ORGANIZATION AND WISHED THE ENTERTAINMENT TO BE SO EFFECTIVE IN WINNING THEIR GOOD WILL THAT THEY WOULD WORK EARNESTLY FOR THE CAUSE IN WHICH THEY WERE ENLISTED",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "6829-68771-0009",
+  "speaker_id": "6829",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

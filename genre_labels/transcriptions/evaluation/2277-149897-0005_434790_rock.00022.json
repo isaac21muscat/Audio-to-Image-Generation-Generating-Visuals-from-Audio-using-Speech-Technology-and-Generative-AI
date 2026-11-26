@@ -1,0 +1,20 @@
+{
+  "source_file": "2277-149897-0005_434790_rock.00022.wav",
+  "model": "Whisper base",
+  "transcription": "It was with great opposition after two or three hours of the most urgent mental affirmation in trial. That at last he got a envelope placed in as the recessed amount and slowly sealed it up.",
+  "combined_file": "2277-149897-0005_434790_rock.00022.wav",
+  "condition": "evaluation",
+  "reference": "IT WAS WITH GREAT OPPOSITION AFTER TWO OR THREE HOURS OF THE MOST URGENT MENTAL AFFIRMATION AND DENIAL THAT AT LAST HE GOT AN ENVELOPE PLACED IN IT THE REQUESTED AMOUNT AND SLOWLY SEALED IT UP",
+  "wer": 0.1388888888888889,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 36,
+  "utterance_id": "2277-149897-0005",
+  "speaker_id": "2277",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,61 @@
+{
+  "source_file": "7021-85628-0015_201895_classical.00028.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Well, but now said the princess, and she filled his pockets with cakes and put her own heavy gold chain around his neck and bent down and kissed him.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chink, clink",
+      "Coin (dropping)",
+      "Glass"
+    ],
+    "detections": [
+      {
+        "label": "Chink, clink",
+        "score": 0.3435
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.2125
+      },
+      {
+        "label": "Glass",
+        "score": 0.1182
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.43270400166511536,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.4675748944282532,
+    "entropy": 2.1030460074010935,
+    "all_scores": {
+      "disco": 0.4675748944282532,
+      "reggae": 0.23617678880691528,
+      "hiphop": 0.16922807693481445,
+      "rock": 0.06103917583823204,
+      "blues": 0.01704641990363598,
+      "pop": 0.01638576202094555,
+      "metal": 0.014212855137884617,
+      "country": 0.008353431709110737,
+      "jazz": 0.0050527374260127544,
+      "classical": 0.004929793998599052
+    }
+  }
+}

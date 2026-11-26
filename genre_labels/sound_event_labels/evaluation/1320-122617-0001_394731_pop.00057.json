@@ -1,0 +1,34 @@
+{
+  "source_file": "1320-122617-0001_394731_pop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1614
+    },
+    {
+      "label": "Mouse",
+      "score": 0.1147
+    },
+    {
+      "label": "Car",
+      "score": 0.1119
+    },
+    {
+      "label": "Outside, urban or manmade",
+      "score": 0.1058
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Mouse",
+    "Car",
+    "Outside, urban or manmade"
+  ],
+  "reference": [
+    "Engine",
+    "Squeak"
+  ]
+}

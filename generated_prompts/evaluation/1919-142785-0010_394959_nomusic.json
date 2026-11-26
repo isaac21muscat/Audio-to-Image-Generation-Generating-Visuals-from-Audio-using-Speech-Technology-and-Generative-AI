@@ -1,0 +1,14 @@
+{
+  "source_file": "1919-142785-0010_394959_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged, rocky landscape with a dark stormy sky, a distant thunderstorm brewing, and a gentle rain falling on a rocky surface, with a lone figure standing in the distance, surrounded by salt mines in the background.",
+  "word_count": 37,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

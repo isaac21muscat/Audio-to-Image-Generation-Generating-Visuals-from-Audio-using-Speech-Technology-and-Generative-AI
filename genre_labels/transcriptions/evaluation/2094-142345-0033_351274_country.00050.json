@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0033_351274_country.00050.wav",
+  "model": "Whisper base",
+  "transcription": "When she had that bad illness and I was only 11 years old, she used to say, you'll have a friend on earth in your aunt Rachel if I'm taken from you. For she has a kind heart and I'm sure I've found it so.",
+  "combined_file": "2094-142345-0033_351274_country.00050.wav",
+  "condition": "evaluation",
+  "reference": "WHEN SHE HAD THAT BAD ILLNESS AND I WAS ONLY ELEVEN YEARS OLD SHE USED TO SAY YOU'LL HAVE A FRIEND ON EARTH IN YOUR AUNT RACHEL IF I'M TAKEN FROM YOU FOR SHE HAS A KIND HEART AND I'M SURE I'VE FOUND IT SO",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 49,
+  "utterance_id": "2094-142345-0033",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

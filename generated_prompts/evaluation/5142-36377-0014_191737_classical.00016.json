@@ -1,0 +1,14 @@
+{
+  "source_file": "5142-36377-0014_191737_classical.00016.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman with a small head, bright gray eyes, and a strong American accent sits in a serene outdoor setting, surrounded by a duck, a bird, and a goose, with a tranquil lake or pond in the background.",
+  "word_count": 38,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

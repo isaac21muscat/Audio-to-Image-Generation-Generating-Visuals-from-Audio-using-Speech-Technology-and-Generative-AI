@@ -1,0 +1,20 @@
+{
+  "source_file": "2428-83699-0000.flac",
+  "model": "Whisper base",
+  "transcription": "I imagine there were several kinds of old-fashioned Christmases, but it could hardly be worse than a chop at my chambers, or horror of horrors at the club, where my cousin Lucy's notion of what she calls the festive season.",
+  "combined_file": "2428-83699-0000_185045_disco.00046.wav",
+  "condition": "clean",
+  "reference": "I IMAGINE THERE WERE SEVERAL KINDS OF OLD FASHIONED CHRISTMASES BUT IT COULD HARDLY BE WORSE THAN A CHOP IN MY CHAMBERS OR HORROR OF HORRORS AT THE CLUB OR MY COUSIN LUCY'S NOTION OF WHAT SHE CALLS THE FESTIVE SEASON",
+  "wer": 0.047619047619047616,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 42,
+  "utterance_id": "2428-83699-0000",
+  "speaker_id": "2428",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

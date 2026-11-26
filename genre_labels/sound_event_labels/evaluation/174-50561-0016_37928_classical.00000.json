@@ -1,0 +1,13 @@
+{
+  "source_file": "174-50561-0016_37928_classical.00000.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Rail transport",
+    "Train",
+    "Vehicle"
+  ]
+}

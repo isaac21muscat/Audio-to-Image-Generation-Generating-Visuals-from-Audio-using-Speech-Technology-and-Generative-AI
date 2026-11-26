@@ -1,0 +1,19 @@
+{
+  "source_file": "7976-105575-0016_391283_metal.00021.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Sizzle",
+      "score": 0.1354
+    }
+  ],
+  "keywords": [
+    "Sizzle"
+  ],
+  "reference": [
+    "Liquid",
+    "Splash, splatter"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "source_file": "3570-5694-0003_39533_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Drill",
+      "score": 0.6662
+    },
+    {
+      "label": "Ratchet, pawl",
+      "score": 0.388
+    },
+    {
+      "label": "Power tool",
+      "score": 0.2948
+    },
+    {
+      "label": "Tools",
+      "score": 0.2831
+    },
+    {
+      "label": "Mechanisms",
+      "score": 0.2161
+    }
+  ],
+  "keywords": [
+    "Drill",
+    "Ratchet, pawl",
+    "Power tool",
+    "Tools",
+    "Mechanisms"
+  ],
+  "reference": [
+    "Drill",
+    "Power tool",
+    "Tools"
+  ]
+}

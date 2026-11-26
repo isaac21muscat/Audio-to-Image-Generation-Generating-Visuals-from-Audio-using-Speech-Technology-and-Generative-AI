@@ -1,0 +1,65 @@
+{
+  "source_file": "6295-64301-0000_19697_country.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "One winter evening, as soon as his work was over for the day Joseph locked the door of his Smithy, washed himself well, put on clean clothes, and taking his violin set out for test Mary was expecting him to tea.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Roar",
+        "score": 0.1331
+      },
+      {
+        "label": "Animal",
+        "score": 0.123
+      },
+      {
+        "label": "Roaring cats (lions, tigers)",
+        "score": 0.1136
+      },
+      {
+        "label": "Wild animals",
+        "score": 0.1011
+      }
+    ],
+    "keywords": [
+      "Roar",
+      "Animal",
+      "Roaring cats (lions, tigers)",
+      "Wild animals"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.39803512891133624,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.46474942564964294,
+    "entropy": 1.8465566259342847,
+    "all_scores": {
+      "country": 0.46474942564964294,
+      "rock": 0.38430044054985046,
+      "blues": 0.05934688076376915,
+      "reggae": 0.019839994609355927,
+      "metal": 0.0172719843685627,
+      "disco": 0.015660379081964493,
+      "pop": 0.014516377821564674,
+      "classical": 0.010869567282497883,
+      "hiphop": 0.010404285974800587,
+      "jazz": 0.003040593583136797
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "174-50561-0016.flac",
+  "model": "Whisper base",
+  "transcription": "Once more, the singer plays in the ladies' dance. But one by one, they fall asleep to the drowsy music, and then the singer steps into the ring, and unlocks the tower and kisses the Emperor's daughter.",
+  "combined_file": "174-50561-0016_37928_classical.00000.wav",
+  "condition": "clean",
+  "reference": "ONCE MORE THE SINGER PLAYS AND THE LADIES DANCE BUT ONE BY ONE THEY FALL ASLEEP TO THE DROWSY MUSIC AND THEN THE SINGER STEPS INTO THE RING AND UNLOCKS THE TOWER AND KISSES THE EMPEROR'S DAUGHTER",
+  "wer": 0.02631578947368421,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 38,
+  "utterance_id": "174-50561-0016",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "7850-73752-0003_396270_hiphop.00093.wav",
+  "model": "Whisper base",
+  "transcription": "This violent and triumphant revolution in his prospects and his fortunes was hardly yet completely completely Hended by our friend Ferdinand Armani and when he had left a note for the generous Meribal Whose slumbers he would not disturb at this early hour even with good news He strolled along up Charles Street and to the park in one of those wild and joyous reveries in which we brewed over Can create a thousand glorious consequences?",
+  "combined_file": "7850-73752-0003_396270_hiphop.00093.wav",
+  "condition": "evaluation",
+  "reference": "THIS VIOLENT AND TRIUMPHANT REVOLUTION IN HIS PROSPECTS AND HIS FORTUNES WAS HARDLY YET COMPLETELY COMPREHENDED BY OUR FRIEND FERDINAND ARMINE AND WHEN HE HAD LEFT A NOTE FOR THE GENEROUS MIRABEL WHOSE SLUMBERS HE WOULD NOT DISTURB AT THIS EARLY HOUR EVEN WITH GOOD NEWS HE STROLLED ALONG UP CHARLES STREET AND TO THE PARK IN ONE OF THOSE WILD AND JOYOUS REVERIES IN WHICH WE BROOD OVER COMING BLISS AND CREATE A THOUSAND GLORIOUS CONSEQUENCES",
+  "wer": 0.1038961038961039,
+  "substitutions": 5,
+  "deletions": 2,
+  "insertions": 1,
+  "hits": 70,
+  "reference_words": 77,
+  "utterance_id": "7850-73752-0003",
+  "speaker_id": "7850",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

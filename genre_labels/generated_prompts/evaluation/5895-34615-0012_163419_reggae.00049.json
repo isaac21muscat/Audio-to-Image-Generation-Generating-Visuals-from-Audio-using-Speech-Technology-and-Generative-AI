@@ -1,0 +1,14 @@
+{
+  "source_file": "5895-34615-0012_163419_reggae.00049.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, tropical landscape with a reggae-inspired vibe, featuring a pig (Oink) in the foreground, surrounded by lush greenery, with a subtle hint of a person in the distance, perhaps a musician, and a faint, distant figure in the background, possibly a person letting out a discreet fart.",
+  "word_count": 48,
+  "clip_tokens": 65,
+  "fits_clip_limit": true
+}

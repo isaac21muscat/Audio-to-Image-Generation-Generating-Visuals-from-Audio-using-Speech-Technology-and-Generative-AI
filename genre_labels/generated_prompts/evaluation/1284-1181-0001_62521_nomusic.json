@@ -1,0 +1,14 @@
+{
+  "source_file": "1284-1181-0001_62521_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A girl sits in a small room, surrounded by a patchwork quilt and a patchwork skirt, with a water tap and a sink nearby, as she fills a sink with water.",
+  "word_count": 31,
+  "clip_tokens": 37,
+  "fits_clip_limit": true
+}

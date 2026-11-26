@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0006.flac",
+  "model": "Whisper base",
+  "transcription": "Look at it from time to time. When it has been laid for nearly an hour, and when the yeast has risen and broken through the flower so that bubbles appear in it, you will know that it is ready to be made up into dough.",
+  "combined_file": "2078-142845-0006_223631_blues.00007.wav",
+  "condition": "clean",
+  "reference": "LOOK AT IT FROM TIME TO TIME WHEN IT HAS BEEN LAID FOR NEARLY AN HOUR AND WHEN THE YEAST HAS RISEN AND BROKEN THROUGH THE FLOUR SO THAT BUBBLES APPEAR IN IT YOU WILL KNOW THAT IT IS READY TO BE MADE UP INTO DOUGH",
+  "wer": 0.021739130434782608,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 45,
+  "reference_words": 46,
+  "utterance_id": "2078-142845-0006",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

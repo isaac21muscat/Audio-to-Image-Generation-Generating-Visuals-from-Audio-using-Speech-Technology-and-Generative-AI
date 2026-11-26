@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0021.flac",
+  "model": "Whisper base",
+  "transcription": "It will be observed that an organized mob, aided by many of the civil and military officers of Missouri, with Governor Boggs at their head, have been the prominent actors in this business. Insighted, too, it appears against the Mormons by political hatred, and by the additional motives of plunder and revenge.",
+  "combined_file": "4077-13751-0021_197738_reggae.00058.wav",
+  "condition": "clean",
+  "reference": "IT WILL BE OBSERVED THAT AN ORGANIZED MOB AIDED BY MANY OF THE CIVIL AND MILITARY OFFICERS OF MISSOURI WITH GOVERNOR BOGGS AT THEIR HEAD HAVE BEEN THE PROMINENT ACTORS IN THIS BUSINESS INCITED TOO IT APPEARS AGAINST THE MORMONS BY POLITICAL HATRED AND BY THE ADDITIONAL MOTIVES OF PLUNDER AND REVENGE",
+  "wer": 0.019230769230769232,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 51,
+  "reference_words": 52,
+  "utterance_id": "4077-13751-0021",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,12 @@
+{
+  "source_file": "4992-23283-0012_123748_disco.00010.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Shout",
+    "Yell"
+  ]
+}

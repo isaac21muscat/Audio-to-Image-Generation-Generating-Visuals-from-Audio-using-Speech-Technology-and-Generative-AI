@@ -1,0 +1,23 @@
+{
+  "source_file": "2428-83705-0002_104277_rock.00017.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Single-lens reflex camera",
+      "score": 0.1583
+    }
+  ],
+  "keywords": [
+    "Single-lens reflex camera"
+  ],
+  "reference": [
+    "Bus",
+    "Door",
+    "Engine",
+    "Motor vehicle (road)",
+    "Sliding door",
+    "Vehicle"
+  ]
+}

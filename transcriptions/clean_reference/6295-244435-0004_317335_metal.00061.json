@@ -1,0 +1,20 @@
+{
+  "source_file": "6295-244435-0004.flac",
+  "model": "Whisper base",
+  "transcription": "The smoke itself, which had formed a vast cloud over the harbor, forts and city, was now drifting out to sea, leaving all things at sharply in the dazzling sunlight of a southern spring day.",
+  "combined_file": "6295-244435-0004_317335_metal.00061.wav",
+  "condition": "clean",
+  "reference": "THE SMOKE ITSELF WHICH HAD FORMED A VAST CLOUD OVER HARBOR FORTS AND CITY WAS NOW DRIFTING OUT TO SEA LEAVING ALL THINGS ETCHED SHARPLY IN THE DAZZLING SUNLIGHT OF A SOUTHERN SPRING DAY",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 33,
+  "reference_words": 34,
+  "utterance_id": "6295-244435-0004",
+  "speaker_id": "6295",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

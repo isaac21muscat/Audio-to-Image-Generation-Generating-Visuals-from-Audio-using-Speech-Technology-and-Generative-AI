@@ -1,0 +1,29 @@
+{
+  "source_file": "5639-40744-0027_394296_jazz.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Computer keyboard",
+      "score": 0.7495
+    },
+    {
+      "label": "Typing",
+      "score": 0.7481
+    },
+    {
+      "label": "Typewriter",
+      "score": 0.2579
+    }
+  ],
+  "keywords": [
+    "Computer keyboard",
+    "Typing",
+    "Typewriter"
+  ],
+  "reference": [
+    "Computer keyboard",
+    "Typing"
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "combined_file": "3729-6852-0001_86324_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "3729-6852-0001.flac",
+    "ground_truth_transcription": "WITHOUT SAYING IT POSITIVELY SHE MADE ME UNDERSTAND THAT BEING HERSELF AN ILLUSTRIOUS MEMBER OF THE REPUBLIC OF LETTERS SHE WAS WELL AWARE THAT SHE WAS SPEAKING TO AN INSECT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "86324.wav",
+    "ground_truth_labels": [
+      "Shatter",
+      "Chink_and_clink",
+      "Glass"
+    ],
+    "ground_truth_mids": [
+      "/m/07rn7sz",
+      "/m/07q7njn",
+      "/m/039jq"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 12.195,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 23.219,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.468
+  }
+}

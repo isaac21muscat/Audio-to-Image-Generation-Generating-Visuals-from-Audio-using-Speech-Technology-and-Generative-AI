@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13751-0011_236292_rock.00022.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rainy scene unfolds with a house in its center, surrounded by homes in Missouri, as a rock band performs in the background, with a dog standing nearby, amidst a rainy day with raindrops falling gently.",
+  "word_count": 36,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

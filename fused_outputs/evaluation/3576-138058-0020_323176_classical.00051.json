@@ -1,0 +1,44 @@
+{
+  "source_file": "3576-138058-0020_323176_classical.00051.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Nobody need have any doubt about that, said Sancio. For my master has a very happy neck of matchmaking. It's not many days since he forced another man to marry, who, in the same way backfell of his promise to another man. And if it had not been for his persecutors, the enchanters, changing the man's proper shape into a lackeys, the said maiden would not be one this minute.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.40083208680152893,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.3190629780292511,
+    "entropy": 2.1632187479905975,
+    "all_scores": {
+      "disco": 0.3190629780292511,
+      "pop": 0.29574504494667053,
+      "hiphop": 0.28104203939437866,
+      "rock": 0.03013673424720764,
+      "reggae": 0.02273677848279476,
+      "metal": 0.022174781188368797,
+      "country": 0.010937459766864777,
+      "jazz": 0.007485955022275448,
+      "blues": 0.005371565464884043,
+      "classical": 0.005306682083755732
+    }
+  }
+}

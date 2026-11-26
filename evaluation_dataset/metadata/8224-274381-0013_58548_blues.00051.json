@@ -1,0 +1,52 @@
+{
+  "combined_file": "8224-274381-0013_58548_blues.00051.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8224-274381-0013.flac",
+    "ground_truth_transcription": "FROM THE SAME MEN NEW REGIMENTS AND NEW COMPANIES WERE FORMED DIFFERENT OFFICERS APPOINTED AND THE WHOLE MILITARY FORCE PUT INTO SUCH HANDS AS THE INDEPENDENTS COULD RELY ON"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "58548.wav",
+    "ground_truth_labels": [
+      "Traffic_noise_and_roadway_noise",
+      "Accelerating_and_revving_and_vroom",
+      "Car",
+      "Motor_vehicle_(road)",
+      "Vehicle",
+      "Engine"
+    ],
+    "ground_truth_mids": [
+      "/m/0btp2",
+      "/m/07q2z82",
+      "/m/0k4j",
+      "/m/012f08",
+      "/m/07yv9",
+      "/m/02mk9"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "blues.00051.wav",
+    "ground_truth_genre": "blues",
+    "reuse_index": 6
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 13.61,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 8.751,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

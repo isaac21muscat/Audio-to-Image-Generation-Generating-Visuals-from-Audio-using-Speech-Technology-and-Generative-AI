@@ -1,0 +1,46 @@
+{
+  "combined_file": "777-126732-0031_199929_rock.00095.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "777-126732-0031.flac",
+    "ground_truth_transcription": "THE SHEET OF PAPER COVERED WITH CIRCLES DROPPED OUT OF HIS FINGERS AND HE REMAINED STARING AT THE OLD TERRORIST AS IF ROOTED SUDDENLY TO THE SPOT BY HIS MORBID HORROR AND DREAD OF PHYSICAL PAIN"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "199929.wav",
+    "ground_truth_labels": [
+      "Drill",
+      "Power_tool",
+      "Tools"
+    ],
+    "ground_truth_mids": [
+      "/m/01d380",
+      "/m/0_ksk",
+      "/m/07k1x"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00095.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 7
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 11.065,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 10.535,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

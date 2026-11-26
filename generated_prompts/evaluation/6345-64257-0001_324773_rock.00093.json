@@ -1,0 +1,14 @@
+{
+  "source_file": "6345-64257-0001_324773_rock.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman slowly climbs a stair in a dimly lit old house, surrounded by veils, with a nude wave visible through a window, as she hears the distant sound of a sizzling pan, a water tap, and a bathtub filling, amidst a faintly discernible rock music melody.",
+  "word_count": 47,
+  "clip_tokens": 62,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "121-127105-0023_336754_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lone figure stands on a rocky coastline, overlooking vast ocean waves crashing against the shore. In the distance, a sailboat glides across the water, its sails billowing in the wind. Nearby, a microphone lies on the ground, partially buried in the sand.",
+  "word_count": 43,
+  "clip_tokens": 56,
+  "fits_clip_limit": true
+}

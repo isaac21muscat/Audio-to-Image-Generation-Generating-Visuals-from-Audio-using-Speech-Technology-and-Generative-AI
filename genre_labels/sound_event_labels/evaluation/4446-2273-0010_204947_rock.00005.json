@@ -1,0 +1,39 @@
+{
+  "source_file": "4446-2273-0010_204947_rock.00005.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Rub",
+      "score": 0.8193
+    },
+    {
+      "label": "Wood",
+      "score": 0.4842
+    },
+    {
+      "label": "Filing (rasp)",
+      "score": 0.2602
+    },
+    {
+      "label": "Sanding",
+      "score": 0.2351
+    },
+    {
+      "label": "Sawing",
+      "score": 0.2152
+    }
+  ],
+  "keywords": [
+    "Rub",
+    "Wood",
+    "Filing (rasp)",
+    "Sanding",
+    "Sawing"
+  ],
+  "reference": [
+    "Sawing",
+    "Tools"
+  ]
+}

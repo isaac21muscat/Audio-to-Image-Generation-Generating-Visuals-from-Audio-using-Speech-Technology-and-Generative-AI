@@ -1,0 +1,36 @@
+{
+  "source_file": "3853-163249-0046_403575_blues.00045.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Alarm clock",
+      "score": 0.6872
+    },
+    {
+      "label": "Alarm",
+      "score": 0.3319
+    },
+    {
+      "label": "Telephone bell ringing",
+      "score": 0.22
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1039
+    }
+  ],
+  "keywords": [
+    "Alarm clock",
+    "Alarm",
+    "Telephone bell ringing",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Alarm",
+    "Clock",
+    "Mechanisms",
+    "Tick-tock"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3536-8226-0004.flac",
+  "model": "Whisper base",
+  "transcription": "Mrs. Basel was disposed to think that ladies of quality, among whom Madame T was entitled in her estimation to take rank, were seldom better than they ought to be, and she was quite willing that her husband should earn his bread by watching the lady or the lady's lover.",
+  "combined_file": "3536-8226-0004_336425_rock.00095.wav",
+  "condition": "clean",
+  "reference": "MISSUS BOZZLE WAS DISPOSED TO THINK THAT LADIES OF QUALITY AMONG WHOM MADAME T WAS ENTITLED IN HER ESTIMATION TO TAKE RANK WERE SELDOM BETTER THAN THEY OUGHT TO BE AND SHE WAS QUITE WILLING THAT HER HUSBAND SHOULD EARN HIS BREAD BY WATCHING THE LADY OR THE LADY'S LOVER",
+  "wer": 0.0196078431372549,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 50,
+  "reference_words": 51,
+  "utterance_id": "3536-8226-0004",
+  "speaker_id": "3536",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

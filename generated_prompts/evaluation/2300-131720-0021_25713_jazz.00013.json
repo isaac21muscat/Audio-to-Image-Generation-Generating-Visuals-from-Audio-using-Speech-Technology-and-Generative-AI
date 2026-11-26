@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0021_25713_jazz.00013.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A street scene with a frog perched on a utility pole, surrounded by insects and a fly hovering nearby, set against a backdrop of a city's central stations.",
+  "word_count": 28,
+  "clip_tokens": 34,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0021_330395_metal.00072.wav",
+  "model": "Whisper base",
+  "transcription": "It will be wholly impossible for you to retain the tranquility of temper and felicity of faith necessary for noble, purest painting, unless you are actively engaged in promoting the Felicity in the piece of practical life.",
+  "combined_file": "1188-133604-0021_330395_metal.00072.wav",
+  "condition": "evaluation",
+  "reference": "IT WILL BE WHOLLY IMPOSSIBLE FOR YOU TO RETAIN THE TRANQUILLITY OF TEMPER AND FELICITY OF FAITH NECESSARY FOR NOBLE PURIST PAINTING UNLESS YOU ARE ACTIVELY ENGAGED IN PROMOTING THE FELICITY AND PEACE OF PRACTICAL LIFE",
+  "wer": 0.1111111111111111,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 33,
+  "reference_words": 36,
+  "utterance_id": "1188-133604-0021",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

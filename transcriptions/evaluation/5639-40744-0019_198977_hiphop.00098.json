@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0019_198977_hiphop.00098.wav",
+  "model": "Whisper base",
+  "transcription": "What you had best due by child is to keep it and pray to it that since it was a witness to your undoing it will Dane to vindicate your cause by its righteous judgment",
+  "combined_file": "5639-40744-0019_198977_hiphop.00098.wav",
+  "condition": "evaluation",
+  "reference": "WHAT YOU HAD BEST DO MY CHILD IS TO KEEP IT AND PRAY TO IT THAT SINCE IT WAS A WITNESS TO YOUR UNDOING IT WILL DEIGN TO VINDICATE YOUR CAUSE BY ITS RIGHTEOUS JUDGMENT",
+  "wer": 0.08571428571428572,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 35,
+  "utterance_id": "5639-40744-0019",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "7976-105575-0013_410968_metal.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged, rocky landscape with a lone figure in the distance, amidst a chaotic battle scene, with a distant, rugged mountain range in the background, and a faint, rugged silhouette of a person wielding a large, sharp axe, in the foreground.",
+  "word_count": 41,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1089-134691-0008_181896_blues.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lone figure stands on a desolate, urban coastline, surrounded by two people with stained faces, as a vehicle drives by in the distance.",
+  "word_count": 24,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

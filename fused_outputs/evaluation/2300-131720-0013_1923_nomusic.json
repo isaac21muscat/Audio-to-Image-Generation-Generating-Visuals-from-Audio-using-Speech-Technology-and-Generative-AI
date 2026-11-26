@@ -1,0 +1,40 @@
+{
+  "source_file": "2300-131720-0013_1923_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Unless he could secure an engine of smoother running and more exactly government regularly than those available for his dynamo and lamp Edison realized that he would find it almost impossible to give a steady life",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Applause"
+    ],
+    "detections": [
+      {
+        "label": "Applause",
+        "score": 0.78
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.013833974798520407,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "source_file": "672-122797-0006_367999_metal.00065.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Electric shaver, electric razor",
+      "score": 0.4149
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1469
+    },
+    {
+      "label": "Electric toothbrush",
+      "score": 0.1034
+    }
+  ],
+  "keywords": [
+    "Electric shaver, electric razor",
+    "Inside, small room",
+    "Electric toothbrush"
+  ],
+  "reference": [
+    "Animal",
+    "Buzz",
+    "Engine",
+    "Insect",
+    "Wild animals"
+  ]
+}

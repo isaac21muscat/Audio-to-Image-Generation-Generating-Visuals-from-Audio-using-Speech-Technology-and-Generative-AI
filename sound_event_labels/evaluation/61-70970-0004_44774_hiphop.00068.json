@@ -1,0 +1,28 @@
+{
+  "source_file": "61-70970-0004_44774_hiphop.00068.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2037
+    },
+    {
+      "label": "Car",
+      "score": 0.153
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Car",
+    "Car passing by",
+    "Engine",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle"
+  ]
+}

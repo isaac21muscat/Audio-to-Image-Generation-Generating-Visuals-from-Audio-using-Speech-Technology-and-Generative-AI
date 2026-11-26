@@ -1,0 +1,25 @@
+{
+  "source_file": "7021-79730-0001_416226_pop.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2357
+    },
+    {
+      "label": "Car",
+      "score": 0.187
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Ocean",
+    "Water",
+    "Waves, surf"
+  ]
+}

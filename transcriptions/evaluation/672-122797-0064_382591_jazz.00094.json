@@ -1,0 +1,20 @@
+{
+  "source_file": "672-122797-0064_382591_jazz.00094.wav",
+  "model": "Whisper base",
+  "transcription": "At last, the little mice stayed away also, and the tree sighed. After all, it was very pleasant when the sleek little mice sat around me and listened to what I told them.",
+  "combined_file": "672-122797-0064_382591_jazz.00094.wav",
+  "condition": "evaluation",
+  "reference": "AT LAST THE LITTLE MICE STAYED AWAY ALSO AND THE TREE SIGHED AFTER ALL IT WAS VERY PLEASANT WHEN THE SLEEK LITTLE MICE SAT ROUND ME AND LISTENED TO WHAT I TOLD THEM",
+  "wer": 0.030303030303030304,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 33,
+  "utterance_id": "672-122797-0064",
+  "speaker_id": "672",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

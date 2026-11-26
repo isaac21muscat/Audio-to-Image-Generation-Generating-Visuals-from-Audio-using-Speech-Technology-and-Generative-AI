@@ -1,0 +1,43 @@
+{
+  "source_file": "1221-135766-0006_329784_pop.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm and whirlwind.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5531552831331888,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6181778311729431,
+    "entropy": 1.3969149429136711,
+    "all_scores": {
+      "hiphop": 0.6181778311729431,
+      "reggae": 0.30747684836387634,
+      "disco": 0.03926335647702217,
+      "blues": 0.010782266035676003,
+      "jazz": 0.006420808378607035,
+      "rock": 0.0050130742602050304,
+      "pop": 0.004061219282448292,
+      "metal": 0.0037887573707848787,
+      "country": 0.003072318620979786,
+      "classical": 0.0019435074646025896
+    }
+  }
+}

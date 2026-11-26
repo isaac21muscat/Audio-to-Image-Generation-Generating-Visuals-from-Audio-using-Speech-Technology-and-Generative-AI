@@ -1,0 +1,55 @@
+{
+  "source_file": "2300-131720-0020_201263_hiphop.00093.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was spatially seated for a trial plant also. In the early days, when a yield of six or eight laps to the horse car was considered subject for congratulations.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.2296
+      },
+      {
+        "label": "Door",
+        "score": 0.1082
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Door"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5047365029652914,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8705592751502991,
+    "entropy": 0.8375572644939827,
+    "all_scores": {
+      "hiphop": 0.8705592751502991,
+      "reggae": 0.07160492986440659,
+      "blues": 0.01854497380554676,
+      "disco": 0.012269226834177971,
+      "jazz": 0.00856189988553524,
+      "metal": 0.005944675300270319,
+      "country": 0.0037736345548182726,
+      "rock": 0.003705837531015277,
+      "pop": 0.002757650101557374,
+      "classical": 0.0022780217695981264
+    }
+  }
+}

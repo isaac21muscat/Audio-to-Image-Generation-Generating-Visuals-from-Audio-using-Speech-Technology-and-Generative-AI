@@ -1,0 +1,14 @@
+{
+  "source_file": "7127-75946-0014_118080_country.00076.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene lake setting with a magnificent dais or platform in the foreground, surrounded by a theater of elegant construction, with a lone figure standing in the distance, set against a warm, sunlit sky.",
+  "word_count": 34,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

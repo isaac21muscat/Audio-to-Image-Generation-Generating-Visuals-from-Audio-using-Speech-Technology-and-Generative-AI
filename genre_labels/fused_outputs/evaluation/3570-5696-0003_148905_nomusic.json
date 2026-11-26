@@ -1,0 +1,74 @@
+{
+  "source_file": "3570-5696-0003_148905_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "A reconciliation between the two conflicting requirements is affected by a resort to make believe. Many an intricate polite observances and social duties of a ceremonial nature are developed. Many organisations are founded with some species object of amelioration embodied in their official style and title. There is much coming and going and a deal of talk. To the end, that the talk is may not have occasion to reflect on what is the effectual economic value of their traffic.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.4867
+      },
+      {
+        "label": "Door",
+        "score": 0.3764
+      },
+      {
+        "label": "Cat",
+        "score": 0.3428
+      },
+      {
+        "label": "Meow",
+        "score": 0.2678
+      },
+      {
+        "label": "Animal",
+        "score": 0.222
+      },
+      {
+        "label": "Sliding door",
+        "score": 0.2147
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.2111
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.1611
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Door",
+      "Cat",
+      "Meow",
+      "Animal",
+      "Sliding door",
+      "Inside, small room",
+      "Domestic animals, pets"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.06857049030562241,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "source_file": "2086-149220-0019_366346_metal.00063.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "My name is Evie Pench, a girl with a manner of some reserve, for she was aware that her new acquaintance could be no other than the Garotages, of whose lawless propensities the old maid had given her a disagreeable idea.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.37281762560208637,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "metal",
+    "confidence": 0.38565149903297424,
+    "entropy": 2.122378475784596,
+    "all_scores": {
+      "metal": 0.38565149903297424,
+      "rock": 0.34530410170555115,
+      "country": 0.156107559800148,
+      "hiphop": 0.03143806755542755,
+      "blues": 0.0240118820220232,
+      "disco": 0.017044300213456154,
+      "classical": 0.01683354750275612,
+      "pop": 0.013780338689684868,
+      "reggae": 0.007283603772521019,
+      "jazz": 0.0025451346300542355
+    }
+  }
+}

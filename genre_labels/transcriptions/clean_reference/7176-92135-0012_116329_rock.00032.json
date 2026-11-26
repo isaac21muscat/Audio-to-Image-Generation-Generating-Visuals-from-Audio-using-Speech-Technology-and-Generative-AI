@@ -1,0 +1,20 @@
+{
+  "source_file": "7176-92135-0012.flac",
+  "model": "Whisper base",
+  "transcription": "Indeed, E-resolution main the keynote of Hanlet's Sala-Lukuy, a clever player could, to some extent, indicate the whole 30 lines by a silage working of the Jala. But at the same time, it would be idle to deny that he would miss the finer shades of the dramatist's meaning.",
+  "combined_file": "7176-92135-0012_116329_rock.00032.wav",
+  "condition": "clean",
+  "reference": "INDEED IRRESOLUTION BEING THE KEYNOTE OF HAMLET'S SOLILOQUY A CLEVER PLAYER COULD TO SOME EXTENT INDICATE THE WHOLE THIRTY LINES BY A SILENT WORKING OF THE JAW BUT AT THE SAME TIME IT WOULD BE IDLE TO DENY THAT HE WOULD MISS THE FINER SHADES OF THE DRAMATIST'S MEANING",
+  "wer": 0.1568627450980392,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 45,
+  "reference_words": 51,
+  "utterance_id": "7176-92135-0012",
+  "speaker_id": "7176",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

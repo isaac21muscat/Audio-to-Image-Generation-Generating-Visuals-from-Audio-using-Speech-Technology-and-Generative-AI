@@ -1,0 +1,19 @@
+{
+  "source_file": "5683-32865-0012_363833_classical.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Coin (dropping)",
+      "score": 0.3389
+    }
+  ],
+  "keywords": [
+    "Coin (dropping)"
+  ],
+  "reference": [
+    "Hammer",
+    "Tools"
+  ]
+}

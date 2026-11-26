@@ -1,0 +1,14 @@
+{
+  "source_file": "5105-28233-0007_399800_reggae.00011.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, 18th arrondissement Parisian street scene with a lone figure, possibly Servadac, standing amidst a backdrop of Parisian architecture, with a faintly visible, old-fashioned streetlamp casting a warm glow. In the foreground, a person is seated, burping and making a grunt-like noise.",
+  "word_count": 44,
+  "clip_tokens": 72,
+  "fits_clip_limit": true
+}

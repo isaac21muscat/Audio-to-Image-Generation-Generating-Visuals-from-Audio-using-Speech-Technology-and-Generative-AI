@@ -1,0 +1,42 @@
+{
+  "combined_file": "1673-143396-0018_424958_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "1673-143396-0018.flac",
+    "ground_truth_transcription": "HE ACQUIESCED IN THE OLD DISTINCTION OF THE GREEK PHILOSOPHERS BETWEEN THE RATIONAL AND SENSITIVE SOUL OF MAN THAT HE MIGHT RESERVE THE LOGOS FOR INTELLECTUAL FUNCTIONS AND EMPLOY THE SUBORDINATE HUMAN PRINCIPLE IN THE MEANER ACTIONS OF ANIMAL LIFE"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "424958.wav",
+    "ground_truth_labels": [
+      "Bark",
+      "Dog",
+      "Domestic_animals_and_pets",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/05tny_",
+      "/m/0bt9lr",
+      "/m/068hy",
+      "/m/0jbk"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 12.655,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 15.823,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.042
+  }
+}

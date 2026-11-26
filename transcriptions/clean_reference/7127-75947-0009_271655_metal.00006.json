@@ -1,0 +1,20 @@
+{
+  "source_file": "7127-75947-0009.flac",
+  "model": "Whisper base",
+  "transcription": "A quarter of an hour afterwards, he returned to the theater, but it will be readily believed that it was only a powerful effort of reason over his great excitement that enabled him to go back. Or perhaps, for love is thus strangely constituted, he found it impossible even to remain much much longer separated from the presence of one who had broken his heart.",
+  "combined_file": "7127-75947-0009_271655_metal.00006.wav",
+  "condition": "clean",
+  "reference": "A QUARTER OF AN HOUR AFTERWARDS HE RETURNED TO THE THEATER BUT IT WILL BE READILY BELIEVED THAT IT WAS ONLY A POWERFUL EFFORT OF REASON OVER HIS GREAT EXCITEMENT THAT ENABLED HIM TO GO BACK OR PERHAPS FOR LOVE IS THUS STRANGELY CONSTITUTED HE FOUND IT IMPOSSIBLE EVEN TO REMAIN MUCH LONGER SEPARATED FROM THE PRESENCE OF ONE WHO HAD BROKEN HIS HEART",
+  "wer": 0.015625,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 64,
+  "reference_words": 64,
+  "utterance_id": "7127-75947-0009",
+  "speaker_id": "7127",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0059.flac",
+  "model": "Whisper base",
+  "transcription": "This Mrs. Poison said blushing and believing that the captain was really interested in her milk pans and would adjust his opinion of her to the appearance of her dairy.",
+  "combined_file": "2094-142345-0059_335581_disco.00024.wav",
+  "condition": "clean",
+  "reference": "THIS MISSUS POYSER SAID BLUSHING AND BELIEVING THAT THE CAPTAIN WAS REALLY INTERESTED IN HER MILK PANS AND WOULD ADJUST HIS OPINION OF HER TO THE APPEARANCE OF HER DAIRY",
+  "wer": 0.03333333333333333,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 30,
+  "utterance_id": "2094-142345-0059",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

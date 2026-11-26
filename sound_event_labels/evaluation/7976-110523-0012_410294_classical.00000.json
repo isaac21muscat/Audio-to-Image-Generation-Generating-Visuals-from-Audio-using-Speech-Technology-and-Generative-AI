@@ -1,0 +1,12 @@
+{
+  "source_file": "7976-110523-0012_410294_classical.00000.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Door",
+    "Knock"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "672-122797-0006.flac",
+  "model": "Whisper base",
+  "transcription": "To grow, and grow, to get older, and be tall, thought the tree. That, after all, is the most delightful thing in the world.",
+  "combined_file": "672-122797-0006_367999_metal.00065.wav",
+  "condition": "clean",
+  "reference": "TO GROW AND GROW TO GET OLDER AND BE TALL THOUGHT THE TREE THAT AFTER ALL IS THE MOST DELIGHTFUL THING IN THE WORLD",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 24,
+  "utterance_id": "672-122797-0006",
+  "speaker_id": "672",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

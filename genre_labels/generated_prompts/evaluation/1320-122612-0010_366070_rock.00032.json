@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122612-0010_366070_rock.00032.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A rugged trail winds through a dense forest, with a figure in the distance, pointing north and south. In the foreground, a person is engaged in Rub and Sanding activities, with tools scattered nearby. A rock concert is underway, with a crowd in the background.",
+  "word_count": 45,
+  "clip_tokens": 56,
+  "fits_clip_limit": true
+}

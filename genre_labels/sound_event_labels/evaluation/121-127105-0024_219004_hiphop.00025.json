@@ -1,0 +1,18 @@
+{
+  "source_file": "121-127105-0024_219004_hiphop.00025.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crowd",
+      "score": 0.1076
+    }
+  ],
+  "keywords": [
+    "Crowd"
+  ],
+  "reference": [
+    "Whoosh, swoosh, swish"
+  ]
+}

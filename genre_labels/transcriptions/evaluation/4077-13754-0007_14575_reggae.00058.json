@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13754-0007_14575_reggae.00058.wav",
+  "model": "Whisper base",
+  "transcription": "We believe in a literal resurrection and an actual hereafter, in which future states shall be recognized every sanctified and authorized relationship existing here on Earth. Of parent and child, brother and sister, husband and wife.",
+  "combined_file": "4077-13754-0007_14575_reggae.00058.wav",
+  "condition": "evaluation",
+  "reference": "WE BELIEVE IN A LITERAL RESURRECTION AND AN ACTUAL HEREAFTER IN WHICH FUTURE STATE SHALL BE RECOGNIZED EVERY SANCTIFIED AND AUTHORIZED RELATIONSHIP EXISTING HERE ON EARTH OF PARENT AND CHILD BROTHER AND SISTER HUSBAND AND WIFE",
+  "wer": 0.027777777777777776,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 36,
+  "utterance_id": "4077-13754-0007",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

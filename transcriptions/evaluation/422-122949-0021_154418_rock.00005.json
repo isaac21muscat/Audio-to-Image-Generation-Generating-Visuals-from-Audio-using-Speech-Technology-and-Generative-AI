@@ -1,0 +1,20 @@
+{
+  "source_file": "422-122949-0021_154418_rock.00005.wav",
+  "model": "Whisper base",
+  "transcription": "The greater the danger, the greater is the need of agreeing quickly and readily about what is necessary. Not to misunderstand one another in danger. That is what cannot at all be dispensed within intercourse.",
+  "combined_file": "422-122949-0021_154418_rock.00005.wav",
+  "condition": "evaluation",
+  "reference": "THE GREATER THE DANGER THE GREATER IS THE NEED OF AGREEING QUICKLY AND READILY ABOUT WHAT IS NECESSARY NOT TO MISUNDERSTAND ONE ANOTHER IN DANGER THAT IS WHAT CANNOT AT ALL BE DISPENSED WITH IN INTERCOURSE",
+  "wer": 0.05555555555555555,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "422-122949-0021",
+  "speaker_id": "422",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

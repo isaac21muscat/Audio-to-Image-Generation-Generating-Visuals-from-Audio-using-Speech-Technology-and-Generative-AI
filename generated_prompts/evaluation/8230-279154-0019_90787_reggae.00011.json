@@ -1,0 +1,14 @@
+{
+  "source_file": "8230-279154-0019_90787_reggae.00011.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a rural or natural outdoor setting, near a skateboard, with a hiphop music background featuring a mix of genres including reggae, blues, and rock.",
+  "word_count": 28,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

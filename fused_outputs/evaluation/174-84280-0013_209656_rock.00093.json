@@ -1,0 +1,44 @@
+{
+  "source_file": "174-84280-0013_209656_rock.00093.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "In Mary, it seems to me, I found those womanhood and fellowship. I found what many have dreamt of, love and friendship freely given, and I could do nothing but clutch up her to make her my possession.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.42560752232869464,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.6445925831794739,
+    "entropy": 1.7216342906816129,
+    "all_scores": {
+      "rock": 0.6445925831794739,
+      "country": 0.19599592685699463,
+      "disco": 0.03891753777861595,
+      "metal": 0.038418371230363846,
+      "pop": 0.02502257376909256,
+      "classical": 0.0174392182379961,
+      "blues": 0.016189873218536377,
+      "reggae": 0.01332265418022871,
+      "hiphop": 0.0075365216471254826,
+      "jazz": 0.0025648006703704596
+    }
+  }
+}

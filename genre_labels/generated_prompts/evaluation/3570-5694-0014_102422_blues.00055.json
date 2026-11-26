@@ -1,0 +1,14 @@
+{
+  "source_file": "3570-5694-0014_102422_blues.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned study with a gentleman sitting at a wooden desk, surrounded by dusty books and papers, as a faint, shattered glass lies on the floor nearby, with a faint hint of a cityscape outside the window.",
+  "word_count": 39,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

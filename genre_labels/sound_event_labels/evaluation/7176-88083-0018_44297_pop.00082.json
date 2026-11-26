@@ -1,0 +1,29 @@
+{
+  "source_file": "7176-88083-0018_44297_pop.00082.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Typing",
+      "score": 0.2518
+    },
+    {
+      "label": "Typewriter",
+      "score": 0.238
+    },
+    {
+      "label": "Computer keyboard",
+      "score": 0.2025
+    }
+  ],
+  "keywords": [
+    "Typing",
+    "Typewriter",
+    "Computer keyboard"
+  ],
+  "reference": [
+    "Computer keyboard",
+    "Typing"
+  ]
+}

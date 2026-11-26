@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0036_387909_classical.00000.wav",
+  "model": "Whisper base",
+  "transcription": "Under certain conditions, you may hear the roar of the water rushing from the rock at a distance of half a mile or even more. Or you may not hear it until within a few rods.",
+  "combined_file": "3000-15664-0036_387909_classical.00000.wav",
+  "condition": "evaluation",
+  "reference": "UNDER CERTAIN CONDITIONS YOU MAY HEAR THE ROAR OF THE WATER RUSHING FROM THE ROCK AT A DISTANCE OF HALF A MILE OR EVEN MORE OR YOU MAY NOT HEAR IT UNTIL WITHIN A FEW RODS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 36,
+  "utterance_id": "3000-15664-0036",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

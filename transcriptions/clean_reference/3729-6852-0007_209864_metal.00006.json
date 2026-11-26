@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0007.flac",
+  "model": "Whisper base",
+  "transcription": "Two years before her death, I saw her perform the character of Mary Ann in the comedy of Maravó and in spite of her age and declining health, the illusion was complete.",
+  "combined_file": "3729-6852-0007_209864_metal.00006.wav",
+  "condition": "clean",
+  "reference": "TWO YEARS BEFORE HER DEATH I SAW HER PERFORM THE CHARACTER OF MARIANNE IN THE COMEDY OF MARIVAUX AND IN SPITE OF HER AGE AND DECLINING HEALTH THE ILLUSION WAS COMPLETE",
+  "wer": 0.0967741935483871,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "3729-6852-0007",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

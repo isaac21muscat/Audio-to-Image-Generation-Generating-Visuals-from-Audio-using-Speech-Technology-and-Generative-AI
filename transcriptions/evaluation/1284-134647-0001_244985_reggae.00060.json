@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-134647-0001_244985_reggae.00060.wav",
+  "model": "Whisper base",
+  "transcription": "The Edict of Milan, the great charter of toleration, had confirmed that each individual of the Roman world would privilege of choosing and professing his own religion.",
+  "combined_file": "1284-134647-0001_244985_reggae.00060.wav",
+  "condition": "evaluation",
+  "reference": "THE EDICT OF MILAN THE GREAT CHARTER OF TOLERATION HAD CONFIRMED TO EACH INDIVIDUAL OF THE ROMAN WORLD THE PRIVILEGE OF CHOOSING AND PROFESSING HIS OWN RELIGION",
+  "wer": 0.07407407407407407,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 27,
+  "utterance_id": "1284-134647-0001",
+  "speaker_id": "1284",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "1580-141083-0001.flac",
+  "model": "Whisper base",
+  "transcription": "I had always known him to be restless in his manner, but on this particular occasion he was in such a state of uncontrollable agitation that it was clear something very unusual had occurred.",
+  "combined_file": "1580-141083-0001_327922_nomusic.wav",
+  "condition": "clean",
+  "reference": "I HAD ALWAYS KNOWN HIM TO BE RESTLESS IN HIS MANNER BUT ON THIS PARTICULAR OCCASION HE WAS IN SUCH A STATE OF UNCONTROLLABLE AGITATION THAT IT WAS CLEAR SOMETHING VERY UNUSUAL HAD OCCURRED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 34,
+  "utterance_id": "1580-141083-0001",
+  "speaker_id": "1580",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

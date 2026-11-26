@@ -1,0 +1,19 @@
+{
+  "source_file": "2035-152373-0012_416960_metal.00024.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Ping",
+      "score": 0.1396
+    }
+  ],
+  "keywords": [
+    "Ping"
+  ],
+  "reference": [
+    "Finger snapping",
+    "Hands"
+  ]
+}

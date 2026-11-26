@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0031.flac",
+  "model": "Whisper base",
+  "transcription": "And then we insist upon it, the study of social deformities and infirmities, and the task of pointing them out with the view to remedy, is not a business in which choices permitted.",
+  "combined_file": "4507-16021-0031_403573_blues.00025.wav",
+  "condition": "clean",
+  "reference": "AND THEN WE INSIST UPON IT THE STUDY OF SOCIAL DEFORMITIES AND INFIRMITIES AND THE TASK OF POINTING THEM OUT WITH A VIEW TO REMEDY IS NOT A BUSINESS IN WHICH CHOICE IS PERMITTED",
+  "wer": 0.08823529411764706,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 34,
+  "utterance_id": "4507-16021-0031",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

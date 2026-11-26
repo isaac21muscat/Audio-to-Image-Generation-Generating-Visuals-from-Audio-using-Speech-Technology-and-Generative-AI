@@ -1,0 +1,14 @@
+{
+  "source_file": "7021-85628-0013_349187_jazz.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a room, wearing a cap made by her mother, with a telephone on a nearby table, its bell ringing in the background, amidst a blues-inspired scene with a hint of a cityscape in the distance.",
+  "word_count": 39,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

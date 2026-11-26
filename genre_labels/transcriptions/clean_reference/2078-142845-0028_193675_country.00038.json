@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0028.flac",
+  "model": "Whisper base",
+  "transcription": "Move it backwards and forwards until the bread is nicely colored. Then turn it and toast the other side. And do not place it so near the fire that it blackens.",
+  "combined_file": "2078-142845-0028_193675_country.00038.wav",
+  "condition": "clean",
+  "reference": "MOVE IT BACKWARDS AND FORWARDS UNTIL THE BREAD IS NICELY COLOURED THEN TURN IT AND TOAST THE OTHER SIDE AND DO NOT PLACE IT SO NEAR THE FIRE THAT IT BLACKENS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 31,
+  "utterance_id": "2078-142845-0028",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

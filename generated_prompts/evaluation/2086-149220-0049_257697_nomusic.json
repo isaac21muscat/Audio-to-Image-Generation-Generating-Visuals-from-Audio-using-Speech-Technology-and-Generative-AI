@@ -1,0 +1,14 @@
+{
+  "source_file": "2086-149220-0049_257697_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a figure standing near a table where a knife lies, surrounded by the faint impression of a torn piece of fabric, and the faint echo of footsteps on the stairs outside.",
+  "word_count": 37,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

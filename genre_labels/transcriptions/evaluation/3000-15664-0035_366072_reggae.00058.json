@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0035_366072_reggae.00058.wav",
+  "model": "Whisper base",
+  "transcription": "Should the volume of the string where you strike it seems small, then you will know that you are above the string. It's large, nearly equal to its volume at its confluence with the pit river, then you are below it. And in either case, have only to follow the river up or down until you come to it.",
+  "combined_file": "3000-15664-0035_366072_reggae.00058.wav",
+  "condition": "evaluation",
+  "reference": "SHOULD THE VOLUME OF THE STREAM WHERE YOU STRIKE IT SEEM SMALL THEN YOU WILL KNOW THAT YOU ARE ABOVE THE SPRING IF LARGE NEARLY EQUAL TO ITS VOLUME AT ITS CONFLUENCE WITH THE PITT RIVER THEN YOU ARE BELOW IT AND IN EITHER CASE HAVE ONLY TO FOLLOW THE RIVER UP OR DOWN UNTIL YOU COME TO IT",
+  "wer": 0.1016949152542373,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 54,
+  "reference_words": 59,
+  "utterance_id": "3000-15664-0035",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

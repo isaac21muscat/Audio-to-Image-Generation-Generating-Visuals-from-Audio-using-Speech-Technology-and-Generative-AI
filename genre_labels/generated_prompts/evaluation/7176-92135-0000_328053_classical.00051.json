@@ -1,0 +1,14 @@
+{
+  "source_file": "7176-92135-0000_328053_classical.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A figure in a garden, surrounded by a zipper-adorned clothing rack and a rubbing post, with a distant cityscape in the background, under a hazy sky with a hint of a city's urban landscape.",
+  "word_count": 34,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

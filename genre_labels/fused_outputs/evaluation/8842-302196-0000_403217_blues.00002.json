@@ -1,0 +1,43 @@
+{
+  "source_file": "8842-302196-0000_403217_blues.00002.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He translated it in early age, chiefly between 1845 and 1849, a great number of poems by the Italians contemporary with Dante or preceding him, and among other things, he made a version of the whole Vieta Noava, prose and verse.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.39005422592163086,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.3116253912448883,
+    "entropy": 2.5283415526204855,
+    "all_scores": {
+      "disco": 0.3116253912448883,
+      "rock": 0.28420084714889526,
+      "reggae": 0.12179748713970184,
+      "hiphop": 0.10341776907444,
+      "country": 0.09679178148508072,
+      "pop": 0.040904879570007324,
+      "metal": 0.016435125842690468,
+      "blues": 0.013658910058438778,
+      "classical": 0.006952343974262476,
+      "jazz": 0.004215386230498552
+    }
+  }
+}

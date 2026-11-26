@@ -1,0 +1,20 @@
+{
+  "source_file": "8230-279154-0004.flac",
+  "model": "Whisper base",
+  "transcription": "There is no logical impossibility in the hypothesis that the world spring into being five minutes ago, exactly as it then was, with the population that remembered a wholly unreal past.",
+  "combined_file": "8230-279154-0004_126949_nomusic.wav",
+  "condition": "clean",
+  "reference": "THERE IS NO LOGICAL IMPOSSIBILITY IN THE HYPOTHESIS THAT THE WORLD SPRANG INTO BEING FIVE MINUTES AGO EXACTLY AS IT THEN WAS WITH A POPULATION THAT REMEMBERED A WHOLLY UNREAL PAST",
+  "wer": 0.06451612903225806,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "8230-279154-0004",
+  "speaker_id": "8230",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

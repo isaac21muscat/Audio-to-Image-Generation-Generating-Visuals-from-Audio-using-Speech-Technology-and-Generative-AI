@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0009_275581_metal.00061.wav",
+  "model": "Whisper base",
+  "transcription": "When it is a question of holding a room, a goal, a society, since when has it been considered wrong to go too far? To go to the bottom.",
+  "combined_file": "4507-16021-0009_275581_metal.00061.wav",
+  "condition": "evaluation",
+  "reference": "WHEN IT IS A QUESTION OF PROBING A WOUND A GULF A SOCIETY SINCE WHEN HAS IT BEEN CONSIDERED WRONG TO GO TOO FAR TO GO TO THE BOTTOM",
+  "wer": 0.10344827586206896,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 29,
+  "utterance_id": "4507-16021-0009",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

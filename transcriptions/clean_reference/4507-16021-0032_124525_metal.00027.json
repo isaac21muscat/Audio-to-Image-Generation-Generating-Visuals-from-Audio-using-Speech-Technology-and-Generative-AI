@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0032.flac",
+  "model": "Whisper base",
+  "transcription": "He must descend with his heart full of charity and severity at the same time, as a brother and as a judge, to those impenetrable casemates, where crawl, pale now those who bleed and those who deal the blow, those who weep and those who curse, those who fast and those who devour, those who endure evil and those who inflict it.",
+  "combined_file": "4507-16021-0032_124525_metal.00027.wav",
+  "condition": "clean",
+  "reference": "HE MUST DESCEND WITH HIS HEART FULL OF CHARITY AND SEVERITY AT THE SAME TIME AS A BROTHER AND AS A JUDGE TO THOSE IMPENETRABLE CASEMATES WHERE CRAWL PELL MELL THOSE WHO BLEED AND THOSE WHO DEAL THE BLOW THOSE WHO WEEP AND THOSE WHO CURSE THOSE WHO FAST AND THOSE WHO DEVOUR THOSE WHO ENDURE EVIL AND THOSE WHO INFLICT IT",
+  "wer": 0.03225806451612903,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 60,
+  "reference_words": 62,
+  "utterance_id": "4507-16021-0032",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,28 @@
+{
+  "source_file": "4077-13751-0014_180484_hiphop.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Crunch",
+      "score": 0.185
+    },
+    {
+      "label": "Chewing, mastication",
+      "score": 0.1329
+    },
+    {
+      "label": "Biting",
+      "score": 0.1281
+    }
+  ],
+  "keywords": [
+    "Crunch",
+    "Chewing, mastication",
+    "Biting"
+  ],
+  "reference": [
+    "Crack"
+  ]
+}

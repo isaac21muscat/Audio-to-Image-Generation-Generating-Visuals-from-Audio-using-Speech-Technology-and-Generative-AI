@@ -1,0 +1,20 @@
+{
+  "source_file": "174-50561-0008.flac",
+  "model": "Whisper base",
+  "transcription": "But if I play you a round old lady, get me a gift from the Emperor's daughter. Her finger ring for my finger ring, though she's pledged a thousand leagues over the water. Lady, lady, my fair lady, oh my rose white lady.",
+  "combined_file": "174-50561-0008_235506_hiphop.00008.wav",
+  "condition": "clean",
+  "reference": "BUT IF I PLAY YOU A ROUNDEL LADY GET ME A GIFT FROM THE EMPEROR'S DAUGHTER HER FINGER RING FOR MY FINGER BRING THOUGH SHE'S PLEDGED A THOUSAND LEAGUES OVER THE WATER LADY LADY MY FAIR LADY O MY ROSE WHITE LADY",
+  "wer": 0.06818181818181818,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 42,
+  "reference_words": 44,
+  "utterance_id": "174-50561-0008",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

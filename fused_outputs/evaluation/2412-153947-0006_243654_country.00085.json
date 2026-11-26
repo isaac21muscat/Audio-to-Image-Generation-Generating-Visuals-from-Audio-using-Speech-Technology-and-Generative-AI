@@ -1,0 +1,44 @@
+{
+  "source_file": "2412-153947-0006_243654_country.00085.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But this had an effect in which I have little reason to complain, where I was allowed almost to call them lifelong self-dosevers to their faces. And they said it was quite true, but that it did not matter.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.41824038823445636,
+    "music_detected": true,
+    "top_genre": "pop",
+    "raw_top_genre": "pop",
+    "confidence": 0.47666046023368835,
+    "entropy": 2.1916458218274704,
+    "all_scores": {
+      "pop": 0.47666046023368835,
+      "disco": 0.223837748169899,
+      "rock": 0.1419510543346405,
+      "country": 0.06396939605474472,
+      "reggae": 0.027690015733242035,
+      "jazz": 0.020281139761209488,
+      "blues": 0.01930571161210537,
+      "hiphop": 0.012344290502369404,
+      "metal": 0.008251606486737728,
+      "classical": 0.005708552431315184
+    }
+  }
+}

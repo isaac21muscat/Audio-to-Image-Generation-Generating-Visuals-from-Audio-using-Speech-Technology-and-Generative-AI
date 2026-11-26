@@ -1,0 +1,48 @@
+{
+  "combined_file": "3576-138058-0036_231298_metal.00006.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3576-138058-0036.flac",
+    "ground_truth_transcription": "AND NOW THE SQUIRES DESPATCHED TO MAKE THE PRIZE CAME UP BRINGING WITH THEM TWO GENTLEMEN ON HORSEBACK TWO PILGRIMS ON FOOT AND A COACH FULL OF WOMEN WITH SOME SIX SERVANTS ON FOOT AND ON HORSEBACK IN ATTENDANCE ON THEM AND A COUPLE OF MULETEERS WHOM THE GENTLEMEN HAD WITH THEM"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "231298.wav",
+    "ground_truth_labels": [
+      "Gurgling",
+      "Pour",
+      "Liquid",
+      "Water"
+    ],
+    "ground_truth_mids": [
+      "/m/07swgks",
+      "/m/07prgkl",
+      "/m/04k94",
+      "/m/0838f"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "metal.00006.wav",
+    "ground_truth_genre": "metal",
+    "reuse_index": 5
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 19.29,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 19.534,
+    "sfx_looped": true,
+    "music_source_seconds": 30.0,
+    "music_looped": false,
+    "peak_normalisation_db": -2.618
+  }
+}

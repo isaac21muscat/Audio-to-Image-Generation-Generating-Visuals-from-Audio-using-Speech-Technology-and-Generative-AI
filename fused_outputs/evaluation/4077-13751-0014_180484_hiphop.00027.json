@@ -1,0 +1,61 @@
+{
+  "source_file": "4077-13751-0014_180484_hiphop.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Making their way across the river, most of the refugees found shelter among the more hospitable people of Clay County. And afterward established themselves in Caldwell County. They rent down the city of far west.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Crunch",
+      "Chewing, mastication",
+      "Biting"
+    ],
+    "detections": [
+      {
+        "label": "Crunch",
+        "score": 0.185
+      },
+      {
+        "label": "Chewing, mastication",
+        "score": 0.1329
+      },
+      {
+        "label": "Biting",
+        "score": 0.1281
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.49891045689582825,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8187209963798523,
+    "entropy": 0.9881298526314776,
+    "all_scores": {
+      "hiphop": 0.8187209963798523,
+      "reggae": 0.12530839443206787,
+      "blues": 0.019999833777546883,
+      "disco": 0.012570217251777649,
+      "jazz": 0.007254869677126408,
+      "metal": 0.004357066936790943,
+      "country": 0.003917267080396414,
+      "rock": 0.0035990860778838396,
+      "pop": 0.002246543997898698,
+      "classical": 0.00202583777718246
+    }
+  }
+}

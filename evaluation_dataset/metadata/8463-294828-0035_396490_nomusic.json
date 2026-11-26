@@ -1,0 +1,40 @@
+{
+  "combined_file": "8463-294828-0035_396490_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "8463-294828-0035.flac",
+    "ground_truth_transcription": "AND SO IF I'D BEEN DELAYED BY A QUARTER OF AN HOUR OR EVEN LESS THE FRIGATE WOULD HAVE GONE WITHOUT ME AND I WOULD HAVE MISSED OUT ON THIS UNEARTHLY EXTRAORDINARY AND INCONCEIVABLE EXPEDITION WHOSE TRUE STORY MIGHT WELL MEET WITH SOME SKEPTICISM"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "396490.wav",
+    "ground_truth_labels": [
+      "Frog",
+      "Wild_animals",
+      "Animal"
+    ],
+    "ground_truth_mids": [
+      "/m/09ld4",
+      "/m/01280g",
+      "/m/0jbk"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 14.955,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 4.232,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -0.114
+  }
+}

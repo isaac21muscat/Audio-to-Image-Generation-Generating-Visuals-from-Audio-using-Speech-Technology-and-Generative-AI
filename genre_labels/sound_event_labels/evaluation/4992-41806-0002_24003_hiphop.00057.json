@@ -1,0 +1,36 @@
+{
+  "source_file": "4992-41806-0002_24003_hiphop.00057.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunder",
+      "score": 0.2933
+    },
+    {
+      "label": "Thunderstorm",
+      "score": 0.2016
+    },
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.1343
+    },
+    {
+      "label": "Rain",
+      "score": 0.1146
+    }
+  ],
+  "keywords": [
+    "Thunder",
+    "Thunderstorm",
+    "Gunshot, gunfire",
+    "Rain"
+  ],
+  "reference": [
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Water"
+  ]
+}

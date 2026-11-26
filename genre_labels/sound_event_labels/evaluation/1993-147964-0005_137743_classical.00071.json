@@ -1,0 +1,18 @@
+{
+  "source_file": "1993-147964-0005_137743_classical.00071.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.1138
+    }
+  ],
+  "keywords": [
+    "Thunk"
+  ],
+  "reference": [
+    "Run"
+  ]
+}

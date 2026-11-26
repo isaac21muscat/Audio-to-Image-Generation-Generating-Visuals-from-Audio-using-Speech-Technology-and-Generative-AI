@@ -1,0 +1,31 @@
+{
+  "source_file": "2086-149220-0035_49481_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.6418
+    },
+    {
+      "label": "Helicopter",
+      "score": 0.3835
+    },
+    {
+      "label": "Aircraft",
+      "score": 0.1134
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Helicopter",
+    "Aircraft"
+  ],
+  "reference": [
+    "Aircraft",
+    "Motor vehicle (road)",
+    "Traffic noise, roadway noise",
+    "Vehicle"
+  ]
+}

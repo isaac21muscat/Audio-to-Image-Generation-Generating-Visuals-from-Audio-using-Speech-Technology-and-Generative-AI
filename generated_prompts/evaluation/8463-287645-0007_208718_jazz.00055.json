@@ -1,0 +1,14 @@
+{
+  "source_file": "8463-287645-0007_208718_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young girl, half grown, stands at a window, washing, with a cityscape or a house in the background.",
+  "word_count": 19,
+  "clip_tokens": 26,
+  "fits_clip_limit": true
+}

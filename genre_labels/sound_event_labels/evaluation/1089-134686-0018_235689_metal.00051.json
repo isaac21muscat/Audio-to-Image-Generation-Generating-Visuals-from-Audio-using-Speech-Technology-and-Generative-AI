@@ -1,0 +1,11 @@
+{
+  "source_file": "1089-134686-0018_235689_metal.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Thump, thud"
+  ]
+}

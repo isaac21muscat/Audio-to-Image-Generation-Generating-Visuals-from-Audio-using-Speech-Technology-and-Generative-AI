@@ -1,0 +1,14 @@
+{
+  "source_file": "7729-102255-0037_419999_pop.00009.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A small room with a sink, a water tap, and a water source, possibly a bathroom, with a man standing, giving instructions to proprietors.",
+  "word_count": 24,
+  "clip_tokens": 34,
+  "fits_clip_limit": true
+}

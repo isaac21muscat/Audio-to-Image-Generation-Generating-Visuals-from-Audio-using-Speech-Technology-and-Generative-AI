@@ -1,0 +1,11 @@
+{
+  "source_file": "1919-142785-0007_219005_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Whoosh, swoosh, swish"
+  ]
+}

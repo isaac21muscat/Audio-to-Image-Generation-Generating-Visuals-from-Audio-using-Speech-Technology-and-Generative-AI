@@ -1,0 +1,20 @@
+{
+  "source_file": "260-123286-0019.flac",
+  "model": "Whisper base",
+  "transcription": "I suppose Professor Leidenbrock was of my opinion too and even shared my fears. After having examined the pick, his eyes traversed the ocean from side to side.",
+  "combined_file": "260-123286-0019_352633_jazz.00093.wav",
+  "condition": "clean",
+  "reference": "I SUPPOSE PROFESSOR LIEDENBROCK WAS OF MY OPINION TOO AND EVEN SHARED MY FEARS FOR AFTER HAVING EXAMINED THE PICK HIS EYES TRAVERSED THE OCEAN FROM SIDE TO SIDE",
+  "wer": 0.06896551724137931,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 29,
+  "utterance_id": "260-123286-0019",
+  "speaker_id": "260",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

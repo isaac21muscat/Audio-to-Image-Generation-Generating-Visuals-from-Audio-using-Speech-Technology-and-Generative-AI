@@ -1,0 +1,11 @@
+{
+  "source_file": "8842-304647-0009_340867_rock.00034.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

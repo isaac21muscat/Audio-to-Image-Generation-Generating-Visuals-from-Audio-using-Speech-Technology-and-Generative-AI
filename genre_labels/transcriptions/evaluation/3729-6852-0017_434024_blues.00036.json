@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0017_434024_blues.00036.wav",
+  "model": "Whisper base",
+  "transcription": "I see a quantity of chairs for hire at the rate of one sue. Men reading the newspaper under the shade of the trees. Girls and men breakfasting either alone or in company. Waiters who were rapidly going up and down a narrow staircase hidden under the foliage.",
+  "combined_file": "3729-6852-0017_434024_blues.00036.wav",
+  "condition": "evaluation",
+  "reference": "I SEE A QUANTITY OF CHAIRS FOR HIRE AT THE RATE OF ONE SOU MEN READING THE NEWSPAPER UNDER THE SHADE OF THE TREES GIRLS AND MEN BREAKFASTING EITHER ALONE OR IN COMPANY WAITERS WHO WERE RAPIDLY GOING UP AND DOWN A NARROW STAIRCASE HIDDEN UNDER THE FOLIAGE",
+  "wer": 0.020833333333333332,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 48,
+  "utterance_id": "3729-6852-0017",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

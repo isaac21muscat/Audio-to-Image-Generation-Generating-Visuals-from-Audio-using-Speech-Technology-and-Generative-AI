@@ -1,0 +1,14 @@
+{
+  "source_file": "8224-274381-0010_322614_metal.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A medieval knight, clad in armor, stands at the forefront of a battlefield, with a distant castle in the background, amidst a misty landscape. In the foreground, a metal band's instruments are visible, including a guitar and drums.",
+  "word_count": 38,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

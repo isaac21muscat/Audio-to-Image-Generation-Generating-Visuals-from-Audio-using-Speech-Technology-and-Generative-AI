@@ -1,0 +1,43 @@
+{
+  "source_file": "3000-15664-0010_389761_hiphop.00025.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Every crystal dances responsive to the touches of the sun, and the currents of sap in the grown cells of all the vegetation are ever in a vital world and rush, and though many feet and wings are folded, how many are a stir?",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4951096574465434,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8825886845588684,
+    "entropy": 0.8382983709759905,
+    "all_scores": {
+      "hiphop": 0.8825886845588684,
+      "reggae": 0.04134668409824371,
+      "disco": 0.02195577509701252,
+      "metal": 0.015290167182683945,
+      "blues": 0.012113942764699459,
+      "rock": 0.008479095064103603,
+      "country": 0.006518111098557711,
+      "pop": 0.0045302812941372395,
+      "jazz": 0.004487297497689724,
+      "classical": 0.002689986489713192
+    }
+  }
+}

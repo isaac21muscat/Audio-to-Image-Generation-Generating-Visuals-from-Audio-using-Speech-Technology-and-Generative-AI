@@ -1,0 +1,20 @@
+{
+  "source_file": "8224-274381-0015.flac",
+  "model": "Whisper base",
+  "transcription": "Though the discipline of the former Parliamentary Army was not contemptible, a more exact plan was introduced and rigorously executed by these new commanders.",
+  "combined_file": "8224-274381-0015_133829_nomusic.wav",
+  "condition": "clean",
+  "reference": "THOUGH THE DISCIPLINE OF THE FORMER PARLIAMENTARY ARMY WAS NOT CONTEMPTIBLE A MORE EXACT PLAN WAS INTRODUCED AND RIGOROUSLY EXECUTED BY THESE NEW COMMANDERS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 24,
+  "utterance_id": "8224-274381-0015",
+  "speaker_id": "8224",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

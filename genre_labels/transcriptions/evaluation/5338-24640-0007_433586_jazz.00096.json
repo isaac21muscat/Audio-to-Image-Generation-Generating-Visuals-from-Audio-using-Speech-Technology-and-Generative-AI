@@ -1,0 +1,20 @@
+{
+  "source_file": "5338-24640-0007_433586_jazz.00096.wav",
+  "model": "Whisper base",
+  "transcription": "He had neither sympathy with my innocence nor with my wretchedness, and the petrifying accuracy with which he attended to every form of civility, while he tortured me by his questions, his suspicion, and his inferences, was as tormenting as the racks of the inquisition.",
+  "combined_file": "5338-24640-0007_433586_jazz.00096.wav",
+  "condition": "evaluation",
+  "reference": "HE HAD NEITHER SYMPATHY WITH MY INNOCENCE NOR WITH MY WRETCHEDNESS AND THE PETRIFYING ACCURACY WITH WHICH HE ATTENDED TO EVERY FORM OF CIVILITY WHILE HE TORTURED ME BY HIS QUESTIONS HIS SUSPICIONS AND HIS INFERENCES WAS AS TORMENTING AS THE RACKS OF THE INQUISITION",
+  "wer": 0.022222222222222223,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 45,
+  "utterance_id": "5338-24640-0007",
+  "speaker_id": "5338",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

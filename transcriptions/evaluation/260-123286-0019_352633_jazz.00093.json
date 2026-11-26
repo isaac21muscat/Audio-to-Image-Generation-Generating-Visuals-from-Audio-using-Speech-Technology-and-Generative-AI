@@ -1,0 +1,20 @@
+{
+  "source_file": "260-123286-0019_352633_jazz.00093.wav",
+  "model": "Whisper base",
+  "transcription": "I suppose Professor Leidenbrock was of my opinion too and even shared my fears. For after having examined the pig his eyes traverse the ocean from side to side.",
+  "combined_file": "260-123286-0019_352633_jazz.00093.wav",
+  "condition": "evaluation",
+  "reference": "I SUPPOSE PROFESSOR LIEDENBROCK WAS OF MY OPINION TOO AND EVEN SHARED MY FEARS FOR AFTER HAVING EXAMINED THE PICK HIS EYES TRAVERSED THE OCEAN FROM SIDE TO SIDE",
+  "wer": 0.10344827586206896,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 29,
+  "utterance_id": "260-123286-0019",
+  "speaker_id": "260",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

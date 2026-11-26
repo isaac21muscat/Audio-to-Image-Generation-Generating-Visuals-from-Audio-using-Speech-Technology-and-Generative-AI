@@ -1,0 +1,20 @@
+{
+  "source_file": "251-118436-0019.flac",
+  "model": "Whisper base",
+  "transcription": "There, they strove to break the silver cord of life, and thrust my soul into the body of a foul night-weird their sorcery summoned up from hell. Ah!",
+  "combined_file": "251-118436-0019_170960_metal.00053.wav",
+  "condition": "clean",
+  "reference": "THERE THEY STROVE TO BREAK THE SILVER CORD OF LIFE AND THRUST MY SOUL INTO THE BODY OF A FOUL NIGHT WEIRD THEIR SORCERY SUMMONED UP FROM HELL AH",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "251-118436-0019",
+  "speaker_id": "251",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

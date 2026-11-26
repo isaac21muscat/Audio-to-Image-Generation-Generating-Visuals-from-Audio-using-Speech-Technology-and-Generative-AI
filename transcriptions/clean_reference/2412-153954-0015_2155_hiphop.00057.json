@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153954-0015.flac",
+  "model": "Whisper base",
+  "transcription": "Suffice it that I found myself taken before the chief magistrate, and by his orders was placed in an apartment with two other people. Who were the first I had seen looking anything but well in handsome.",
+  "combined_file": "2412-153954-0015_2155_hiphop.00057.wav",
+  "condition": "clean",
+  "reference": "SUFFICE IT THAT I FOUND MYSELF TAKEN BEFORE THE CHIEF MAGISTRATE AND BY HIS ORDERS WAS PLACED IN AN APARTMENT WITH TWO OTHER PEOPLE WHO WERE THE FIRST I HAD SEEN LOOKING ANYTHING BUT WELL AND HANDSOME",
+  "wer": 0.02702702702702703,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 37,
+  "utterance_id": "2412-153954-0015",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

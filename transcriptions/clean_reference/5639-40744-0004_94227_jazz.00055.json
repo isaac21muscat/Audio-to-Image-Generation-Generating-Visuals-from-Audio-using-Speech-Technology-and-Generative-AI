@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0004.flac",
+  "model": "Whisper base",
+  "transcription": "They drew their swords, hid their faces in the flaps of their cloaks, turned back and soon came in front of the little party, who had not yet done giving thanks to God for their escape from those audacious men.",
+  "combined_file": "5639-40744-0004_94227_jazz.00055.wav",
+  "condition": "clean",
+  "reference": "THEY DREW THEIR SWORDS HID THEIR FACES IN THE FLAPS OF THEIR CLOAKS TURNED BACK AND SOON CAME IN FRONT OF THE LITTLE PARTY WHO HAD NOT YET DONE GIVING THANKS TO GOD FOR THEIR ESCAPE FROM THOSE AUDACIOUS MEN",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 40,
+  "utterance_id": "5639-40744-0004",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

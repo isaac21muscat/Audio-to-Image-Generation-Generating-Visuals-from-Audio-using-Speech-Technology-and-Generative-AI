@@ -1,0 +1,49 @@
+{
+  "source_file": "1673-143396-0004_43122_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He lived and died for the service of mankind, but the life and death of Socrates had likewise been devoted to the cause of religion and justice, and although the stoic or the hero may disdain the humble virtues of Jesus, the tears which he shed over his friend and country may be esteemed the purest evidence of his humanity.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.4805
+      },
+      {
+        "label": "Motorcycle",
+        "score": 0.1849
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.1422
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Motorcycle",
+      "Outside, urban or manmade"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.010013318698232373,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

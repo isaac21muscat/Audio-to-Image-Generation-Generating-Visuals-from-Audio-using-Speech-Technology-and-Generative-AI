@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-64726-0000.flac",
+  "model": "Whisper base",
+  "transcription": "When at last the queen gave birth to a daughter, the king was so overjoyed that he gave a great christening feast, the like of which had never before been known.",
+  "combined_file": "6319-64726-0000_395593_disco.00043.wav",
+  "condition": "clean",
+  "reference": "WHEN AT LAST THE QUEEN GAVE BIRTH TO A DAUGHTER THE KING WAS SO OVERJOYED THAT HE GAVE A GREAT CHRISTENING FEAST THE LIKE OF WHICH HAD NEVER BEFORE BEEN KNOWN",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 31,
+  "utterance_id": "6319-64726-0000",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

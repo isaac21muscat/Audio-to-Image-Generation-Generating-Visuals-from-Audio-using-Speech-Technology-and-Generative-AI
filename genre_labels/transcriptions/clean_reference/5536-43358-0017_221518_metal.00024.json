@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43358-0017.flac",
+  "model": "Whisper base",
+  "transcription": "Here's the supreme mystery that is the essence of worship, without which there can be no religion and in the presence of this mystery our attitude cannot be very unlike that of the natural philosopher, who beholds with awe the divine and all creation.",
+  "combined_file": "5536-43358-0017_221518_metal.00024.wav",
+  "condition": "clean",
+  "reference": "HERE IS THE SUPREME MYSTERY THAT IS THE ESSENCE OF WORSHIP WITHOUT WHICH THERE CAN BE NO RELIGION AND IN THE PRESENCE OF THIS MYSTERY OUR ATTITUDE CANNOT BE VERY UNLIKE THAT OF THE NATURAL PHILOSOPHER WHO BEHOLDS WITH AWE THE DIVINE IN ALL CREATION",
+  "wer": 0.022222222222222223,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 45,
+  "utterance_id": "5536-43358-0017",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

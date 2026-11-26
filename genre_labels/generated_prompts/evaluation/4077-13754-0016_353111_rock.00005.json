@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13754-0016_353111_rock.00005.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person, likely a narrator, stands in a rainy outdoor setting, with a background of water splashing against a surface, as they speak into a microphone, with a rock music soundtrack playing in the distance.",
+  "word_count": 35,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

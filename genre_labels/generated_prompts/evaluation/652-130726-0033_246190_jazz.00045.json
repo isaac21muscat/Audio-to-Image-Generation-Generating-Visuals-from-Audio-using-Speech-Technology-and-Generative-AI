@@ -1,0 +1,14 @@
+{
+  "source_file": "652-130726-0033_246190_jazz.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A lion in a coastal yacht club setting, with a chef standing nearby, surrounded by a blues-inspired atmosphere with a dimly lit, possibly rustic, outdoor space.",
+  "word_count": 26,
+  "clip_tokens": 36,
+  "fits_clip_limit": true
+}

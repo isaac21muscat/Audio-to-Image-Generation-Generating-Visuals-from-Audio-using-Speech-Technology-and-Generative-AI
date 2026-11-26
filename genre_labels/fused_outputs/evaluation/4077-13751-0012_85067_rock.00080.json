@@ -1,0 +1,43 @@
+{
+  "source_file": "4077-13751-0012_85067_rock.00080.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The Lieutenant Governor, Littleburn W. Boggs, afterward governor, was a pronounced Mormon hater, and throughout the period of the troubles, he manifests his sympathy with the persecutors.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.45889316995938617,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "reggae",
+    "confidence": 0.34016337990760803,
+    "entropy": 2.4058809010015776,
+    "all_scores": {
+      "reggae": 0.34016337990760803,
+      "blues": 0.2894016206264496,
+      "hiphop": 0.15510138869285583,
+      "rock": 0.07839389890432358,
+      "disco": 0.05675279349088669,
+      "country": 0.05201924592256546,
+      "metal": 0.011394294910132885,
+      "jazz": 0.007835621945559978,
+      "pop": 0.006103939842432737,
+      "classical": 0.002833867445588112
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "source_file": "422-122949-0014_110586_hiphop.00025.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Fowl",
+      "score": 0.1141
+    },
+    {
+      "label": "Animal",
+      "score": 0.1129
+    }
+  ],
+  "keywords": [
+    "Fowl",
+    "Animal"
+  ],
+  "reference": [
+    "Sneeze"
+  ]
+}

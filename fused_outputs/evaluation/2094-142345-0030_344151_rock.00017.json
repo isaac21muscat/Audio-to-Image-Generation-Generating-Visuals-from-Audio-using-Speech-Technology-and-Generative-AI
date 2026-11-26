@@ -1,0 +1,44 @@
+{
+  "source_file": "2094-142345-0030_344151_rock.00017.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Tati, however, had descended from her chair with great swiftness and was already in retreat towards the dairy, with a sort of wobbling run and an amount of fat on the nape per neck which made her look like the metamorphosis of a white succulent pig.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5560177564620972,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.711828351020813,
+    "entropy": 1.6296575976784795,
+    "all_scores": {
+      "hiphop": 0.711828351020813,
+      "reggae": 0.08671248704195023,
+      "disco": 0.06874190270900726,
+      "rock": 0.046042148023843765,
+      "metal": 0.028986802324652672,
+      "blues": 0.02190055325627327,
+      "country": 0.016861457377672195,
+      "pop": 0.009035385213792324,
+      "jazz": 0.006308665499091148,
+      "classical": 0.003582306206226349
+    }
+  }
+}

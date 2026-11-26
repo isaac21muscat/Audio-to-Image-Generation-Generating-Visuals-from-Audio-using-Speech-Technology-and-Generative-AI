@@ -1,0 +1,24 @@
+{
+  "source_file": "237-134493-0002_164036_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Telephone bell ringing",
+      "score": 0.5821
+    },
+    {
+      "label": "Telephone",
+      "score": 0.1541
+    }
+  ],
+  "keywords": [
+    "Telephone bell ringing",
+    "Telephone"
+  ],
+  "reference": [
+    "Alarm",
+    "Telephone"
+  ]
+}

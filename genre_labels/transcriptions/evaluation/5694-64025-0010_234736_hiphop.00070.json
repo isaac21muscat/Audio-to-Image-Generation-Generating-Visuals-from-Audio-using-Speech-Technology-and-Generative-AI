@@ -1,0 +1,20 @@
+{
+  "source_file": "5694-64025-0010_234736_hiphop.00070.wav",
+  "model": "Whisper base",
+  "transcription": "I had heard and read of battlefields, seen pictures of battlefields, of horses and men of cannon and wagons all jumbled together while the ground was strewn with dead and dying and wounded. But I must confess that I never realized the pomp and circumstance of the thing called glorious war until I saw this.",
+  "combined_file": "5694-64025-0010_234736_hiphop.00070.wav",
+  "condition": "evaluation",
+  "reference": "I HAD HEARD AND READ OF BATTLEFIELDS SEEN PICTURES OF BATTLEFIELDS OF HORSES AND MEN OF CANNON AND WAGONS ALL JUMBLED TOGETHER WHILE THE GROUND WAS STREWN WITH DEAD AND DYING AND WOUNDED BUT I MUST CONFESS THAT I NEVER REALIZED THE POMP AND CIRCUMSTANCE OF THE THING CALLED GLORIOUS WAR UNTIL I SAW THIS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 55,
+  "reference_words": 55,
+  "utterance_id": "5694-64025-0010",
+  "speaker_id": "5694",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

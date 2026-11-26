@@ -1,0 +1,75 @@
+{
+  "source_file": "1221-135767-0009_380209_country.00052.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But Pearl, who was a don'tless child, after frowning, stamping her foot and shaking her little hand with a variety of threatening gestures, suddenly made a rush at the knot of her enemies and put them all to flight.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Power tool",
+        "score": 0.3253
+      },
+      {
+        "label": "Drill",
+        "score": 0.3058
+      },
+      {
+        "label": "Wood",
+        "score": 0.2755
+      },
+      {
+        "label": "Sawing",
+        "score": 0.2723
+      },
+      {
+        "label": "Tools",
+        "score": 0.2704
+      },
+      {
+        "label": "Rub",
+        "score": 0.1284
+      }
+    ],
+    "keywords": [
+      "Power tool",
+      "Drill",
+      "Wood",
+      "Sawing",
+      "Tools",
+      "Rub"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.32774481177330017,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "rock",
+    "confidence": 0.3510423004627228,
+    "entropy": 2.714944809508045,
+    "all_scores": {
+      "rock": 0.3510423004627228,
+      "country": 0.1400584727525711,
+      "disco": 0.13705654442310333,
+      "hiphop": 0.1360168755054474,
+      "reggae": 0.09734030812978745,
+      "metal": 0.04403464123606682,
+      "pop": 0.043432049453258514,
+      "blues": 0.03486640751361847,
+      "classical": 0.008538523688912392,
+      "jazz": 0.007613791152834892
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "combined_file": "2094-142345-0037_320266_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "2094-142345-0037.flac",
+    "ground_truth_transcription": "WE CAN ALL BE SERVANTS OF GOD WHEREVER OUR LOT IS CAST BUT HE GIVES US DIFFERENT SORTS OF WORK ACCORDING AS HE FITS US FOR IT AND CALLS US TO IT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "320266.wav",
+    "ground_truth_labels": [
+      "Splash_and_splatter",
+      "Liquid"
+    ],
+    "ground_truth_mids": [
+      "/m/07rrlb6",
+      "/m/04k94"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.49,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 0.464,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

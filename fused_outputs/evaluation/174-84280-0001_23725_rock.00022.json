@@ -1,0 +1,66 @@
+{
+  "source_file": "174-84280-0001_23725_rock.00022.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It seems to me more and more as I live longer. The most poetry and most literature, and particularly the literature of the past, is discordant with the vastness and variety, the reserves and resources and recuperations of life as we live it today.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Sheep",
+      "Bleat",
+      "Animal",
+      "Goat"
+    ],
+    "detections": [
+      {
+        "label": "Sheep",
+        "score": 0.7032
+      },
+      {
+        "label": "Bleat",
+        "score": 0.6331
+      },
+      {
+        "label": "Animal",
+        "score": 0.1335
+      },
+      {
+        "label": "Goat",
+        "score": 0.1198
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3182005087534587,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.6206261515617371,
+    "entropy": 1.8767039501166918,
+    "all_scores": {
+      "rock": 0.6206261515617371,
+      "country": 0.169533371925354,
+      "disco": 0.0673270970582962,
+      "metal": 0.043979864567518234,
+      "pop": 0.03779072314500809,
+      "reggae": 0.0173393115401268,
+      "hiphop": 0.015528717078268528,
+      "classical": 0.014122501946985722,
+      "blues": 0.010943043045699596,
+      "jazz": 0.0028091920539736748
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "8842-302196-0005.flac",
+  "model": "Whisper base",
+  "transcription": "Often would he avail himself of any special grace of his own idiom and epoch if only his will belonged to him. Often would some cadence serve him, but for his author's structure, some structure but for his author's cadence. Often the beautiful turn of a stanza must be weakened to adopt some rhyme which will tally, and he sees the poet reveling in abundance of language where himself is scantily supplied.",
+  "combined_file": "8842-302196-0005_427772_reggae.00011.wav",
+  "condition": "clean",
+  "reference": "OFTEN WOULD HE AVAIL HIMSELF OF ANY SPECIAL GRACE OF HIS OWN IDIOM AND EPOCH IF ONLY HIS WILL BELONGED TO HIM OFTEN WOULD SOME CADENCE SERVE HIM BUT FOR HIS AUTHOR'S STRUCTURE SOME STRUCTURE BUT FOR HIS AUTHOR'S CADENCE OFTEN THE BEAUTIFUL TURN OF A STANZA MUST BE WEAKENED TO ADOPT SOME RHYME WHICH WILL TALLY AND HE SEES THE POET REVELLING IN ABUNDANCE OF LANGUAGE WHERE HIMSELF IS SCANTILY SUPPLIED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 74,
+  "reference_words": 74,
+  "utterance_id": "8842-302196-0005",
+  "speaker_id": "8842",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

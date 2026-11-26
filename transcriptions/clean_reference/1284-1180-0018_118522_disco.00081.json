@@ -1,0 +1,20 @@
+{
+  "source_file": "1284-1180-0018.flac",
+  "model": "Whisper base",
+  "transcription": "It takes me several years to make this magic powder, but at this moment I am pleased to say it is nearly done. You see, I am making it for my good wife, Marguerlott, who wants to use some of it for a purpose of her own.",
+  "combined_file": "1284-1180-0018_118522_disco.00081.wav",
+  "condition": "clean",
+  "reference": "IT TAKES ME SEVERAL YEARS TO MAKE THIS MAGIC POWDER BUT AT THIS MOMENT I AM PLEASED TO SAY IT IS NEARLY DONE YOU SEE I AM MAKING IT FOR MY GOOD WIFE MARGOLOTTE WHO WANTS TO USE SOME OF IT FOR A PURPOSE OF HER OWN",
+  "wer": 0.02127659574468085,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 46,
+  "reference_words": 47,
+  "utterance_id": "1284-1180-0018",
+  "speaker_id": "1284",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

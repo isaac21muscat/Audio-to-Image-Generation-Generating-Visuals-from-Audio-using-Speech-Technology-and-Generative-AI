@@ -1,0 +1,20 @@
+{
+  "source_file": "2830-3979-0007.flac",
+  "model": "Whisper base",
+  "transcription": "Much later, when a friend of his was preparing an addition of all his Latin works, he remarked to his home circle, If I had my way about it, they would republish only those of my books which have doctrine, my Galatians, for instance.",
+  "combined_file": "2830-3979-0007_23441_metal.00014.wav",
+  "condition": "clean",
+  "reference": "MUCH LATER WHEN A FRIEND OF HIS WAS PREPARING AN EDITION OF ALL HIS LATIN WORKS HE REMARKED TO HIS HOME CIRCLE IF I HAD MY WAY ABOUT IT THEY WOULD REPUBLISH ONLY THOSE OF MY BOOKS WHICH HAVE DOCTRINE MY GALATIANS FOR INSTANCE",
+  "wer": 0.022727272727272728,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 44,
+  "utterance_id": "2830-3979-0007",
+  "speaker_id": "2830",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-57405-0008_400079_blues.00082.wav",
+  "model": "Whisper base",
+  "transcription": "We should like above all things, said Eucanian. To see this land full of people once more, for without neighbors and friends, the world is a very lonely place indeed.",
+  "combined_file": "6319-57405-0008_400079_blues.00082.wav",
+  "condition": "evaluation",
+  "reference": "WE SHOULD LIKE ABOVE ALL THINGS SAID DEUCALION TO SEE THIS LAND FULL OF PEOPLE ONCE MORE FOR WITHOUT NEIGHBORS AND FRIENDS THE WORLD IS A VERY LONELY PLACE INDEED",
+  "wer": 0.03333333333333333,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 30,
+  "utterance_id": "6319-57405-0008",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

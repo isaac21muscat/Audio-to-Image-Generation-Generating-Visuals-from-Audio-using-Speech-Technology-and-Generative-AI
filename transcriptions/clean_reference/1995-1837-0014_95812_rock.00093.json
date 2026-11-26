@@ -1,0 +1,20 @@
+{
+  "source_file": "1995-1837-0014.flac",
+  "model": "Whisper base",
+  "transcription": "He stood a moment bewildered, then turned and rushed upon the island. A great sheet of dazzling sunlight swept the place, and beneath lay a mighty mass of olive green, thick, tall, wet and willowy.",
+  "combined_file": "1995-1837-0014_95812_rock.00093.wav",
+  "condition": "clean",
+  "reference": "HE STOOD A MOMENT BEWILDERED THEN TURNED AND RUSHED UPON THE ISLAND A GREAT SHEET OF DAZZLING SUNLIGHT SWEPT THE PLACE AND BENEATH LAY A MIGHTY MASS OF OLIVE GREEN THICK TALL WET AND WILLOWY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 35,
+  "utterance_id": "1995-1837-0014",
+  "speaker_id": "1995",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

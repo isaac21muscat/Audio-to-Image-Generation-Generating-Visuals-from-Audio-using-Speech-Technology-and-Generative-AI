@@ -1,0 +1,44 @@
+{
+  "combined_file": "5536-43363-0008_58015_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "5536-43363-0008.flac",
+    "ground_truth_transcription": "AT THE END OF A YEAR FROM THE TIME OF DEATH THE RELATIVES MADE A PUBLIC FEAST AND GAVE AWAY THE CLOTHING AND OTHER GIFTS WHILE THE LOCK OF HAIR WAS INTERRED WITH APPROPRIATE CEREMONIES"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "58015.wav",
+    "ground_truth_labels": [
+      "Siren",
+      "Car",
+      "Motor_vehicle_(road)",
+      "Alarm",
+      "Vehicle"
+    ],
+    "ground_truth_mids": [
+      "/m/03kmc9",
+      "/m/0k4j",
+      "/m/012f08",
+      "/m/07pp_mv",
+      "/m/07yv9"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.29,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 5.239,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

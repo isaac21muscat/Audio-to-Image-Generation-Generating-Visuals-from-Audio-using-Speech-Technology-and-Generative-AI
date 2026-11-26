@@ -1,0 +1,55 @@
+{
+  "source_file": "3000-15664-0041_370889_jazz.00055.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Tracing the Maccloud to its highest springs, and over the divide to the fountains of Fall River near Fort Crook, vents down that river to its confluence with the pit, on from there to the volcanic region about Lassen's Bute. Through the big meadows among the sources of the Feather River, and down through forests of sugar pine to the fertile plains of Chico, this is a glorious saunter and imposes no hardship.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.2536
+      },
+      {
+        "label": "Car",
+        "score": 0.1393
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Car"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3365962604681651,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.4765293300151825,
+    "entropy": 1.7924962342612767,
+    "all_scores": {
+      "country": 0.4765293300151825,
+      "rock": 0.39302170276641846,
+      "blues": 0.032760463654994965,
+      "pop": 0.0185591708868742,
+      "disco": 0.017956208437681198,
+      "reggae": 0.016916299238801003,
+      "metal": 0.014916624873876572,
+      "hiphop": 0.013697435148060322,
+      "classical": 0.01199354324489832,
+      "jazz": 0.00364918471314013
+    }
+  }
+}

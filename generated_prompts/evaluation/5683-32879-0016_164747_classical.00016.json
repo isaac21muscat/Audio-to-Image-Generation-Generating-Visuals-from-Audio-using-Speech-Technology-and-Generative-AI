@@ -1,0 +1,14 @@
+{
+  "source_file": "5683-32879-0016_164747_classical.00016.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits beside another in a small, intimate room, surrounded by the sounds of crumpling, crunching, and cracking, with a disco party unfolding in the background.",
+  "word_count": 27,
+  "clip_tokens": 38,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "777-126732-0057_365711_classical.00028.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman in a worn, sleeveless dress stands on a rug, looking up at her husband, while she searches for slippers with her bare feet. A camera sits nearby, possibly a single-lens reflex camera.",
+  "word_count": 34,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

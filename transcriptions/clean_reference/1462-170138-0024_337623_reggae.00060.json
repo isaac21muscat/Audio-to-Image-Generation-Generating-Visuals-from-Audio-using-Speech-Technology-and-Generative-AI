@@ -1,0 +1,20 @@
+{
+  "source_file": "1462-170138-0024.flac",
+  "model": "Whisper base",
+  "transcription": "He leaned forward and beamed felicitations as warmly as main hall himself when, at the end of the play, she came again and again before the curtain, panting a little and flushed. Her eyes dancing and her eager, nervous little mouth tremulous with excitement.",
+  "combined_file": "1462-170138-0024_337623_reggae.00060.wav",
+  "condition": "clean",
+  "reference": "HE LEANED FORWARD AND BEAMED FELICITATIONS AS WARMLY AS MAINHALL HIMSELF WHEN AT THE END OF THE PLAY SHE CAME AGAIN AND AGAIN BEFORE THE CURTAIN PANTING A LITTLE AND FLUSHED HER EYES DANCING AND HER EAGER NERVOUS LITTLE MOUTH TREMULOUS WITH EXCITEMENT",
+  "wer": 0.046511627906976744,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 42,
+  "reference_words": 43,
+  "utterance_id": "1462-170138-0024",
+  "speaker_id": "1462",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

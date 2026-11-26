@@ -1,0 +1,76 @@
+{
+  "source_file": "2803-154328-0020_427125_jazz.00045.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But softly as the name was breathed, Mary Grant already awakened by the sound of the hut, slipped over toward Bernardin and teased the hand, all stained with earth. She covered it with kisses.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Electric toothbrush",
+      "Power tool",
+      "Tools",
+      "Drill",
+      "Rub",
+      "Wood"
+    ],
+    "detections": [
+      {
+        "label": "Electric toothbrush",
+        "score": 0.2966
+      },
+      {
+        "label": "Power tool",
+        "score": 0.2498
+      },
+      {
+        "label": "Tools",
+        "score": 0.2327
+      },
+      {
+        "label": "Drill",
+        "score": 0.1566
+      },
+      {
+        "label": "Rub",
+        "score": 0.1223
+      },
+      {
+        "label": "Wood",
+        "score": 0.1207
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3442911406358083,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.5164516568183899,
+    "entropy": 1.7433589295099376,
+    "all_scores": {
+      "country": 0.5164516568183899,
+      "rock": 0.34878411889076233,
+      "metal": 0.04665146395564079,
+      "classical": 0.03333857282996178,
+      "blues": 0.01900728978216648,
+      "pop": 0.01775754801928997,
+      "disco": 0.006421566940844059,
+      "hiphop": 0.0049123880453407764,
+      "reggae": 0.0039266846142709255,
+      "jazz": 0.0027486553881317377
+    }
+  }
+}

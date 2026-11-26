@@ -1,0 +1,20 @@
+{
+  "source_file": "8842-302201-0002_34521_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "But when I still speak not, one of them, who before had been talking with another, addressed me by my name, saying, to what am I the most modest lady, saying that thou can't not support her presence?",
+  "combined_file": "8842-302201-0002_34521_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "BUT WHEN I STILL SPAKE NOT ONE OF THEM WHO BEFORE HAD BEEN TALKING WITH ANOTHER ADDRESSED ME BY MY NAME SAYING TO WHAT END LOVEST THOU THIS LADY SEEING THAT THOU CANST NOT SUPPORT HER PRESENCE",
+  "wer": 0.24324324324324326,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 30,
+  "reference_words": 37,
+  "utterance_id": "8842-302201-0002",
+  "speaker_id": "8842",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

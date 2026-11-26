@@ -1,0 +1,14 @@
+{
+  "source_file": "3853-163249-0016_192003_country.00076.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ornate room with a young man, David, standing amidst a crowd, his eyes fixed on a younger woman, with a faintly visible audience applauding in the background, set against a warm, muted color palette.",
+  "word_count": 37,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

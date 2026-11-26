@@ -1,0 +1,55 @@
+{
+  "source_file": "3081-166546-0051_350324_classical.00016.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Whether he got anything else, it would be impossible to say from his manner as he finally sank into a chair by one of the openings and looked down on the lobby below.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.2508
+      },
+      {
+        "label": "Typewriter",
+        "score": 0.2048
+      }
+    ],
+    "keywords": [
+      "Thunk",
+      "Typewriter"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.41564999024073285,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "disco",
+    "confidence": 0.39729762077331543,
+    "entropy": 2.0559662272683057,
+    "all_scores": {
+      "disco": 0.39729762077331543,
+      "reggae": 0.3841279447078705,
+      "rock": 0.09077641367912292,
+      "hiphop": 0.04676470905542374,
+      "pop": 0.031196478754281998,
+      "country": 0.019002268090844154,
+      "blues": 0.013639203272759914,
+      "metal": 0.008082910440862179,
+      "jazz": 0.005775813013315201,
+      "classical": 0.00333663378842175
+    }
+  }
+}

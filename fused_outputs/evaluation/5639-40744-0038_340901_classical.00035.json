@@ -1,0 +1,44 @@
+{
+  "source_file": "5639-40744-0038_340901_classical.00035.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Just at the moment, when the tears of the pitting behold was flowed fastest, and their ejaculations were most expressive of despair, the Okedia gave signs of recovery and brought",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.47503499190012616,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.5481904745101929,
+    "entropy": 1.8208743126139117,
+    "all_scores": {
+      "blues": 0.5481904745101929,
+      "reggae": 0.287354439496994,
+      "hiphop": 0.049949925392866135,
+      "country": 0.04472227394580841,
+      "rock": 0.03217512369155884,
+      "disco": 0.017151203006505966,
+      "jazz": 0.009492612443864346,
+      "metal": 0.004977082367986441,
+      "pop": 0.0035175345838069916,
+      "classical": 0.0024693580344319344
+    }
+  }
+}

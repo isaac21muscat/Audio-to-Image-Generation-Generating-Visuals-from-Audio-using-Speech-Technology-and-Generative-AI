@@ -1,0 +1,14 @@
+{
+  "source_file": "8842-302203-0000_366083_classical.00036.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman with loose hair stands amidst a desolate landscape, surrounded by the ominous silhouettes of women, a bicycle leaning against a distant wall, under a dark and foreboding sky.",
+  "word_count": 30,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

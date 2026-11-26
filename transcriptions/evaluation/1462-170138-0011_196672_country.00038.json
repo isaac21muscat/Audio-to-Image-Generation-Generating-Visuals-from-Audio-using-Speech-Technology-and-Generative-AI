@@ -1,0 +1,20 @@
+{
+  "source_file": "1462-170138-0011_196672_country.00038.wav",
+  "model": "Whisper base",
+  "transcription": "After her dance, she would treat him a dialogue and retreated to the ditch wall back at Philly's furrow where she sat sitting, the rising of the moon, making her reach the primilies for her daughters.",
+  "combined_file": "1462-170138-0011_196672_country.00038.wav",
+  "condition": "evaluation",
+  "reference": "AFTER HER DANCE SHE WITHDREW FROM THE DIALOGUE AND RETREATED TO THE DITCH WALL BACK OF PHILLY'S BURROW WHERE SHE SAT SINGING THE RISING OF THE MOON AND MAKING A WREATH OF PRIMROSES FOR HER DONKEY",
+  "wer": 0.35135135135135137,
+  "substitutions": 11,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 25,
+  "reference_words": 37,
+  "utterance_id": "1462-170138-0011",
+  "speaker_id": "1462",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

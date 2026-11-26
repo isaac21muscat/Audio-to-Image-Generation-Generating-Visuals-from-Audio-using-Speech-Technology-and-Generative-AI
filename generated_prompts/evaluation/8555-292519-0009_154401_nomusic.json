@@ -1,0 +1,14 @@
+{
+  "source_file": "8555-292519-0009_154401_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A single-lens reflex camera sits on a small, cluttered table in a dimly lit, quiet room, surrounded by the soft, dreamy landscape of a distant shore, with a lone figure standing at the edge of a vast, turbulent sea.",
+  "word_count": 39,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "3000-15664-0037_244226_rock.00004.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty waterfall cascades into a tranquil pool, surrounded by lush greenery, with a subtle cat sitting on a rocky outcropping in the foreground, amidst a blues-inspired soundscape.",
+  "word_count": 29,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

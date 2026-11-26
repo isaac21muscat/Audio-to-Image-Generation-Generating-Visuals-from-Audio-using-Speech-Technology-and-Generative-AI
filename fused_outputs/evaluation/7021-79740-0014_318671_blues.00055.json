@@ -1,0 +1,61 @@
+{
+  "source_file": "7021-79740-0014_318671_blues.00055.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "And this message of treating the case was much more effective in making them disposed to avoid committing a similar fault another time than any direct Reduques or expressions of this pleasure addressed personally to them would have been.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Spray",
+      "Hiss",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Spray",
+        "score": 0.2049
+      },
+      {
+        "label": "Hiss",
+        "score": 0.1893
+      },
+      {
+        "label": "Animal",
+        "score": 0.1394
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "uncertain",
+    "music_presence": 0.4554675817489624,
+    "music_detected": true,
+    "top_genre": null,
+    "raw_top_genre": "hiphop",
+    "confidence": 0.3943080008029938,
+    "entropy": 2.521041050104384,
+    "all_scores": {
+      "hiphop": 0.3943080008029938,
+      "metal": 0.2263028472661972,
+      "blues": 0.14722782373428345,
+      "disco": 0.05685575306415558,
+      "rock": 0.0529247485101223,
+      "reggae": 0.04076404497027397,
+      "jazz": 0.030979925766587257,
+      "classical": 0.02076132781803608,
+      "country": 0.017631668597459793,
+      "pop": 0.012243811041116714
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "source_file": "1221-135767-0001_215572_classical.00000.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Snoring",
+      "score": 0.2297
+    },
+    {
+      "label": "Grunt",
+      "score": 0.1468
+    },
+    {
+      "label": "Burping, eructation",
+      "score": 0.1158
+    }
+  ],
+  "keywords": [
+    "Snoring",
+    "Grunt",
+    "Burping, eructation"
+  ],
+  "reference": [
+    "Burping, eructation"
+  ]
+}

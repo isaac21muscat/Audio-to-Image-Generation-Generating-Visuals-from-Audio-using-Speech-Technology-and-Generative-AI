@@ -1,0 +1,90 @@
+{
+  "source_file": "5536-43358-0006_393694_blues.00036.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The first bend day, or religious retreat, marked an epoch in the life of the youth, which may be compared to that of confirmation or conversion in the Christian experience.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Bow-wow",
+        "score": 0.7381
+      },
+      {
+        "label": "Dog",
+        "score": 0.6797
+      },
+      {
+        "label": "Animal",
+        "score": 0.6677
+      },
+      {
+        "label": "Domestic animals, pets",
+        "score": 0.5777
+      },
+      {
+        "label": "Bark",
+        "score": 0.2599
+      },
+      {
+        "label": "Yip",
+        "score": 0.2453
+      },
+      {
+        "label": "Canidae, dogs, wolves",
+        "score": 0.1755
+      },
+      {
+        "label": "Whimper (dog)",
+        "score": 0.1681
+      },
+      {
+        "label": "Howl",
+        "score": 0.1082
+      }
+    ],
+    "keywords": [
+      "Bow-wow",
+      "Dog",
+      "Animal",
+      "Domestic animals, pets",
+      "Bark",
+      "Yip",
+      "Canidae, dogs, wolves",
+      "Whimper (dog)",
+      "Howl"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4616524974505107,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.7278539538383484,
+    "entropy": 1.3421044297413556,
+    "all_scores": {
+      "country": 0.7278539538383484,
+      "rock": 0.13032576441764832,
+      "blues": 0.10226427763700485,
+      "classical": 0.011434669606387615,
+      "metal": 0.006478953640908003,
+      "pop": 0.006428484804928303,
+      "reggae": 0.005749611649662256,
+      "hiphop": 0.0036364386323839426,
+      "jazz": 0.003070181468501687,
+      "disco": 0.002757621929049492
+    }
+  }
+}

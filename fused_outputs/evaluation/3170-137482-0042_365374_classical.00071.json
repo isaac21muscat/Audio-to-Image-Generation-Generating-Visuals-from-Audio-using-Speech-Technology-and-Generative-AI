@@ -1,0 +1,61 @@
+{
+  "source_file": "3170-137482-0042_365374_classical.00071.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "As for the Eucharist, Transubstantiation, the real presence, it was all no mystery to them, but palpable evidence, and yet they were not Jesuits.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Run",
+      "Tap",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Run",
+        "score": 0.4957
+      },
+      {
+        "label": "Tap",
+        "score": 0.2426
+      },
+      {
+        "label": "Animal",
+        "score": 0.1105
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4217794140179952,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.516953706741333,
+    "entropy": 2.077102323934625,
+    "all_scores": {
+      "rock": 0.516953706741333,
+      "disco": 0.26183855533599854,
+      "country": 0.052363257855176926,
+      "reggae": 0.042182281613349915,
+      "pop": 0.04059053957462311,
+      "metal": 0.03993925452232361,
+      "hiphop": 0.01721932925283909,
+      "blues": 0.01359245553612709,
+      "classical": 0.011384501121938229,
+      "jazz": 0.00393613800406456
+    }
+  }
+}

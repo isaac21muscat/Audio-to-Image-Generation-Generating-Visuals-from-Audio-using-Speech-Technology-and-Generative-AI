@@ -1,0 +1,14 @@
+{
+  "source_file": "2803-161169-0009_383732_jazz.00064.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty hillside at dusk, with a small waterfall cascading down its side, surrounded by lush greenery and towering trees, under a starry night sky, with a faint, flickering light in the distance, perhaps a campfire or a coal fire.",
+  "word_count": 41,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

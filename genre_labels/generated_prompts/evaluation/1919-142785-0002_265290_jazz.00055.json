@@ -1,0 +1,14 @@
+{
+  "source_file": "1919-142785-0002_265290_jazz.00055.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person in a dimly lit, old-fashioned study sits at a wooden desk, surrounded by dusty tomes and a faintly visible phonograph, with a faint silhouette of a person in the background, near a faintly visible window, as a person in the foreground snaps their fingers.",
+  "word_count": 46,
+  "clip_tokens": 64,
+  "fits_clip_limit": true
+}

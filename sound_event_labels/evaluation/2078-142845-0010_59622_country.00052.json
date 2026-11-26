@@ -1,0 +1,50 @@
+{
+  "source_file": "2078-142845-0010_59622_country.00052.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Train wheels squealing",
+      "score": 0.5236
+    },
+    {
+      "label": "Train",
+      "score": 0.4842
+    },
+    {
+      "label": "Rail transport",
+      "score": 0.4544
+    },
+    {
+      "label": "Railroad car, train wagon",
+      "score": 0.3982
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.2214
+    },
+    {
+      "label": "Subway, metro, underground",
+      "score": 0.1859
+    },
+    {
+      "label": "Air brake",
+      "score": 0.1246
+    }
+  ],
+  "keywords": [
+    "Train wheels squealing",
+    "Train",
+    "Rail transport",
+    "Railroad car, train wagon",
+    "Vehicle",
+    "Subway, metro, underground",
+    "Air brake"
+  ],
+  "reference": [
+    "Bus",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

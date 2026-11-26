@@ -1,0 +1,39 @@
+{
+  "source_file": "1221-135767-0007_81179_metal.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Reversing beeps",
+      "score": 0.5795
+    },
+    {
+      "label": "Vehicle",
+      "score": 0.5229
+    },
+    {
+      "label": "Ice cream truck, ice cream van",
+      "score": 0.1454
+    },
+    {
+      "label": "Truck",
+      "score": 0.1301
+    }
+  ],
+  "keywords": [
+    "Reversing beeps",
+    "Vehicle",
+    "Ice cream truck, ice cream van",
+    "Truck"
+  ],
+  "reference": [
+    "Alarm",
+    "Engine",
+    "Hiss",
+    "Idling",
+    "Motor vehicle (road)",
+    "Truck",
+    "Vehicle"
+  ]
+}

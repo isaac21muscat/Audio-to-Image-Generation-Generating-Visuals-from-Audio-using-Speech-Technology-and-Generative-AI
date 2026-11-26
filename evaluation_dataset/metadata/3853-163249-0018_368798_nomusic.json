@@ -1,0 +1,38 @@
+{
+  "combined_file": "3853-163249-0018_368798_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-clean",
+    "source_file": "3853-163249-0018.flac",
+    "ground_truth_transcription": "YES DAVID SISTER AND SWEETHEART ANSWERED BRAVELY FORGETTING IN THE FERVOR OF THE MOMENT WHAT HEAVY CONSEQUENCES GOD MIGHT SEE FIT TO SEND GOOD"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "368798.wav",
+    "ground_truth_labels": [
+      "Laughter",
+      "Human_voice"
+    ],
+    "ground_truth_mids": [
+      "/m/01j3sz",
+      "/m/09l8g"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 10.305,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 9.548,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

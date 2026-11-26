@@ -1,0 +1,30 @@
+{
+  "source_file": "8230-279154-0002_370219_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Gunshot, gunfire",
+      "score": 0.3141
+    },
+    {
+      "label": "Fusillade",
+      "score": 0.2057
+    },
+    {
+      "label": "Artillery fire",
+      "score": 0.1696
+    }
+  ],
+  "keywords": [
+    "Gunshot, gunfire",
+    "Fusillade",
+    "Artillery fire"
+  ],
+  "reference": [
+    "Boom",
+    "Explosion",
+    "Gunshot, gunfire"
+  ]
+}

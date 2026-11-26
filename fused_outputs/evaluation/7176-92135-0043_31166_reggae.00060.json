@@ -1,0 +1,51 @@
+{
+  "source_file": "7176-92135-0043_31166_reggae.00060.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Two bites are made and the bread is crumbled with an air of great eagerness. Indeed, one feels that in real life the guest would clutch hold of the putman and say, half a mold, chap, I haven't nearly finished. But the actor's better school business.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Chop"
+    ],
+    "detections": [
+      {
+        "label": "Chop",
+        "score": 0.2363
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3468261460463206,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.515187680721283,
+    "entropy": 1.98463747226721,
+    "all_scores": {
+      "hiphop": 0.515187680721283,
+      "reggae": 0.27877992391586304,
+      "blues": 0.07655397802591324,
+      "disco": 0.043125078082084656,
+      "rock": 0.03271190822124481,
+      "country": 0.020979970693588257,
+      "jazz": 0.014855428598821163,
+      "metal": 0.008827642537653446,
+      "pop": 0.005430941935628653,
+      "classical": 0.003547521773725748
+    }
+  }
+}

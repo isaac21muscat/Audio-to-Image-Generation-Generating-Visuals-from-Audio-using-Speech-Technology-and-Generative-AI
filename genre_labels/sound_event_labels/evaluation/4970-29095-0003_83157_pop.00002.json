@@ -1,0 +1,28 @@
+{
+  "source_file": "4970-29095-0003_83157_pop.00002.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Stream",
+      "score": 0.3759
+    },
+    {
+      "label": "Trickle, dribble",
+      "score": 0.1112
+    }
+  ],
+  "keywords": [
+    "Stream",
+    "Trickle, dribble"
+  ],
+  "reference": [
+    "Gurgling",
+    "Liquid",
+    "Pour",
+    "Stream",
+    "Trickle, dribble",
+    "Water"
+  ]
+}

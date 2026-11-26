@@ -1,0 +1,25 @@
+{
+  "source_file": "3576-138058-0028_413451_metal.00021.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Door",
+      "score": 0.1822
+    },
+    {
+      "label": "Sliding door",
+      "score": 0.1033
+    }
+  ],
+  "keywords": [
+    "Door",
+    "Sliding door"
+  ],
+  "reference": [
+    "Door",
+    "Slam",
+    "Sliding door"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "1995-1826-0001_207778_jazz.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, antebellum-era Charleston street scene unfolds, with a snake slithering through the shadows, its body sinuous and dark, set against a warm, golden-hued backdrop of old brick buildings and a tranquil, southern sky.",
+  "word_count": 34,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

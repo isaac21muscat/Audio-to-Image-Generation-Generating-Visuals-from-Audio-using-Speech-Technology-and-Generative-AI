@@ -1,0 +1,20 @@
+{
+  "source_file": "1462-170138-0024_337623_reggae.00060.wav",
+  "model": "Whisper base",
+  "transcription": "He leaned forward and he means solicitations as warmly as main hall himself went. At the end of the plane, she came again and again before the curtain, tempting a little in flush. Her eyes ran thin and her eagre nervous for a while, penniless with excitement.",
+  "combined_file": "1462-170138-0024_337623_reggae.00060.wav",
+  "condition": "evaluation",
+  "reference": "HE LEANED FORWARD AND BEAMED FELICITATIONS AS WARMLY AS MAINHALL HIMSELF WHEN AT THE END OF THE PLAY SHE CAME AGAIN AND AGAIN BEFORE THE CURTAIN PANTING A LITTLE AND FLUSHED HER EYES DANCING AND HER EAGER NERVOUS LITTLE MOUTH TREMULOUS WITH EXCITEMENT",
+  "wer": 0.3953488372093023,
+  "substitutions": 13,
+  "deletions": 0,
+  "insertions": 4,
+  "hits": 30,
+  "reference_words": 43,
+  "utterance_id": "1462-170138-0024",
+  "speaker_id": "1462",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

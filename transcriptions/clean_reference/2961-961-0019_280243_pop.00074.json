@@ -1,0 +1,20 @@
+{
+  "source_file": "2961-961-0019.flac",
+  "model": "Whisper base",
+  "transcription": "for at the peril of her own existence, and when the other Helens had deserted her, she repelled the invader, and of her own accord gave liberty to all the nations within the pillars.",
+  "combined_file": "2961-961-0019_280243_pop.00074.wav",
+  "condition": "clean",
+  "reference": "FOR AT THE PERIL OF HER OWN EXISTENCE AND WHEN THE OTHER HELLENES HAD DESERTED HER SHE REPELLED THE INVADER AND OF HER OWN ACCORD GAVE LIBERTY TO ALL THE NATIONS WITHIN THE PILLARS",
+  "wer": 0.029411764705882353,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 34,
+  "utterance_id": "2961-961-0019",
+  "speaker_id": "2961",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

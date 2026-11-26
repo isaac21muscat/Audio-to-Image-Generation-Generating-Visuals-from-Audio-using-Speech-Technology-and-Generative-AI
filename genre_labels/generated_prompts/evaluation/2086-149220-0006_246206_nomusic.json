@@ -1,0 +1,14 @@
+{
+  "source_file": "2086-149220-0006_246206_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, ancient fountain, surrounded by a rim of old stones and paved with a mosaic of colorful pebbles, sits in a tranquil outdoor setting, with a nearby figure crunching on something and biting into it.",
+  "word_count": 36,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

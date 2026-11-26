@@ -1,0 +1,24 @@
+{
+  "source_file": "3570-5696-0005_106109_classical.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunk",
+      "score": 0.2025
+    },
+    {
+      "label": "Sewing machine",
+      "score": 0.1025
+    }
+  ],
+  "keywords": [
+    "Thunk",
+    "Sewing machine"
+  ],
+  "reference": [
+    "Mechanisms",
+    "Ratchet, pawl"
+  ]
+}

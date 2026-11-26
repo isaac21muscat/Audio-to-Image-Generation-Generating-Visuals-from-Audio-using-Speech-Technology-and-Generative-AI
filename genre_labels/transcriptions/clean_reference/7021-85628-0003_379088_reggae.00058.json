@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-85628-0003.flac",
+  "model": "Whisper base",
+  "transcription": "Now, this knife was a splendid one, though half the blade was gone, and the handle was a little cracked, and Anders knew that one is almost a man, as soon as one has a jackknife.",
+  "combined_file": "7021-85628-0003_379088_reggae.00058.wav",
+  "condition": "clean",
+  "reference": "NOW THIS KNIFE WAS A SPLENDID ONE THOUGH HALF THE BLADE WAS GONE AND THE HANDLE WAS A LITTLE CRACKED AND ANDERS KNEW THAT ONE IS ALMOST A MAN AS SOON AS ONE HAS A JACK KNIFE",
+  "wer": 0.05405405405405406,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 37,
+  "utterance_id": "7021-85628-0003",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

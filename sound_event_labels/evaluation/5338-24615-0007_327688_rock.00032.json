@@ -1,0 +1,38 @@
+{
+  "source_file": "5338-24615-0007_327688_rock.00032.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Bow-wow",
+      "score": 0.4359
+    },
+    {
+      "label": "Dog",
+      "score": 0.1999
+    },
+    {
+      "label": "Animal",
+      "score": 0.1517
+    },
+    {
+      "label": "Yip",
+      "score": 0.1335
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1069
+    }
+  ],
+  "keywords": [
+    "Bow-wow",
+    "Dog",
+    "Animal",
+    "Yip",
+    "Domestic animals, pets"
+  ],
+  "reference": [
+    "Zipper (clothing)"
+  ]
+}

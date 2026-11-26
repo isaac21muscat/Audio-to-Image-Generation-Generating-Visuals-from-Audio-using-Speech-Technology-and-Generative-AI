@@ -1,0 +1,29 @@
+{
+  "source_file": "5694-64038-0017_181936_metal.00030.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tick-tock",
+      "score": 0.1583
+    },
+    {
+      "label": "Tick",
+      "score": 0.1396
+    }
+  ],
+  "keywords": [
+    "Tick-tock",
+    "Tick"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Livestock, farm animals, working animals",
+    "Thump, thud",
+    "Wild animals"
+  ]
+}

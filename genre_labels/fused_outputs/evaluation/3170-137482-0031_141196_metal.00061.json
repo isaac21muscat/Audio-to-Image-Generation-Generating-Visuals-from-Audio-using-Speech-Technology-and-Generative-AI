@@ -1,0 +1,65 @@
+{
+  "source_file": "3170-137482-0031_141196_metal.00061.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "unwilling to hurt his vanity by telling him to be mistaken. I took the wild resolution of informing him in the presence of his two friends that I possessed a certain new world calculus which gave answers also numbers to any questions I like to put.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Snicker",
+        "score": 0.3246
+      },
+      {
+        "label": "Laughter",
+        "score": 0.1634
+      },
+      {
+        "label": "Chuckle, chortle",
+        "score": 0.159
+      },
+      {
+        "label": "Goat",
+        "score": 0.1218
+      }
+    ],
+    "keywords": [
+      "Snicker",
+      "Laughter",
+      "Chuckle, chortle",
+      "Goat"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4658960501352946,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7307632565498352,
+    "entropy": 1.5817832746585394,
+    "all_scores": {
+      "hiphop": 0.7307632565498352,
+      "metal": 0.06527619063854218,
+      "reggae": 0.06090989336371422,
+      "disco": 0.05522340536117554,
+      "rock": 0.027691956609487534,
+      "blues": 0.0226428359746933,
+      "jazz": 0.014180183410644531,
+      "classical": 0.008268113248050213,
+      "pop": 0.007622926961630583,
+      "country": 0.0074213058687746525
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "combined_file": "1188-133604-0037_372595_rock.00094.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "test-clean",
+    "source_file": "1188-133604-0037.flac",
+    "ground_truth_transcription": "EVERY LINE IN WHICH THE MASTER TRACES IT EVEN WHERE SEEMINGLY NEGLIGENT IS LOVELY AND SET DOWN WITH A MEDITATIVE CALMNESS WHICH MAKES THESE TWO ETCHINGS CAPABLE OF BEING PLACED BESIDE THE MOST TRANQUIL WORK OF HOLBEIN OR DUERER"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "372595.wav",
+    "ground_truth_labels": [
+      "Buzz",
+      "Bird_vocalization_and_bird_call_and_bird_song",
+      "Bird",
+      "Wild_animals",
+      "Animal",
+      "Insect"
+    ],
+    "ground_truth_mids": [
+      "/m/07pjwq1",
+      "/m/020bb7",
+      "/m/015p6",
+      "/m/01280g",
+      "/m/0jbk",
+      "/m/03vt0"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "held-out test split (test_size=0.1, seed=42)",
+    "source_file": "rock.00094.wav",
+    "ground_truth_genre": "rock",
+    "reuse_index": 3
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 14.51,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 27.151,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

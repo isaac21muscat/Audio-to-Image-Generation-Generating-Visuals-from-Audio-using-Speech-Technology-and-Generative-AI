@@ -1,0 +1,20 @@
+{
+  "source_file": "84-121123-0002.flac",
+  "model": "Whisper base",
+  "transcription": "At this moment, the whole soul of the old man seemed centered in his eyes which became bloodshot. The veins of the throat swelled, his cheeks and temples became purple as though he was struck with epilepsy. Nothing was wanting to complete this but the utterance of a cry.",
+  "combined_file": "84-121123-0002_144902_reggae.00057.wav",
+  "condition": "clean",
+  "reference": "AT THIS MOMENT THE WHOLE SOUL OF THE OLD MAN SEEMED CENTRED IN HIS EYES WHICH BECAME BLOODSHOT THE VEINS OF THE THROAT SWELLED HIS CHEEKS AND TEMPLES BECAME PURPLE AS THOUGH HE WAS STRUCK WITH EPILEPSY NOTHING WAS WANTING TO COMPLETE THIS BUT THE UTTERANCE OF A CRY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 49,
+  "utterance_id": "84-121123-0002",
+  "speaker_id": "84",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

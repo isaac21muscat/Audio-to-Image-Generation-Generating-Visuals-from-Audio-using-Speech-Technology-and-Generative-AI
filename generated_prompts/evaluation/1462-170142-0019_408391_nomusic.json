@@ -1,0 +1,14 @@
+{
+  "source_file": "1462-170142-0019_408391_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman sits in a small, dimly lit room, surrounded by crumpled papers and a faint crunching sound, as if she's eating a snack.",
+  "word_count": 24,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

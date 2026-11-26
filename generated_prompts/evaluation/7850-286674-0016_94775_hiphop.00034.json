@@ -1,0 +1,14 @@
+{
+  "source_file": "7850-286674-0016_94775_hiphop.00034.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person sits in a natural setting, surrounded by mud and a larva, with a nearby artist in the process of sanding and rubbing.",
+  "word_count": 24,
+  "clip_tokens": 31,
+  "fits_clip_limit": true
+}

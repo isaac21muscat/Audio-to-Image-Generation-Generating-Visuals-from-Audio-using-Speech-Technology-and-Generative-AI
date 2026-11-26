@@ -1,0 +1,14 @@
+{
+  "source_file": "260-123440-0004_128746_rock.00095.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman in a garden or a outdoor setting, wearing a hat and gloves, stands near a toilet and a water source, with a nearby bucket or container, surrounded by lush greenery and a clear blue sky.",
+  "word_count": 37,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

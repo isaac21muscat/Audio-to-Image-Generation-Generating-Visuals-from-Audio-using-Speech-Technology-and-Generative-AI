@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9006-0019_325462_country.00076.wav",
+  "model": "Whisper base",
+  "transcription": "To some easy as the most charming letters, as well as to those who visit our good appetit of the Lucian group, I beg leave to refer those readers who wish for further information about the private life of the fifth section.",
+  "combined_file": "2902-9006-0019_325462_country.00076.wav",
+  "condition": "evaluation",
+  "reference": "TO SYNESIUS'S MOST CHARMING LETTERS AS WELL AS TO THOSE OF ISIDORE THE GOOD ABBOT OF PELUSIUM I BEG LEAVE TO REFER THOSE READERS WHO WISH FOR FURTHER INFORMATION ABOUT THE PRIVATE LIFE OF THE FIFTH CENTURY",
+  "wer": 0.3157894736842105,
+  "substitutions": 8,
+  "deletions": 0,
+  "insertions": 4,
+  "hits": 30,
+  "reference_words": 38,
+  "utterance_id": "2902-9006-0019",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

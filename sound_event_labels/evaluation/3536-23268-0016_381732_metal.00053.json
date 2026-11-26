@@ -1,0 +1,34 @@
+{
+  "source_file": "3536-23268-0016_381732_metal.00053.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Animal",
+      "score": 0.2009
+    },
+    {
+      "label": "Bow-wow",
+      "score": 0.1786
+    },
+    {
+      "label": "Dog",
+      "score": 0.1762
+    },
+    {
+      "label": "Domestic animals, pets",
+      "score": 0.1144
+    }
+  ],
+  "keywords": [
+    "Animal",
+    "Bow-wow",
+    "Dog",
+    "Domestic animals, pets"
+  ],
+  "reference": [
+    "Chatter",
+    "Zipper (clothing)"
+  ]
+}

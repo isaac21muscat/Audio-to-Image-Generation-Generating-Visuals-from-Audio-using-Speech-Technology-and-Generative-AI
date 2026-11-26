@@ -1,0 +1,50 @@
+{
+  "source_file": "3576-138058-0009_94676_rock.00032.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Don Quixote gave his promise and swore by the life of his thoughts not to touch so much as a hair of his garments and to leave him entirely free and to his own discretion to whip himself whenever he placed.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.154
+      }
+    ],
+    "keywords": [
+      "Vehicle"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5009124676386515,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.47796085476875305,
+    "entropy": 2.419095723934073,
+    "all_scores": {
+      "rock": 0.47796085476875305,
+      "disco": 0.12048886716365814,
+      "metal": 0.11501559615135193,
+      "country": 0.10231561213731766,
+      "hiphop": 0.06896358728408813,
+      "reggae": 0.05103436857461929,
+      "pop": 0.031156260520219803,
+      "blues": 0.020318323746323586,
+      "classical": 0.008820374496281147,
+      "jazz": 0.003926161676645279
+    }
+  }
+}

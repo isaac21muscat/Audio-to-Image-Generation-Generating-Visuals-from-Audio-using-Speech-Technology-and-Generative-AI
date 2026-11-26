@@ -1,0 +1,44 @@
+{
+  "source_file": "8555-284447-0021_350317_reggae.00057.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Then they sped in great haste for the door and the goat gave a final but the synth a row of royal ladies All diving into the corridor in another tangle where of them they shrieked in a manner that terrified everyone at and sound of their voices",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.469046950340271,
+    "music_detected": true,
+    "top_genre": "reggae",
+    "raw_top_genre": "reggae",
+    "confidence": 0.4803943634033203,
+    "entropy": 1.71587372416192,
+    "all_scores": {
+      "reggae": 0.4803943634033203,
+      "hiphop": 0.38781824707984924,
+      "disco": 0.06474431604146957,
+      "blues": 0.02123427204787731,
+      "jazz": 0.020129753276705742,
+      "pop": 0.008207648061215878,
+      "rock": 0.008043862879276276,
+      "country": 0.004347287584096193,
+      "metal": 0.0028884185012429953,
+      "classical": 0.0021918234415352345
+    }
+  }
+}

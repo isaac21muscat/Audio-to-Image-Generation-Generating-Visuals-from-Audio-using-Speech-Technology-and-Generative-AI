@@ -1,0 +1,44 @@
+{
+  "combined_file": "7601-291468-0002_253759_jazz.00047.wav",
+  "contains_music": true,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "7601-291468-0002.flac",
+    "ground_truth_transcription": "THE FALL OF EMPIRES THE DESOLATION OF HAPPY COUNTRIES SPLENDID CITIES SMOKING IN THEIR RUINS THE PROUDEST WORKS OF ART TUMBLED IN THE DUST THE SHRIEKS AND GROANS OF WHOLE NATIONS ASCENDING UNTO HEAVEN"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "253759.wav",
+    "ground_truth_labels": [
+      "Toilet_flush",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/01jt3m",
+      "/t/dd00071"
+    ]
+  },
+  "music": {
+    "source_dataset": "GTZAN",
+    "source_subset": "training split (test_size=0.1, seed=42)",
+    "source_file": "jazz.00047.wav",
+    "ground_truth_genre": "jazz",
+    "reuse_index": 0
+  },
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": -12.0,
+    "dialogue_source_seconds": 15.87,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 6.029,
+    "sfx_looped": true,
+    "music_source_seconds": 30.013,
+    "music_looped": false,
+    "peak_normalisation_db": 0.0
+  }
+}

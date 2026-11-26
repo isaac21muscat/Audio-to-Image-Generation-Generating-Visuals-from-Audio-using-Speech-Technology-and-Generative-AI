@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13754-0013_27133_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene, misty pond scene at dawn, with a frog perched on a lily pad in the foreground, and a distant silhouette of a person standing near a courthouse in the background, with a mosquito hovering nearby.",
+  "word_count": 37,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

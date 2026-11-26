@@ -1,0 +1,14 @@
+{
+  "source_file": "1673-143397-0004_420015_blues.00025.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A sheep stands in a rural landscape, surrounded by a few trees, with a goat grazing in the distance.",
+  "word_count": 19,
+  "clip_tokens": 24,
+  "fits_clip_limit": true
+}

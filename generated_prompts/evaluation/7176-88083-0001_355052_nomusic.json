@@ -1,0 +1,14 @@
+{
+  "source_file": "7176-88083-0001_355052_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A crested bird with iridescent green and black feathers, a white collar, and a chestnut-red breast sits in a small room, surrounded by the sounds of crumpling and crunching.",
+  "word_count": 29,
+  "clip_tokens": 40,
+  "fits_clip_limit": true
+}

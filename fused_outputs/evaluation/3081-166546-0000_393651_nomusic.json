@@ -1,0 +1,50 @@
+{
+  "source_file": "3081-166546-0000_393651_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When we took our seats at the breakfast table, it was with the feeling of being no longer looked upon as connected in any way with this case.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Gunshot, gunfire",
+      "Fusillade",
+      "Machine gun"
+    ],
+    "detections": [
+      {
+        "label": "Gunshot, gunfire",
+        "score": 0.2989
+      },
+      {
+        "label": "Fusillade",
+        "score": 0.2616
+      },
+      {
+        "label": "Machine gun",
+        "score": 0.2235
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.006225974687064688,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

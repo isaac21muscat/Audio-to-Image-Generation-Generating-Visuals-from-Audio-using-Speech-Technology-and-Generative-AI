@@ -1,0 +1,12 @@
+{
+  "source_file": "4970-29093-0005_406995_metal.00030.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Finger snapping",
+    "Hands"
+  ]
+}

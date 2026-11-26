@@ -1,0 +1,50 @@
+{
+  "source_file": "174-168635-0002_218846_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "His sister and his sister's children had left him only a vague and far off memory, which had finally almost completely vanished. He had made every effort to find them, and not having been able to find them, he had forgotten them.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)"
+    ],
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.543
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.3651
+      },
+      {
+        "label": "Sink (filling or washing)",
+        "score": 0.315
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.009197770617902279,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

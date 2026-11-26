@@ -1,0 +1,14 @@
+{
+  "source_file": "1988-148538-0001_144137_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits at home, surrounded by dimly lit, ornate furnishings, with a glass in hand, standing near a large window with a cityscape visible outside.",
+  "word_count": 26,
+  "clip_tokens": 35,
+  "fits_clip_limit": true
+}

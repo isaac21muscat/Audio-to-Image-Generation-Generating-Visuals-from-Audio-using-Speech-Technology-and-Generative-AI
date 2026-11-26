@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0016_367179_blues.00051.wav",
+  "model": "Whisper base",
+  "transcription": "With many variations, suggested by the nature of his building materials, diversity of climate and a different mode of social life, Governor Bellingham had planned his new habitation after the residences of gentlemen of Ferris State in his native land.",
+  "combined_file": "1221-135767-0016_367179_blues.00051.wav",
+  "condition": "evaluation",
+  "reference": "WITH MANY VARIATIONS SUGGESTED BY THE NATURE OF HIS BUILDING MATERIALS DIVERSITY OF CLIMATE AND A DIFFERENT MODE OF SOCIAL LIFE GOVERNOR BELLINGHAM HAD PLANNED HIS NEW HABITATION AFTER THE RESIDENCES OF GENTLEMEN OF FAIR ESTATE IN HIS NATIVE LAND",
+  "wer": 0.05,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 40,
+  "utterance_id": "1221-135767-0016",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

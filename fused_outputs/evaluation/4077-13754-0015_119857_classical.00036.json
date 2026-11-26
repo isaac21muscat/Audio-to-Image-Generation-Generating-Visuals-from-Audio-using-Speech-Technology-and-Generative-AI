@@ -1,0 +1,71 @@
+{
+  "source_file": "4077-13754-0015_119857_classical.00036.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "then the church was disincorporated and its property was both real and personal confiscated and eschied into the government of the United States. And although the personal property was soon restored, real estate of great value long-lying the hands of the courts receiver and the Mormon church had to pay the national government high rental on its own property.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Fly, housefly",
+      "Insect",
+      "Mosquito",
+      "Bee, wasp, etc.",
+      "Animal"
+    ],
+    "detections": [
+      {
+        "label": "Fly, housefly",
+        "score": 0.6987
+      },
+      {
+        "label": "Insect",
+        "score": 0.6986
+      },
+      {
+        "label": "Mosquito",
+        "score": 0.3773
+      },
+      {
+        "label": "Bee, wasp, etc.",
+        "score": 0.3652
+      },
+      {
+        "label": "Animal",
+        "score": 0.1058
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.47148064772288006,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.470488578081131,
+    "entropy": 2.199666075989385,
+    "all_scores": {
+      "hiphop": 0.470488578081131,
+      "reggae": 0.2451280653476715,
+      "blues": 0.10667794942855835,
+      "disco": 0.05472399294376373,
+      "country": 0.05245440453290939,
+      "rock": 0.04196097329258919,
+      "metal": 0.009701273404061794,
+      "pop": 0.007716482505202293,
+      "jazz": 0.007189346477389336,
+      "classical": 0.00395884970203042
+    }
+  }
+}

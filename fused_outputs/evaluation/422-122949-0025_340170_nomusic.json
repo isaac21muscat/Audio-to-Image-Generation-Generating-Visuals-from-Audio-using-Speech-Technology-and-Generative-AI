@@ -1,0 +1,50 @@
+{
+  "source_file": "422-122949-0025_340170_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Profound suffering makes noble, it separates. One of the most refined forms of disguise was epicurism, along with a certain ostentatious boldness of taste, which takes suffering lightly and puts itself on the defensive against all that is sorrowful and profound.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Car",
+      "Vehicle",
+      "Car passing by"
+    ],
+    "detections": [
+      {
+        "label": "Car",
+        "score": 0.3669
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.3308
+      },
+      {
+        "label": "Car passing by",
+        "score": 0.1613
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.010574794529626766,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

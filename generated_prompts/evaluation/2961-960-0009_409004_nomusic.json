@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-960-0009_409004_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ancient library with worn stone walls and dusty tomes, features a lone figure, a scholar, seated at a wooden desk, surrounded by scrolls and quills, with a faint, forgotten cityscape visible through a nearby window.",
+  "word_count": 38,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

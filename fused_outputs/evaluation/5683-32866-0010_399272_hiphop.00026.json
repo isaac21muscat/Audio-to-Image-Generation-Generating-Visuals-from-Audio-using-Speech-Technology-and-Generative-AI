@@ -1,0 +1,56 @@
+{
+  "source_file": "5683-32866-0010_399272_hiphop.00026.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Well, you know, Rady, women like wicked fellows. It is contrast, I suppose, but they do. And I'm sure from what Graften has said to me, I know him intimately that Dorcas likes him, and I can't conceive why they are not married.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Sheep",
+      "Bleat"
+    ],
+    "detections": [
+      {
+        "label": "Sheep",
+        "score": 0.1278
+      },
+      {
+        "label": "Bleat",
+        "score": 0.1251
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4041052460670471,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8542020320892334,
+    "entropy": 0.8927720013507059,
+    "all_scores": {
+      "hiphop": 0.8542020320892334,
+      "reggae": 0.08348830789327621,
+      "disco": 0.02809441089630127,
+      "jazz": 0.00985776912420988,
+      "blues": 0.00790230743587017,
+      "pop": 0.004787502810359001,
+      "metal": 0.004516026936471462,
+      "rock": 0.0035021507646888494,
+      "country": 0.00202021817676723,
+      "classical": 0.0016292619984596968
+    }
+  }
+}

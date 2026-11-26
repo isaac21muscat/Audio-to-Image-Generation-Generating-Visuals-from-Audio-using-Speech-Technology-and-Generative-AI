@@ -1,0 +1,61 @@
+{
+  "source_file": "2094-142345-0009_153231_rock.00078.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "For the great barn doors are thrown wide open and men are busy there mending the harness under the superintendents of Mr. Gobey the would-ah otherwise Sadler who entertains them with the latest trestle ston gossip",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Thunk",
+      "Door",
+      "Slam"
+    ],
+    "detections": [
+      {
+        "label": "Thunk",
+        "score": 0.5156
+      },
+      {
+        "label": "Door",
+        "score": 0.3796
+      },
+      {
+        "label": "Slam",
+        "score": 0.1113
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4721340239048004,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.4019259214401245,
+    "entropy": 2.1062884789503316,
+    "all_scores": {
+      "blues": 0.4019259214401245,
+      "reggae": 0.36600369215011597,
+      "country": 0.0674988329410553,
+      "hiphop": 0.059101760387420654,
+      "rock": 0.05571741610765457,
+      "disco": 0.02318047359585762,
+      "jazz": 0.013739603571593761,
+      "pop": 0.005280977115035057,
+      "metal": 0.0047467732802033424,
+      "classical": 0.002804555930197239
+    }
+  }
+}

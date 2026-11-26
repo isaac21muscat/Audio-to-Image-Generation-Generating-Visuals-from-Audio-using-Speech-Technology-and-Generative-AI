@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153947-0006_243654_country.00085.wav",
+  "model": "Whisper base",
+  "transcription": "But this had an effect in which I have little reason to complain, where I was allowed almost to call them lifelong self-dosevers to their faces. And they said it was quite true, but that it did not matter.",
+  "combined_file": "2412-153947-0006_243654_country.00085.wav",
+  "condition": "evaluation",
+  "reference": "BUT THIS HAD AN EFFECT OF WHICH I HAVE LITTLE REASON TO COMPLAIN FOR I WAS ALLOWED ALMOST TO CALL THEM LIFE LONG SELF DECEIVERS TO THEIR FACES AND THEY SAID IT WAS QUITE TRUE BUT THAT IT DID NOT MATTER",
+  "wer": 0.12195121951219512,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 41,
+  "utterance_id": "2412-153947-0006",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

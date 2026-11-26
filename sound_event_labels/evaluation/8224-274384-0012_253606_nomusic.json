@@ -1,0 +1,38 @@
+{
+  "source_file": "8224-274384-0012_253606_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2271
+    },
+    {
+      "label": "Jackhammer",
+      "score": 0.1326
+    },
+    {
+      "label": "Engine",
+      "score": 0.1274
+    },
+    {
+      "label": "Helicopter",
+      "score": 0.1175
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Jackhammer",
+    "Engine",
+    "Helicopter"
+  ],
+  "reference": [
+    "Boat, Water vehicle",
+    "Chatter",
+    "Engine",
+    "Ocean",
+    "Vehicle",
+    "Water"
+  ]
+}

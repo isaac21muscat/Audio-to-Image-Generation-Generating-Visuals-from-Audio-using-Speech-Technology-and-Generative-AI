@@ -1,0 +1,14 @@
+{
+  "source_file": "8455-210777-0057_336772_blues.00045.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit kitchen with a sizzling frying pan on the stovetop, a plate of food nearby, and a person sitting at a table, reading a book with a passage about British constitutional history.",
+  "word_count": 34,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

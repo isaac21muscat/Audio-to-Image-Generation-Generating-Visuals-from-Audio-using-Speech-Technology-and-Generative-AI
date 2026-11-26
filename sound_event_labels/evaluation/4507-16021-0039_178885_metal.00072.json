@@ -1,0 +1,12 @@
+{
+  "source_file": "4507-16021-0039_178885_metal.00072.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Door",
+    "Slam"
+  ]
+}

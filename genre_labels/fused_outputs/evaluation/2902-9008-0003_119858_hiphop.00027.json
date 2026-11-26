@@ -1,0 +1,55 @@
+{
+  "source_file": "2902-9008-0003_119858_hiphop.00027.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "She has lifted her eyes off her manuscript. She is looking out with kindling countenance over the gardens of the museum. The ripe, curling Greek lips, such as we never see now, even among her own wives and sisters, open.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Keys jangling",
+        "score": 0.3837
+      },
+      {
+        "label": "Coin (dropping)",
+        "score": 0.1916
+      }
+    ],
+    "keywords": [
+      "Keys jangling",
+      "Coin (dropping)"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.45216896136601764,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8715633153915405,
+    "entropy": 0.818400853657121,
+    "all_scores": {
+      "hiphop": 0.8715633153915405,
+      "reggae": 0.0746464729309082,
+      "blues": 0.01666678674519062,
+      "disco": 0.015017392113804817,
+      "jazz": 0.005418667569756508,
+      "metal": 0.004931795876473188,
+      "rock": 0.003938055597245693,
+      "country": 0.0036264315713196993,
+      "pop": 0.002397290663793683,
+      "classical": 0.0017939318204298615
+    }
+  }
+}

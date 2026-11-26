@@ -1,0 +1,20 @@
+{
+  "source_file": "6345-93306-0023_425208_metal.00053.wav",
+  "model": "Whisper base",
+  "transcription": "The lady in the guitar certainly passed the night at Hillview Villa, but when his mother very angry and very frightened came up with him at about noon the house looked just as usual and no one was there but the char woman.",
+  "combined_file": "6345-93306-0023_425208_metal.00053.wav",
+  "condition": "evaluation",
+  "reference": "THE LADY AND THE GUITAR CERTAINLY PASSED THE NIGHT AT HILL VIEW VILLA BUT WHEN HIS MOTHER VERY ANGRY AND VERY FRIGHTENED CAME UP WITH HIM AT ABOUT NOON THE HOUSE LOOKED JUST AS USUAL AND NO ONE WAS THERE BUT THE CHARWOMAN",
+  "wer": 0.11627906976744186,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 39,
+  "reference_words": 43,
+  "utterance_id": "6345-93306-0023",
+  "speaker_id": "6345",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

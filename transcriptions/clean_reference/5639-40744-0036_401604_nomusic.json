@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0036.flac",
+  "model": "Whisper base",
+  "transcription": "His mother had left her to him as being her distant protector, but when she saw that he too was insensible, she was near making a third and would have done so, had he not come to himself.",
+  "combined_file": "5639-40744-0036_401604_nomusic.wav",
+  "condition": "clean",
+  "reference": "HIS MOTHER HAD LEFT HER TO HIM AS BEING HER DESTINED PROTECTOR BUT WHEN SHE SAW THAT HE TOO WAS INSENSIBLE SHE WAS NEAR MAKING A THIRD AND WOULD HAVE DONE SO HAD HE NOT COME TO HIMSELF",
+  "wer": 0.02631578947368421,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 38,
+  "utterance_id": "5639-40744-0036",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

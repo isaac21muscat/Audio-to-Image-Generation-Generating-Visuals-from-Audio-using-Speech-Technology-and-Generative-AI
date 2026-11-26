@@ -1,0 +1,14 @@
+{
+  "source_file": "8842-304647-0006_365568_rock.00076.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dark, misty forest with twisted trees and a winding path, where a powerful beast, resembling a mix of a bear and a child, stands chained, its confused and terrified face illuminated by a faint, flickering light.",
+  "word_count": 37,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

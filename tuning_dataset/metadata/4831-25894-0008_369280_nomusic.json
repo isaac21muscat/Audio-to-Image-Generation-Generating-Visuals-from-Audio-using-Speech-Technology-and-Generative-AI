@@ -1,0 +1,38 @@
+{
+  "combined_file": "4831-25894-0008_369280_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "4831-25894-0008.flac",
+    "ground_truth_transcription": "WHEN SHE HAD TOLD HER PLAN PETER BENARI SHOOK HIS HEAD AND THOUGHT IT WOULD NEVER DO BUT TESSA BEGGED SO HARD HE CONSENTED AT LAST THAT SHE SHOULD TRY IT FOR ONE WEEK AND SENT HER TO BED THE HAPPIEST LITTLE GIRL IN NEW YORK"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "369280.wav",
+    "ground_truth_labels": [
+      "Writing",
+      "Domestic_sounds_and_home_sounds"
+    ],
+    "ground_truth_mids": [
+      "/m/081rb",
+      "/t/dd00071"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 12.48,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 21.682,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": -6.447
+  }
+}

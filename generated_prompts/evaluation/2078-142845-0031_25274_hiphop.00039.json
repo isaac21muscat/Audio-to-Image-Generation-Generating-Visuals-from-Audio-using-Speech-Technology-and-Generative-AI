@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0031_25274_hiphop.00039.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dense crowd gathers in a dimly lit, urban alleyway, with a slice of toasted bread lying on the ground amidst the chaos.",
+  "word_count": 23,
+  "clip_tokens": 30,
+  "fits_clip_limit": true
+}

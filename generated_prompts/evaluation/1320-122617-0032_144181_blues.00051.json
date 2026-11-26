@@ -1,0 +1,14 @@
+{
+  "source_file": "1320-122617-0032_144181_blues.00051.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A wise old man stands in a vast, open landscape, his voice booming as he shouts out a warning to unseen companions, a distant blues melody drifting through the air, with a rugged, windswept tree looming in the background.",
+  "word_count": 39,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

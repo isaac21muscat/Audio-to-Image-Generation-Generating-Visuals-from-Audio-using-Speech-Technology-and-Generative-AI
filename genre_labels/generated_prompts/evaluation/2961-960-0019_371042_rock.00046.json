@@ -1,0 +1,14 @@
+{
+  "source_file": "2961-960-0019_371042_rock.00046.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A philosopher stands in a rustic setting, surrounded by a pig and a distant landscape, with a faint rock concert in the background.",
+  "word_count": 23,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

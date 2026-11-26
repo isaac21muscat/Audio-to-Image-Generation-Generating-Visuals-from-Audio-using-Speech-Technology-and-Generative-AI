@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0044_411933_blues.00007.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a lone figure, likely a shepherd, standing amidst a flock of sheep, with a distant mountain range in the background. In the foreground, a person is cooking at a campfire, with a frying pan sizzling over the flames.",
+  "word_count": 42,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
+}

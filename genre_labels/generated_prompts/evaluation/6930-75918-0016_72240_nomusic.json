@@ -1,0 +1,14 @@
+{
+  "source_file": "6930-75918-0016_72240_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A man sits in a quiet, urban or manmade outdoor setting, with a car alarm blaring in the distance, a vehicle horn honking faintly, and a faint toot echoing through the air.",
+  "word_count": 32,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

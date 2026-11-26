@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134493-0002_164036_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "From the Norwegian graveyard, one looks out over a vast checkerboard, marked off in squares of wheat and corn, light and dark, dark and light.",
+  "combined_file": "237-134493-0002_164036_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "FROM THE NORWEGIAN GRAVEYARD ONE LOOKS OUT OVER A VAST CHECKER BOARD MARKED OFF IN SQUARES OF WHEAT AND CORN LIGHT AND DARK DARK AND LIGHT",
+  "wer": 0.07692307692307693,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 26,
+  "utterance_id": "237-134493-0002",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

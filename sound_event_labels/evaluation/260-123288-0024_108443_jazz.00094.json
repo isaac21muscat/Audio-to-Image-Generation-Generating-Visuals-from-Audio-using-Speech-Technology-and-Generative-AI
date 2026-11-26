@@ -1,0 +1,33 @@
+{
+  "source_file": "260-123288-0024_108443_jazz.00094.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Roar",
+      "score": 0.3581
+    },
+    {
+      "label": "Animal",
+      "score": 0.2874
+    },
+    {
+      "label": "Grunt",
+      "score": 0.163
+    },
+    {
+      "label": "Pig",
+      "score": 0.1532
+    }
+  ],
+  "keywords": [
+    "Roar",
+    "Animal",
+    "Grunt",
+    "Pig"
+  ],
+  "reference": [
+    "Scissors"
+  ]
+}

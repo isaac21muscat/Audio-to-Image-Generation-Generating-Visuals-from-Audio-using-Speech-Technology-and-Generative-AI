@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0001_118995_hiphop.00067.wav",
+  "model": "Whisper base",
+  "transcription": "Secure as he thought, and the careful administration of justice in that city, and the character of its well-disposed inhabitants. The good Hidalgo was far from thinking that any disaster could befall this family.",
+  "combined_file": "5639-40744-0001_118995_hiphop.00067.wav",
+  "condition": "evaluation",
+  "reference": "SECURE AS HE THOUGHT IN THE CAREFUL ADMINISTRATION OF JUSTICE IN THAT CITY AND THE CHARACTER OF ITS WELL DISPOSED INHABITANTS THE GOOD HIDALGO WAS FAR FROM THINKING THAT ANY DISASTER COULD BEFAL HIS FAMILY",
+  "wer": 0.08571428571428572,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 35,
+  "utterance_id": "5639-40744-0001",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,61 @@
+{
+  "source_file": "3575-170457-0053_108677_disco.00024.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But Anne had begun to suffer just before the holidays, to Charlotte watch over her younger sisters with a jealous vigilance of some wild creature that changes her very nature if danger threatens her young.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Toilet flush",
+      "Water",
+      "Hair dryer"
+    ],
+    "detections": [
+      {
+        "label": "Toilet flush",
+        "score": 0.7072
+      },
+      {
+        "label": "Water",
+        "score": 0.2885
+      },
+      {
+        "label": "Hair dryer",
+        "score": 0.1037
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3932478229204814,
+    "music_detected": true,
+    "top_genre": "disco",
+    "raw_top_genre": "disco",
+    "confidence": 0.5882389545440674,
+    "entropy": 2.0505040309967564,
+    "all_scores": {
+      "disco": 0.5882389545440674,
+      "rock": 0.13225582242012024,
+      "reggae": 0.09134282171726227,
+      "hiphop": 0.0663127601146698,
+      "pop": 0.05247899889945984,
+      "metal": 0.021056195721030235,
+      "country": 0.018545495346188545,
+      "blues": 0.01695556938648224,
+      "jazz": 0.00846189633011818,
+      "classical": 0.004351584240794182
+    }
+  }
+}

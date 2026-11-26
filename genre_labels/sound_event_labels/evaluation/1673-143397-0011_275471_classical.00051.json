@@ -1,0 +1,19 @@
+{
+  "source_file": "1673-143397-0011_275471_classical.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Animal",
+      "score": 0.1816
+    }
+  ],
+  "keywords": [
+    "Animal"
+  ],
+  "reference": [
+    "Door",
+    "Squeak"
+  ]
+}

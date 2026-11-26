@@ -1,0 +1,43 @@
+{
+  "source_file": "2078-142845-0037_397917_blues.00055.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Mode, put the flour into a basin, mix the sugar well with it, make a hole in the center, and stir in the yeast and milk, which should be lukewarm. enough of the flower to make it the thickness of cream.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.6336970527966818,
+    "music_detected": true,
+    "top_genre": "blues",
+    "raw_top_genre": "blues",
+    "confidence": 0.5928109288215637,
+    "entropy": 1.988673468922884,
+    "all_scores": {
+      "blues": 0.5928109288215637,
+      "reggae": 0.13769331574440002,
+      "hiphop": 0.10108397156000137,
+      "country": 0.07146016508340836,
+      "rock": 0.04297211766242981,
+      "jazz": 0.01609487272799015,
+      "metal": 0.013785428367555141,
+      "disco": 0.012419487349689007,
+      "classical": 0.006547584664076567,
+      "pop": 0.00513193616643548
+    }
+  }
+}

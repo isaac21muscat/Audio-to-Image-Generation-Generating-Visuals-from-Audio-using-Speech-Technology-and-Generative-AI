@@ -1,0 +1,50 @@
+{
+  "source_file": "121-127105-0024_219004_hiphop.00025.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "poor darkness, before his death, when it was inside, committed to me the manuscript that reached him on the third of these days and that, on the same spot, with immense effect, he began to read to our hushed little circle, on the night of the fourth.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Crowd",
+        "score": 0.1076
+      }
+    ],
+    "keywords": [
+      "Crowd"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5350638826688131,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.7906840443611145,
+    "entropy": 1.127607904319334,
+    "all_scores": {
+      "hiphop": 0.7906840443611145,
+      "reggae": 0.094332255423069,
+      "disco": 0.08392425626516342,
+      "rock": 0.007102233357727528,
+      "metal": 0.005894537549465895,
+      "blues": 0.005425415933132172,
+      "pop": 0.004932666663080454,
+      "jazz": 0.003929734695702791,
+      "country": 0.0023404178209602833,
+      "classical": 0.0014343684306368232
+    }
+  }
+}

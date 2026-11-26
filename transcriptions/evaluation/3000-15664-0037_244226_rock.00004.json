@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0037_244226_rock.00004.wav",
+  "model": "Whisper base",
+  "transcription": "The visored green is the boulders beneath the water is very striking and colors the entire stream with the exception of the portions broken into foam.",
+  "combined_file": "3000-15664-0037_244226_rock.00004.wav",
+  "condition": "evaluation",
+  "reference": "THE VIVID GREEN OF THE BOULDERS BENEATH THE WATER IS VERY STRIKING AND COLORS THE ENTIRE STREAM WITH THE EXCEPTION OF THE PORTIONS BROKEN INTO FOAM",
+  "wer": 0.07692307692307693,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 26,
+  "utterance_id": "3000-15664-0037",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

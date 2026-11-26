@@ -1,0 +1,30 @@
+{
+  "source_file": "2902-9006-0002_76133_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Goose",
+      "score": 0.8839
+    },
+    {
+      "label": "Honk",
+      "score": 0.8708
+    },
+    {
+      "label": "Fowl",
+      "score": 0.7908
+    }
+  ],
+  "keywords": [
+    "Goose",
+    "Honk",
+    "Fowl"
+  ],
+  "reference": [
+    "Animal",
+    "Fowl",
+    "Livestock, farm animals, working animals"
+  ]
+}

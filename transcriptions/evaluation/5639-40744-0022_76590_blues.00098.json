@@ -1,0 +1,20 @@
+{
+  "source_file": "5639-40744-0022_76590_blues.00098.wav",
+  "model": "Whisper base",
+  "transcription": "Time rolled on. The hour of her delivery arrived. It took place in the Atmos Sea for some. Her mother taken up on her the office of Midwine, as she gave birth to a son. What are the most beautiful ever seen?",
+  "combined_file": "5639-40744-0022_76590_blues.00098.wav",
+  "condition": "evaluation",
+  "reference": "TIME ROLLED ON THE HOUR OF HER DELIVERY ARRIVED IT TOOK PLACE IN THE UTMOST SECRECY HER MOTHER TAKING UPON HER THE OFFICE OF MIDWIFE AND SHE GAVE BIRTH TO A SON ONE OF THE MOST BEAUTIFUL EVER SEEN",
+  "wer": 0.28205128205128205,
+  "substitutions": 8,
+  "deletions": 0,
+  "insertions": 3,
+  "hits": 31,
+  "reference_words": 39,
+  "utterance_id": "5639-40744-0022",
+  "speaker_id": "5639",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

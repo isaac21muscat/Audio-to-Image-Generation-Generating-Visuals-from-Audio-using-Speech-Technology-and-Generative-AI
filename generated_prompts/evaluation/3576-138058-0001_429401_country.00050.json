@@ -1,0 +1,14 @@
+{
+  "source_file": "3576-138058-0001_429401_country.00050.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, ornate room with a lone figure sitting at a table, surrounded by faint reflections of glasses clinking, with a disco ball spinning in the background, casting a kaleidoscope of colors across the space.",
+  "word_count": 36,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

@@ -1,0 +1,18 @@
+{
+  "asr_clean_corpus_wer": 0.046934696252814816,
+  "asr_clean_mean_wer": 0.047545448267348626,
+  "asr_clean_files": 1000,
+  "sound_events_clean_micro_f1": 0.416382252559727,
+  "sound_events_clean_micro_precision": 0.4306949089557785,
+  "sound_events_clean_micro_recall": 0.402990264255911,
+  "sound_events_clean_ancestor_expanded_micro_f1": 0.4877036090705845,
+  "sound_events_clean_leaf_only_micro_f1": 0.3066914498141264,
+  "genre_backend": "distilhubert",
+  "genre_clips": 800,
+  "genre_clean_recordings": 100,
+  "genre_clean_accuracy": 0.83,
+  "genre_clean_accuracy_clip_weighted": 0.83,
+  "genre_mixed_accuracy_no_gate": 0.31125,
+  "genre_mixed_coverage_no_gate": 0.82,
+  "genre_mixed_accuracy_accepted_no_gate": 0.33384146341463417
+}

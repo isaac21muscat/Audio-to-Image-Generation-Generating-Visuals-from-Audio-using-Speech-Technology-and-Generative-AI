@@ -1,0 +1,23 @@
+{
+  "source_file": "3729-6852-0007_209864_metal.00006.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Yell",
+      "score": 0.2038
+    }
+  ],
+  "keywords": [
+    "Yell"
+  ],
+  "reference": [
+    "Car",
+    "Engine",
+    "Engine starting",
+    "Idling",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

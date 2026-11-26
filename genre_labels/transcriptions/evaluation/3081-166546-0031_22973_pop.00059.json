@@ -1,0 +1,20 @@
+{
+  "source_file": "3081-166546-0031_22973_pop.00059.wav",
+  "model": "Whisper base",
+  "transcription": "This is very good of you. He began glancing down at the age to detect his bundle of plates and gently pushing a chair towards him.",
+  "combined_file": "3081-166546-0031_22973_pop.00059.wav",
+  "condition": "evaluation",
+  "reference": "THIS IS VERY GOOD OF YOU HE BEGAN GLANCING DOWN AT THE AGED DETECTIVE'S BUNDLED UP LEGS AND GENTLY PUSHING A CHAIR TOWARDS HIM",
+  "wer": 0.28,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 19,
+  "reference_words": 25,
+  "utterance_id": "3081-166546-0031",
+  "speaker_id": "3081",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

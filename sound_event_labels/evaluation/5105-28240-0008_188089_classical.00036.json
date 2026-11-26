@@ -1,0 +1,26 @@
+{
+  "source_file": "5105-28240-0008_188089_classical.00036.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.1417
+    }
+  ],
+  "keywords": [
+    "Vehicle"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Engine",
+    "Motor vehicle (road)",
+    "Motorcycle",
+    "Vehicle",
+    "Wild animals"
+  ]
+}

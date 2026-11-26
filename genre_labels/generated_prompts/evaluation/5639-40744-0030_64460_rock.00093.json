@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0030_64460_rock.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, medieval-style courtyard with a woman, Leokaria, at its center, surrounded by men, with a cross in the background, amidst a chaotic scene of gunfire and artillery fire, with a distant landscape of rolling hills.",
+  "word_count": 37,
+  "clip_tokens": 53,
+  "fits_clip_limit": true
+}

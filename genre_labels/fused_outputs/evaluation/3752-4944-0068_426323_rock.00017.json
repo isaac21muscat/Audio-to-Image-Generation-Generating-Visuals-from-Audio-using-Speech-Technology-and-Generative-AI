@@ -1,0 +1,75 @@
+{
+  "source_file": "3752-4944-0068_426323_rock.00017.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "that at all times debasing. At this particular time it was infamous that a vice unworthy of any man was doubly sinful in a man of education and a minister of God in vain.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Ratchet, pawl",
+        "score": 0.5679
+      },
+      {
+        "label": "Mechanisms",
+        "score": 0.4163
+      },
+      {
+        "label": "Gears",
+        "score": 0.2247
+      },
+      {
+        "label": "Water",
+        "score": 0.1215
+      },
+      {
+        "label": "Bicycle",
+        "score": 0.1109
+      },
+      {
+        "label": "Tools",
+        "score": 0.1044
+      }
+    ],
+    "keywords": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears",
+      "Water",
+      "Bicycle",
+      "Tools"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.3716481228669484,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6272968053817749,
+    "entropy": 1.7151145127430647,
+    "all_scores": {
+      "metal": 0.6272968053817749,
+      "hiphop": 0.23116327822208405,
+      "rock": 0.03310694172978401,
+      "disco": 0.023387471213936806,
+      "blues": 0.023012863472104073,
+      "classical": 0.018653374165296555,
+      "country": 0.012650220654904842,
+      "pop": 0.010736905969679356,
+      "reggae": 0.010662544518709183,
+      "jazz": 0.009329613298177719
+    }
+  }
+}

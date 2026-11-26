@@ -1,0 +1,43 @@
+{
+  "source_file": "5338-24640-0005_272380_hiphop.00008.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He certainly possesses talents beyond the root sphere in which he moves. And being neither destitute of ambition nor encumbered with screw pulls, he will probably attempt by every means to distinguish himself during the period of these unhappy commotions.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [],
+    "keywords": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4145469864209493,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.8959811925888062,
+    "entropy": 0.7188343275380209,
+    "all_scores": {
+      "hiphop": 0.8959811925888062,
+      "reggae": 0.05358223244547844,
+      "disco": 0.018407681956887245,
+      "blues": 0.007927595637738705,
+      "jazz": 0.006381932646036148,
+      "metal": 0.005837114527821541,
+      "rock": 0.0036978016141802073,
+      "pop": 0.0033811877947300673,
+      "country": 0.0027333437465131283,
+      "classical": 0.002069783164188266
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "source_file": "2035-152373-0005_250382_hiphop.00025.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [],
+  "keywords": [],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Chirp, tweet",
+    "Sneeze",
+    "Wild animals"
+  ]
+}

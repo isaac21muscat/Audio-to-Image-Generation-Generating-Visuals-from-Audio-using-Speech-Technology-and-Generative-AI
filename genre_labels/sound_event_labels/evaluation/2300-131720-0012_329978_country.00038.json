@@ -1,0 +1,30 @@
+{
+  "source_file": "2300-131720-0012_329978_country.00038.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Thunder",
+      "score": 0.2674
+    },
+    {
+      "label": "Thunderstorm",
+      "score": 0.1733
+    }
+  ],
+  "keywords": [
+    "Thunder",
+    "Thunderstorm"
+  ],
+  "reference": [
+    "Alarm",
+    "Car",
+    "Motor vehicle (road)",
+    "Rain",
+    "Thunder",
+    "Thunderstorm",
+    "Vehicle",
+    "Water"
+  ]
+}

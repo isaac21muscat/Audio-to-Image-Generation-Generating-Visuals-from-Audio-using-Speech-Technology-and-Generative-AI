@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0020.flac",
+  "model": "Whisper base",
+  "transcription": "Under the tuition of the Abbott Serapian, he applied himself to ecclesiastical studies with such indefatigable order that in the course of one sleepless night he has perused the four gospels, the Catholic epistles, and the epistles of the Romans.",
+  "combined_file": "1673-143396-0020_359154_disco.00046.wav",
+  "condition": "clean",
+  "reference": "UNDER THE TUITION OF THE ABBOT SERAPION HE APPLIED HIMSELF TO ECCLESIASTICAL STUDIES WITH SUCH INDEFATIGABLE ARDOR THAT IN THE COURSE OF ONE SLEEPLESS NIGHT HE HAS PERUSED THE FOUR GOSPELS THE CATHOLIC EPISTLES AND THE EPISTLE TO THE ROMANS",
+  "wer": 0.125,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 40,
+  "utterance_id": "1673-143396-0020",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

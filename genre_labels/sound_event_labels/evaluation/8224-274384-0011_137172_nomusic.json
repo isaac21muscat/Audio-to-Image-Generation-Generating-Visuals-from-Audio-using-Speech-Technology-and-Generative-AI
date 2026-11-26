@@ -1,0 +1,28 @@
+{
+  "source_file": "8224-274384-0011_137172_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Mechanisms",
+      "score": 0.2975
+    },
+    {
+      "label": "Ratchet, pawl",
+      "score": 0.2701
+    },
+    {
+      "label": "Gears",
+      "score": 0.1059
+    }
+  ],
+  "keywords": [
+    "Mechanisms",
+    "Ratchet, pawl",
+    "Gears"
+  ],
+  "reference": [
+    "Walk, footsteps"
+  ]
+}

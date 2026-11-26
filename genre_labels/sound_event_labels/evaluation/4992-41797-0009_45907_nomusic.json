@@ -1,0 +1,30 @@
+{
+  "source_file": "4992-41797-0009_45907_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Fowl",
+      "score": 0.4889
+    },
+    {
+      "label": "Goose",
+      "score": 0.4011
+    },
+    {
+      "label": "Honk",
+      "score": 0.3953
+    }
+  ],
+  "keywords": [
+    "Fowl",
+    "Goose",
+    "Honk"
+  ],
+  "reference": [
+    "Crowd",
+    "Laughter",
+    "Shout"
+  ]
+}

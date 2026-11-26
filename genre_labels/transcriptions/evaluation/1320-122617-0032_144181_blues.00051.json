@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122617-0032_144181_blues.00051.wav",
+  "model": "Whisper base",
+  "transcription": "Keep silent as long as may be, and it would be wise when you do speak to break out suddenly in one of your shoutings Which will serve to remind the Indians that you are not altogether as responsible as men should be",
+  "combined_file": "1320-122617-0032_144181_blues.00051.wav",
+  "condition": "evaluation",
+  "reference": "KEEP SILENT AS LONG AS MAY BE AND IT WOULD BE WISE WHEN YOU DO SPEAK TO BREAK OUT SUDDENLY IN ONE OF YOUR SHOUTINGS WHICH WILL SERVE TO REMIND THE INDIANS THAT YOU ARE NOT ALTOGETHER AS RESPONSIBLE AS MEN SHOULD BE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 43,
+  "utterance_id": "1320-122617-0032",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

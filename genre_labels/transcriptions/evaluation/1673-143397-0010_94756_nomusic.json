@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143397-0010_94756_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The vanity of Palestine was flattered by the appeal, and the partial version of a monk decided the faith of the Pope, who with his Latin clergy was ignorant of the language, the arts, and the theology of the Greeks.",
+  "combined_file": "1673-143397-0010_94756_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE VANITY OF CELESTINE WAS FLATTERED BY THE APPEAL AND THE PARTIAL VERSION OF A MONK DECIDED THE FAITH OF THE POPE WHO WITH HIS LATIN CLERGY WAS IGNORANT OF THE LANGUAGE THE ARTS AND THE THEOLOGY OF THE GREEKS",
+  "wer": 0.025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 40,
+  "utterance_id": "1673-143397-0010",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

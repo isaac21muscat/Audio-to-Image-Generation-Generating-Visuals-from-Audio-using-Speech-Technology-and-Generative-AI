@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0032.flac",
+  "model": "Whisper base",
+  "transcription": "The Free State Hotel, a stone building, in dimensions 50 by 70 feet, three stories high and handsomely furnished, previously occupied only for lodging rooms, on that day for the first time opened its table accommodations to the public and provided a free dinner in honor of the occasion.",
+  "combined_file": "7729-102255-0032_69296_classical.00027.wav",
+  "condition": "clean",
+  "reference": "THE FREE STATE HOTEL A STONE BUILDING IN DIMENSIONS FIFTY BY SEVENTY FEET THREE STORIES HIGH AND HANDSOMELY FURNISHED PREVIOUSLY OCCUPIED ONLY FOR LODGING ROOMS ON THAT DAY FOR THE FIRST TIME OPENED ITS TABLE ACCOMMODATIONS TO THE PUBLIC AND PROVIDED A FREE DINNER IN HONOR OF THE OCCASION",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 49,
+  "reference_words": 49,
+  "utterance_id": "7729-102255-0032",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

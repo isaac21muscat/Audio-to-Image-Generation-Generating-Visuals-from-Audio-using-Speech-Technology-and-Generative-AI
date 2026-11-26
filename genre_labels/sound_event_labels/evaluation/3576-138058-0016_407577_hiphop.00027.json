@@ -1,0 +1,29 @@
+{
+  "source_file": "3576-138058-0016_407577_hiphop.00027.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Run",
+      "score": 0.1516
+    },
+    {
+      "label": "Skateboard",
+      "score": 0.1081
+    }
+  ],
+  "keywords": [
+    "Run",
+    "Skateboard"
+  ],
+  "reference": [
+    "Animal",
+    "Bird",
+    "Bird vocalization, bird call, bird song",
+    "Breathing",
+    "Chirp, tweet",
+    "Run",
+    "Wild animals"
+  ]
+}

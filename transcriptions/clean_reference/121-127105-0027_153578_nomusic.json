@@ -1,0 +1,20 @@
+{
+  "source_file": "121-127105-0027.flac",
+  "model": "Whisper base",
+  "transcription": "He had for his own town residents a big house filled with the spoils of travel and the trophies of the chase, but it was to his country home, an old family place in Essex that he wished to immediately to proceed.",
+  "combined_file": "121-127105-0027_153578_nomusic.wav",
+  "condition": "clean",
+  "reference": "HE HAD FOR HIS OWN TOWN RESIDENCE A BIG HOUSE FILLED WITH THE SPOILS OF TRAVEL AND THE TROPHIES OF THE CHASE BUT IT WAS TO HIS COUNTRY HOME AN OLD FAMILY PLACE IN ESSEX THAT HE WISHED HER IMMEDIATELY TO PROCEED",
+  "wer": 0.047619047619047616,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 42,
+  "utterance_id": "121-127105-0027",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

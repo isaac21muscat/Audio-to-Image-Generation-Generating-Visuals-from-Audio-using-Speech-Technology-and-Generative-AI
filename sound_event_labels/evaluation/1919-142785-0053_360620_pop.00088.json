@@ -1,0 +1,28 @@
+{
+  "source_file": "1919-142785-0053_360620_pop.00088.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Run",
+      "score": 0.4935
+    },
+    {
+      "label": "Outside, urban or manmade",
+      "score": 0.2653
+    }
+  ],
+  "keywords": [
+    "Run",
+    "Outside, urban or manmade"
+  ],
+  "reference": [
+    "Applause",
+    "Chatter",
+    "Cheering",
+    "Clapping",
+    "Crowd",
+    "Hands"
+  ]
+}

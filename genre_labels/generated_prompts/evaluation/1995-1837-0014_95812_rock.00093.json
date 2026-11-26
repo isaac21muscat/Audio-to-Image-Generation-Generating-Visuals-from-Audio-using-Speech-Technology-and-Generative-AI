@@ -1,0 +1,14 @@
+{
+  "source_file": "1995-1837-0014_95812_rock.00093.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A figure stands on a rocky island, illuminated by a brilliant sheet of sunlight, with a lush, olive green landscape stretching out beneath.",
+  "word_count": 23,
+  "clip_tokens": 29,
+  "fits_clip_limit": true
+}

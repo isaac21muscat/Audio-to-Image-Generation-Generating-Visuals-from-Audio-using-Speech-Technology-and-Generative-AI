@@ -1,0 +1,14 @@
+{
+  "source_file": "4446-2273-0010_204947_rock.00005.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A table with a delicate omelet, artichokes, and two small ducklings, set amidst a rustic workshop scene featuring a rubbing block, a piece of wood, a filing cabinet, a sanding block, and a saw.",
+  "word_count": 34,
+  "clip_tokens": 48,
+  "fits_clip_limit": true
+}

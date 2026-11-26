@@ -1,0 +1,14 @@
+{
+  "source_file": "4077-13751-0009_44597_jazz.00058.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "In a quaint, lakeside town, a serene blues scene unfolds: a historic church stands amidst lush greenery, with a tranquil lake in the background, and a lone figure sits on a bench, surrounded by the soothing atmosphere of a warm summer day.",
+  "word_count": 42,
+  "clip_tokens": 52,
+  "fits_clip_limit": true
+}

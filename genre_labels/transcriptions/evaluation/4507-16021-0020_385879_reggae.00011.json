@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0020_385879_reggae.00011.wav",
+  "model": "Whisper base",
+  "transcription": "We may be stopped. The fact may be put to us in general terms, which is one way of attenuating it. We may be told that all trades, professions, it may be added, all the accidents of the social hierarchy and all forms of intelligence have their own slight.",
+  "combined_file": "4507-16021-0020_385879_reggae.00011.wav",
+  "condition": "evaluation",
+  "reference": "WE MAY BE STOPPED THE FACT MAY BE PUT TO US IN GENERAL TERMS WHICH IS ONE WAY OF ATTENUATING IT WE MAY BE TOLD THAT ALL TRADES PROFESSIONS IT MAY BE ADDED ALL THE ACCIDENTS OF THE SOCIAL HIERARCHY AND ALL FORMS OF INTELLIGENCE HAVE THEIR OWN SLANG",
+  "wer": 0.02040816326530612,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 48,
+  "reference_words": 49,
+  "utterance_id": "4507-16021-0020",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,112 @@
+{
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "MIT/ast-finetuned-audioset-10-10-0.4593 (AudioSet genre classes)",
+  "genre_backend": "ast",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "music_gate": {
+    "accuracy": 0.991,
+    "precision": 0.9888751545117429,
+    "recall": 1.0,
+    "f1": 0.9944064636420137,
+    "tp": 800,
+    "fp": 9,
+    "fn": 0,
+    "tn": 191,
+    "n": 1000
+  },
+  "genre_classification": {
+    "music_clips_with_genre": 800,
+    "accepted": 416,
+    "uncertain": 384,
+    "gated_out": 0,
+    "coverage": 0.52,
+    "accuracy": 0.7283653846153846,
+    "macro_f1": 0.5956022294405641,
+    "per_class": {
+      "blues": {
+        "precision": 0.75,
+        "recall": 0.10344827586206896,
+        "f1": 0.18181818181818182,
+        "tp": 3,
+        "fp": 1,
+        "fn": 26
+      },
+      "classical": {
+        "precision": 0.9577464788732394,
+        "recall": 0.9855072463768116,
+        "f1": 0.9714285714285714,
+        "tp": 68,
+        "fp": 3,
+        "fn": 1
+      },
+      "country": {
+        "precision": 0.4411764705882353,
+        "recall": 1.0,
+        "f1": 0.6122448979591837,
+        "tp": 30,
+        "fp": 38,
+        "fn": 0
+      },
+      "disco": {
+        "precision": 0.42857142857142855,
+        "recall": 0.3333333333333333,
+        "f1": 0.375,
+        "tp": 9,
+        "fp": 12,
+        "fn": 18
+      },
+      "hiphop": {
+        "precision": 0.8775510204081632,
+        "recall": 0.9347826086956522,
+        "f1": 0.9052631578947369,
+        "tp": 43,
+        "fp": 6,
+        "fn": 3
+      },
+      "jazz": {
+        "precision": 0.9142857142857143,
+        "recall": 0.9411764705882353,
+        "f1": 0.9275362318840579,
+        "tp": 64,
+        "fp": 6,
+        "fn": 4
+      },
+      "metal": {
+        "precision": 0.9491525423728814,
+        "recall": 0.835820895522388,
+        "f1": 0.888888888888889,
+        "tp": 56,
+        "fp": 3,
+        "fn": 11
+      },
+      "pop": {
+        "precision": 0.1388888888888889,
+        "recall": 0.22727272727272727,
+        "f1": 0.1724137931034483,
+        "tp": 5,
+        "fp": 31,
+        "fn": 17
+      },
+      "reggae": {
+        "precision": 0.9583333333333334,
+        "recall": 0.71875,
+        "f1": 0.8214285714285714,
+        "tp": 23,
+        "fp": 1,
+        "fn": 9
+      },
+      "rock": {
+        "precision": 0.14285714285714285,
+        "recall": 0.07692307692307693,
+        "f1": 0.1,
+        "tp": 2,
+        "fp": 12,
+        "fn": 24
+      }
+    }
+  }
+}

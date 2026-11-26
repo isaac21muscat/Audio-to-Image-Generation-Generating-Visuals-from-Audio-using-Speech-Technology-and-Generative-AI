@@ -1,0 +1,20 @@
+{
+  "source_file": "2086-149220-0000.flac",
+  "model": "Whisper base",
+  "transcription": "The enclosure had formerly been very extensive, but was now contracted within small compass, and hemmed about partly by high wooden fences, and partly by the outbuildings of houses that stood on another street.",
+  "combined_file": "2086-149220-0000_238016_jazz.00055.wav",
+  "condition": "clean",
+  "reference": "THE ENCLOSURE HAD FORMERLY BEEN VERY EXTENSIVE BUT WAS NOW CONTRACTED WITHIN SMALL COMPASS AND HEMMED ABOUT PARTLY BY HIGH WOODEN FENCES AND PARTLY BY THE OUTBUILDINGS OF HOUSES THAT STOOD ON ANOTHER STREET",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 34,
+  "utterance_id": "2086-149220-0000",
+  "speaker_id": "2086",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

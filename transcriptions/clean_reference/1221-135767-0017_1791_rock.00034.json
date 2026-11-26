@@ -1,0 +1,20 @@
+{
+  "source_file": "1221-135767-0017.flac",
+  "model": "Whisper base",
+  "transcription": "On the table, in token that the sentiment of old English hospitality had not been left behind, stood a large pewter tankard, at the bottom of which, had hester or pearl peeped into it, they might have seen the frothy remnant of a recent draft of ale.",
+  "combined_file": "1221-135767-0017_1791_rock.00034.wav",
+  "condition": "clean",
+  "reference": "ON THE TABLE IN TOKEN THAT THE SENTIMENT OF OLD ENGLISH HOSPITALITY HAD NOT BEEN LEFT BEHIND STOOD A LARGE PEWTER TANKARD AT THE BOTTOM OF WHICH HAD HESTER OR PEARL PEEPED INTO IT THEY MIGHT HAVE SEEN THE FROTHY REMNANT OF A RECENT DRAUGHT OF ALE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 47,
+  "utterance_id": "1221-135767-0017",
+  "speaker_id": "1221",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

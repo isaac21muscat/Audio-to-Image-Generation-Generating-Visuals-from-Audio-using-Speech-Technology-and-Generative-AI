@@ -1,0 +1,14 @@
+{
+  "source_file": "2412-153948-0006_170464_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A serene landscape with a distant train chugging along a railroad track, its whistle blowing in the distance. In the foreground, a shepherd stands amidst a flock of approximately 800 sheep, grazing peacefully.",
+  "word_count": 33,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

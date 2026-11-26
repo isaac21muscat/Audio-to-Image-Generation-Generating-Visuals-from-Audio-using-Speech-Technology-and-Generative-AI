@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-79740-0014.flac",
+  "model": "Whisper base",
+  "transcription": "And this method of treating the case was much more effectual in making them disposed to avoid committing a similar fault another time than any direct rebukes or expressions of this pleasure addressed personally to them would have been.",
+  "combined_file": "7021-79740-0014_318671_blues.00055.wav",
+  "condition": "clean",
+  "reference": "AND THIS METHOD OF TREATING THE CASE WAS MUCH MORE EFFECTUAL IN MAKING THEM DISPOSED TO AVOID COMMITTING A SIMILAR FAULT ANOTHER TIME THAN ANY DIRECT REBUKES OR EXPRESSIONS OF DISPLEASURE ADDRESSED PERSONALLY TO THEM WOULD HAVE BEEN",
+  "wer": 0.05263157894736842,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 37,
+  "reference_words": 38,
+  "utterance_id": "7021-79740-0014",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

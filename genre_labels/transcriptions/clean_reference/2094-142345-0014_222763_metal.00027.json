@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0014.flac",
+  "model": "Whisper base",
+  "transcription": "The fact that it was churning day was another reason why it was inconvenient to have the widows, and why consequently Mrs. Poiser should scold Molly the housemaid with unusual severity.",
+  "combined_file": "2094-142345-0014_222763_metal.00027.wav",
+  "condition": "clean",
+  "reference": "THE FACT THAT IT WAS CHURNING DAY WAS ANOTHER REASON WHY IT WAS INCONVENIENT TO HAVE THE WHITTAWS AND WHY CONSEQUENTLY MISSUS POYSER SHOULD SCOLD MOLLY THE HOUSEMAID WITH UNUSUAL SEVERITY",
+  "wer": 0.06451612903225806,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "2094-142345-0014",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

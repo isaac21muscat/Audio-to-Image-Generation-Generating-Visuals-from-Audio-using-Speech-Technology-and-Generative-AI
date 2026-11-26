@@ -1,0 +1,54 @@
+{
+  "source_file": "8455-210777-0045_162817_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Then, the Republic of Britain, Nula, was to be declared as non-existent, and the British flag was to be exalted, and the British governor installed in the executive chambers.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Telephone bell ringing",
+        "score": 0.3019
+      },
+      {
+        "label": "Dial tone",
+        "score": 0.272
+      },
+      {
+        "label": "Telephone",
+        "score": 0.159
+      },
+      {
+        "label": "Inside, small room",
+        "score": 0.151
+      }
+    ],
+    "keywords": [
+      "Telephone bell ringing",
+      "Dial tone",
+      "Telephone",
+      "Inside, small room"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.023350751337905724,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

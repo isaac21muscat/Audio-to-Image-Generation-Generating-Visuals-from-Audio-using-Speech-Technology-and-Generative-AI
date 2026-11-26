@@ -1,0 +1,14 @@
+{
+  "source_file": "5639-40744-0019_198977_hiphop.00098.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A child stands in a room, holding a coin that has been dropped, as keys jingle in the background and a nearby object shatters. A hip hop music scene unfolds, with a DJ or artist in the background, surrounded by turntables and speakers.",
+  "word_count": 43,
+  "clip_tokens": 54,
+  "fits_clip_limit": true
+}

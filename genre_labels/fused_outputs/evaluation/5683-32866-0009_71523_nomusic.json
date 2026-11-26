@@ -1,0 +1,49 @@
+{
+  "source_file": "5683-32866-0009_71523_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I don't know and can't say how you find gentleman to find wickedness. Only as an obscure female, I speak according to my lights, and he has generally thought the wickedest man in this county.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Rain",
+        "score": 0.3083
+      },
+      {
+        "label": "Rain on surface",
+        "score": 0.2742
+      },
+      {
+        "label": "Raindrop",
+        "score": 0.162
+      }
+    ],
+    "keywords": [
+      "Rain",
+      "Rain on surface",
+      "Raindrop"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.004162769376610716,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

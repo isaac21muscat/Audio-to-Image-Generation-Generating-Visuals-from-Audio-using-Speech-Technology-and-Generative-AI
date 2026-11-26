@@ -1,0 +1,38 @@
+{
+  "combined_file": "6267-65525-0021_31987_nomusic.wav",
+  "contains_music": false,
+  "dialogue": {
+    "source_dataset": "LibriSpeech",
+    "source_subset": "dev-other",
+    "source_file": "6267-65525-0021.flac",
+    "ground_truth_transcription": "JOHN LINCOLN WROTE BREEZY ACCOUNTS OF RANCH LIFE AND ADVENTURES ON THE FAR WESTERN PLAINS SO ALIEN AND REMOTE FROM SNUG HUMDRUM PLAINFIELD LIFE THAT SIDNEY ALWAYS HAD THE SENSATION OF CROSSING A GULF WHEN SHE OPENED A LETTER FROM THE BAR N AS FOR SIDNEY'S OWN LETTER THIS IS THE WAY IT READ AS SHE WROTE IT"
+  },
+  "sfx": {
+    "source_dataset": "FSD50K",
+    "source_subset": "eval",
+    "source_file": "31987.wav",
+    "ground_truth_labels": [
+      "Printer",
+      "Mechanisms"
+    ],
+    "ground_truth_mids": [
+      "/m/01m4t",
+      "/t/dd00077"
+    ]
+  },
+  "music": null,
+  "mix_parameters": {
+    "duration_seconds": 30,
+    "sample_rate": 32000,
+    "dialogue_level_dbfs": -20.0,
+    "sfx_gain_db": -10.0,
+    "music_gain_db": null,
+    "dialogue_source_seconds": 23.845,
+    "dialogue_padded": true,
+    "sfx_source_seconds": 15.565,
+    "sfx_looped": true,
+    "music_source_seconds": null,
+    "music_looped": null,
+    "peak_normalisation_db": 0.0
+  }
+}

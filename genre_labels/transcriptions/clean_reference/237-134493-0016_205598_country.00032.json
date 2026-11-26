@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134493-0016.flac",
+  "model": "Whisper base",
+  "transcription": "On either side of the road, for a mile before you reached the foot of the hill, stood tall, osage orange hedges, their glossy green marking off the yellow fields.",
+  "combined_file": "237-134493-0016_205598_country.00032.wav",
+  "condition": "clean",
+  "reference": "ON EITHER SIDE OF THE ROAD FOR A MILE BEFORE YOU REACHED THE FOOT OF THE HILL STOOD TALL OSAGE ORANGE HEDGES THEIR GLOSSY GREEN MARKING OFF THE YELLOW FIELDS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 30,
+  "utterance_id": "237-134493-0016",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

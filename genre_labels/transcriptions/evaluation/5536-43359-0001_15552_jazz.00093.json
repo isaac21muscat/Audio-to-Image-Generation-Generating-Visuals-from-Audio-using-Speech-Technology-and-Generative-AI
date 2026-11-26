@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43359-0001_15552_jazz.00093.wav",
+  "model": "Whisper base",
+  "transcription": "Her attitude and secret meditations must be such as to instill into the receptive soul of the unborn child, the love of the great mystery, and the sense of brotherhood with all creation.",
+  "combined_file": "5536-43359-0001_15552_jazz.00093.wav",
+  "condition": "evaluation",
+  "reference": "HER ATTITUDE AND SECRET MEDITATIONS MUST BE SUCH AS TO INSTILL INTO THE RECEPTIVE SOUL OF THE UNBORN CHILD THE LOVE OF THE GREAT MYSTERY AND A SENSE OF BROTHERHOOD WITH ALL CREATION",
+  "wer": 0.030303030303030304,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 33,
+  "utterance_id": "5536-43359-0001",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

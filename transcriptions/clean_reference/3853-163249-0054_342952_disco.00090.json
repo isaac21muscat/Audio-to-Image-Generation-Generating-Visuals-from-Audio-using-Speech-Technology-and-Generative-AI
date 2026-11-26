@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0054.flac",
+  "model": "Whisper base",
+  "transcription": "All watched with quickened breath and proud souls that living waves blew below and bright with a steely glitter above, as it flowed down the street in a way to join the sea of don'tless hearts that for months had rolled up against the south and ebbed back, retained with the blood of men like these.",
+  "combined_file": "3853-163249-0054_342952_disco.00090.wav",
+  "condition": "clean",
+  "reference": "ALL WATCHED WITH QUICKENED BREATH AND PROUD SOULS THAT LIVING WAVE BLUE BELOW AND BRIGHT WITH A STEELY GLITTER ABOVE AS IT FLOWED DOWN THE STREET AND AWAY TO JOIN THE SEA OF DAUNTLESS HEARTS THAT FOR MONTHS HAD ROLLED UP AGAINST THE SOUTH AND EBBED BACK REDDENED WITH THE BLOOD OF MEN LIKE THESE",
+  "wer": 0.14545454545454545,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 49,
+  "reference_words": 55,
+  "utterance_id": "3853-163249-0054",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,14 @@
+{
+  "source_file": "2902-9006-0008_9197_jazz.00014.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old-fashioned church interior with a single spotlight shining on a podium, where a church leader stands, surrounded by pews and stained glass windows, with a distant vehicle driving by outside.",
+  "word_count": 33,
+  "clip_tokens": 44,
+  "fits_clip_limit": true
+}

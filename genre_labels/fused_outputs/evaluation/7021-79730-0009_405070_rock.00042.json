@@ -1,0 +1,65 @@
+{
+  "source_file": "7021-79730-0009_405070_rock.00042.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It is indeed true that the importance of attacking and skill in the training of the young and of cultivating their reason and securing their affection cannot be overrated.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Boat, Water vehicle",
+        "score": 0.2017
+      },
+      {
+        "label": "Vehicle",
+        "score": 0.1994
+      },
+      {
+        "label": "Rowboat, canoe, kayak",
+        "score": 0.1559
+      },
+      {
+        "label": "Slosh",
+        "score": 0.1213
+      }
+    ],
+    "keywords": [
+      "Boat, Water vehicle",
+      "Vehicle",
+      "Rowboat, canoe, kayak",
+      "Slosh"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4653213818868001,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.46062707901000977,
+    "entropy": 2.0148035271083944,
+    "all_scores": {
+      "metal": 0.46062707901000977,
+      "hiphop": 0.2846331000328064,
+      "disco": 0.14784397184848785,
+      "rock": 0.05480445548892021,
+      "reggae": 0.016073044389486313,
+      "pop": 0.014098494313657284,
+      "blues": 0.007238209247589111,
+      "classical": 0.005879295989871025,
+      "country": 0.004817703738808632,
+      "jazz": 0.00398459704592824
+    }
+  }
+}

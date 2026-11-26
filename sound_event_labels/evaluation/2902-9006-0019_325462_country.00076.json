@@ -1,0 +1,29 @@
+{
+  "source_file": "2902-9006-0019_325462_country.00076.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Baby cry, infant cry",
+      "score": 0.4747
+    },
+    {
+      "label": "Baby laughter",
+      "score": 0.1522
+    },
+    {
+      "label": "Crying, sobbing",
+      "score": 0.1257
+    }
+  ],
+  "keywords": [
+    "Baby cry, infant cry",
+    "Baby laughter",
+    "Crying, sobbing"
+  ],
+  "reference": [
+    "Giggle",
+    "Laughter"
+  ]
+}

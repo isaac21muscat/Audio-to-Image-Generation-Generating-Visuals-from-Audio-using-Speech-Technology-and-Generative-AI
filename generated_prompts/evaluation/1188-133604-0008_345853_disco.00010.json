@@ -1,0 +1,14 @@
+{
+  "source_file": "1188-133604-0008_345853_disco.00010.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A bird perches on a grassy plot, surrounded by a serene landscape, with a cock robin in the foreground, its beauty radiating vibrant colors. In the distance, a squawking bird takes flight, its wings spread wide.",
+  "word_count": 36,
+  "clip_tokens": 50,
+  "fits_clip_limit": true
+}

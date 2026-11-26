@@ -1,0 +1,14 @@
+{
+  "source_file": "2078-142845-0007_408107_pop.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a kitchen, holding a spoon and a sponge, with a pan on a nearby chair. A cup of milk and water sit on the counter, and a chair is positioned at a convenient height.",
+  "word_count": 38,
+  "clip_tokens": 45,
+  "fits_clip_limit": true
+}

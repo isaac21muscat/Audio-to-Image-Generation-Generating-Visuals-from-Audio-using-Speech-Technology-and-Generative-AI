@@ -1,0 +1,14 @@
+{
+  "source_file": "2300-131720-0023_59627_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A person stands in a workshop, surrounded by wood, tools, and a saw in motion, with a wooden object being rubbed.",
+  "word_count": 21,
+  "clip_tokens": 28,
+  "fits_clip_limit": true
+}

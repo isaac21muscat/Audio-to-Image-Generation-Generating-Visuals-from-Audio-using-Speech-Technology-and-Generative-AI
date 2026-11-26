@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-152373-0007_256679_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The only conflicts that occurred on Irish soil with a pictiche or an Anglo-Saxon force. If we accept those who formed a contingent of Congol's army at Moira, occurred in the time of hospitable finnactor.",
+  "combined_file": "2035-152373-0007_256679_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE ONLY CONFLICTS THAT OCCURRED ON IRISH SOIL WITH A PICTISH OR AN ANGLO SAXON FORCE IF WE EXCEPT THOSE WHO FORMED A CONTINGENT OF CONGAL'S ARMY AT MOIRA OCCURRED IN THE TIME OF THE HOSPITABLE FINNACTA",
+  "wer": 0.13157894736842105,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 38,
+  "utterance_id": "2035-152373-0007",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

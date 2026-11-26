@@ -1,0 +1,50 @@
+{
+  "source_file": "2902-9006-0014_17314_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "How aniquitous was the conduct of the sons of Theodosius in refusing the usual bounty by which the gods were bribed not to attack the Empire. The whole pent-up day-lunch burst off the plains of Italy, and the Western Empire became from that day for the dying idiot, while the new invaders divided Europe among themselves.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Vehicle",
+      "Motorcycle",
+      "Car"
+    ],
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.5454
+      },
+      {
+        "label": "Motorcycle",
+        "score": 0.2504
+      },
+      {
+        "label": "Car",
+        "score": 0.1925
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.05109290204321345,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

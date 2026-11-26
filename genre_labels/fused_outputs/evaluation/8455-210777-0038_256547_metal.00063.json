@@ -1,0 +1,65 @@
+{
+  "source_file": "8455-210777-0038_256547_metal.00063.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Therefore, I feel myself quite able as president of this republic to receive you with a courtesy due to the servants of a friendly ally.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Water",
+        "score": 0.3454
+      },
+      {
+        "label": "Pour",
+        "score": 0.1225
+      },
+      {
+        "label": "Liquid",
+        "score": 0.1043
+      },
+      {
+        "label": "Water tap, faucet",
+        "score": 0.1022
+      }
+    ],
+    "keywords": [
+      "Water",
+      "Pour",
+      "Liquid",
+      "Water tap, faucet"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.431845744450887,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.9069536328315735,
+    "entropy": 0.7033635398150755,
+    "all_scores": {
+      "metal": 0.9069536328315735,
+      "rock": 0.02819638140499592,
+      "hiphop": 0.020679598674178123,
+      "classical": 0.011802693828940392,
+      "disco": 0.007787439040839672,
+      "country": 0.007490142714232206,
+      "blues": 0.006952501367777586,
+      "pop": 0.005521641578525305,
+      "jazz": 0.0024826296139508486,
+      "reggae": 0.002133334055542946
+    }
+  }
+}

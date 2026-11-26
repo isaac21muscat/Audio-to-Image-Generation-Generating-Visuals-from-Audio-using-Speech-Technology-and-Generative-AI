@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-292519-0009.flac",
+  "model": "Whisper base",
+  "transcription": "Ho, ye sails that seem to wander in dream-filled meadows, say, is this shore where I stand the only field of struggle, or are ye hit and battered out there by waves and wind gusts as tech over a clashing sea of watery echoes.",
+  "combined_file": "8555-292519-0009_154401_nomusic.wav",
+  "condition": "clean",
+  "reference": "HO YE SAILS THAT SEEM TO WANDER IN DREAM FILLED MEADOWS SAY IS THE SHORE WHERE I STAND THE ONLY FIELD OF STRUGGLE OR ARE YE HIT AND BATTERED OUT THERE BY WAVES AND WIND GUSTS AS YE TACK OVER A CLASHING SEA OF WATERY ECHOES",
+  "wer": 0.06521739130434782,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 46,
+  "utterance_id": "8555-292519-0009",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

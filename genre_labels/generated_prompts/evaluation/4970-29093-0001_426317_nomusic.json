@@ -1,0 +1,14 @@
+{
+  "source_file": "4970-29093-0001_426317_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young American stands in a wide, open landscape, with a coin lying on the ground, partially hidden by a nearby object, as a faint sound of clinking metal echoes in the distance.",
+  "word_count": 33,
+  "clip_tokens": 41,
+  "fits_clip_limit": true
+}

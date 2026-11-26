@@ -1,0 +1,19 @@
+{
+  "source_file": "4077-13751-0007_99690_blues.00061.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Typewriter",
+      "score": 0.1801
+    }
+  ],
+  "keywords": [
+    "Typewriter"
+  ],
+  "reference": [
+    "Camera",
+    "Mechanisms"
+  ]
+}

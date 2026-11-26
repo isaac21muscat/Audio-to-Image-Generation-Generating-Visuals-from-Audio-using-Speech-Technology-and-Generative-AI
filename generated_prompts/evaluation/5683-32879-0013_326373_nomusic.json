@@ -1,0 +1,14 @@
+{
+  "source_file": "5683-32879-0013_326373_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A Victorian-era gentleman sits in a dimly lit study, surrounded by books and papers, with a note in hand, as a person outside is heard clapping and chopping food, with a faint sound of applause in the distance.",
+  "word_count": 38,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

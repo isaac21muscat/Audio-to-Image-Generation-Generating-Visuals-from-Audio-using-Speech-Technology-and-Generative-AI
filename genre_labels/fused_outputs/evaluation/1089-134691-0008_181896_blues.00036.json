@@ -1,0 +1,60 @@
+{
+  "source_file": "1089-134691-0008_181896_blues.00036.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "The uncouth faces passed him two by two, stained yellow or red or livid by the sea, and as he strove to look at them with ease and indifference, the faint stain of personal shame and commiseration rose to his own face.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.146
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.1321
+      },
+      {
+        "label": "Run",
+        "score": 0.1092
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Outside, urban or manmade",
+      "Run"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4018097718556722,
+    "music_detected": true,
+    "top_genre": "country",
+    "raw_top_genre": "country",
+    "confidence": 0.4591696560382843,
+    "entropy": 1.7181561477619922,
+    "all_scores": {
+      "country": 0.4591696560382843,
+      "rock": 0.42365923523902893,
+      "metal": 0.032139744609594345,
+      "classical": 0.024268897250294685,
+      "blues": 0.018368640914559364,
+      "pop": 0.016933750361204147,
+      "disco": 0.009972566738724709,
+      "hiphop": 0.006509659346193075,
+      "reggae": 0.006331466604024172,
+      "jazz": 0.002646359847858548
+    }
+  }
+}

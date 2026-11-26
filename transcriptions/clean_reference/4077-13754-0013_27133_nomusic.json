@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13754-0013.flac",
+  "model": "Whisper base",
+  "transcription": "Before this travesty on the administration of law could be brought before the court of last resort, and they're met with the reversal and rebuke it deserved, men were imprisoned under sentence of many years' duration.",
+  "combined_file": "4077-13754-0013_27133_nomusic.wav",
+  "condition": "clean",
+  "reference": "BEFORE THIS TRAVESTY ON THE ADMINISTRATION OF LAW COULD BE BROUGHT BEFORE THE COURT OF LAST RESORT AND THERE MEET WITH THE REVERSAL AND REBUKE IT DESERVED MEN WERE IMPRISONED UNDER SENTENCES OF MANY YEARS DURATION",
+  "wer": 0.1111111111111111,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 33,
+  "reference_words": 36,
+  "utterance_id": "4077-13754-0013",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

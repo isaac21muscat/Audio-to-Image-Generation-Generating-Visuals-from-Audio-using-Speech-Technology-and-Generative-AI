@@ -1,0 +1,24 @@
+{
+  "source_file": "2803-161169-0005_341870_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Buzzer",
+      "score": 0.5267
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.1423
+    }
+  ],
+  "keywords": [
+    "Buzzer",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Alarm",
+    "Telephone"
+  ]
+}

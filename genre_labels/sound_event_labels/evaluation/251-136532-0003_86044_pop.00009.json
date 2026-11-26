@@ -1,0 +1,26 @@
+{
+  "source_file": "251-136532-0003_86044_pop.00009.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Vehicle",
+      "score": 0.2722
+    },
+    {
+      "label": "Car",
+      "score": 0.1825
+    }
+  ],
+  "keywords": [
+    "Vehicle",
+    "Car"
+  ],
+  "reference": [
+    "Bus",
+    "Engine",
+    "Motor vehicle (road)",
+    "Vehicle"
+  ]
+}

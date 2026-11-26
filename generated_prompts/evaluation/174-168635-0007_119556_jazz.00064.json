@@ -1,0 +1,14 @@
+{
+  "source_file": "174-168635-0007_119556_jazz.00064.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A woman stands in front of a cash register, with a man nearby, in a dimly lit room with a hint of a country-inspired atmosphere, featuring a woman and a man in a room with a cash register.",
+  "word_count": 38,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

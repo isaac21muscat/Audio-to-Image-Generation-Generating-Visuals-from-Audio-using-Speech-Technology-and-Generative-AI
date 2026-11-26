@@ -1,0 +1,35 @@
+{
+  "source_file": "8224-274381-0014_107842_classical.00051.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Drill",
+      "score": 0.5572
+    },
+    {
+      "label": "Tools",
+      "score": 0.3632
+    },
+    {
+      "label": "Power tool",
+      "score": 0.3495
+    },
+    {
+      "label": "Wood",
+      "score": 0.121
+    }
+  ],
+  "keywords": [
+    "Drill",
+    "Tools",
+    "Power tool",
+    "Wood"
+  ],
+  "reference": [
+    "Drill",
+    "Power tool",
+    "Tools"
+  ]
+}

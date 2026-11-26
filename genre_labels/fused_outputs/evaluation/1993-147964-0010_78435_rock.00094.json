@@ -1,0 +1,50 @@
+{
+  "source_file": "1993-147964-0010_78435_rock.00094.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "I can see them now, exactly as they looked, working about the table in the lamp light. Jake with his heavy features so rudely moulded that his face seemed somehow unfinished. Otto with his half ear and the savage scar that made his upper lip curls so ferociously under his twisted mustache.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Applause",
+        "score": 0.3862
+      }
+    ],
+    "keywords": [
+      "Applause"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5003774762153625,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.5135511755943298,
+    "entropy": 2.276299706655278,
+    "all_scores": {
+      "rock": 0.5135511755943298,
+      "disco": 0.1677093654870987,
+      "pop": 0.08952473104000092,
+      "metal": 0.07706039398908615,
+      "country": 0.06664542108774185,
+      "classical": 0.026764679700136185,
+      "hiphop": 0.020616969093680382,
+      "reggae": 0.017483778297901154,
+      "blues": 0.010875055566430092,
+      "jazz": 0.009768390096724033
+    }
+  }
+}

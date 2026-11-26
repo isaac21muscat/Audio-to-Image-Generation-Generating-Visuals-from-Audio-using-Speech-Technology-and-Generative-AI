@@ -1,0 +1,14 @@
+{
+  "source_file": "777-126732-0063_414483_country.00052.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, narrow street at night, lined with gas lamps, features a lone figure pacing from one lamp to the next, with a nearby old clock's ticking audible in a nearby bedroom, while a distant vehicle passes by.",
+  "word_count": 39,
+  "clip_tokens": 49,
+  "fits_clip_limit": true
+}

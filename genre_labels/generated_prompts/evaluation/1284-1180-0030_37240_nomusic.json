@@ -1,0 +1,14 @@
+{
+  "source_file": "1284-1180-0030_37240_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A servant girl stands in a small, dimly lit room, surrounded by a blue glass cat and a mixture of vibrant, discouraging colors, with a faint smile on her face as she giggles and chuckles.",
+  "word_count": 35,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

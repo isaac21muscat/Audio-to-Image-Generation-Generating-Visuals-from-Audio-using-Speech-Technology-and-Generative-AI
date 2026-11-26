@@ -1,0 +1,50 @@
+{
+  "source_file": "2078-142845-0031_25274_hiphop.00039.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Cut as many nice even slices as may be required. Rather more than one footer inch in thickness, and toast them before a very bright fire, without allowing the bread to blacken, which spoils the appearance and flavor of all toast. I'm not a record deal, streets and no-one. Made sure that I never go on to play. Every ghetto, every city, every place I bring.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Crowd",
+        "score": 0.1062
+      }
+    ],
+    "keywords": [
+      "Crowd"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4119602044423421,
+    "music_detected": true,
+    "top_genre": "rock",
+    "raw_top_genre": "rock",
+    "confidence": 0.46904096007347107,
+    "entropy": 2.4430210637812677,
+    "all_scores": {
+      "rock": 0.46904096007347107,
+      "country": 0.1609744429588318,
+      "disco": 0.09884018450975418,
+      "hiphop": 0.08577549457550049,
+      "reggae": 0.06780346482992172,
+      "metal": 0.03822261840105057,
+      "pop": 0.03328697010874748,
+      "blues": 0.02561027929186821,
+      "classical": 0.01579815149307251,
+      "jazz": 0.004647521767765284
+    }
+  }
+}

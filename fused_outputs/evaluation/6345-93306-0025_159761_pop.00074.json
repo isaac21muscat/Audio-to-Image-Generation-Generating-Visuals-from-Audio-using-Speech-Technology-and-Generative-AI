@@ -1,0 +1,51 @@
+{
+  "source_file": "6345-93306-0025_159761_pop.00074.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "It was plain that his castanet girl, his mother and sister took a pleasure in crediting her daily with some fresh and unpleasant instrument. Could have had neither taste, money, nor honesty to such a point as this.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Squish"
+    ],
+    "detections": [
+      {
+        "label": "Squish",
+        "score": 0.1145
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.46032856901486713,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.4585808217525482,
+    "entropy": 2.217912119557992,
+    "all_scores": {
+      "hiphop": 0.4585808217525482,
+      "disco": 0.25002363324165344,
+      "reggae": 0.13433004915714264,
+      "rock": 0.04756905883550644,
+      "blues": 0.03216000273823738,
+      "pop": 0.027000578120350838,
+      "country": 0.023930735886096954,
+      "metal": 0.013276221230626106,
+      "jazz": 0.010128973983228207,
+      "classical": 0.0029999755788594484
+    }
+  }
+}

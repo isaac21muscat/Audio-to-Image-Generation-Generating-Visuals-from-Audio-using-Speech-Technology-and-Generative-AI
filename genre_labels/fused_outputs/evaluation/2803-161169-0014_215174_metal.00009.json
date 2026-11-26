@@ -1,0 +1,55 @@
+{
+  "source_file": "2803-161169-0014_215174_metal.00009.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "But by and by the wise men thought about it and said himself, we must find out what you could purpose God to be gasp for, we know that he does not make anything for harm only.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Frog",
+        "score": 0.8865
+      },
+      {
+        "label": "Croak",
+        "score": 0.7149
+      }
+    ],
+    "keywords": [
+      "Frog",
+      "Croak"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.36599665880203247,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.8457003831863403,
+    "entropy": 1.0384807944172192,
+    "all_scores": {
+      "metal": 0.8457003831863403,
+      "hiphop": 0.05811939388513565,
+      "classical": 0.02504224143922329,
+      "rock": 0.01938025653362274,
+      "blues": 0.012181993573904037,
+      "jazz": 0.010402311570942402,
+      "disco": 0.009291402995586395,
+      "pop": 0.008053322322666645,
+      "country": 0.007036679890006781,
+      "reggae": 0.004791970364749432
+    }
+  }
+}

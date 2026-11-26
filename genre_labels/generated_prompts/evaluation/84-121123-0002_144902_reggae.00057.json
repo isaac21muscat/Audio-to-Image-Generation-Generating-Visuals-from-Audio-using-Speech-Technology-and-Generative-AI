@@ -1,0 +1,14 @@
+{
+  "source_file": "84-121123-0002_144902_reggae.00057.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, old man sits in a chair, his bloodshot eyes and purple cheeks a testament to intense emotion, set against a warm, earthy background, with a faint reggae-inspired rhythm playing in the distance.",
+  "word_count": 35,
+  "clip_tokens": 47,
+  "fits_clip_limit": true
+}

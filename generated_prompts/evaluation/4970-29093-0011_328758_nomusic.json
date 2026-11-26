@@ -1,0 +1,14 @@
+{
+  "source_file": "4970-29093-0011_328758_nomusic.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A dimly lit, small room with a smoke detector on the wall, an alarm clock on a nearby shelf, and a person, Gringo, standing with their back turned, looking away with a hint of contempt.",
+  "word_count": 35,
+  "clip_tokens": 46,
+  "fits_clip_limit": true
+}

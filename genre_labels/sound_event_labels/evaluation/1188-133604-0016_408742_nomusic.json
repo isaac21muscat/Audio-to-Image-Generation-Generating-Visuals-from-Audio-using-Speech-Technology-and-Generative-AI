@@ -1,0 +1,34 @@
+{
+  "source_file": "1188-133604-0016_408742_nomusic.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Baby laughter",
+      "score": 0.4146
+    },
+    {
+      "label": "Laughter",
+      "score": 0.3024
+    },
+    {
+      "label": "Giggle",
+      "score": 0.2459
+    },
+    {
+      "label": "Inside, small room",
+      "score": 0.2095
+    }
+  ],
+  "keywords": [
+    "Baby laughter",
+    "Laughter",
+    "Giggle",
+    "Inside, small room"
+  ],
+  "reference": [
+    "Giggle",
+    "Laughter"
+  ]
+}

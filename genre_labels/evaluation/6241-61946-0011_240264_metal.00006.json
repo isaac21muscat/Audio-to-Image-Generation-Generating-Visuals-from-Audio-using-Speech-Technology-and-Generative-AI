@@ -1,0 +1,31 @@
+{
+  "source_file": "6241-61946-0011_240264_metal.00006.wav",
+  "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+  "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+  "thresholds": {
+    "music_presence": 0.144,
+    "min_confidence": 0.4,
+    "max_entropy": 2.5
+  },
+  "status": "genre",
+  "music_presence": 0.4660106698671977,
+  "music_detected": true,
+  "top_genre": "hiphop",
+  "raw_top_genre": "hiphop",
+  "confidence": 0.7778387069702148,
+  "entropy": 1.35565076370392,
+  "all_scores": {
+    "hiphop": 0.7778387069702148,
+    "metal": 0.09336454421281815,
+    "blues": 0.030611887574195862,
+    "reggae": 0.01854861155152321,
+    "jazz": 0.018280696123838425,
+    "disco": 0.01503888238221407,
+    "rock": 0.012910006567835808,
+    "country": 0.012683337554335594,
+    "classical": 0.012274626642465591,
+    "pop": 0.008448698557913303
+  },
+  "true_is_music": true,
+  "true_genre": "metal"
+}

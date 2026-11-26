@@ -1,0 +1,56 @@
+{
+  "source_file": "4992-23283-0005_119445_jazz.00064.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "Not that I know of, not one more that I know of, he was fine, with astonishment at what she had insinuated, and yet with a perfect assurance that she was in the wrong.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [
+      "Electric shaver, electric razor",
+      "Electric toothbrush"
+    ],
+    "detections": [
+      {
+        "label": "Electric shaver, electric razor",
+        "score": 0.9193
+      },
+      {
+        "label": "Electric toothbrush",
+        "score": 0.1176
+      }
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.4544947147369385,
+    "music_detected": true,
+    "top_genre": "metal",
+    "raw_top_genre": "metal",
+    "confidence": 0.6567111611366272,
+    "entropy": 1.5175527253264827,
+    "all_scores": {
+      "metal": 0.6567111611366272,
+      "hiphop": 0.24278892576694489,
+      "rock": 0.02333727292716503,
+      "disco": 0.01755669340491295,
+      "classical": 0.01433367095887661,
+      "blues": 0.0116150276735425,
+      "pop": 0.008850052952766418,
+      "jazz": 0.008493142202496529,
+      "country": 0.008262481540441513,
+      "reggae": 0.008051454089581966
+    }
+  }
+}

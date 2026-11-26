@@ -1,0 +1,20 @@
+{
+  "source_file": "3081-166546-0022_192532_hiphop.00034.wav",
+  "model": "Whisper base",
+  "transcription": "He appeared to know, for he told me at once that he was detective Greiss, a man who had grown old in solving just such baffling problems as these.",
+  "combined_file": "3081-166546-0022_192532_hiphop.00034.wav",
+  "condition": "evaluation",
+  "reference": "HE APPEARED TO KNOW FOR HE TOLD ME AT ONCE THAT HE WAS DETECTIVE GRYCE A MAN WHO HAD GROWN OLD IN SOLVING JUST SUCH BAFFLING PROBLEMS AS THESE",
+  "wer": 0.034482758620689655,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 28,
+  "reference_words": 29,
+  "utterance_id": "3081-166546-0022",
+  "speaker_id": "3081",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

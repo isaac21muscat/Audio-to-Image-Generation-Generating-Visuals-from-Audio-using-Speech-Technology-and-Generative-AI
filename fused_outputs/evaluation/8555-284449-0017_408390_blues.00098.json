@@ -1,0 +1,44 @@
+{
+  "source_file": "8555-284449-0017_408390_blues.00098.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "When first they entered the throne room, they tried to be as haughty and scornful as ever. But the blues who were assembled there all laughed at the end year of them. But there was not a single person in all the three country he loved, the princess, the least little bit.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "keywords": [],
+    "detections": []
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "genre_backend": "distilhubert",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "genre",
+    "music_presence": 0.5682351390520731,
+    "music_detected": true,
+    "top_genre": "hiphop",
+    "raw_top_genre": "hiphop",
+    "confidence": 0.6863230466842651,
+    "entropy": 1.5155914259416003,
+    "all_scores": {
+      "hiphop": 0.6863230466842651,
+      "reggae": 0.13245275616645813,
+      "disco": 0.12487846612930298,
+      "rock": 0.012690527364611626,
+      "blues": 0.010849492624402046,
+      "pop": 0.010642638429999352,
+      "jazz": 0.00953640602529049,
+      "metal": 0.006714608985930681,
+      "country": 0.004272581543773413,
+      "classical": 0.0016394458943977952
+    }
+  }
+}

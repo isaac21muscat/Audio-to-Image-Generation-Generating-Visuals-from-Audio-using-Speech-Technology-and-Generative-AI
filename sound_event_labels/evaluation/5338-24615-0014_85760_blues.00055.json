@@ -1,0 +1,19 @@
+{
+  "source_file": "5338-24615-0014_85760_blues.00055.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Skateboard",
+      "score": 0.8962
+    }
+  ],
+  "keywords": [
+    "Skateboard"
+  ],
+  "reference": [
+    "Skateboard",
+    "Vehicle"
+  ]
+}

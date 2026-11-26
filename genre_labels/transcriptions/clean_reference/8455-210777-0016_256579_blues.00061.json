@@ -1,0 +1,20 @@
+{
+  "source_file": "8455-210777-0016.flac",
+  "model": "Whisper base",
+  "transcription": "This, I felt, was paid to me as being President of the Republic, and I endeavored to behave myself with such mingled humility and dignity as might be fit the occasion. But I could not but feel that something was wanting to the simplicity of my ordinary life.",
+  "combined_file": "8455-210777-0016_256579_blues.00061.wav",
+  "condition": "clean",
+  "reference": "THIS I FELT WAS PAID TO ME AS BEING PRESIDENT OF THE REPUBLIC AND I ENDEAVOURED TO BEHAVE MYSELF WITH SUCH MINGLED HUMILITY AND DIGNITY AS MIGHT BEFIT THE OCCASION BUT I COULD NOT BUT FEEL THAT SOMETHING WAS WANTING TO THE SIMPLICITY OF MY ORDINARY LIFE",
+  "wer": 0.0425531914893617,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 46,
+  "reference_words": 47,
+  "utterance_id": "8455-210777-0016",
+  "speaker_id": "8455",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

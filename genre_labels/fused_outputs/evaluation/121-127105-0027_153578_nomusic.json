@@ -1,0 +1,59 @@
+{
+  "source_file": "121-127105-0027_153578_nomusic.wav",
+  "speech": {
+    "model": "Whisper base",
+    "transcription": "He had for his own town residents a big house filled with the spoils of travel and the trophies of the chase, but it was to his country home, an old family place in Essex that he wished to immediately to proceed.",
+    "detected_language": "en"
+  },
+  "sound_events": {
+    "model": "CNN14 (PANNs, pretrained AudioSet)",
+    "confidence_threshold": 0.1,
+    "top_k": 10,
+    "detections": [
+      {
+        "label": "Vehicle",
+        "score": 0.5506
+      },
+      {
+        "label": "Motorcycle",
+        "score": 0.5327
+      },
+      {
+        "label": "Engine starting",
+        "score": 0.4325
+      },
+      {
+        "label": "Engine",
+        "score": 0.1455
+      },
+      {
+        "label": "Outside, urban or manmade",
+        "score": 0.1407
+      }
+    ],
+    "keywords": [
+      "Vehicle",
+      "Motorcycle",
+      "Engine starting",
+      "Engine",
+      "Outside, urban or manmade"
+    ]
+  },
+  "music": {
+    "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
+    "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+    "thresholds": {
+      "music_presence": 0.144,
+      "min_confidence": 0.4,
+      "max_entropy": 2.5
+    },
+    "status": "no_music",
+    "music_presence": 0.008500731860597929,
+    "music_detected": false,
+    "top_genre": null,
+    "raw_top_genre": null,
+    "confidence": null,
+    "entropy": null,
+    "all_scores": {}
+  }
+}

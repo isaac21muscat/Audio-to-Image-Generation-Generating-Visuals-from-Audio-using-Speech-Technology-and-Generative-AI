@@ -1,0 +1,14 @@
+{
+  "source_file": "237-134493-0005_361135_country.00050.wav",
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "generation": {
+    "max_new_tokens": 120,
+    "do_sample": false,
+    "load_in_4bit": true,
+    "prompt_word_limit": 50
+  },
+  "prompt": "A young boy stands tall, with a handsome head and stormy grey eyes, set against a serene background, perhaps a countryside or a forest, with a subtle hint of a rustic, country-inspired atmosphere.",
+  "word_count": 33,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
+}

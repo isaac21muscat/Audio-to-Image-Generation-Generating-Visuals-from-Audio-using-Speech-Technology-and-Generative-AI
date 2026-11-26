@@ -1,0 +1,25 @@
+{
+  "source_file": "6345-93302-0005_380760_pop.00074.wav",
+  "model": "CNN14 (PANNs, pretrained AudioSet)",
+  "confidence_threshold": 0.1,
+  "top_k": 10,
+  "detections": [
+    {
+      "label": "Tick",
+      "score": 0.163
+    },
+    {
+      "label": "Tick-tock",
+      "score": 0.1344
+    }
+  ],
+  "keywords": [
+    "Tick",
+    "Tick-tock"
+  ],
+  "reference": [
+    "Clock",
+    "Mechanisms",
+    "Tick-tock"
+  ]
+}

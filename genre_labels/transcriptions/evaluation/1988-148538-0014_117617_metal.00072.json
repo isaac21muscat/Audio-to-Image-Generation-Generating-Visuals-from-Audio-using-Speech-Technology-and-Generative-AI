@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-148538-0014_117617_metal.00072.wav",
+  "model": "Whisper base",
+  "transcription": "When an aristocracy carries on the public affairs, its national pride naturally assumes this reserve in different and horticulture, which is imitated by all the other causes of the nation.",
+  "combined_file": "1988-148538-0014_117617_metal.00072.wav",
+  "condition": "evaluation",
+  "reference": "WHEN AN ARISTOCRACY CARRIES ON THE PUBLIC AFFAIRS ITS NATIONAL PRIDE NATURALLY ASSUMES THIS RESERVED INDIFFERENT AND HAUGHTY FORM WHICH IS IMITATED BY ALL THE OTHER CLASSES OF THE NATION",
+  "wer": 0.2,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 25,
+  "reference_words": 30,
+  "utterance_id": "1988-148538-0014",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

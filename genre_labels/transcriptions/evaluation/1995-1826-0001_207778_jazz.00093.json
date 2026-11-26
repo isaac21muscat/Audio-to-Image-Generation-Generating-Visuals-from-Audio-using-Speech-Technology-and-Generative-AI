@@ -1,0 +1,20 @@
+{
+  "source_file": "1995-1826-0001_207778_jazz.00093.wav",
+  "model": "Whisper base",
+  "transcription": "The south, she had not thought of, seriously, and yet, knowing of its delightful hospitality and mild climate, he was not averse to Charleston or New Orleans.",
+  "combined_file": "1995-1826-0001_207778_jazz.00093.wav",
+  "condition": "evaluation",
+  "reference": "THE SOUTH SHE HAD NOT THOUGHT OF SERIOUSLY AND YET KNOWING OF ITS DELIGHTFUL HOSPITALITY AND MILD CLIMATE SHE WAS NOT AVERSE TO CHARLESTON OR NEW ORLEANS",
+  "wer": 0.037037037037037035,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 27,
+  "utterance_id": "1995-1826-0001",
+  "speaker_id": "1995",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

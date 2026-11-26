@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-152373-0009.flac",
+  "model": "Whisper base",
+  "transcription": "The Saxons of Kent and the Southern Kingdoms generally were converted by missionaries from France or Rome, or native preachers of the first or second Christian generation. Those of Northumbria recognizes their apostles St. Aiden and St. Cuthbert, two fathers from My own.",
+  "combined_file": "2035-152373-0009_288936_classical.00027.wav",
+  "condition": "clean",
+  "reference": "THE SAXONS OF KENT AND THE SOUTHERN KINGDOMS GENERALLY WERE CONVERTED BY MISSIONARIES FROM FRANCE OR ROME OR NATIVE PREACHERS OF THE FIRST OR SECOND CHRISTIAN GENERATION THOSE OF NORTHUMBRIA RECOGNISE AS THEIR APOSTLES SAINT AIDAN AND SAINT CUTHBERT TWO FATHERS FROM IONA",
+  "wer": 0.11627906976744186,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 39,
+  "reference_words": 43,
+  "utterance_id": "2035-152373-0009",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}
