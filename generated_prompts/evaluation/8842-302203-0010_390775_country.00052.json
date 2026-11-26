@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rustic country scene unfolds, with a lone gentleman standing amidst a lush green landscape, surrounded by a few elegant ladies, including a striking Beatrice, in a warm and inviting atmosphere, under a clear blue sky.",
-  "word_count": 36,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "And in his speech he laughed and laughed again. Then, while it was his pleasure to remain, I chance to look the way he had drawn near and saw the ladies' Joan in Beatrice. Approach me. This is the other following. One in a second Marvel instantly.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A man stands in a room, surrounded by ladies, with a faint smile on his face. A woman, possibly Beatrice, stands nearby, looking at him with interest. In the background, a country music player is softly playing, with a guitar and a radio visible on a nearby table.",
+  "word_count": 48,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

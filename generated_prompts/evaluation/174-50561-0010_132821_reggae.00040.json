@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a lady playing a game with children, surrounded by the faint sounds of a rock band in the background.",
-  "word_count": 25,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "But I did once have the luck to hear and see the lady played an entirety. The chumpers had been granted leave to play just one more game before bedtime. And of course they chose the longest and played it without missing a syllable.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit room with a small stage at its center, where a young woman sits at a piano, her fingers moving deftly over the keys. A group of children, the \"chumpers\", sit attentively on the floor, their eyes fixed on the woman as she plays.",
+  "word_count": 46,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

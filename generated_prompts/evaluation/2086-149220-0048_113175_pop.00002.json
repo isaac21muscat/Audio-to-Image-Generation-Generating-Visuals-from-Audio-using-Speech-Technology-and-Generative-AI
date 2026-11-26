@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, 19th-century-style garden scene unfolds, with a gentle, country-inspired melody playing softly in the background. A stately, middle-aged woman, dressed in elegant attire, stands amidst lush greenery, embracing a young girl, Phoebe, in a tender, heartwarming moment. A horse-drawn carriage, perhaps, is heard passing in the distance.",
-  "word_count": 48,
-  "clip_tokens": 79,
-  "fits_clip_limit": false
+  "llm_input": {
+    "speech": "While thus dismissing her, the maiden lady stepped forward, kissed Phoebe and pressed her to her heart, which beat against the girl's bosom with a strong, high and tumultuous swell.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A mature woman in a gentle, affectionate gesture presses a young girl to her heart, as a distant vehicle drives by on a serene, possibly rural road, with a lively country melody playing in the background.",
+  "word_count": 36,
+  "clip_tokens": 43,
+  "fits_clip_limit": true
 }

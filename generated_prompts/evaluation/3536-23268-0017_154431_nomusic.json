@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined gentleman sits in a dimly lit room, holding a pamphlet in his hand, his expression a mix of anger and distraction. A cat is scratching the floor nearby, and a person is panting softly in the background.",
-  "word_count": 39,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance which evins the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand.",
+    "sound_events": [
+      "Writing",
+      "Scratch",
+      "Pant"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man sits at a table, holding a pamphlet with a stern expression, his eyes distant. A nearby desk has a pen and paper, with a few scribbled lines. A small dog lies panting on the floor.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

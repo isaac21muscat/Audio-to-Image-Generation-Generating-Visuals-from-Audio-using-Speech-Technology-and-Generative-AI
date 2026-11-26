@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by empty chatter, with a vanity in the background, and a guitar on a nearby table, amidst a subtle rock music ambiance.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Besides, I found it very flattering my vanity, and become the subject of the spectacularly chattering of empty fools who have nothing else to do, and always trying to find out the cause of every moral phenomena they make with, which their mirror easily cannot understand.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with a chandelier, a grand piano in the center, and a lavish mirror on the wall, reflecting a person sitting on a velvet couch, surrounded by idle onlookers engaged in animated conversation.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

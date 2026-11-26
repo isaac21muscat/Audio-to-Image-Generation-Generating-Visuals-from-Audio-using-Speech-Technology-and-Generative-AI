@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark, mystical forest scene unfolds: a wicked old witch stands amidst twisted trees, a breadhouse looming in the background, as a faint, eerie rock concert plays in the distance, with a lone figure in the shadows, shrouded in mystery.",
-  "word_count": 40,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "The old woman behaved very kindly to them, but in reality she was a wicked old witch who waylaid children and built the breadhouse in order to entice them in. But as soon as they were in her power, she killed them, cooked them and ate them, and made a great festival of the day.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "An old woman stands in front of a breadhouse, a festive atmosphere surrounding her, with a large wooden door and a thatched roof. A rock band plays in the background, with a guitarist, drummer, and singer.",
+  "word_count": 36,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

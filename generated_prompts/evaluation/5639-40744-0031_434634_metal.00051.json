@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, deserted street scene at night, with a lone vehicle parked in the distance, under a dark and ominous metal music-inspired sky.",
-  "word_count": 24,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "So persuasive were her entree and so strong reassurance that no harm could result to them from the information she saw. They were induced to confess that one summer's night, the same she had mentioned, themselves and another friend being out on the stroll for Dorf. They had been concerned in the adoption of a girl whom Rudolfo carried off, was the rest of them detained a family who made a great outcry and would have defended her if they could.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, deserted street scene at night, with a lone vehicle parked in the distance. In the foreground, a group of people stand together, their faces illuminated by a faint light source, while a young woman gestures emphatically.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

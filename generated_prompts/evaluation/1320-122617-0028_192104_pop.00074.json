@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, 18th-century-style gentleman sits in a lush garden, surrounded by tall trees and a tranquil pond, with a faint reggae melody drifting in the air, a subtle hint of a distant cityscape visible through the foliage.",
-  "word_count": 37,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "My pursuits are peaceful and my temper I humbly trust is greatly given to mercy and love, return David a little nevel that so direct and attack on his manhood. But there are none who can say that I have ever forgotten my faith in the Lord, even in the greatest straits.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene landscape with a gentle, peaceful figure, likely a man, standing in the distance, surrounded by rolling hills and a clear blue sky. In the foreground, a small, serene figure, possibly a child, approaches the man, with a calm and peaceful atmosphere prevailing.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

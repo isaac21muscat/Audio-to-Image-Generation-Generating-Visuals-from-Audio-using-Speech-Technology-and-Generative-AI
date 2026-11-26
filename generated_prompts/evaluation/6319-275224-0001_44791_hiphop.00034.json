@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A tall, bare stick stands in an urban or manmade setting, with a vehicle nearby, its engine revving softly, and a car horn blaring in the distance.",
-  "word_count": 27,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "You sure cannot suppose that in a natural state, you would be forced to climb regularly up one tall bare stick, such as I see you upon now.",
+    "sound_events": [
+      "Vehicle",
+      "Toot",
+      "Car",
+      "Vehicle horn, car horn, honking",
+      "Air horn, truck horn",
+      "Truck"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A person stands on a tall, bare tree trunk, with a vehicle in the background, its horn blaring loudly, amidst a lively rock music scene.",
+  "word_count": 25,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic residence with a wooden facade, set amidst a diverse landscape, with a lone skateboarder in the foreground, partially obscured by a dense foliage.",
-  "word_count": 27,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "With many variations, suggested by the nature of his building materials, diversity of climate and a different mode of social life, Governor Bellingham had planned his new habitation after the residences of gentlemen of Ferris State in his native land.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A young skateboarder glides on a concrete path in a suburban neighborhood, surrounded by a mix of colonial-style homes and trees, with a faint, upbeat melody playing in the background.",
+  "word_count": 30,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

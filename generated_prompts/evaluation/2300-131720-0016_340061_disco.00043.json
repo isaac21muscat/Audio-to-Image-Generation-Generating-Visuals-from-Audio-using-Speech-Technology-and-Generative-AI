@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vintage ship engine, with a dimly lit control room in the background, stands on a docked vessel, surrounded by a faintly visible cityscape at dusk.",
-  "word_count": 26,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Then again, there was no known way to lubricate an engine for continuous running. And Mr. Edison informed me that as a marine engine started before the ship left New York and continued running until it reached its home port, so an engine for his purposes must produce light at all times.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned ship's engine room with a lone figure standing near a large, steam-powered engine, its metal surfaces worn and rusty, illuminated by soft, steady light emanating from the engine itself.",
+  "word_count": 33,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

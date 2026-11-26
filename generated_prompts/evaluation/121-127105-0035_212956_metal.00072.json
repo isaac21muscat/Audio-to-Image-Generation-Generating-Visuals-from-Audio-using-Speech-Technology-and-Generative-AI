@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits with a man, holding his hand and smiling, in a dimly lit room with a warm, golden glow. A faint, blues-inspired melody plays softly in the background, with a subtle guitar and piano accompaniment.",
-  "word_count": 37,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "She promised to do this, and she mentioned to me that when for a moment, disburdened, delighted, he held her hand, thanking her for the sacrifice. She already felt rewarded.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits with a man, holding his hand, as he thanks her for a sacrifice, with a look of gratitude and relief on his face, set against a serene background, with a subtle hint of a piano melody playing softly in the distance.",
+  "word_count": 44,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

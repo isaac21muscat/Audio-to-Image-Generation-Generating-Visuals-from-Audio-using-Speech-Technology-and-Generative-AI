@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit workshop with a drill and tools on a wooden workbench, a power tool and wooden planks in the background, and a faint, uncertain presence of a metal band in the air.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Besides members of Parliament who were excluded, many officers unwilling to serve under the new generals, threw up their commissions and then wearily facilitated the project of putting the arm entirely into the hands of that faction.",
+    "sound_events": [
+      "Drill",
+      "Tools",
+      "Power tool",
+      "Wood"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A group of officers stand in a workshop, surrounded by a drill, tools, and a power tool, with a wooden workbench behind them. In the background, a faintly visible band plays instruments.",
+  "word_count": 32,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

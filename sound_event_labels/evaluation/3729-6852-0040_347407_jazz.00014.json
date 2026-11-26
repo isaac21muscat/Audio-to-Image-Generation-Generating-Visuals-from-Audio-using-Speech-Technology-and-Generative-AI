@@ -23,10 +23,6 @@
     {
       "label": "Drip",
       "score": 0.117
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.111
     }
   ],
   "keywords": [
@@ -34,8 +30,7 @@
     "Water tap, faucet",
     "Sink (filling or washing)",
     "Liquid",
-    "Drip",
-    "Inside, small room"
+    "Drip"
   ],
   "reference": [
     "Liquid",

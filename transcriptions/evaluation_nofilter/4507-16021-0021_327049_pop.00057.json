@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0021_327049_pop.00057.wav",
+  "model": "Whisper base",
+  "transcription": "The painter who says, my grinder, the notary who says, my skip of the gutter, the hairdresser who says, my meal be back, the cobbler who says, my cub, talks, flying.",
+  "combined_file": "4507-16021-0021_327049_pop.00057.wav",
+  "condition": "evaluation",
+  "reference": "THE PAINTER WHO SAYS MY GRINDER THE NOTARY WHO SAYS MY SKIP THE GUTTER THE HAIRDRESSER WHO SAYS MY MEALYBACK THE COBBLER WHO SAYS MY CUB TALKS SLANG",
+  "wer": 0.17857142857142858,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 3,
+  "hits": 26,
+  "reference_words": 28,
+  "utterance_id": "4507-16021-0021",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

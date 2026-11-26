@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0015_13659_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Our readers may imagine whether we felt inclined to laugh when the charming creature beat us goodnight, thanking us all with perfect good faith.",
+  "combined_file": "3170-137482-0015_13659_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "MY READERS MAY IMAGINE WHETHER WE FELT INCLINED TO LAUGH WHEN THE CHARMING CREATURE BADE US GOOD NIGHT THANKING US ALL WITH PERFECT GOOD FAITH",
+  "wer": 0.16,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 25,
+  "utterance_id": "3170-137482-0015",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

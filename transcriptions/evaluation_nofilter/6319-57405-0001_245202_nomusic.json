@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-57405-0001_245202_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "After Jupiter had bound Prometheus on Mount Caucasus and had sent diseases and cares into the world, men became very very wicked.",
+  "combined_file": "6319-57405-0001_245202_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "AFTER JUPITER HAD BOUND PROMETHEUS ON MOUNT CAUCASUS AND HAD SENT DISEASES AND CARES INTO THE WORLD MEN BECAME VERY VERY WICKED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 22,
+  "reference_words": 22,
+  "utterance_id": "6319-57405-0001",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

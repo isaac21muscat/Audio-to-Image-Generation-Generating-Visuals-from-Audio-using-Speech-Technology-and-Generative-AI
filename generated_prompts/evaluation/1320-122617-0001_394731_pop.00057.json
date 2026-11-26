@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure sits in a camp, surrounded by a watchful and suspicious atmosphere, with a vehicle and a mouse nearby, set against a backdrop of an urban or manmade environment, with a person in the distance, under a hiphop-inspired sky.",
-  "word_count": 40,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "In his return to the camp, his acute and practiced intellects were intently engaged in devising means to counteract a watchfulness and suspicion on the part of his enemies that he knew were in no degree inferior to his own.",
+    "sound_events": [
+      "Vehicle",
+      "Mouse",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit campsite at dusk, with a figure in the distance, intently focused on a makeshift planning table. A vehicle drives by in the background, while a mouse scurries through the underbrush. A car is parked nearby, with music playing softly in the air.",
+  "word_count": 45,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -11,16 +11,11 @@
     {
       "label": "Motorcycle",
       "score": 0.1849
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.1422
     }
   ],
   "keywords": [
     "Vehicle",
-    "Motorcycle",
-    "Outside, urban or manmade"
+    "Motorcycle"
   ],
   "reference": [
     "Aircraft",

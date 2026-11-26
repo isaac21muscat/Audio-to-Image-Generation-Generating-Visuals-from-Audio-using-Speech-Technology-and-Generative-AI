@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A princess in great splendor stands beside a prince, in a lavish setting, with a cityscape or castle in the background, amidst a lively atmosphere with a hip-hop music influence.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Then the prince took the princess by the hand. She was dressed in great splendor, but he did not hint that she looked as he had seen pictures of his great grandmother look. He thought her all the more charm is that.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A prince and princess stand together, the princess dressed in lavish attire, with a grand setting in the background. A grand piano sits in the distance, with a hip-hop inspired melody playing in the air.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

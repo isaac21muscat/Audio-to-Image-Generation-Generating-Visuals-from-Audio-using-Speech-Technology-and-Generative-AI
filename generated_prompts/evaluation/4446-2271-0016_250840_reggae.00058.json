@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A barefoot dog in a hilly field, set against a warm and vibrant backdrop, with a subtle, hip-hop influenced atmosphere.",
-  "word_count": 20,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "He was beginning to feel, with keen interest in the slender, barefoot doggy goons who slipped hand and out of the play, singing like someone winding through a hilly field.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A barefoot dog runs through a hilly field, surrounded by a serene landscape with a distant hillside and a winding path. In the background, a hip-hop music performance takes place, with a DJ or musician in the distance.",
+  "word_count": 38,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

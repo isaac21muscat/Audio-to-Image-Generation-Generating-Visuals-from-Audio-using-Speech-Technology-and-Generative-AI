@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A statesman and philosopher, likely in a small, indoor setting, sits amidst a scene of joyful laughter, with a person chuckling, giggling, and snickering nearby, a faint scent of a small, contained flatulence hanging in the air.",
-  "word_count": 37,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "And therefore, to you I turn to me as citizen of Lachris, who are at once a philosopher and a statesman. And to you, prettiest, from all opinions known to be similarly accomplished, and to her devotees, who is also fitted by nature and education to share in our discourse.",
+    "sound_events": [
+      "Laughter",
+      "Belly laugh",
+      "Fart",
+      "Giggle",
+      "Baby laughter",
+      "Snicker",
+      "Chuckle, chortle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dignified statesman stands in a grand, ancient city square, surrounded by a crowd of people laughing together - a young woman giggles, a baby coos with delight, and a group of friends share a hearty belly laugh, while a nearby figure discreetly excuses themselves after a quiet fart.",
+  "word_count": 49,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

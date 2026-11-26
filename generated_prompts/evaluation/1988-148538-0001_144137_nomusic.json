@@ -7,8 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits at home, surrounded by dimly lit, ornate furnishings, with a glass in hand, standing near a large window with a cityscape visible outside.",
-  "word_count": 26,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "An American, instead of going in a leisure hour to dance merrily at some place of public resort, as the fellows of his calling continue to do throughout the greater part of Europe, should himself up at home to drink.",
+    "sound_events": [],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A solitary American sits at home, surrounded by dimly lit, empty rooms, with a glass in hand, as a faint, empty dance floor and a distant, deserted public resort are visible through a window.",
+  "word_count": 34,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

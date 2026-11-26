@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wise advisor sits in a car with power windows and electric windows, surrounded by a cityscape, with a faintly visible person in the background, set against a warm and vibrant hiphop-inspired urban backdrop.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "You need not think of the future, think only of enjoying yourself and take me as your advisor in everything that may happen to you. In everything you may wish to undertake and you may be certain of always fighting me your friend.",
+    "sound_events": [
+      "Power windows, electric windows"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A smiling, middle-aged man sits in a luxurious car, surrounded by open power windows and electric windows, with a cityscape visible through the glass. A hip-hop music playlist plays in the background, with a DJ spinning tracks in a nearby studio.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

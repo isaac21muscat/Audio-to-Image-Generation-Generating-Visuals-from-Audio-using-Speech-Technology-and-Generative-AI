@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit chamber, surrounded by loved ones, with a faint sound of glasses clinking in the background, set against a warm and vibrant reggae-inspired backdrop.",
-  "word_count": 30,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "When she said goodnight to Beanie and went to her chamber over that where the loved parent and friends would fall asleep no more She felt as if she went walking along to her tomb",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young girl walks alone in a dimly lit chamber, surrounded by the faint glow of candles, as a faint, melancholic melody plays softly in the background, with a faint, rhythmic clinking sound coming from a nearby table.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

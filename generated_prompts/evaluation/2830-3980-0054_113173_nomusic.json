@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, oceanic landscape with a whale breaching in the distance, set against a backdrop of a rocky coastline with lush greenery and a clear blue sky.",
-  "word_count": 27,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "that Christ is very God is apparent in that Paul scribes to him divine powers equally with the Father as for instance the power to the Spence Grace and Peace.",
+    "sound_events": [
+      "Whale vocalization"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene ocean landscape with a whale breaching in the distance, its massive body undulating through the water as it vocalizes. In the foreground, a rocky shoreline stretches towards a misty horizon, with a lone figure standing at the water's edge, gazing out to sea.",
+  "word_count": 45,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

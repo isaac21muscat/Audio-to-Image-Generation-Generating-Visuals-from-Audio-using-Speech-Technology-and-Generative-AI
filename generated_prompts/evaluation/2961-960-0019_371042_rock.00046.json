@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A philosopher stands in a rustic setting, surrounded by a pig and a distant landscape, with a faint rock concert in the background.",
-  "word_count": 23,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "He could write in one style, but not in another. The Greek language had not as yet been fashioned by any poet or philosopher to describe physical phenomena.",
+    "sound_events": [
+      "Oink",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A philosopher stands in a Greek landscape, surrounded by ancient ruins, with a pig in the foreground, oinking loudly. In the background, a rock band performs on a makeshift stage, with a crowd of people dancing and cheering.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

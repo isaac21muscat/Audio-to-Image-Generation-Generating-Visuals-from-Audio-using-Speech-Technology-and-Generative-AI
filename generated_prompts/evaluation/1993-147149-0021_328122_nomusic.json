@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A deserted street scene at early dawn, with a parked car idling in the distance, its engine purring softly, a vehicle nearby, and a person standing on the sidewalk, looking up at a house.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "He remained upstairs until after the early dawn showed Mary that she need have no fear of going home through the deserted and quiet streets to try and get a little sleep before work out.",
+    "sound_events": [
+      "Engine starting",
+      "Engine",
+      "Vehicle",
+      "Medium engine (mid frequency)",
+      "Idling",
+      "Car",
+      "Engine knocking"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A deserted street at dawn, with a car idling in the distance, its engine purring softly. A vehicle nearby is experiencing engine knocking, its metal components worn and tired.",
+  "word_count": 29,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

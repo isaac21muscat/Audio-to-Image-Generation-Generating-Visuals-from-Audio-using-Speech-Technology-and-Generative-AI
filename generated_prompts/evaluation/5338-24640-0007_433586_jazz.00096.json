@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a single, worn armchair sits in the center, surrounded by dusty bookshelves. A man sits in the chair, his face a picture of torment, as he gazes out the window. A car's power windows and electric windows are faintly visible outside.",
-  "word_count": 47,
-  "clip_tokens": 66,
+  "llm_input": {
+    "speech": "He had neither sympathy with my innocence nor with my wretchedness, and the petrifying accuracy with which he attended to every form of civility, while he tortured me by his questions, his suspicion, and his inferences, was as tormenting as the racks of the inquisition.",
+    "sound_events": [
+      "Power windows, electric windows",
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, cold, and unforgiving courtroom scene: a stern judge sits at a wooden desk, surrounded by stone walls and flickering fluorescent lights, with a faintly lit window in the background. A figure stands before him, hands cuffed, and a faintly audible \"Thunk\" echoes through the space.",
+  "word_count": 48,
+  "clip_tokens": 70,
   "fits_clip_limit": true
 }

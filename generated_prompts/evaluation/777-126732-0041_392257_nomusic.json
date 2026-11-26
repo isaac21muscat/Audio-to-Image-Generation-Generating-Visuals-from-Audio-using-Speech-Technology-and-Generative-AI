@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vehicle sits on a step outside a kitchen door in an urban setting, surrounded by traffic noise and a car in the distance.",
-  "word_count": 24,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "Stevie swallowed a terrifying statement with an audible gulp, and at once, as though it had been swept poison, sank limply in a sitting posture on the steps of the kitchen door.",
+    "sound_events": [
+      "Vehicle",
+      "Traffic noise, roadway noise",
+      "Car",
+      "Motor vehicle (road)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits on the steps of a kitchen door, surrounded by a vehicle and a car on a roadway, amidst a scene of urban traffic.",
+  "word_count": 26,
+  "clip_tokens": 31,
   "fits_clip_limit": true
 }

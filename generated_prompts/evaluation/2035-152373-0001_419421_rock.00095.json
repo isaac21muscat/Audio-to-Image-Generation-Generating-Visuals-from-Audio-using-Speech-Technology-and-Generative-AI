@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient Irish hall with a lone figure standing at a podium, surrounded by stone walls adorned with Celtic knotwork, as a faintly lit, old-fashioned lantern casts a warm glow on the scene, with a faint, distant crowd in the background.",
-  "word_count": 43,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "The ancestors of the present pretender, Congo, surnamed the squint-eyed, had twice received and cherished the licentious bards when under the ban of Tara, and his popularity with that still powerful order was one prop of his ambitions.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A dimly lit, ornate throne room with a regal figure seated on a throne, surrounded by intricately carved stone walls and a grand, sweeping staircase. A lone figure stands before the throne, speaking in a hushed tone. In the background, a pop music performance is underway, with a spotlight shining down on a musician.",
+  "word_count": 54,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

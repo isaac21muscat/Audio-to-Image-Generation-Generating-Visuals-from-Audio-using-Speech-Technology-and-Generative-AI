@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A leisurely couple strolls along a fine clear night road, with a person in the background rubbing something, another person in the distance sawing wood, and a third person nearby brushing their teeth.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "11 o'clock at struck. It was a fine clear night. They were the only persons on the road, and they santed leisurely along, to avoid paying the price of fatigue for the recreation provided for the Toledans in the valley or on the banks of their river.",
+    "sound_events": [
+      "Rub",
+      "Sawing",
+      "Toothbrush"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A leisurely couple strolls along a moonlit road under a fine clear night sky, with a distant wooden saw cutting through wood in the background, and a nearby person brushing their teeth.",
+  "word_count": 32,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

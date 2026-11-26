@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a bird perched on a branch, surrounded by lush greenery, with a subtle hint of a hiphop-inspired cityscape in the distance, featuring a few buildings and a streetlamp.",
-  "word_count": 32,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "In fact, he is quite severe on Mr. Ruskin for not recognizing that a picture should denote the frailty of man and remarks with pleasing courtesy and that many cases were feeling.",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird",
+      "Bird vocalization, bird call, bird song",
+      "Squawk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a bird perched on a branch, its beak open in a loud squawk. In the background, a cityscape with a few buildings and trees, and a person standing on a sidewalk, looking at a book.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A romantic couple stands together in a public basketball court, surrounded by a cityscape, with a rock band performing in the background.",
-  "word_count": 22,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "Horse and horse, he is eaten to presume to be the captain of sweetheart who needles the flowers, the ring, and the prison fee out of the strict virgins for his own purposes, and flies with her at last in the shower to cross the sea, to live with her happily ever after.",
+    "sound_events": [
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A young man and a woman stand together on a beach, embracing as the sun sets behind them. In the background, a basketball bounces on a court, and a rock band plays in the distance, with a guitarist and drummer visible on stage.",
+  "word_count": 43,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

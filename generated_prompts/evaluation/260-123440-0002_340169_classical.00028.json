@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A white rabbit, dressed in a suit with white kid gloves and holding a large fan, stands in a lush garden or a grand estate, with a distant, serene landscape behind him, set against a clear blue sky.",
-  "word_count": 38,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "It was the white rabbit returning, splendidly dressed, the pair white kid gloves in one hand and a large fan in the other. He came trotting along in a great hurry, metering to himself as he came. Oh, the Duchess, the Duchess!",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A formally dressed white rabbit, wearing a pair of white kid gloves, holds a large fan in one hand and hurries along a path, lost in thought. In the background, a country music band plays on a rustic outdoor stage.",
+  "word_count": 40,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

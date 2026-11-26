@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by a computer keyboard and a typewriter, with fingers poised over the keyboard as if about to type.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "The custom of festive gatherings probably originated in motives of conviviality and religion. These motives are also present in the later development, but they do not continue to be the sole motives.",
+    "sound_events": [
+      "Computer keyboard",
+      "Typing",
+      "Typewriter"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by a dimly lit room with old furniture. A vintage typewriter is on the desk, with a person's hands typing away. A computer keyboard lies nearby, with papers scattered around.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

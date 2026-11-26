@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a small, dimly lit room, surrounded by the faint echoes of a distant scream, a faint snicker, and the soft clucking of a fowl.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The distinguishing mark of the hymns was a crest of lamentably scanty growth in these latter days, but so oddly and wickedly analogous to Hebsit's turbine that Phoebe, to the poignant distress of her conscience but inevitably, was led to fancy a general resemblance but tricks these follow in biped and her respectable relative.",
+    "sound_events": [
+      "Screaming",
+      "Snicker",
+      "Laughter",
+      "Fowl"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman stands in a lush, overgrown garden, surrounded by a few scattered wildflowers, with a faintly visible, old-fashioned turbine in the background. A chicken pecks at the ground nearby, while a person in the distance screams, and a figure off to the side snickers and laughs.",
+  "word_count": 47,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

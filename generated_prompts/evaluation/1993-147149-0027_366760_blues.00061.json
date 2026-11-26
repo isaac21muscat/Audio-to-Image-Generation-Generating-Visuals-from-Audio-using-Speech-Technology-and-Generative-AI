@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young woman sits in a room, surrounded by old books and a faintly visible window, with a subtle hint of a cityscape outside.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "There was something of keen, practical shrewdness about her, which contrasted very bewitchingly with the simple, foolish, unworthy ideas she had picked up from the romances which Miss Simmons, young ladies, were in the habit of recommending to each other. Yes.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman sits in a simple, old-fashioned room, surrounded by books and papers, with a hint of a cityscape outside the window. She looks introspective, with a book lying open on her lap, and a faint, rhythmic glow emanates from a nearby radio playing hip-hop music.",
+  "word_count": 47,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

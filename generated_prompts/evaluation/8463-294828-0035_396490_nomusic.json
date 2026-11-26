@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty forest with a lone frog perched on a moss-covered rock, its throat open in a deep, earthy croak, amidst a tranquil, ancient landscape with twisted trees and a hint of forgotten expedition in the air.",
-  "word_count": 38,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "And so, if I had been delayed by a quarter of an hour or even less, the forget would have gone without me, and I would have missed out on this unearthly, extraordinary and inconceivable expedition, whose true story might well meet with some skepticism.",
+    "sound_events": [
+      "Frog",
+      "Croak",
+      "Animal"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene pond scene: a frog sits on a lily pad, its throat puffed out in a deep, resonant croak, surrounded by lush greenery and a few scattered water flowers, with a misty morning atmosphere.",
+  "word_count": 35,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

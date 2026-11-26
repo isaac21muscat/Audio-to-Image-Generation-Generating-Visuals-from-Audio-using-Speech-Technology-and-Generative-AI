@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 18th arrondissement Parisian street scene with a lone figure, possibly Servadac, standing amidst a backdrop of Parisian architecture, with a faintly visible, old-fashioned streetlamp casting a warm glow. In the foreground, a person is seated, burping and making a grunt-like noise.",
-  "word_count": 44,
-  "clip_tokens": 72,
+  "llm_input": {
+    "speech": "Benzoof's most ambitious desire was to induce the captain to go with him and end his days in his much loved home. And so, incessively, where Servadac's ears besieged with descriptions of the unparalleled beauties and advantages of this 18th arrondissement of Paris, that he could scarcely hear the name of Montmartre without a conscious thrill of a version.",
+    "sound_events": [
+      "Burping, eructation",
+      "Grunt"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands in a Parisian street, surrounded by 18th arrondissement architecture, with a subtle background of a hip-hop music performance. In the foreground, a person burps and grunts, with a nearby food vendor or street performer in the background.",
+  "word_count": 40,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

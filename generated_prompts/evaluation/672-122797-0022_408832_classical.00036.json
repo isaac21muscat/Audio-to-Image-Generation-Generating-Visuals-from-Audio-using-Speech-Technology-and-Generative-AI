@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest scene unfolds, with a cat lounging in the underbrush, its fur a warm golden brown, amidst a tranquil landscape of trees and a distant, rustic cabin, set against a soft, cloudy sky.",
-  "word_count": 35,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The axe struck deep into the very pith. The tree fell to the earth with a sigh. He felt a pang. It was like a swoon. He could not think of happiness, for he was sorrowful of being separated from his home, from the place where he had sprung up.",
+    "sound_events": [
+      "Purr",
+      "Animal",
+      "Cat",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene landscape with a fallen tree, its branches scattered on the ground. In the foreground, a domestic cat sits, purring softly. In the background, a rural scene unfolds, with a hint of a country melody playing in the distance.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

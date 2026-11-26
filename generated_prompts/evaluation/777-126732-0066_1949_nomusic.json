@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene London park scene unfolds, with a gentle bird perched on a branch, its feathers a soft brown, amidst lush greenery, a pigeon or dove nearby, cooing softly, and a young man, Stephen, sitting on a bench, looking peaceful, with a gentle smile on his face.",
-  "word_count": 47,
-  "clip_tokens": 62,
+  "llm_input": {
+    "speech": "There was no young man of his age in London more willing and docile than Stephen, she affirmed. None more affectionate and ready to please, and even useful, as long as people did not upset his poor head.",
+    "sound_events": [
+      "Bird",
+      "Pigeon, dove",
+      "Coo"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "In a serene London park, a gentle bird perches on a branch, while a pigeon and a dove coo softly in the background, amidst lush greenery and a tranquil atmosphere.",
+  "word_count": 30,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

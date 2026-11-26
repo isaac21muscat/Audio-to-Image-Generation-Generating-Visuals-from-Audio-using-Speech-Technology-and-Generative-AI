@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene outdoor setting with a man standing in the center, surrounded by tall pine trees and a sunny sky. In the distance, a faint image of a person sitting on a bench, with a subtle hint of a nearby lake or ocean.",
-  "word_count": 43,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "The place he had was a very good one. The sun shown on him. As to fresh air, there was enough of that. And round him grew many large, sized comrades, pines as well as first.",
+    "sound_events": [
+      "Fart"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A man sits in a sunny clearing surrounded by tall pine trees, with a group of comrades nearby. In the distance, a person discreetly breaks wind. A blues musician plays in the background, their instrument visible.",
+  "word_count": 36,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

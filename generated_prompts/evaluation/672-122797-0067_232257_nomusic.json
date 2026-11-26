@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands near a tree on a staircase, with a trunk lying on the floor. In the background, a clock and a camera are visible, with a tick-tock sound emanating from them.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "The trunks were moved, the tree was pulled out and thrown. Rather hard it is true, down on the floor. But a man drew him towards the stairs, where the daylight shone.",
+    "sound_events": [
+      "Tick",
+      "Clock",
+      "Camera",
+      "Tick-tock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands near a tree on a floor, with a staircase in the background, where daylight shines. A grandfather clock with a round face stands nearby, its hands moving in a steady tick-tock rhythm.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

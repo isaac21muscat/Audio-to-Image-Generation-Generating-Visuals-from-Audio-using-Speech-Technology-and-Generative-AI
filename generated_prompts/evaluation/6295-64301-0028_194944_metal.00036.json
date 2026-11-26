@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a piano and a violin, a hooting owl perched on a nearby windowsill, and a man sitting on the piano bench, his head in his hands, amidst a faintly lit, metal-inspired soundscape.",
-  "word_count": 37,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "How it happened he never could tell, but he brought down his violin with a crash against the piano That then somehow stumbled and all but fell",
+    "sound_events": [
+      "Hoot",
+      "Owl"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a grand piano in the center, a violin lying broken on the floor beside it. A small owl perches on a nearby bookshelf, while a large owl sits on a windowsill, both looking out into the night. A metal music poster hangs on the wall.",
+  "word_count": 51,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

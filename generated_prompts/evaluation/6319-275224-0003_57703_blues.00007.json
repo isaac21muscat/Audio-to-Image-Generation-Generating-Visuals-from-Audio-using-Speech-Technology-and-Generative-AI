@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young woman stands amidst a lush, indoor garden, surrounded by terracotta pots containing various plants, with a few wireworms crawling on the soil nearby.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "My young plants require heat, or they would not live. And the pots we are kept in protect us from those cool, wireworms that like to destroy our roots.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young person stands in a garden, surrounded by pots containing plants, with a warm environment and a backdrop of a serene outdoor setting. In the distance, a reggae music session is underway, with a musician playing an instrument.",
+  "word_count": 39,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

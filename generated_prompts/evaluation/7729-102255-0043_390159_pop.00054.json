@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A historic figure stands in a 19th-century landscape, with a cityscape of Kansas City in the background, amidst a hazy atmosphere with a faint urban glow.",
-  "word_count": 26,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "In a few days an officer came with a requisition from Governor Shannon and took the prisoner by land of Westport and afterwards from there to Kansas City in Leavenworth.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, empty prison cell with stone walls and a single barred window, set against a backdrop of a 19th-century American landscape. In the foreground, a lone figure in chains is led away by a stern-looking officer on horseback, with a distant cityscape of Kansas City visible in the background.",
+  "word_count": 51,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

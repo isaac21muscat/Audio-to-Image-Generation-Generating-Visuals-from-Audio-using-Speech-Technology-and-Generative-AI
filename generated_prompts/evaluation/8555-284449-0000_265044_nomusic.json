@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A palace with a girl queen, surrounded by a blue band, stands before a small room where a person knocks on the door, with a cat and a bill nearby.",
-  "word_count": 30,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "So they were quite willing to obey the orders of their girl queen and in a short time the blast of trumpets and Roll of drums and clashing of symbols told trot and cat and bill that the blue bands had assembled before the palace",
+    "sound_events": [
+      "Knock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A palace stands before a gathering of blue-clad figures, with a cat, a bill, and a trot nearby. A girl queen watches from within, as a trumpeter plays a blast of notes, and a drummer beats out a rhythm, accompanied by the clashing of cymbals. A person knocks at the palace door.",
+  "word_count": 52,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

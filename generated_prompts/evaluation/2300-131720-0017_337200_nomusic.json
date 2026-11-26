@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by the faint sounds of a purring cat and a distant stomach rumble, with a historic Edison device on their head.",
-  "word_count": 29,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Edison had installed his historic first great Central Station system in New York on the multiple arc system covered by his feeder and main invention, which resulted in a notable saving in the cost of conductors as against a straight two-wire system throughout of the tree kind.",
+    "sound_events": [
+      "Purr",
+      "Stomach rumble"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman sits on a couch, surrounded by old electrical equipment, with a cat on her lap, purring softly. In the background, a person lies on a nearby armchair, experiencing a gentle stomach rumble.",
+  "word_count": 34,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

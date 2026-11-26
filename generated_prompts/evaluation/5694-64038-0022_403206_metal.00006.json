@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, abandoned wall stands in the background, with a lone figure, Jim, in the foreground, lost in thought. A dog, possibly a domesticated breed, sits nearby, its head cocked to one side. The atmosphere is melancholic, with a faint hint of metal music in the air.",
-  "word_count": 48,
-  "clip_tokens": 67,
+  "llm_input": {
+    "speech": "Those old soldiers had long, long as well forgotten about that old wall of the longed-on past. But Jim had tried to evade up in his memory, blow these many years, and he thought it would serve him now as it had no doubt frequently done in the past.",
+    "sound_events": [
+      "Animal",
+      "Dog",
+      "Bow-wow",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, rural landscape with a lone figure, Jim, standing in front of a worn, old stone wall, partially overgrown with vines. In the distance, a dog, possibly a domesticated breed, sits by a wooden fence, its head turned towards Jim. A faint, metal-inspired melody drifts through the air.",
+  "word_count": 50,
+  "clip_tokens": 71,
   "fits_clip_limit": true
 }

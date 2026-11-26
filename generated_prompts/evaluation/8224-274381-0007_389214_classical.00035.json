@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged mountain landscape with a lone figure, a general, standing atop a rocky outcropping, looking out over the peaks, with a distant alarm clock and a faint, beeping device in the foreground, set against a blues-inspired musical backdrop.",
+  "llm_input": {
+    "speech": "I quick marches through these inaccessible mountains that General freed himself from the superior forces of the Covenanters.",
+    "sound_events": [
+      "Alarm clock",
+      "Beep, bleep"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A person stands at the edge of rugged, snow-capped mountains, with a determined expression. In the background, a cityscape is visible. An alarm clock and a futuristic vehicle are nearby, with a city street stretching out into the distance.",
   "word_count": 39,
-  "clip_tokens": 54,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

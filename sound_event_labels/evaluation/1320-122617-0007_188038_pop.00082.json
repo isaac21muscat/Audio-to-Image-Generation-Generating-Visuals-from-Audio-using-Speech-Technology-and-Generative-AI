@@ -7,15 +7,10 @@
     {
       "label": "Run",
       "score": 0.3485
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.11
     }
   ],
   "keywords": [
-    "Run",
-    "Outside, urban or manmade"
+    "Run"
   ],
   "reference": [
     "Crackle",

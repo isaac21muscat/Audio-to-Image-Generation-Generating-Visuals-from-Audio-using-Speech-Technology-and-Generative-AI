@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a winding river, where a vehicle and a train are approaching in the distance, set against a backdrop of rolling hills and a clear blue sky.",
-  "word_count": 30,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "As the lightblood of the landscapes, the best of the wilderness come to their banks, and not one dough passage is found in all their eventful history.",
+    "sound_events": [
+      "Vehicle",
+      "Train",
+      "Rail transport"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a tranquil riverbank, where a vehicle and a train are parked alongside the tracks, their metallic bodies reflecting the warm sunlight. In the distance, a hip-hop music festival is underway, with a lively crowd dancing to the beat.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

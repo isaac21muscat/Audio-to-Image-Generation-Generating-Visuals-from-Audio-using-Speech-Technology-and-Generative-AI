@@ -1,0 +1,20 @@
+{
+  "source_file": "2902-9006-0014_17314_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "How aniquitous was the conduct of the sons of Theodosius in refusing the usual bounty by which the gods were bribed not to attack the Empire. The whole pent-up day-lunch burst off the plains of Italy, and the Western Empire became from that day for the dying idiot, while the new invaders divided Europe among themselves.",
+  "combined_file": "2902-9006-0014_17314_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "HOW INIQUITOUS WAS THE CONDUCT OF THE SONS OF THEODOSIUS IN REFUSING THE USUAL BOUNTY BY WHICH THE GOTHS WERE BRIBED NOT TO ATTACK THE EMPIRE THE WHOLE PENT UP DELUGE BURST OVER THE PLAINS OF ITALY AND THE WESTERN EMPIRE BECAME FROM THAT DAY FORTH A DYING IDIOT WHILE THE NEW INVADERS DIVIDED EUROPE AMONG THEMSELVES",
+  "wer": 0.12280701754385964,
+  "substitutions": 6,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 51,
+  "reference_words": 57,
+  "utterance_id": "2902-9006-0014",
+  "speaker_id": "2902",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

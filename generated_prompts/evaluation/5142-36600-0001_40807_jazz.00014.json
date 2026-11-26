@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, atmospheric landscape with a thunderstorm brewing in the background, featuring a lone figure standing amidst a gentle rain, with raindrops falling from the sky.",
-  "word_count": 27,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "In determining whether two or more allied forms ought to be ranked as species or varieties, naturalists are practically guided by the following considerations, namely the amount of difference between them and whether such differences relate to few or many points of structure and whether they are physiological importance, but more especially whether they are constant.",
+    "sound_events": [
+      "Thunder",
+      "Thunderstorm",
+      "Rain",
+      "Rain on surface",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A stormy landscape with dark clouds and a downpour of rain, a raindrop falling from the sky, and a distant thunderstorm brewing in the background, with a faint, unseen melody playing in the air.",
+  "word_count": 34,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

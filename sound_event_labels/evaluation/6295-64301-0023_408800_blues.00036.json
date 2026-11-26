@@ -7,15 +7,10 @@
     {
       "label": "Finger snapping",
       "score": 0.272
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1704
     }
   ],
   "keywords": [
-    "Finger snapping",
-    "Inside, small room"
+    "Finger snapping"
   ],
   "reference": [
     "Animal",

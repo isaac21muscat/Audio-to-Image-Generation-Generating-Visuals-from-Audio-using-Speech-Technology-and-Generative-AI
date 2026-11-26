@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a kitchen, surrounded by various dishes, some garnished with leaves, while others are boiled in a large pot. In the background, a person is cooking, with a hip-hop music playlist playing in the background.",
-  "word_count": 38,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Various dishes are frequently ornamented and garnished with its graceful leaves and these are sometimes boiled in soups, although it is more usually confined in English cookery to the macro sauce as here given.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A formal dining room with a long table set for a meal, featuring a centerpiece of fresh herbs, including a sprig of parsley, and a serving dish with a sauce garnished with parsley leaves. A hip-hop music playlist is playing in the background.",
+  "word_count": 43,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

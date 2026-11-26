@@ -7,15 +7,10 @@
     {
       "label": "Typewriter",
       "score": 0.3955
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.2341
     }
   ],
   "keywords": [
-    "Typewriter",
-    "Inside, small room"
+    "Typewriter"
   ],
   "reference": [
     "Fire",

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young woman sits alone in a small, dimly lit room, surrounded by the faint scratch of a typewriter, with a faintly energetic rock melody playing softly in the background.",
-  "word_count": 30,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "She was young, untried, nervous. It was a vision of serious duties and little company of really great loneliness.",
+    "sound_events": [
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A young woman sits at a desk in a dimly lit, old-fashioned study, surrounded by books and papers. A vintage typewriter sits on the desk, keys clacking away. In the background, a rock band plays a lively tune on instruments.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

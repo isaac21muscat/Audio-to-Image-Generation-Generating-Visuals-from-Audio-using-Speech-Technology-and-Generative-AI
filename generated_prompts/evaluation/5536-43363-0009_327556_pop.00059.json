@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a single, worn armchair sits in the center, a small, antique table beside it. On the table, a coin lies on its edge, as if recently dropped. In the background, a bookshelf stretches upwards, lined with dusty tomes.",
-  "word_count": 44,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "It is well known that the American Indian had somehow developed a cold power and although in the latter days there have been many imposter and allowing for the vanity and weakness of human nature, it is fair to assume that there must have been some even in the old days yet there are well-attested instances of remarkable processes and other mystic practice.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, worn armchair sits in the center of the room. A dusty, leather-bound book lies open on a nearby table, while a lone coin rests on the floor, its shiny surface reflecting the faint light. In the background, a hip-hop music video plays on a vintage television.",
+  "word_count": 54,
+  "clip_tokens": 72,
   "fits_clip_limit": true
 }

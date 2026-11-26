@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval knight, clad in armor, stands at the forefront of a battlefield, with a distant castle in the background, amidst a misty landscape. In the foreground, a metal band's instruments are visible, including a guitar and drums.",
-  "word_count": 38,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "By a quick and unexpected march, Montrose hastened to Inner Lockhe and presented himself in order of battle before the surprised but not a frightened Covenantance.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A medieval Scottish general, Montrose, stands on a battlefield, surrounded by a surprised but unwavering army of Covenanters, with a distant, rugged landscape of hills and lochs in the background, under a dark, ominous sky with a faint hint of a metal music concert in the distance.",
+  "word_count": 47,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

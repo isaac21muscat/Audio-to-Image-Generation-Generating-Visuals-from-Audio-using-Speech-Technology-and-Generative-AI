@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147966-0000_76093_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The week following Christmas brought in a thaw, and by New Year's Day all the world about us was a broth of grey slush, and the guttered slope between the windmill and the barn was running black water.",
+  "combined_file": "1993-147966-0000_76093_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE WEEK FOLLOWING CHRISTMAS BROUGHT IN A THAW AND BY NEW YEAR'S DAY ALL THE WORLD ABOUT US WAS A BROTH OF GRAY SLUSH AND THE GUTTERED SLOPE BETWEEN THE WINDMILL AND THE BARN WAS RUNNING BLACK WATER",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 39,
+  "utterance_id": "1993-147966-0000",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sheriff stands in a rustic, open landscape with a distant, rugged mountain range, surrounded by a few trees and a dirt road. In the foreground, a wild animal, possibly a deer or a coyote, grazes peacefully.",
-  "word_count": 37,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Sheriff Jones had his pockets always full of rits issued in the spirit of persecution but was often baffled by the sharp wits and ready resources of the free state people and sometimes defied outright.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged sheriff stands in a dusty, sun-scorched town square, surrounded by worn wooden buildings, with a lone dog by his side, its ears perked up in attention. In the background, a lively country band plays on a makeshift stage.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

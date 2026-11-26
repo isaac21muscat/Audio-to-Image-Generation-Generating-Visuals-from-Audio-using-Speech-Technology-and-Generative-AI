@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5694-0006_426899_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Drunkenness and the other pathological consequences of the free use of stimulants therefore tend in their turn to become unerithic as being a mark at the second remove of the superior status of those who are able to afford the indulgence.",
+  "combined_file": "3570-5694-0006_426899_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "DRUNKENNESS AND THE OTHER PATHOLOGICAL CONSEQUENCES OF THE FREE USE OF STIMULANTS THEREFORE TEND IN THEIR TURN TO BECOME HONORIFIC AS BEING A MARK AT THE SECOND REMOVE OF THE SUPERIOR STATUS OF THOSE WHO ARE ABLE TO AFFORD THE INDULGENCE",
+  "wer": 0.024390243902439025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 41,
+  "utterance_id": "3570-5694-0006",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

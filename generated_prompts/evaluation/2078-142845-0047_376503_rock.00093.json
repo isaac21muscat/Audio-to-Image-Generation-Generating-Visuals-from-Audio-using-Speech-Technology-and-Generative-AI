@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly old, room with a television in the background, a bookshelf or a similar structure in the foreground, and a lizard or a similar reptile on a nearby surface, as if it's being used as a food item, in a style reminiscent of Middle Eastern or North African architecture.",
-  "word_count": 52,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "When we take into account that the Arabians are fond of lizards and locusts as articles of food, their cuisine altogether is scarcely attemptable.",
+    "sound_events": [
+      "Television"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit living room with a television on the wall, its screen displaying static. A lizard perches on a nearby coffee table, while a metal music video plays in the background, with a band performing on a darkened stage.",
+  "word_count": 40,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

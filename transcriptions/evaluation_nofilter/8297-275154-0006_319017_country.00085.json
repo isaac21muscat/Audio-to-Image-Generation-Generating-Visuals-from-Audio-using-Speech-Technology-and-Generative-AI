@@ -1,0 +1,20 @@
+{
+  "source_file": "8297-275154-0006_319017_country.00085.wav",
+  "model": "Whisper base",
+  "transcription": "Randall wrote to accept the invitation, determining to present himself before the appointed hour, and to question Katherine privately, without giving her the advantage over him of preparing herself for the interview.",
+  "combined_file": "8297-275154-0006_319017_country.00085.wav",
+  "condition": "evaluation",
+  "reference": "RANDAL WROTE TO ACCEPT THE INVITATION DETERMINING TO PRESENT HIMSELF BEFORE THE APPOINTED HOUR AND TO QUESTION CATHERINE PRIVATELY WITHOUT GIVING HER THE ADVANTAGE OVER HIM OF PREPARING HERSELF FOR THE INTERVIEW",
+  "wer": 0.0625,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 32,
+  "utterance_id": "8297-275154-0006",
+  "speaker_id": "8297",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

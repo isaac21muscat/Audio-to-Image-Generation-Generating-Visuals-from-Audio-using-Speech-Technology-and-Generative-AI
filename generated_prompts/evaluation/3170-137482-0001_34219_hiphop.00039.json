@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a lone figure sitting at a desk, surrounded by books and papers, with a faintly visible cityscape through a window in the background.",
-  "word_count": 29,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "I was compelled by poverty to become a member of a musical band in which I could expect neither esteem nor consideration. And I was well aware that I should be the laughingstock of the persons who had known me as a doctor in divinity, as an ecclesiastic and as an officer in the army, and had welcomed me in the highest society.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, smoke-filled music venue with a lone musician on stage, a man with a worn, introspective expression, playing a melancholic tune on a worn instrument, surrounded by a sparse crowd of onlookers.",
+  "word_count": 34,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

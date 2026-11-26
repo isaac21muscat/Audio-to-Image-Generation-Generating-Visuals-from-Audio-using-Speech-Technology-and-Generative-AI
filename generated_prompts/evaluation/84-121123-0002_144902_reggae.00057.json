@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old man sits in a chair, his bloodshot eyes and purple cheeks a testament to intense emotion, set against a warm, earthy background, with a faint reggae-inspired rhythm playing in the distance.",
-  "word_count": 35,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "At this moment, the whole soul of the old man seemed centered in his eyes which became bloodshot. The veins of the throat swelled. His cheeks and temples became purple as though he was struck with epilepsy. Nothing was wanting to complete this but the utterance of a cry.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "An elderly man sits, his eyes bloodshot, veins bulging in his throat, cheeks and temples a deep purple. A reggae melody plays in the background, with a musician's hands moving across a guitar.",
+  "word_count": 33,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

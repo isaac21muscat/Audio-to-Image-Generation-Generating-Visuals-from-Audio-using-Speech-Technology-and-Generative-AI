@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A fortified dwelling, possibly a guerrilla camp, sits amidst a landscape with a vehicle, likely a car, parked nearby, under a sky with a distant, uncertain music presence.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "From these again, spring barricaded and fortified dwellings. Camps and scout parties, finally culminating in roving guerrilla vans, half partisan, half predatory.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A rugged, fortified dwelling stands amidst a desolate landscape, surrounded by a distant convoy of guerrilla vans. In the foreground, a vehicle and a car speed by, leaving behind a cloud of dust. A lively, upbeat melody plays in the background.",
+  "word_count": 41,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

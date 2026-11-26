@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0029_218464_pop.00002.wav",
+  "model": "Whisper base",
+  "transcription": "Claudia would not on any account allow him to accompany her and thanking him for his offers as well as she could to glee the pimp in tears.",
+  "combined_file": "3576-138058-0029_218464_pop.00002.wav",
+  "condition": "evaluation",
+  "reference": "CLAUDIA WOULD NOT ON ANY ACCOUNT ALLOW HIM TO ACCOMPANY HER AND THANKING HIM FOR HIS OFFERS AS WELL AS SHE COULD TOOK LEAVE OF HIM IN TEARS",
+  "wer": 0.14285714285714285,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 24,
+  "reference_words": 28,
+  "utterance_id": "3576-138058-0029",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

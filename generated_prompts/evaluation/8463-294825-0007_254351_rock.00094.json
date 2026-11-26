@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A creature, possibly a sheep, stands on a rocky coastline, with a liquid-filled vessel sloshing in the background.",
-  "word_count": 18,
-  "clip_tokens": 27,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "Even the supporting cast is rudely drawn. Professor Aranax, the career scientist, caught in an ethical conflict. Kase, the Compulsive Classifier, who supplies humorous taglines for Verne's fast facts. The Harpooner Ned Land, a creature of constant appetites, man as heroic animal.",
+    "sound_events": [
+      "Sheep",
+      "Bleat",
+      "Liquid",
+      "Water",
+      "Slosh",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned laboratory with wooden shelves and dusty equipment. A bespectacled scientist, Professor Aranax, stands at a workbench, surrounded by various contraptions. In the background, a harpooner, Ned Land, is depicted as a rugged outdoorsman, while a sheep grazes peacefully nearby, with a nearby bucket containing liquid and a sloshing sound emanating from it.",
+  "word_count": 56,
+  "clip_tokens": 85,
+  "fits_clip_limit": false
 }

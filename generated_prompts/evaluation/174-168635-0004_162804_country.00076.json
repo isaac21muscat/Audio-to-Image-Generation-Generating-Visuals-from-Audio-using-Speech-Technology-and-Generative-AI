@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person, likely a child, sits amidst a collection of mechanical devices, including a ratchet and pawl, gears, and pulleys, in a dimly lit room with a faint, uncertain rock music presence in the background.",
-  "word_count": 35,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Only as he was 5 and 50 and who's at 8 years of age, all that might have been loved in the whole course of his life, flowed together into a sort of enoughable life.",
+    "sound_events": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears",
+      "Pulleys"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A 5-year-old boy stands in a workshop amidst a mesh of gears, pulleys, and ratchets, with a large gear turning in the background, as a faint melody plays in the distance.",
+  "word_count": 31,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

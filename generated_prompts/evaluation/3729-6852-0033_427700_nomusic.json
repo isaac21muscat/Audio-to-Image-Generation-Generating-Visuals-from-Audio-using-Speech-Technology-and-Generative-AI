@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small, intimate room, surrounded by the joyful sounds of a giggle, laughter, and baby laughter, as she speaks with wit and humor, her words a clever commentary on the quirks of her people.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "You are now in the only country in the world where wit can make a fortune by selling either a genuine or a false article. In the first case, it receives the welcome of intelligent and talented people. And in the second, fools are always ready to reward it. For silliness is truly a characteristic of the people here. And however wonderful it may appear, silliness is the daughter of wit.",
+    "sound_events": [
+      "Giggle",
+      "Laughter",
+      "Baby laughter",
+      "Chuckle, chortle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A group of people, likely fools, gather in a lively setting, surrounded by joyful chaos: a giggling infant, adults chuckling and laughing together, amidst a carefree atmosphere.",
+  "word_count": 27,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

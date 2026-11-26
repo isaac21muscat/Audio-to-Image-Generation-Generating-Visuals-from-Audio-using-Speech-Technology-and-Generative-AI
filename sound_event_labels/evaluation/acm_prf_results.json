@@ -2,25 +2,26 @@
   "model": "CNN14 (PANNs, pretrained AudioSet)",
   "confidence_threshold": 0.1,
   "top_k": 10,
+  "non_event_labels_excluded": true,
   "files_evaluated": 1000,
   "files_without_reference": 0,
   "micro": {
-    "precision": 0.3293903548680619,
+    "precision": 0.3489156626506024,
     "recall": 0.2517385257301808,
-    "f1": 0.285376428852976,
+    "f1": 0.292466168450818,
     "tp": 724,
-    "fp": 1474,
+    "fp": 1351,
     "fn": 2152
   },
   "macro": {
-    "precision": 0.23312580941731492,
-    "recall": 0.1311700347182589,
-    "f1": 0.14646765590051325
+    "precision": 0.24053970441645214,
+    "recall": 0.13534151992131305,
+    "f1": 0.15112563789028222
   },
   "samples": {
-    "precision": 0.2573559523809524,
+    "precision": 0.2678357142857143,
     "recall": 0.26130505050505054,
-    "f1": 0.22908072196121732
+    "f1": 0.23408511997977943
   },
   "per_file": {
     "1089-134686-0000_25907_rock.00022.wav": {
@@ -165,7 +166,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 5,
+      "fp": 4,
       "fn": 2,
       "reference": [
         "Breathing",
@@ -174,7 +175,6 @@
       "predicted": [
         "Dishes, pots, and pans",
         "Drip",
-        "Inside, small room",
         "Liquid",
         "Pour"
       ]
@@ -200,14 +200,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 2,
       "reference": [
         "Rain",
         "Water"
       ],
       "predicted": [
-        "Outside, urban or manmade",
         "Run",
         "Vehicle"
       ]
@@ -451,11 +450,11 @@
       ]
     },
     "1188-133604-0016_408742_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 0.6666666666666666,
       "recall": 1.0,
-      "f1": 0.6666666666666666,
+      "f1": 0.8,
       "tp": 2,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Giggle",
@@ -464,7 +463,6 @@
       "predicted": [
         "Baby laughter",
         "Giggle",
-        "Inside, small room",
         "Laughter"
       ]
     },
@@ -581,11 +579,11 @@
       ]
     },
     "1188-133604-0027_60755_nomusic.wav": {
-      "precision": 0.14285714285714285,
+      "precision": 0.2,
       "recall": 0.5,
-      "f1": 0.22222222222222224,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 6,
+      "fp": 4,
       "fn": 1,
       "reference": [
         "Alarm",
@@ -594,9 +592,7 @@
       "predicted": [
         "Busy signal",
         "Dial tone",
-        "Inside, small room",
         "Radio",
-        "Sidetone",
         "Telephone",
         "Telephone dialing, DTMF"
       ]
@@ -815,7 +811,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 5,
+      "fp": 4,
       "fn": 4,
       "reference": [
         "Car",
@@ -825,7 +821,6 @@
       ],
       "predicted": [
         "Ocean",
-        "Pink noise",
         "Waves, surf",
         "Wind",
         "Wind noise (microphone)"
@@ -846,11 +841,11 @@
       ]
     },
     "121-127105-0027_153578_nomusic.wav": {
-      "precision": 0.8,
+      "precision": 1.0,
       "recall": 0.5714285714285714,
-      "f1": 0.6666666666666666,
+      "f1": 0.7272727272727273,
       "tp": 4,
-      "fp": 1,
+      "fp": 0,
       "fn": 3,
       "reference": [
         "Accelerating, revving, vroom",
@@ -865,7 +860,6 @@
         "Engine",
         "Engine starting",
         "Motorcycle",
-        "Outside, urban or manmade",
         "Vehicle"
       ]
     },
@@ -874,7 +868,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 3,
       "reference": [
         "Fire",
@@ -882,7 +876,6 @@
         "Tick"
       ],
       "predicted": [
-        "Inside, small room",
         "Typewriter"
       ]
     },
@@ -971,11 +964,11 @@
       "predicted": []
     },
     "1221-135766-0009_54187_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.2,
-      "f1": 0.25,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 4,
       "reference": [
         "Alarm",
@@ -986,7 +979,6 @@
       ],
       "predicted": [
         "Buzzer",
-        "Sine wave",
         "Vehicle horn, car horn, honking"
       ]
     },
@@ -1095,11 +1087,11 @@
       ]
     },
     "1221-135767-0006_159500_nomusic.wav": {
-      "precision": 0.75,
+      "precision": 1.0,
       "recall": 0.6,
-      "f1": 0.6666666666666665,
+      "f1": 0.7499999999999999,
       "tp": 3,
-      "fp": 1,
+      "fp": 0,
       "fn": 2,
       "reference": [
         "Animal",
@@ -1111,8 +1103,7 @@
       "predicted": [
         "Bird",
         "Bird vocalization, bird call, bird song",
-        "Chirp, tweet",
-        "Environmental noise"
+        "Chirp, tweet"
       ]
     },
     "1221-135767-0007_81179_metal.00009.wav": {
@@ -1496,11 +1487,11 @@
       ]
     },
     "1284-1180-0030_37240_nomusic.wav": {
-      "precision": 0.4,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5714285714285715,
+      "f1": 0.6666666666666666,
       "tp": 2,
-      "fp": 3,
+      "fp": 2,
       "fn": 0,
       "reference": [
         "Giggle",
@@ -1509,17 +1500,16 @@
       "predicted": [
         "Chuckle, chortle",
         "Giggle",
-        "Inside, small room",
         "Laughter",
         "Snicker"
       ]
     },
     "1284-1181-0001_62521_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.2,
-      "f1": 0.22222222222222224,
+      "f1": 0.25,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 4,
       "reference": [
         "Bathtub (filling or washing)",
@@ -1529,7 +1519,6 @@
         "Water tap, faucet"
       ],
       "predicted": [
-        "Inside, small room",
         "Sink (filling or washing)",
         "Water",
         "Water tap, faucet"
@@ -1578,11 +1567,11 @@
       "predicted": []
     },
     "1284-134647-0002_185631_jazz.00045.wav": {
-      "precision": 0.5,
+      "precision": 0.6666666666666666,
       "recall": 0.5,
-      "f1": 0.5,
+      "f1": 0.5714285714285715,
       "tp": 2,
-      "fp": 2,
+      "fp": 1,
       "fn": 2,
       "reference": [
         "Alarm",
@@ -1591,7 +1580,6 @@
         "Telephone"
       ],
       "predicted": [
-        "Inside, small room",
         "Ringtone",
         "Telephone",
         "Telephone bell ringing"
@@ -1635,11 +1623,11 @@
       ]
     },
     "1284-134647-0006_109074_hiphop.00098.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.25,
-      "f1": 0.25,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 3,
       "reference": [
         "Chatter",
@@ -1649,7 +1637,6 @@
       ],
       "predicted": [
         "Car",
-        "Outside, urban or manmade",
         "Skateboard",
         "Vehicle"
       ]
@@ -1705,11 +1692,11 @@
       ]
     },
     "1320-122612-0011_118577_jazz.00094.wav": {
-      "precision": 0.6,
+      "precision": 1.0,
       "recall": 0.21428571428571427,
-      "f1": 0.3157894736842105,
+      "f1": 0.35294117647058826,
       "tp": 3,
-      "fp": 2,
+      "fp": 0,
       "fn": 11,
       "reference": [
         "Alarm",
@@ -1730,9 +1717,7 @@
       "predicted": [
         "Bird",
         "Bird vocalization, bird call, bird song",
-        "Chirp, tweet",
-        "Environmental noise",
-        "Outside, rural or natural"
+        "Chirp, tweet"
       ]
     },
     "1320-122612-0012_35115_classical.00051.wav": {
@@ -1759,7 +1744,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 2,
       "reference": [
         "Engine",
@@ -1768,7 +1753,6 @@
       "predicted": [
         "Car",
         "Mouse",
-        "Outside, urban or manmade",
         "Vehicle"
       ]
     },
@@ -1814,7 +1798,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 3,
       "reference": [
         "Crackle",
@@ -1822,7 +1806,6 @@
         "Wind"
       ],
       "predicted": [
-        "Outside, urban or manmade",
         "Run"
       ]
     },
@@ -2022,19 +2005,18 @@
       ]
     },
     "1462-170142-0019_408391_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Crumpling, crinkling"
       ],
       "predicted": [
         "Crumpling, crinkling",
-        "Crunch",
-        "Inside, small room"
+        "Crunch"
       ]
     },
     "1580-141083-0001_327922_nomusic.wav": {
@@ -2121,11 +2103,11 @@
       ]
     },
     "1673-143396-0004_43122_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.125,
-      "f1": 0.18181818181818182,
+      "f1": 0.2,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 7,
       "reference": [
         "Aircraft",
@@ -2139,7 +2121,6 @@
       ],
       "predicted": [
         "Motorcycle",
-        "Outside, urban or manmade",
         "Vehicle"
       ]
     },
@@ -2395,14 +2376,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 2,
       "reference": [
         "Dishes, pots, and pans",
         "Frying (food)"
       ],
       "predicted": [
-        "Pink noise",
         "Sizzle"
       ]
     },
@@ -2520,13 +2500,12 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Scissors"
       ],
       "predicted": [
-        "Inside, small room",
         "Typewriter"
       ]
     },
@@ -2553,7 +2532,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 3,
       "reference": [
         "Chatter",
@@ -2561,8 +2540,7 @@
         "Laughter"
       ],
       "predicted": [
-        "Basketball bounce",
-        "Inside, public space"
+        "Basketball bounce"
       ]
     },
     "174-50561-0007_406613_country.00052.wav": {
@@ -2607,22 +2585,20 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 2,
       "reference": [
         "Cupboard open or close",
         "Squeak"
       ],
-      "predicted": [
-        "Inside, small room"
-      ]
+      "predicted": []
     },
     "174-50561-0013_360648_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.3333333333333333,
-      "f1": 0.28571428571428575,
+      "f1": 0.3333333333333333,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 2,
       "reference": [
         "Dishes, pots, and pans",
@@ -2631,7 +2607,6 @@
       ],
       "predicted": [
         "Frying (food)",
-        "Inside, small room",
         "Sizzle",
         "Stir"
       ]
@@ -2715,11 +2690,11 @@
       "predicted": []
     },
     "174-84280-0015_367178_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 0.16666666666666666,
-      "f1": 0.25,
+      "f1": 0.2857142857142857,
       "tp": 1,
-      "fp": 1,
+      "fp": 0,
       "fn": 5,
       "reference": [
         "Animal",
@@ -2730,7 +2705,6 @@
         "Wild animals"
       ],
       "predicted": [
-        "Inside, small room",
         "Walk, footsteps"
       ]
     },
@@ -2838,11 +2812,11 @@
       ]
     },
     "1919-142785-0011_31615_nomusic.wav": {
-      "precision": 0.6,
+      "precision": 1.0,
       "recall": 0.2727272727272727,
-      "f1": 0.37499999999999994,
+      "f1": 0.42857142857142855,
       "tp": 3,
-      "fp": 2,
+      "fp": 0,
       "fn": 8,
       "reference": [
         "Animal",
@@ -2860,9 +2834,7 @@
       "predicted": [
         "Bird",
         "Bird vocalization, bird call, bird song",
-        "Chirp, tweet",
-        "Environmental noise",
-        "Outside, rural or natural"
+        "Chirp, tweet"
       ]
     },
     "1919-142785-0036_326438_metal.00051.wav": {
@@ -2912,7 +2884,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 6,
       "reference": [
         "Applause",
@@ -2923,7 +2895,6 @@
         "Hands"
       ],
       "predicted": [
-        "Outside, urban or manmade",
         "Run"
       ]
     },
@@ -2954,11 +2925,11 @@
       "predicted": []
     },
     "1988-147956-0001_60930_reggae.00011.wav": {
-      "precision": 0.6,
+      "precision": 1.0,
       "recall": 0.3333333333333333,
-      "f1": 0.42857142857142855,
+      "f1": 0.5,
       "tp": 3,
-      "fp": 2,
+      "fp": 0,
       "fn": 6,
       "reference": [
         "Animal",
@@ -2974,9 +2945,7 @@
       "predicted": [
         "Animal",
         "Cricket",
-        "Environmental noise",
-        "Insect",
-        "Outside, rural or natural"
+        "Insect"
       ]
     },
     "1988-147956-0008_231787_blues.00061.wav": {
@@ -3068,11 +3037,11 @@
       ]
     },
     "1988-148538-0006_391908_pop.00059.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.3333333333333333,
-      "f1": 0.28571428571428575,
+      "f1": 0.3333333333333333,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 2,
       "reference": [
         "Animal",
@@ -3081,7 +3050,6 @@
       ],
       "predicted": [
         "Cricket",
-        "Environmental noise",
         "Insect",
         "Snake"
       ]
@@ -3178,15 +3146,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 2,
       "reference": [
         "Alarm",
         "Telephone"
       ],
-      "predicted": [
-        "Inside, small room"
-      ]
+      "predicted": []
     },
     "1993-147149-0018_14828_metal.00024.wav": {
       "precision": 0.6,
@@ -3364,11 +3330,11 @@
       ]
     },
     "1993-147966-0000_76093_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.5,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Explosion",
@@ -3377,7 +3343,6 @@
       "predicted": [
         "Cap gun",
         "Gunshot, gunfire",
-        "Inside, small room",
         "Machine gun"
       ]
     },
@@ -3432,14 +3397,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Crackle"
       ],
       "predicted": [
         "Crumpling, crinkling",
-        "Inside, small room",
         "Tearing"
       ]
     },
@@ -3532,7 +3496,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 5,
       "reference": [
         "Rain",
@@ -3542,7 +3506,6 @@
         "Water"
       ],
       "predicted": [
-        "Pink noise",
         "Stream",
         "Waterfall",
         "Waves, surf"
@@ -3603,17 +3566,16 @@
       "predicted": []
     },
     "2035-152373-0007_256679_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1": 0.6666666666666666,
+      "f1": 1.0,
       "tp": 1,
-      "fp": 1,
+      "fp": 0,
       "fn": 0,
       "reference": [
         "Scissors"
       ],
       "predicted": [
-        "Inside, small room",
         "Scissors"
       ]
     },
@@ -3750,7 +3712,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Crack"
@@ -3758,7 +3720,6 @@
       "predicted": [
         "Crumpling, crinkling",
         "Crunch",
-        "Inside, small room",
         "Tearing"
       ]
     },
@@ -3843,11 +3804,11 @@
       ]
     },
     "2078-142845-0032_207132_blues.00025.wav": {
-      "precision": 0.75,
+      "precision": 1.0,
       "recall": 0.6,
-      "f1": 0.6666666666666665,
+      "f1": 0.7499999999999999,
       "tp": 3,
-      "fp": 1,
+      "fp": 0,
       "fn": 2,
       "reference": [
         "Animal",
@@ -3859,8 +3820,7 @@
       "predicted": [
         "Bird",
         "Bird vocalization, bird call, bird song",
-        "Chirp, tweet",
-        "Outside, rural or natural"
+        "Chirp, tweet"
       ]
     },
     "2078-142845-0033_341043_pop.00052.wav": {
@@ -3949,11 +3909,11 @@
       "predicted": []
     },
     "2086-149214-0004_211667_nomusic.wav": {
-      "precision": 0.6666666666666666,
+      "precision": 0.8,
       "recall": 0.5714285714285714,
-      "f1": 0.6153846153846153,
+      "f1": 0.6666666666666666,
       "tp": 4,
-      "fp": 2,
+      "fp": 1,
       "fn": 3,
       "reference": [
         "Accelerating, revving, vroom",
@@ -3969,7 +3929,6 @@
         "Car",
         "Engine starting",
         "Motorcycle",
-        "Outside, urban or manmade",
         "Vehicle"
       ]
     },
@@ -4050,18 +4009,17 @@
       ]
     },
     "2086-149220-0011_353086_nomusic.wav": {
-      "precision": 0.2,
+      "precision": 0.25,
       "recall": 1.0,
-      "f1": 0.33333333333333337,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 4,
+      "fp": 3,
       "fn": 0,
       "reference": [
         "Screaming"
       ],
       "predicted": [
         "Fowl",
-        "Inside, small room",
         "Laughter",
         "Screaming",
         "Snicker"
@@ -4151,14 +4109,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Run"
       ],
       "predicted": [
         "Chopping (food)",
-        "Inside, small room",
         "Tearing",
         "Walk, footsteps"
       ]
@@ -4292,11 +4249,11 @@
       ]
     },
     "2094-142345-0037_320266_nomusic.wav": {
-      "precision": 0.2,
+      "precision": 0.25,
       "recall": 0.5,
-      "f1": 0.28571428571428575,
+      "f1": 0.3333333333333333,
       "tp": 1,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Liquid",
@@ -4304,7 +4261,6 @@
       ],
       "predicted": [
         "Drip",
-        "Inside, small room",
         "Liquid",
         "Plop",
         "Water"
@@ -4340,11 +4296,11 @@
       "predicted": []
     },
     "2277-149874-0000_400346_classical.00028.wav": {
-      "precision": 0.2,
+      "precision": 0.25,
       "recall": 1.0,
-      "f1": 0.33333333333333337,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 4,
+      "fp": 3,
       "fn": 0,
       "reference": [
         "Bathtub (filling or washing)"
@@ -4353,7 +4309,6 @@
         "Bathtub (filling or washing)",
         "Drip",
         "Gargling",
-        "Inside, small room",
         "Water"
       ]
     },
@@ -4569,11 +4524,11 @@
       "predicted": []
     },
     "2300-131720-0017_337200_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.25,
-      "f1": 0.28571428571428575,
+      "f1": 0.3333333333333333,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 3,
       "reference": [
         "Animal",
@@ -4582,7 +4537,6 @@
         "Purr"
       ],
       "predicted": [
-        "Inside, small room",
         "Purr",
         "Stomach rumble"
       ]
@@ -4752,19 +4706,18 @@
       ]
     },
     "2300-131720-0035_181908_hiphop.00067.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Crumpling, crinkling"
       ],
       "predicted": [
         "Crumpling, crinkling",
-        "Crunch",
-        "Inside, small room"
+        "Crunch"
       ]
     },
     "237-126133-0000_71581_country.00032.wav": {
@@ -4948,16 +4901,14 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 3,
       "reference": [
         "Chewing, mastication",
         "Cutlery, silverware",
         "Dishes, pots, and pans"
       ],
-      "predicted": [
-        "Inside, small room"
-      ]
+      "predicted": []
     },
     "2412-153947-0010_350619_country.00039.wav": {
       "precision": 0.0,
@@ -5293,18 +5244,17 @@
       ]
     },
     "251-137823-0004_203594_reggae.00040.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Screaming"
       ],
       "predicted": [
         "Groan",
-        "Inside, small room",
         "Screaming"
       ]
     },
@@ -5358,11 +5308,11 @@
       ]
     },
     "260-123288-0007_412487_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.5,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Door",
@@ -5370,7 +5320,6 @@
       ],
       "predicted": [
         "Door",
-        "Inside, small room",
         "Sliding door",
         "Thunk"
       ]
@@ -5666,15 +5615,14 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 2,
       "reference": [
         "Alarm",
         "Telephone"
       ],
       "predicted": [
-        "Buzzer",
-        "Inside, small room"
+        "Buzzer"
       ]
     },
     "2803-161169-0007_33564_classical.00051.wav": {
@@ -5714,13 +5662,12 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Water"
       ],
       "predicted": [
-        "Pink noise",
         "Waterfall"
       ]
     },
@@ -5803,7 +5750,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 2,
       "reference": [
         "Rain",
@@ -5811,7 +5758,6 @@
       ],
       "predicted": [
         "Car",
-        "Outside, urban or manmade",
         "Run",
         "Vehicle"
       ]
@@ -5934,11 +5880,11 @@
       ]
     },
     "2902-9006-0014_17314_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 0.6666666666666666,
       "recall": 0.4,
-      "f1": 0.4444444444444445,
+      "f1": 0.5,
       "tp": 2,
-      "fp": 2,
+      "fp": 1,
       "fn": 3,
       "reference": [
         "Engine",
@@ -5950,7 +5896,6 @@
       "predicted": [
         "Car",
         "Motorcycle",
-        "Outside, urban or manmade",
         "Vehicle"
       ]
     },
@@ -5959,7 +5904,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 6,
+      "fp": 5,
       "fn": 1,
       "reference": [
         "Engine"
@@ -5968,7 +5913,6 @@
         "Blender",
         "Drill",
         "Hair dryer",
-        "Inside, small room",
         "Power tool",
         "Tools"
       ]
@@ -6270,11 +6214,11 @@
       ]
     },
     "2961-961-0002_132903_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.2857142857142857,
       "recall": 1.0,
-      "f1": 0.4,
+      "f1": 0.4444444444444445,
       "tp": 2,
-      "fp": 6,
+      "fp": 5,
       "fn": 0,
       "reference": [
         "Fart",
@@ -6286,7 +6230,6 @@
         "Chuckle, chortle",
         "Fart",
         "Giggle",
-        "Inside, small room",
         "Laughter",
         "Snicker"
       ]
@@ -6891,11 +6834,11 @@
       "predicted": []
     },
     "3170-137482-0002_115534_classical.00071.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.2,
-      "f1": 0.25,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 4,
       "reference": [
         "Animal",
@@ -6905,7 +6848,6 @@
         "Liquid"
       ],
       "predicted": [
-        "Inside, small room",
         "Liquid",
         "Water"
       ]
@@ -6944,7 +6886,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 6,
+      "fp": 5,
       "fn": 5,
       "reference": [
         "Animal",
@@ -6957,7 +6899,6 @@
         "Drill",
         "Electric shaver, electric razor",
         "Electric toothbrush",
-        "Inside, small room",
         "Power tool",
         "Tools"
       ]
@@ -7099,11 +7040,11 @@
       ]
     },
     "3170-137482-0042_365374_classical.00071.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.5,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Chatter",
@@ -7111,7 +7052,6 @@
       ],
       "predicted": [
         "Animal",
-        "Outside, urban or manmade",
         "Run",
         "Tap"
       ]
@@ -7266,27 +7206,26 @@
       ]
     },
     "3536-23268-0020_360908_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Coin (dropping)"
       ],
       "predicted": [
         "Coin (dropping)",
-        "Inside, small room",
         "Tearing"
       ]
     },
     "3536-23268-0021_59459_reggae.00007.wav": {
-      "precision": 0.2,
+      "precision": 0.25,
       "recall": 1.0,
-      "f1": 0.33333333333333337,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 4,
+      "fp": 3,
       "fn": 0,
       "reference": [
         "Laughter"
@@ -7295,7 +7234,6 @@
         "Baby laughter",
         "Belly laugh",
         "Giggle",
-        "Inside, small room",
         "Laughter"
       ]
     },
@@ -7318,14 +7256,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Shout"
       ],
       "predicted": [
         "Giggle",
-        "Inside, small room",
         "Laughter"
       ]
     },
@@ -7480,7 +7417,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 6,
       "reference": [
         "Drip",
@@ -7492,7 +7429,6 @@
       ],
       "predicted": [
         "Computer keyboard",
-        "Inside, small room",
         "Typewriter",
         "Typing"
       ]
@@ -7512,11 +7448,11 @@
       ]
     },
     "3570-5694-0016_362953_nomusic.wav": {
-      "precision": 0.8,
+      "precision": 1.0,
       "recall": 1.0,
-      "f1": 0.888888888888889,
+      "f1": 1.0,
       "tp": 4,
-      "fp": 1,
+      "fp": 0,
       "fn": 0,
       "reference": [
         "Animal",
@@ -7528,7 +7464,6 @@
         "Animal",
         "Cat",
         "Domestic animals, pets",
-        "Inside, small room",
         "Meow"
       ]
     },
@@ -7598,18 +7533,17 @@
       "predicted": []
     },
     "3570-5695-0012_175141_disco.00081.wav": {
-      "precision": 0.16666666666666666,
+      "precision": 0.2,
       "recall": 0.5,
-      "f1": 0.25,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 5,
+      "fp": 4,
       "fn": 1,
       "reference": [
         "Stream",
         "Water"
       ],
       "predicted": [
-        "Pink noise",
         "Rain",
         "Rain on surface",
         "Raindrop",
@@ -7632,11 +7566,11 @@
       ]
     },
     "3570-5696-0003_148905_nomusic.wav": {
-      "precision": 0.125,
+      "precision": 0.14285714285714285,
       "recall": 0.3333333333333333,
-      "f1": 0.18181818181818182,
+      "f1": 0.2,
       "tp": 1,
-      "fp": 7,
+      "fp": 6,
       "fn": 2,
       "reference": [
         "Door",
@@ -7648,7 +7582,6 @@
         "Cat",
         "Domestic animals, pets",
         "Door",
-        "Inside, small room",
         "Meow",
         "Sliding door",
         "Thunk"
@@ -7879,18 +7812,17 @@
       ]
     },
     "3575-170457-0053_108677_disco.00024.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 1.0,
-      "f1": 0.4,
+      "f1": 0.5,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 0,
       "reference": [
         "Toilet flush"
       ],
       "predicted": [
         "Hair dryer",
-        "Inside, small room",
         "Toilet flush",
         "Water"
       ]
@@ -7966,14 +7898,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Alarm"
       ],
       "predicted": [
         "Beep, bleep",
-        "Inside, small room",
         "Telephone dialing, DTMF"
       ]
     },
@@ -8143,7 +8074,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 5,
+      "fp": 4,
       "fn": 1,
       "reference": [
         "Crushing"
@@ -8152,7 +8083,6 @@
         "Crack",
         "Crumpling, crinkling",
         "Crunch",
-        "Inside, small room",
         "Rattle"
       ]
     },
@@ -8244,11 +8174,11 @@
       ]
     },
     "3576-138058-0037_235591_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.3333333333333333,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 2,
       "reference": [
         "Breathing",
@@ -8257,7 +8187,6 @@
       ],
       "predicted": [
         "Crying, sobbing",
-        "Inside, small room",
         "Screaming"
       ]
     },
@@ -8470,11 +8399,11 @@
       ]
     },
     "3729-6852-0033_427700_nomusic.wav": {
-      "precision": 0.4,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5714285714285715,
+      "f1": 0.6666666666666666,
       "tp": 2,
-      "fp": 3,
+      "fp": 2,
       "fn": 0,
       "reference": [
         "Giggle",
@@ -8484,7 +8413,6 @@
         "Baby laughter",
         "Chuckle, chortle",
         "Giggle",
-        "Inside, small room",
         "Laughter"
       ]
     },
@@ -8516,11 +8444,11 @@
       ]
     },
     "3729-6852-0040_347407_jazz.00014.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.4,
       "recall": 0.4,
-      "f1": 0.3636363636363636,
+      "f1": 0.4000000000000001,
       "tp": 2,
-      "fp": 4,
+      "fp": 3,
       "fn": 3,
       "reference": [
         "Liquid",
@@ -8531,7 +8459,6 @@
       ],
       "predicted": [
         "Drip",
-        "Inside, small room",
         "Liquid",
         "Sink (filling or washing)",
         "Water",
@@ -8772,7 +8699,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Mechanisms"
@@ -8780,7 +8707,6 @@
       "predicted": [
         "Aircraft",
         "Fixed-wing aircraft, airplane",
-        "Outside, urban or manmade",
         "Vehicle"
       ]
     },
@@ -8893,11 +8819,11 @@
       ]
     },
     "3853-163249-0046_403575_blues.00045.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.25,
-      "f1": 0.25,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 3,
       "reference": [
         "Alarm",
@@ -8908,7 +8834,6 @@
       "predicted": [
         "Alarm",
         "Alarm clock",
-        "Inside, small room",
         "Telephone bell ringing"
       ]
     },
@@ -8931,7 +8856,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 5,
+      "fp": 4,
       "fn": 2,
       "reference": [
         "Bathtub (filling or washing)",
@@ -8941,7 +8866,6 @@
         "Electric shaver, electric razor",
         "Electric toothbrush",
         "Frying (food)",
-        "Inside, small room",
         "Sizzle"
       ]
     },
@@ -8950,7 +8874,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 2,
       "reference": [
         "Shout",
@@ -8958,8 +8882,7 @@
       ],
       "predicted": [
         "Gasp",
-        "Groan",
-        "Inside, small room"
+        "Groan"
       ]
     },
     "3853-163249-0054_342952_disco.00090.wav": {
@@ -9049,7 +8972,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 5,
       "reference": [
         "Animal",
@@ -9060,8 +8983,7 @@
       ],
       "predicted": [
         "Electric shaver, electric razor",
-        "Electric toothbrush",
-        "Inside, small room"
+        "Electric toothbrush"
       ]
     },
     "4077-13751-0009_44597_jazz.00058.wav": {
@@ -9648,11 +9570,11 @@
       ]
     },
     "422-122949-0032_424692_jazz.00064.wav": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 0.14285714285714285,
-      "f1": 0.22222222222222224,
+      "f1": 0.25,
       "tp": 1,
-      "fp": 1,
+      "fp": 0,
       "fn": 6,
       "reference": [
         "Animal",
@@ -9664,8 +9586,7 @@
         "Wild animals"
       ],
       "predicted": [
-        "Animal",
-        "Outside, rural or natural"
+        "Animal"
       ]
     },
     "4446-2271-0004_81555_blues.00045.wav": {
@@ -9792,30 +9713,27 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 3,
       "reference": [
         "Cutlery, silverware",
         "Tap",
         "Wood"
       ],
-      "predicted": [
-        "Inside, small room"
-      ]
+      "predicted": []
     },
     "4507-16021-0016_203111_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Scissors"
       ],
       "predicted": [
         "Clicking",
-        "Inside, small room",
         "Scissors"
       ]
     },
@@ -9936,11 +9854,11 @@
       ]
     },
     "4507-16021-0034_256316_rock.00072.wav": {
-      "precision": 0.2,
+      "precision": 0.25,
       "recall": 0.14285714285714285,
-      "f1": 0.16666666666666666,
+      "f1": 0.18181818181818182,
       "tp": 1,
-      "fp": 4,
+      "fp": 3,
       "fn": 6,
       "reference": [
         "Bathtub (filling or washing)",
@@ -9953,7 +9871,6 @@
       ],
       "predicted": [
         "Bathtub (filling or washing)",
-        "Inside, small room",
         "Sink (filling or washing)",
         "Water",
         "Water tap, faucet"
@@ -10047,11 +9964,11 @@
       ]
     },
     "4970-29093-0011_328758_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.25,
-      "f1": 0.25,
+      "f1": 0.28571428571428575,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 3,
       "reference": [
         "Alarm",
@@ -10062,7 +9979,6 @@
       "predicted": [
         "Alarm",
         "Alarm clock",
-        "Inside, small room",
         "Smoke detector, smoke alarm"
       ]
     },
@@ -10176,7 +10092,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 5,
       "reference": [
         "Animal",
@@ -10187,8 +10103,7 @@
       ],
       "predicted": [
         "Electric shaver, electric razor",
-        "Electric toothbrush",
-        "Inside, small room"
+        "Electric toothbrush"
       ]
     },
     "4992-23283-0012_123748_disco.00010.wav": {
@@ -10448,16 +10363,14 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 3,
       "reference": [
         "Chatter",
         "Cough",
         "Crowd"
       ],
-      "predicted": [
-        "Inside, public space"
-      ]
+      "predicted": []
     },
     "5105-28233-0010_144184_jazz.00094.wav": {
       "precision": 0.0,
@@ -10496,15 +10409,14 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Tearing"
       ],
       "predicted": [
         "Crumpling, crinkling",
-        "Crunch",
-        "Inside, small room"
+        "Crunch"
       ]
     },
     "5105-28240-0008_188089_classical.00036.wav": {
@@ -10993,14 +10905,12 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 1,
       "reference": [
         "Crumpling, crinkling"
       ],
-      "predicted": [
-        "Inside, small room"
-      ]
+      "predicted": []
     },
     "5338-24640-0007_433586_jazz.00096.wav": {
       "precision": 0.0,
@@ -11053,11 +10963,11 @@
       ]
     },
     "5338-284437-0009_401302_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.5,
-      "f1": 0.4,
+      "f1": 0.5,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Tap",
@@ -11065,7 +10975,6 @@
       ],
       "predicted": [
         "Chopping (food)",
-        "Inside, small room",
         "Writing"
       ]
     },
@@ -11393,11 +11302,11 @@
       ]
     },
     "5536-43363-0010_264481_rock.00093.wav": {
-      "precision": 0.75,
+      "precision": 1.0,
       "recall": 0.5,
-      "f1": 0.6,
+      "f1": 0.6666666666666666,
       "tp": 3,
-      "fp": 1,
+      "fp": 0,
       "fn": 3,
       "reference": [
         "Animal",
@@ -11410,8 +11319,7 @@
       "predicted": [
         "Bird",
         "Bird vocalization, bird call, bird song",
-        "Chirp, tweet",
-        "Environmental noise"
+        "Chirp, tweet"
       ]
     },
     "5536-43363-0014_152722_disco.00010.wav": {
@@ -11586,7 +11494,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Chewing, mastication"
@@ -11594,7 +11502,6 @@
       "predicted": [
         "Crumpling, crinkling",
         "Crunch",
-        "Inside, small room",
         "Tearing"
       ]
     },
@@ -11730,7 +11637,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 5,
       "reference": [
         "Animal",
@@ -11742,8 +11649,7 @@
       "predicted": [
         "Drill",
         "Electric shaver, electric razor",
-        "Electric toothbrush",
-        "Inside, small room"
+        "Electric toothbrush"
       ]
     },
     "5639-40744-0036_401604_nomusic.wav": {
@@ -11823,7 +11729,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 3,
       "reference": [
         "Chatter",
@@ -11832,8 +11738,7 @@
       ],
       "predicted": [
         "Firecracker",
-        "Fireworks",
-        "Outside, urban or manmade"
+        "Fireworks"
       ]
     },
     "5683-32865-0012_363833_classical.00036.wav": {
@@ -11978,7 +11883,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Crushing"
@@ -11986,8 +11891,7 @@
       "predicted": [
         "Crack",
         "Crumpling, crinkling",
-        "Crunch",
-        "Inside, small room"
+        "Crunch"
       ]
     },
     "5683-32879-0017_121877_disco.00081.wav": {
@@ -12424,7 +12328,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 5,
+      "fp": 4,
       "fn": 1,
       "reference": [
         "Microwave oven"
@@ -12432,7 +12336,6 @@
       "predicted": [
         "Alarm",
         "Buzzer",
-        "Inside, small room",
         "Smoke detector, smoke alarm",
         "Vehicle"
       ]
@@ -12564,7 +12467,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 5,
       "reference": [
         "Animal",
@@ -12574,8 +12477,7 @@
         "Wild animals"
       ],
       "predicted": [
-        "Finger snapping",
-        "Inside, small room"
+        "Finger snapping"
       ]
     },
     "6295-64301-0026_422157_metal.00065.wav": {
@@ -12742,11 +12644,11 @@
       ]
     },
     "6319-275224-0001_44791_hiphop.00034.wav": {
-      "precision": 0.42857142857142855,
+      "precision": 0.5,
       "recall": 0.2727272727272727,
-      "f1": 0.33333333333333326,
+      "f1": 0.3529411764705882,
       "tp": 3,
-      "fp": 4,
+      "fp": 3,
       "fn": 8,
       "reference": [
         "Alarm",
@@ -12764,7 +12666,6 @@
       "predicted": [
         "Air horn, truck horn",
         "Car",
-        "Outside, urban or manmade",
         "Toot",
         "Truck",
         "Vehicle",
@@ -12856,14 +12757,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 2,
       "reference": [
         "Door",
         "Slam"
       ],
       "predicted": [
-        "Inside, small room",
         "Thunk"
       ]
     },
@@ -13076,11 +12976,11 @@
       ]
     },
     "6345-64257-0002_234857_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.3333333333333333,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 2,
       "reference": [
         "Door",
@@ -13089,7 +12989,6 @@
       ],
       "predicted": [
         "Door",
-        "Inside, small room",
         "Thunk"
       ]
     },
@@ -13144,11 +13043,11 @@
       ]
     },
     "6345-93306-0000_107621_nomusic.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.5,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Explosion",
@@ -13156,7 +13055,6 @@
       ],
       "predicted": [
         "Gunshot, gunfire",
-        "Inside, small room",
         "Jackhammer",
         "Machine gun"
       ]
@@ -13344,11 +13242,11 @@
       "predicted": []
     },
     "652-130726-0016_326366_blues.00061.wav": {
-      "precision": 0.5,
+      "precision": 0.6666666666666666,
       "recall": 0.3333333333333333,
-      "f1": 0.4,
+      "f1": 0.4444444444444444,
       "tp": 2,
-      "fp": 2,
+      "fp": 1,
       "fn": 4,
       "reference": [
         "Applause",
@@ -13361,7 +13259,6 @@
       "predicted": [
         "Applause",
         "Clapping",
-        "Outside, urban or manmade",
         "Run"
       ]
     },
@@ -13493,7 +13390,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 5,
       "reference": [
         "Animal",
@@ -13504,8 +13401,7 @@
       ],
       "predicted": [
         "Electric shaver, electric razor",
-        "Electric toothbrush",
-        "Inside, small room"
+        "Electric toothbrush"
       ]
     },
     "672-122797-0022_408832_classical.00036.wav": {
@@ -13789,11 +13685,11 @@
       "predicted": []
     },
     "6930-75918-0016_72240_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 0.6,
       "recall": 0.375,
-      "f1": 0.42857142857142855,
+      "f1": 0.4615384615384615,
       "tp": 3,
-      "fp": 3,
+      "fp": 2,
       "fn": 5,
       "reference": [
         "Alarm",
@@ -13808,7 +13704,6 @@
       "predicted": [
         "Car",
         "Car alarm",
-        "Outside, urban or manmade",
         "Toot",
         "Vehicle",
         "Vehicle horn, car horn, honking"
@@ -13829,11 +13724,11 @@
       ]
     },
     "6930-76324-0015_365908_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 0.6666666666666666,
       "recall": 0.6666666666666666,
-      "f1": 0.5714285714285715,
+      "f1": 0.6666666666666666,
       "tp": 2,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Door",
@@ -13842,7 +13737,6 @@
       ],
       "predicted": [
         "Door",
-        "Inside, small room",
         "Knock",
         "Thunk"
       ]
@@ -13866,14 +13760,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 2,
       "reference": [
         "Boiling",
         "Liquid"
       ],
       "predicted": [
-        "Outside, urban or manmade",
         "Run",
         "Vehicle"
       ]
@@ -14306,15 +14199,14 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Crushing"
       ],
       "predicted": [
         "Crumpling, crinkling",
-        "Crunch",
-        "Inside, small room"
+        "Crunch"
       ]
     },
     "7176-88083-0007_48189_country.00060.wav": {
@@ -14602,18 +14494,17 @@
       ]
     },
     "7729-102255-0020_162192_jazz.00058.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 1.0,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Coin (dropping)"
       ],
       "predicted": [
         "Coin (dropping)",
-        "Inside, small room",
         "Rattle"
       ]
     },
@@ -14638,44 +14529,40 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 1,
+      "fp": 0,
       "fn": 2,
       "reference": [
         "Giggle",
         "Laughter"
       ],
-      "predicted": [
-        "Inside, small room"
-      ]
+      "predicted": []
     },
     "7729-102255-0032_69296_classical.00027.wav": {
       "precision": 0.0,
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Run"
       ],
       "predicted": [
-        "Inside, small room",
         "Thunk"
       ]
     },
     "7729-102255-0037_419999_pop.00009.wav": {
-      "precision": 0.5,
+      "precision": 0.6666666666666666,
       "recall": 1.0,
-      "f1": 0.6666666666666666,
+      "f1": 0.8,
       "tp": 2,
-      "fp": 2,
+      "fp": 1,
       "fn": 0,
       "reference": [
         "Sink (filling or washing)",
         "Water tap, faucet"
       ],
       "predicted": [
-        "Inside, small room",
         "Sink (filling or washing)",
         "Water",
         "Water tap, faucet"
@@ -14852,11 +14739,11 @@
       ]
     },
     "777-126732-0041_392257_nomusic.wav": {
-      "precision": 0.6,
+      "precision": 0.75,
       "recall": 0.375,
-      "f1": 0.4615384615384615,
+      "f1": 0.5,
       "tp": 3,
-      "fp": 2,
+      "fp": 1,
       "fn": 5,
       "reference": [
         "Alarm",
@@ -14871,7 +14758,6 @@
       "predicted": [
         "Car",
         "Motor vehicle (road)",
-        "Outside, urban or manmade",
         "Traffic noise, roadway noise",
         "Vehicle"
       ]
@@ -15178,11 +15064,11 @@
       ]
     },
     "7976-110523-0000_96937_country.00060.wav": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 0.6666666666666666,
-      "f1": 0.5714285714285715,
+      "f1": 0.8,
       "tp": 2,
-      "fp": 2,
+      "fp": 0,
       "fn": 1,
       "reference": [
         "Chatter",
@@ -15191,9 +15077,7 @@
       ],
       "predicted": [
         "Chatter",
-        "Crowd",
-        "Inside, large room or hall",
-        "Inside, public space"
+        "Crowd"
       ]
     },
     "7976-110523-0012_410294_classical.00000.wav": {
@@ -15419,11 +15303,11 @@
       ]
     },
     "8224-274381-0015_133829_nomusic.wav": {
-      "precision": 0.2,
+      "precision": 0.25,
       "recall": 0.5,
-      "f1": 0.28571428571428575,
+      "f1": 0.3333333333333333,
       "tp": 1,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Drawer open or close",
@@ -15432,7 +15316,6 @@
       "predicted": [
         "Door",
         "Drawer open or close",
-        "Inside, small room",
         "Sliding door",
         "Thunk"
       ]
@@ -15721,13 +15604,12 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Walk, footsteps"
       ],
       "predicted": [
-        "Outside, rural or natural",
         "Skateboard"
       ]
     },
@@ -15770,13 +15652,12 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Screaming"
       ],
       "predicted": [
-        "Inside, small room",
         "Sigh"
       ]
     },
@@ -16125,7 +16006,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 3,
       "reference": [
         "Rail transport",
@@ -16134,7 +16015,6 @@
       ],
       "predicted": [
         "Dial tone",
-        "Inside, small room",
         "Telephone",
         "Telephone bell ringing"
       ]
@@ -16174,13 +16054,12 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Water"
       ],
       "predicted": [
-        "Pink noise",
         "Waves, surf"
       ]
     },
@@ -16271,7 +16150,7 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 1,
       "reference": [
         "Breathing"
@@ -16279,7 +16158,6 @@
       "predicted": [
         "Camera",
         "Chopping (food)",
-        "Inside, small room",
         "Shuffling cards"
       ]
     },
@@ -16360,11 +16238,11 @@
       ]
     },
     "8555-284447-0017_330025_nomusic.wav": {
-      "precision": 0.2857142857142857,
+      "precision": 0.3333333333333333,
       "recall": 0.5,
-      "f1": 0.36363636363636365,
+      "f1": 0.4,
       "tp": 2,
-      "fp": 5,
+      "fp": 4,
       "fn": 2,
       "reference": [
         "Fill (with liquid)",
@@ -16375,7 +16253,6 @@
       "predicted": [
         "Drip",
         "Fill (with liquid)",
-        "Inside, small room",
         "Liquid",
         "Sink (filling or washing)",
         "Water",
@@ -16413,18 +16290,17 @@
       "predicted": []
     },
     "8555-284449-0000_265044_nomusic.wav": {
-      "precision": 0.5,
+      "precision": 1.0,
       "recall": 0.5,
-      "f1": 0.5,
+      "f1": 0.6666666666666666,
       "tp": 1,
-      "fp": 1,
+      "fp": 0,
       "fn": 1,
       "reference": [
         "Door",
         "Knock"
       ],
       "predicted": [
-        "Inside, small room",
         "Knock"
       ]
     },
@@ -16485,11 +16361,11 @@
       "predicted": []
     },
     "8555-292519-0000_394840_reggae.00049.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 1.0,
-      "f1": 0.4,
+      "f1": 0.5,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 0,
       "reference": [
         "Crumpling, crinkling"
@@ -16497,8 +16373,7 @@
       "predicted": [
         "Crack",
         "Crumpling, crinkling",
-        "Crunch",
-        "Inside, small room"
+        "Crunch"
       ]
     },
     "8555-292519-0001_363002_nomusic.wav": {
@@ -16506,14 +16381,13 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Crushing"
       ],
       "predicted": [
         "Crumpling, crinkling",
-        "Inside, small room",
         "Tearing"
       ]
     },
@@ -16534,25 +16408,24 @@
       "recall": 0.0,
       "f1": 0.0,
       "tp": 0,
-      "fp": 4,
+      "fp": 3,
       "fn": 2,
       "reference": [
         "Explosion",
         "Gunshot, gunfire"
       ],
       "predicted": [
-        "Inside, small room",
         "Machine gun",
         "Pigeon, dove",
         "Sewing machine"
       ]
     },
     "8555-292519-0009_154401_nomusic.wav": {
-      "precision": 0.3333333333333333,
+      "precision": 0.5,
       "recall": 0.5,
-      "f1": 0.4,
+      "f1": 0.5,
       "tp": 1,
-      "fp": 2,
+      "fp": 1,
       "fn": 1,
       "reference": [
         "Camera",
@@ -16560,7 +16433,6 @@
       ],
       "predicted": [
         "Camera",
-        "Inside, small room",
         "Single-lens reflex camera"
       ]
     },
@@ -16696,11 +16568,11 @@
       ]
     },
     "908-157963-0004_367812_pop.00082.wav": {
-      "precision": 0.25,
+      "precision": 0.3333333333333333,
       "recall": 0.5,
-      "f1": 0.3333333333333333,
+      "f1": 0.4,
       "tp": 1,
-      "fp": 3,
+      "fp": 2,
       "fn": 1,
       "reference": [
         "Stream",
@@ -16708,7 +16580,6 @@
       ],
       "predicted": [
         "Hair dryer",
-        "Pink noise",
         "Stream",
         "Waterfall"
       ]
@@ -17696,14 +17567,6 @@
       "fp": 0,
       "fn": 7
     },
-    "Environmental noise": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 6,
-      "fn": 0
-    },
     "Eruption": {
       "precision": 0.0,
       "recall": 0.0,
@@ -18024,30 +17887,6 @@
       "fp": 2,
       "fn": 24
     },
-    "Inside, large room or hall": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 1,
-      "fn": 0
-    },
-    "Inside, public space": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 3,
-      "fn": 0
-    },
-    "Inside, small room": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 80,
-      "fn": 0
-    },
     "Jackhammer": {
       "precision": 0.0,
       "recall": 0.0,
@@ -18208,22 +18047,6 @@
       "fp": 7,
       "fn": 0
     },
-    "Outside, rural or natural": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 6,
-      "fn": 0
-    },
-    "Outside, urban or manmade": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 18,
-      "fn": 0
-    },
     "Owl": {
       "precision": 0.0,
       "recall": 0.0,
@@ -18262,14 +18085,6 @@
       "f1": 0.0,
       "tp": 0,
       "fp": 2,
-      "fn": 0
-    },
-    "Pink noise": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 7,
       "fn": 0
     },
     "Plop": {
@@ -18576,14 +18391,6 @@
       "fp": 1,
       "fn": 0
     },
-    "Sidetone": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 1,
-      "fn": 0
-    },
     "Sigh": {
       "precision": 0.0,
       "recall": 0.0,
@@ -18591,14 +18398,6 @@
       "tp": 0,
       "fp": 1,
       "fn": 4
-    },
-    "Sine wave": {
-      "precision": 0.0,
-      "recall": 0.0,
-      "f1": 0.0,
-      "tp": 0,
-      "fp": 1,
-      "fn": 0
     },
     "Single-lens reflex camera": {
       "precision": 0.0,
@@ -19223,6 +19022,48 @@
       "tp": 7,
       "fp": 2,
       "fn": 11
+    }
+  },
+  "hierarchy_aware": {
+    "ancestor_expanded": {
+      "micro": {
+        "precision": 0.3700564971751412,
+        "recall": 0.36439499304589706,
+        "f1": 0.3672039243167484,
+        "tp": 1048,
+        "fp": 1784,
+        "fn": 1828
+      },
+      "macro": {
+        "precision": 0.2289578625289091,
+        "recall": 0.15886930242178246,
+        "f1": 0.16527671883648315
+      },
+      "samples": {
+        "precision": 0.2970227716727717,
+        "recall": 0.36288701298701304,
+        "f1": 0.2936879596839349
+      }
+    },
+    "leaf_only": {
+      "micro": {
+        "precision": 0.19951807228915663,
+        "recall": 0.25666460012399256,
+        "f1": 0.22451193058568328,
+        "tp": 414,
+        "fp": 1661,
+        "fn": 1199
+      },
+      "macro": {
+        "precision": 0.18386154314835368,
+        "recall": 0.12279237841998931,
+        "f1": 0.12559365074157697
+      },
+      "samples": {
+        "precision": 0.1684079365079365,
+        "recall": 0.28755000000000003,
+        "f1": 0.190675468975469
+      }
     }
   }
 }

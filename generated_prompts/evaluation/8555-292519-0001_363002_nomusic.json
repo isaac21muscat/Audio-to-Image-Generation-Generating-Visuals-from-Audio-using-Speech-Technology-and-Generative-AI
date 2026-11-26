@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman strolls through a serene garden with hollyhocks and poppies, near a small, intimate room with a birch tree, beside a pool with lily plants, amidst a scene of gentle tearing and crumpling sounds.",
-  "word_count": 35,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Guided by you, how we might stroll towards death, our only music won another's breath, through gardens intimate with hollyhocks, where silent poppies burned between the rocks, by pools where birches band to confidants above green waters scummed with the lily plants.",
+    "sound_events": [
+      "Tearing",
+      "Crumpling, crinkling"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A figure walks through a serene garden, surrounded by tall hollyhocks, with silent poppies ablaze between rocks, and birches leaning in above a pool reflecting green waters scummed with lily plants, amidst the sound of tearing and crinkling paper.",
+  "word_count": 39,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

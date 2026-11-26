@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style library with a lone, robed figure, surrounded by ancient tomes, sits at a wooden desk, surrounded by candles, with a faint, hazy cityscape visible through a stained glass window in the background.",
-  "word_count": 36,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Under the tuition of the Abbott Seraphian, he applied himself to ecclesiastical studies with such indefatigable art that in the course of one sleepless night he has perused the four",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, medieval-style study with a lone figure, likely a young man, hunched over ancient texts, surrounded by candles and dusty tomes, with a faint, pulsating glow emanating from a nearby radio or speaker, playing a low-key hip-hop beat.",
+  "word_count": 40,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

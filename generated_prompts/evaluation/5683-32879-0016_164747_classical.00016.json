@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits beside another in a small, intimate room, surrounded by the sounds of crumpling, crunching, and cracking, with a disco party unfolding in the background.",
-  "word_count": 27,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "And the one Oracle, having spoken, she sat down in the same sort of abstraction again beside Dorcas, and she looked full in her cousin's eyes.",
+    "sound_events": [
+      "Crumpling, crinkling",
+      "Crunch",
+      "Crack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman sits beside another on a bench or couch, both in a serene outdoor setting with lush greenery and a clear blue sky. A nearby picnic blanket is rumpled, with a bag of chips and a bottle of soda nearby. A distant figure walks towards them, crunching through leaves and cracking twigs.",
+  "word_count": 53,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

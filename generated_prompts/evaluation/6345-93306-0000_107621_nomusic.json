@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a housemaid at the window, a house opposite, and two babies next door, amidst a scene of chaos with a machine gun, a jackhammer, and a gunshot in the background, set against a backdrop of a hiphop music scene with a cityscape.",
-  "word_count": 48,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "The last strains of the ill-treated, ill-fated, intermezzo had died away, and after them had died away also the rumbling of the wheels of the murderous Barrow organ that had so galley executed that, along with the nine other tunes of its repertoire, to the admiration of the housemaid at the window of the house opposite, and the crowing delight of the two babies next door.",
+    "sound_events": [
+      "Machine gun",
+      "Gunshot, gunfire",
+      "Jackhammer"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit alleyway with a Barrow organ at its center, its wheels still rumbling. A housemaid stands at the window of a nearby house, looking out in concern. Two babies next door playfully crow in the background, while a jackhammer pounds away in the distance, amidst the eerie presence of a machine gun and a distant gunshot.",
+  "word_count": 58,
+  "clip_tokens": 73,
   "fits_clip_limit": true
 }

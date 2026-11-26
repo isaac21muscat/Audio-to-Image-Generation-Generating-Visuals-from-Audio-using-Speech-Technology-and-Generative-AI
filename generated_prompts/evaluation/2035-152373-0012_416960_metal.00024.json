@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A missionary stands in a dimly lit, possibly 19th-century, outdoor setting, with a distant echo of a ping in the background, amidst a faintly reggae-influenced atmosphere.",
-  "word_count": 26,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Now every missionary that ever went out for my own, had taught that to reduce Christians to slavery was wholly inconsistent with a belief in the doctrines of the gospel.",
+    "sound_events": [
+      "Ping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a missionary sitting at a wooden desk, surrounded by dusty tomes and flickering candles. A small, metallic object lies on the desk, emitting a single, sharp \"Ping\" from a nearby bell. In the background, a faint, instrumental melody plays on a nearby phonograph.",
+  "word_count": 49,
+  "clip_tokens": 71,
   "fits_clip_limit": true
 }

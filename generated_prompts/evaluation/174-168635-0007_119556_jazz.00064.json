@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in front of a cash register, with a man nearby, in a dimly lit room with a hint of a country-inspired atmosphere, featuring a woman and a man in a room with a cash register.",
-  "word_count": 38,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The man no longer produced on her, the effect of being on her door. She thought Jean-Faussion handsome, just as she thought the Hubble pretty.",
+    "sound_events": [
+      "Cash register"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman stands on a door, looking at a man, while a handsome Jean-Faussion and a pretty Hubble telescope hang nearby. A cash register sits on a nearby counter, with a country music radio playing softly in the background.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

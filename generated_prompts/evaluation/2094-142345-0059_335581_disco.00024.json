@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a dairy, surrounded by milk pans, with a confident expression, set against a backdrop of a disco dance floor, with flashing lights and a lively atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "This Mrs. Poison said blushing and believing that the captain was really interested in her milk pans and would adjust his opinion of her to the appearance of her dairy.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman stands in a dairy, surrounded by milk pans, with a blush on her face, as a man, likely the captain, looks at her with interest. In the background, a disco dance party is underway, with flashing lights and a lively atmosphere.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

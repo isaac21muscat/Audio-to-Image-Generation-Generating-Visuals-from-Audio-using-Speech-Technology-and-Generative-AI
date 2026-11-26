@@ -7,8 +7,26 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a sheep grazing near a bicycle, a goat standing in the distance, and a woman sitting on a ditch wall, surrounded by a rural setting under the light of a rising moon.",
-  "word_count": 36,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "After her dance, she would treat him a dialogue and retreated to the ditch wall back at Philly's furrow where she sat sitting, the rising of the moon, making her reach the primilies for her daughters.",
+    "sound_events": [
+      "Sheep",
+      "Goat",
+      "Animal",
+      "Bleat",
+      "Electric shaver, electric razor",
+      "Livestock, farm animals, working animals",
+      "Rattle",
+      "Bicycle",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits on a ditch wall under a rising moon, surrounded by a sheep, a goat, and a bicycle in a rural landscape with a farm in the distance, with the faint presence of music playing in the air.",
+  "word_count": 40,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

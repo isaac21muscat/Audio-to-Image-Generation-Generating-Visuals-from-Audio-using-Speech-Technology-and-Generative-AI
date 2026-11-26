@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a kitchen, surrounded by cucumbers and jars, with a zipper sound and a distant dog in the background, set against a backdrop of a disco dance floor.",
-  "word_count": 31,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Mode. Parent slice a cucumbers as for the table. Sprinkle well with salt and let them remain for 24 hours. Strain off the liquor, pack in jars, a thick layer of cucumbers and salt, ultimately. Tie down closely and when wanted for use, take out the quantity required.",
+    "sound_events": [
+      "Zipper (clothing)",
+      "Squeal",
+      "Animal",
+      "Squeak",
+      "Dog"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman stands in a kitchen, surrounded by jars of pickled cucumbers and a table with a cutting board and knife. A dog sits nearby, looking up at her. In the background, a disco dance party is in full swing, with flashing lights and a lively crowd.",
+  "word_count": 47,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

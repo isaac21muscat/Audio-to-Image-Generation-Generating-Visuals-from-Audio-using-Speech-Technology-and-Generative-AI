@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned library with worn wooden shelves, a single spotlight shining on a dusty book, and a pig in the foreground, looking up at the book with interest.",
-  "word_count": 30,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "We do not know how Plato would have arranged his own dialogues, or whether the thought of arranging any of them, besides the two trilogies which he has expressly connected, was ever present to his mind.",
+    "sound_events": [
+      "Oink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A philosopher sits at a desk in a dimly lit study, surrounded by dusty tomes and a faintly visible pig in the background, oinking softly. In the foreground, a rock band plays instruments, with a guitarist, drummer, and bassist visible.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

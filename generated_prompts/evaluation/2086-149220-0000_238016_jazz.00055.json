@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a small, fenced enclosure and nearby houses, surrounded by a gentle stream, with a vehicle passing by on a distant road, amidst a light rain shower with raindrops on the ground and a faint sound of waves in the background, set against a backdrop of a rock music-inspired scene.",
-  "word_count": 53,
-  "clip_tokens": 65,
+  "llm_input": {
+    "speech": "The enclosure had formerly been very extensive, but was now contracted within small compass. He hemmed about partly by high wooden fences, and partly by the outbuildings of houses, that's good on another street.",
+    "sound_events": [
+      "Vehicle",
+      "Stream",
+      "Car",
+      "Rain",
+      "Rain on surface",
+      "Waves, surf"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A rainy beach scene: a car drives along a street lined with houses and wooden fences, partially obscured by the outbuildings. In the background, a stream flows into the ocean, where waves crash against the shore. A rock band plays in the distance.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

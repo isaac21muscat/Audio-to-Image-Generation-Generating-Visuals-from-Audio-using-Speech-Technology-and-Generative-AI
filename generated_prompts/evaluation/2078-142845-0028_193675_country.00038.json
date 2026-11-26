@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A toasting bread sits on a stovetop, with a kitchen background, amidst a warm and cozy atmosphere, with a faint hip hop influence in the air.",
-  "word_count": 26,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Move it backwards and forwards until the bread is nicely colored. Then turn it and toast the other side. And do not place it so near the fire that it blackens.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person stands in a kitchen, near a stove with a toaster on the counter. A slice of bread is on the toaster, turning golden brown. In the background, a radio plays music with an unclear genre.",
+  "word_count": 37,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

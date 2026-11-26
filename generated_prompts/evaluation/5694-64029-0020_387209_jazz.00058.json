@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Civil War-era soldier stands amidst a chaotic battlefield, with a comrade in the distance frantically dropping a coin, amidst a blues-infused soundscape of distant gunfire and panicked yelling.",
-  "word_count": 29,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "We were not 20 yards off from the Yankees and they were pouring a hot shot and sheld right into our ranks and every man was yelling at the top of his voice These firing you were firing on your own men. These firing you were firing on your own men.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A chaotic battlefield scene: a group of soldiers in the foreground, yelling and pointing at each other, with a soldier in the distance frantically throwing a coin into the air, and in the background, a band is playing an energetic tune with an unknown genre.",
+  "word_count": 45,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

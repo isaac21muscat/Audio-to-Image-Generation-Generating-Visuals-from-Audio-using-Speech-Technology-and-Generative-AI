@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, sunlit garden scene unfolds, with a smiling woman standing amidst lush greenery, surrounded by a tranquil domestic setting, where a curious cat lounges in the foreground, its tail twitching lazily.",
-  "word_count": 32,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "She smiled a little sadly at trot seemed to approve of button-bright's open frank face And was quite surprised because Cap and Bill was so much bigger than our own people",
+    "sound_events": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A smiling woman stands in a doorway, with a large house behind her. A cat sits on a windowsill, looking out at her. In the background, a lively party is in full swing, with people dancing and having fun.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

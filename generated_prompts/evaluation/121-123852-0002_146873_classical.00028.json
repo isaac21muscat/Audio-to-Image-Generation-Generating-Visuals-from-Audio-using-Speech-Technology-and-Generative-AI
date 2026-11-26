@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A classical-style musician stands on a distant earth, with a coughing person in the background, near a throat clearing sound source, set against a rural landscape with a faint country music influence.",
-  "word_count": 32,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "No matter then, although my foot did stand upon the farthest earth removed from thee, for Nimble thought can jump both sea and land as soon as think the place where he would be. But ah...",
+    "sound_events": [
+      "Cough",
+      "Throat clearing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rustic, dimly lit cabin scene: a lone figure sits on a worn, wooden chair, surrounded by the faint glow of candles, with a guitar softly played in the background, its strings humming a gentle, country melody.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

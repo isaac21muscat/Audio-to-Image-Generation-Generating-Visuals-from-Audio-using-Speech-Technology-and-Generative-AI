@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-79759-0005_180694_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The pain produced by an act of hasty and angry violence to which a father other, suggests his son may soon pass away, but the memory of it does not pass away with the pain.",
+  "combined_file": "7021-79759-0005_180694_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE PAIN PRODUCED BY AN ACT OF HASTY AND ANGRY VIOLENCE TO WHICH A FATHER SUBJECTS HIS SON MAY SOON PASS AWAY BUT THE MEMORY OF IT DOES NOT PASS AWAY WITH THE PAIN",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 33,
+  "reference_words": 34,
+  "utterance_id": "7021-79759-0005",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

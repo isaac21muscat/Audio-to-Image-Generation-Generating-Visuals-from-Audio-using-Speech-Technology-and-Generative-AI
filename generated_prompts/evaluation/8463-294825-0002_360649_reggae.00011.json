@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, sun-drenched Mediterranean coastline with a lone yachtsman standing at the bow of a sailboat, surrounded by a tranquil sea and a clear blue sky, with a gentle reggae rhythm playing in the background.",
-  "word_count": 35,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "First as a Paris stockbroker, later as a celebrated author and yachtsman, he went on frequent",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A man stands on a yacht, overlooking a cityscape, with a calm sea in the background. In the foreground, a book lies open on a nearby table, and a city street is visible in the distance. A reggae music playlist is playing in the background.",
+  "word_count": 45,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

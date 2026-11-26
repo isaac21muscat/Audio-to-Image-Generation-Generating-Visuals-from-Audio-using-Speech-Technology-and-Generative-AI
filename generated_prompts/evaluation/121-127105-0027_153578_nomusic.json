@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A grand, old family estate in a lush, urban or manmade environment, surrounded by a large house with a big garden, where a gentleman sits in a room filled with the spoils of travel and the trophies of the chase, with a vehicle and a motorcycle parked nearby.",
-  "word_count": 48,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "He had for his own town residents a big house filled with the spoils of travel and the trophies of the chase, but it was to his country home, an old family place in Essex that he wished to immediately to proceed.",
+    "sound_events": [
+      "Vehicle",
+      "Motorcycle",
+      "Engine starting",
+      "Engine"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A grand, old family estate in a rural setting, surrounded by a lush landscape, with a large, ornate house in the foreground, its windows and doors reflecting the fading light of day. A vehicle and a motorcycle are parked outside, their engines still warm.",
+  "word_count": 44,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

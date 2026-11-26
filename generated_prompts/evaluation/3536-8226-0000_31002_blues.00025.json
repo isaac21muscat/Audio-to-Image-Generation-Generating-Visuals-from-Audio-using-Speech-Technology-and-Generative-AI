@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small room, surrounded by the faint echoes of a distant disco party, with a hint of a giggle and a gentle laughter lingering in the air.",
-  "word_count": 31,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "In the last communication which he had received from Lady Milbra, she had scolded him in terms that were for her severe, because he had not returned to his wife and taken her off with him to Naples.",
+    "sound_events": [
+      "Giggle",
+      "Laughter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman sits in a lavish room, surrounded by ornate furniture and a large window with a view of a distant sea. She is scolding a man, her expression stern. A young girl giggles and laughs in the background, near a record player spinning a disco record.",
+  "word_count": 47,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

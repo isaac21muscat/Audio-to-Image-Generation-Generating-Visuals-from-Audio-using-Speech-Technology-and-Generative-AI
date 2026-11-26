@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a vintage Edison system in the foreground, surrounded by flickering incandescent bulbs, with a faint silhouette of a person in the background, set against a warm, hiphop-inspired cityscape at dusk.",
-  "word_count": 35,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The strong position held by the Edison system under the strenuous competition that was already springing up Was enormously improved by the introduction of a three-wire system and it gave an immediate impetus to incandescent lighting",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit room with a large incandescent light fixture at its center, a three-wire system humming in the background, a faint figure in the shadows, and a distant cityscape through a window.",
+  "word_count": 33,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

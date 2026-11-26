@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A historic military camp scene unfolds, with a vehicle and a car parked in the distance, amidst a rugged landscape. In the foreground, a lone figure stands, reading from a parchment.",
-  "word_count": 31,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "From the same men, new regiments and new companies were formed. Different officers appointed and the whole military force put into such hands as the independence could rely on.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A rugged landscape with a dirt road, a vehicle and a car driving in the distance, and in the foreground, a group of men in military attire, with officers directing them, amidst a backdrop of rolling hills and a clear blue sky.",
+  "word_count": 42,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

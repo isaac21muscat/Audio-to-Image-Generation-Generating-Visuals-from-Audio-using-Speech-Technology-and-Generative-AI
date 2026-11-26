@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A calm, superior woman stands in a serene, possibly ancient setting, with a distant, indistinct fusillade in the background, amidst a hiphop soundscape.",
-  "word_count": 23,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "They therefore entertain the calm sense of their superiority. They do not dream of bonting privileges, which everyone perceives at no one contest. And these things are not sufficiently new to them to be made topics of conversation.",
+    "sound_events": [
+      "Fusillade"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A group of people stand calmly in a serene outdoor setting, surrounded by lush greenery, with a few trees in the background. A dog is seen in the distance, running freely. In the foreground, a cityscape with a few buildings and a street is visible, with a few people walking by.",
+  "word_count": 51,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

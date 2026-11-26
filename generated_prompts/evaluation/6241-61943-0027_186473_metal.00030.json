@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A robust, fair-haired man stands at the edge of the polar circle, looking unhappy, with a backdrop of icy landscape. In the distance, a figure runs and a basketball bounces.",
-  "word_count": 30,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The men appeared robust but heavy, fair-haired like Germans, but of pensive mean, exiles of a higher scale in the latter of humanity than the Eskimos, but I thought much more unhappy. Since with superior perceptions, they are compelled to live within the limits of the polar circle.",
+    "sound_events": [
+      "Run",
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged, fair-haired man, dressed in outdoor gear, stands at the edge of a frozen landscape, his expression pensive. In the background, a basketball bounces on a snowy court, and a figure in the distance sprints across the icy terrain. A country music stage is set up in the distance.",
+  "word_count": 50,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

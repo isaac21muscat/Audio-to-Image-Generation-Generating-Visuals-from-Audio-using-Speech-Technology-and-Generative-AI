@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style castle lies on a rugged coastline, with a figure in the distance chopping wood on a windswept shore, as a distant sea stretches out to a misty horizon.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The Europe they had come from lay out there beyond the Irish Sea, Europe of strange tongues and valid and would-begurt and citadeled and of entrenched and martialed races.",
+    "sound_events": [
+      "Chopping (food)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A rugged coastline with a small wooden boat on the shore, surrounded by rolling hills and a distant island beyond the Irish Sea. In the foreground, a person stands near a chopping block, knife in hand, with a basket of vegetables nearby.",
+  "word_count": 42,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

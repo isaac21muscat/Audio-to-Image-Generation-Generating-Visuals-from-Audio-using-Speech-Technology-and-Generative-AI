@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a dimly lit room, surrounded by worn wooden walls and a worn, plush couch, with a faintly lit window in the background, as she speaks softly into a microphone.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Shall I never miss home talk and blessing and the common kiss that comes to each and her? Nor count it strange when I look up to drop on a new range of walls and floors another home than this",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit room with a lone figure sitting on a worn couch, surrounded by plain walls and a hardwood floor, with a faint glow of a distant cityscape visible through a window, and a faint, unseen melody playing softly in the background.",
+  "word_count": 43,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

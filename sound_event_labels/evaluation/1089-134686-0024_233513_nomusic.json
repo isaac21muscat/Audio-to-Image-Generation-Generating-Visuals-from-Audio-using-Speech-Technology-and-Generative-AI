@@ -17,10 +17,6 @@
       "score": 0.1152
     },
     {
-      "label": "Inside, small room",
-      "score": 0.1142
-    },
-    {
       "label": "Dishes, pots, and pans",
       "score": 0.1055
     }
@@ -29,7 +25,6 @@
     "Drip",
     "Pour",
     "Liquid",
-    "Inside, small room",
     "Dishes, pots, and pans"
   ],
   "reference": [

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, crowded room with a woman sitting alone at a table, surrounded by old books and a faintly visible, worn-out armchair, set against a backdrop of a cityscape at dusk.",
-  "word_count": 32,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The old leaven infused years ago by her audester fermented in her little bosom, and perhaps all the more for her father's aversion to the rich and the gentle.",
+    "sound_events": [
+      "Crowd"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman stands in a crowded outdoor setting, surrounded by a sea of people, with a faintly visible stage in the distance where a rock band is performing, the lead singer's voice carrying through the air.",
+  "word_count": 36,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

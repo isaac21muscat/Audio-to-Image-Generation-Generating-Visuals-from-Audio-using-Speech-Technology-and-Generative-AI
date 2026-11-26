@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty landscape with a lone figure standing on a golden ground, surrounded by faint, delightful brushstrokes of a painter's study, with a distant, unseen animal roaming in the background.",
-  "word_count": 31,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The law of that school is that everything shall be seen clearly, or at least only in such mist or faintness as shall be delightful. And I have no doubt that the best introduction to it will be the elementary practice of painting every study on the golden ground.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, misty landscape with a lone figure standing on a hill, surrounded by a faint, golden glow. In the distance, a dog wanders through the mist, its form indistinct. Soft, instrumental music plays in the background, its melody and rhythm subtle and soothing.",
+  "word_count": 44,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

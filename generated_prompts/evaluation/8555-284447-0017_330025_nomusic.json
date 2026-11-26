@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small, dimly lit room with a sink in the center, partially filled with water, and a water tap nearby, with a drip sound coming from the sink.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "When this had been accomplished, the Bluelele leaned over to try to discover why the frame rolled away, seemingly what it's on the core. And he was the more puzzled because it had never done such a thing before.",
+    "sound_events": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)",
+      "Drip",
+      "Liquid",
+      "Fill (with liquid)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person, likely a man with a puzzled expression, leans over a sink, where a water tap is running, and a sink is filling with liquid, a drip is occurring, and a liquid is being poured, in a domestic setting.",
+  "word_count": 40,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

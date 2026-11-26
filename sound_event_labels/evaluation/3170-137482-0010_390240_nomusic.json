@@ -23,10 +23,6 @@
     {
       "label": "Tools",
       "score": 0.1355
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1177
     }
   ],
   "keywords": [
@@ -34,8 +30,7 @@
     "Drill",
     "Power tool",
     "Electric shaver, electric razor",
-    "Tools",
-    "Inside, small room"
+    "Tools"
   ],
   "reference": [
     "Animal",

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial landscape with a lone figure standing amidst a backdrop of crumbling buildings, a distant cityscape, and a faint, metallic glow emanating from the horizon, where a figure holds a machine gun, and a nearby figure lies on the ground, wounded.",
-  "word_count": 44,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "When an aristocracy carries on the public affairs, its national pride naturally assumes this reserve in different and horticulture, which is imitated by all the other causes of the nation.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, war-torn landscape with a lone figure in the distance, amidst a ruined building. In the foreground, a dog stands alert, ears perked, amidst scattered debris. A distant, rugged mountain range looms in the background, with a faint, fiery glow on the horizon.",
+  "word_count": 45,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

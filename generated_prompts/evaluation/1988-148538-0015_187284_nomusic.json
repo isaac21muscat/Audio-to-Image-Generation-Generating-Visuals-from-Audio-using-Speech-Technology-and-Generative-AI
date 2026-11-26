@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, empty corridor with a person standing at the far end, knocking on a door. In the background, a figure is visible, holding a machine gun. The atmosphere is tense and foreboding.",
-  "word_count": 34,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "These persons then, displayed toward each other, precisely the same pure all jealousies which animate the men of democracies. The same eagerness to snatch the smallest advantages which are equals contested. And the same desire to parade ostentatiously, those of which they were in possession.",
+    "sound_events": [
+      "Knock",
+      "Gunshot, gunfire",
+      "Machine gun"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, urban alleyway with a lone figure standing, arms raised in a gesture of triumph. In the background, a dog stands guard, ears perked up, while a police car speeds by, sirens blaring, and a distant cityscape is reflected in a shattered window.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

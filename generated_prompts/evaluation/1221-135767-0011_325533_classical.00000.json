@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate room with a stucco ceiling adorned with ancient, cabalistic figures and diagrams, a single crack in the wall.",
-  "word_count": 22,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "It was further decorated with strange and seemingly cabalistic figures and diagrams, suitable to the quaint taste of the age which had been drawn in the stucco when newly laid on and had now grown hard and durable for the admiration of after times.",
+    "sound_events": [
+      "Crack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with stucco walls adorned with intricate, ancient figures and diagrams, set against a backdrop of a grand, old-world architecture. A faint, mysterious glow emanates from a nearby candelabra, accompanied by a lone, crackling flame.",
+  "word_count": 39,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

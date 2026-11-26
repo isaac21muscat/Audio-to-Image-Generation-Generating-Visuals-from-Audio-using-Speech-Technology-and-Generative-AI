@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A soulful woman stands in a serene, natural setting, surrounded by a vehicle and a toothbrush, with a faint country music melody playing softly in the background.",
-  "word_count": 27,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "Whichever groups of sensations within a soul awaken most readily begin to speak and give the word of command These decide as to the general order of rank of its values and determine ultimately its list of desirable things",
+    "sound_events": [
+      "Vehicle",
+      "Toothbrush"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene landscape with a distant vehicle on a winding road, a nearby house with a toothbrush drying on a windowsill, and a person standing in the yard, with a gentle, rustic melody playing in the background.",
+  "word_count": 37,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

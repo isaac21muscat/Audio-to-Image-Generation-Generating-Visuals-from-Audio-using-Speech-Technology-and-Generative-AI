@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit ancient Greek amphitheater, with a lone philosopher standing at a podium, addressing a crowd of men in togas, as a distant helicopter and vehicle rumble in the background, set against a backdrop of a rocky, mountainous landscape.",
-  "word_count": 40,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Then now let me explain to you the order of our entertainment. First, Timeyus, with a natural philosopher, will speak of the origin of the world, going down to the creation of men. Then, I shall receive the men whom he has created, and some of whom will have been educated by you, and introduce them to you as the lost Athenian citizens of the Egyptian records spoke.",
+    "sound_events": [
+      "Helicopter",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit ancient Greek amphitheater, with a lone philosopher, Timeyus, standing at a podium, addressing a crowd. In the background, a helicopter and a vehicle are visible, their silhouettes against a distant cityscape. A rock band is performing on a stage, with a guitarist, drummer, and singer.",
+  "word_count": 48,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

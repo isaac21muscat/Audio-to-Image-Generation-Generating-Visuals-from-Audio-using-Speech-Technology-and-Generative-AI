@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit workshop with a drill and ratchet on a workbench, surrounded by tools and machinery, with a large manual in the background.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "To the further advance in culture, this taboo may change into simple custom of a more or less rigorous character, but whatever be the theoretical basis of the distinction which is maintained, whether it be a taboo or a larger conventionality, the features of the conventional scheme of consumption do not change easily.",
+    "sound_events": [
+      "Drill",
+      "Ratchet, pawl",
+      "Power tool",
+      "Tools",
+      "Mechanisms"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a workshop, surrounded by tools and machinery, with a drill and ratchet in hand, amidst a clutter of power tools and mechanical components.",
+  "word_count": 27,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

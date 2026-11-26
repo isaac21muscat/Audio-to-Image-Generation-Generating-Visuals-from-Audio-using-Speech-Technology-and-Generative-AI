@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A seated philosopher, likely in a classical Greek setting, surrounded by ancient texts and scrolls, with a dog lying nearby, its head raised in a gentle bark.",
-  "word_count": 27,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "He acquiesced in the old distinction of the Greek philosopher as between the rational and sensitive soul of man, that he might reserve the logos for intellectual functions, and employ the subordinate human principle in the meaner actions of animal life.",
+    "sound_events": [
+      "Dog",
+      "Animal",
+      "Domestic animals, pets",
+      "Bow-wow",
+      "Bark",
+      "Yip",
+      "Canidae, dogs, wolves"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man sits in a serene outdoor setting, surrounded by trees and a distant landscape. A dog, likely a domestic breed, stands by his side, its head cocked to the side as it lets out a low, rumbling bark.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

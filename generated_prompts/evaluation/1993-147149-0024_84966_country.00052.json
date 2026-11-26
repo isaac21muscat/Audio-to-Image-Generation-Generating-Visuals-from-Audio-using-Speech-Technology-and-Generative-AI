@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic room with a wooden door, a jingling set of keys, and a rattle on a nearby table, set against a backdrop of a warm, earthy tone, with a faint, hazy atmosphere evoking a sense of nostalgia.",
-  "word_count": 40,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "I cannot think what possesses me, then I must always be wanting to comfort him when he's downcast, and that I must go meddling with him tonight, when sure not that was his aunt's place to speak to him.",
+    "sound_events": [
+      "Keys jangling",
+      "Rattle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned parlour with a worn, velvet armchair and a nearby grandfather clock. A woman sits in the chair, looking concerned, while a man stands nearby, holding a set of jingling keys and a door creaks in the background. A hip-hop music playlist plays softly in the background.",
+  "word_count": 50,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

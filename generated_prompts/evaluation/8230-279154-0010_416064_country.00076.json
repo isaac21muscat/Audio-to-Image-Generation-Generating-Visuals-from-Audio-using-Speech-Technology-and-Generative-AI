@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rural road at dusk, with a lone vehicle driving into the distance, under a dark and ominous sky.",
-  "word_count": 21,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "We sometimes have images that are by no means peculiarly hidden, which yet we do not trust. For example, under the influence of fatigue, we may see a france face vividly and clearly, but horribly distorting.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dark, deserted road at night, with a speeding vehicle in the distance, its headlights illuminating the dark asphalt. In the foreground, a distorted, nightmarish face looms, its features twisted in a grotesque grimace, set against a backdrop of a dark, starry sky.",
+  "word_count": 43,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

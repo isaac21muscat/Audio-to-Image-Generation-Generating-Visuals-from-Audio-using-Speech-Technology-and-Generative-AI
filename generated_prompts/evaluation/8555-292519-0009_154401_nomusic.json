@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A single-lens reflex camera sits on a small, cluttered table in a dimly lit, quiet room, surrounded by the soft, dreamy landscape of a distant shore, with a lone figure standing at the edge of a vast, turbulent sea.",
-  "word_count": 39,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Ho, ye sails that seem to wander in dream-filled meadows? Say, is this shore where I stand the only field of struggle? Or are ye hit and battered out there by waves and wind gusts as ye tech over a clashing sea of watery echoes?",
+    "sound_events": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone figure stands on a rugged shore, gazing out at a distant sailboat drifting through a dreamy landscape. In the foreground, a camera lies battered on the rocky beach, its lens cracked and weathered.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

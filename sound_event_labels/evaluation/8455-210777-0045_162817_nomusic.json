@@ -15,17 +15,12 @@
     {
       "label": "Telephone",
       "score": 0.159
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.151
     }
   ],
   "keywords": [
     "Telephone bell ringing",
     "Dial tone",
-    "Telephone",
-    "Inside, small room"
+    "Telephone"
   ],
   "reference": [
     "Rail transport",

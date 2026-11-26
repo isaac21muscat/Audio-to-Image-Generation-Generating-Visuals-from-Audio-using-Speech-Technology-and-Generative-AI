@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old church interior with a lone figure sitting in a pew, surrounded by empty, ornate chairs, with a faint image of a person's hand in the foreground, fingers snapping softly.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Their churches have disappeared, their books are obliterated, their obscure freedom might allow a latitude of faith, and the softness of their infant creed would be variously molded by the zeal or prudence of 300 years.",
+    "sound_events": [
+      "Finger snapping"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, old church interior with a few scattered pews, a lone figure in the background, and a faint hint of a person in the foreground, fingers snapping in a rhythmic motion, amidst dusty, worn-out hymnals and a faint, forgotten atmosphere.",
+  "word_count": 42,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a quaint, lakeside town, a serene blues scene unfolds: a historic church stands amidst lush greenery, with a tranquil lake in the background, and a lone figure sits on a bench, surrounded by the soothing atmosphere of a warm summer day.",
-  "word_count": 42,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "The first well-established seat of the church was in the pretty little town of Carton, Ohio, almost within sight of Lake Erie. In here soon rose the first temple of modern times.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene lakefront town, with a small, white church standing near the water's edge, its steeple reaching towards the sky. In the distance, a lone figure walks along the lake's shore, while in the foreground, a small, ornate temple rises from the landscape.",
+  "word_count": 43,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a dimly lit room, pouring water from a glass into a toilet bowl, which is then flushed, amidst a hiphop music scene with a DJ in the background.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Why was the sacrament of the Eucharist instituted under the two species of bread and wine if Jesus Christ These two be present body and blood, soul and divinity in the bread alone and in the wine alone.",
+    "sound_events": [
+      "Water",
+      "Pour",
+      "Liquid",
+      "Trickle, dribble",
+      "Toilet flush",
+      "Fill (with liquid)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a bathroom, pouring water from a faucet into a toilet bowl, which is filling with liquid. A toilet flushes in the background. A hip-hop music playlist plays in the room, with a speaker or radio visible in the corner.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

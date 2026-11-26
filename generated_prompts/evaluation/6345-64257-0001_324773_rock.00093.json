@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman slowly climbs a stair in a dimly lit old house, surrounded by veils, with a nude wave visible through a window, as she hears the distant sound of a sizzling pan, a water tap, and a bathtub filling, amidst a faintly discernible rock music melody.",
-  "word_count": 47,
-  "clip_tokens": 62,
+  "llm_input": {
+    "speech": "At the time Mary had noted nothing of these things. Now she saw them all, as for the first time in my new detail, while slowly she went up the stair and grew the mirrored waves, and heard the same wind that raved the light about the nude wave in the old house, into which laughter for all the veils baked against the wall, it found many a chain of entrance.",
+    "sound_events": [
+      "Frying (food)",
+      "Water tap, faucet",
+      "Water",
+      "Sink (filling or washing)",
+      "Bathtub (filling or washing)",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman slowly climbs a staircase, surrounded by mirrored waves, as a gentle breeze stirs the air. In the background, a kitchen scene unfolds: a sizzling pan, a sink filled with water, and a bathtub slowly filling. A rock band plays in the distance.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

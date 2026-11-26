@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone traveler stands in front of a considerable town, surrounded by the gentle sounds of a reggae melody, with a village in the background and a few scattered trees.",
-  "word_count": 30,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "In about four hours of walking from the time we started and after passing two or three more villages, we came upon a considerable town and my guides made many attempts to make me understand something. But I gathered no inkling of their meaning, except that I need to be under no apprehension of danger.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A lone traveler stands before a considerable town, surrounded by guides who gesture and speak in a foreign language, their faces a mixture of concern and reassurance, with a reggae melody playing softly in the background.",
+  "word_count": 36,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

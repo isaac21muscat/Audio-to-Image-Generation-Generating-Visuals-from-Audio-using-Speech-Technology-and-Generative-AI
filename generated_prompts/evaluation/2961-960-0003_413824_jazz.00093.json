@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a quiet room, surrounded by books, with a faint image of a chicken visible in the background.",
-  "word_count": 21,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "They were absorbed in his theology and were under the dominion of his name. While that which was truly great and truly characteristic in him, his effort to realize and connect abstractions was not understood by them at all.",
+    "sound_events": [
+      "Animal",
+      "Domestic animals, pets",
+      "Chicken, rooster"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene countryside scene unfolds: a rooster stands proudly in a lush green yard, surrounded by a few domestic animals, amidst a warm sunny day. In the background, a rock band plays a lively tune on outdoor instruments.",
+  "word_count": 38,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

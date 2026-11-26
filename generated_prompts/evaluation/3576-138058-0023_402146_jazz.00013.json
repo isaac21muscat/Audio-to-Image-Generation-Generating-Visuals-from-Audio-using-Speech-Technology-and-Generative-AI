@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a lavish, possibly 19th-century setting, stands in a doorway, with a concerned expression, as a servant or butler, likely a man, enters the room with a heavy, possibly ornate, object, making a \"Thunk\" sound as it hits the floor.",
-  "word_count": 42,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "It is not true then, Zaglaya. The- that we're going this morning to Mary Leonora, the daughter of the rich, Balvestra.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A dimly lit, ornate hallway with a chandelier, a lavish rug, and a grand wooden door. A dog stands near a large, ornate keyhole, while a butler or servant in formal attire approaches the door, holding a large, ornate key.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

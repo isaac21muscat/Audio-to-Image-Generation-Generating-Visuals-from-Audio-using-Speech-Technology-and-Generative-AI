@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet room, surrounded by a faint smile, with a faint snicker and gentle laughter emanating from her, as she reads a passage from a book, with a subtle hint of a chuckle in the background.",
-  "word_count": 40,
+  "llm_input": {
+    "speech": "Yes, David. Sister in sweet heart answered, bravely forgetting in the fervor of the moment, what heavy consequences God might see fit to send. Good.",
+    "sound_events": [
+      "Snicker",
+      "Laughter",
+      "Baby laughter",
+      "Chuckle, chortle",
+      "Belly laugh"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A family gathering with a smiling woman, likely the \"sister in sweet heart\", sitting in a warm, possibly homey setting, surrounded by people laughing and smiling, with a baby giggling in the midst, and a relaxed atmosphere.",
+  "word_count": 37,
   "clip_tokens": 49,
   "fits_clip_limit": true
 }

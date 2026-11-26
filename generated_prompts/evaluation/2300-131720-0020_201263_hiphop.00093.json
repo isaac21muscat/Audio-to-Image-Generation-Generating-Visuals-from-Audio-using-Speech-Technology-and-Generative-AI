@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A horse-drawn carriage sits in a field, surrounded by a trial plant. Nearby, a door creaks open, and a person thunks something with a mallet. In the background, a hiphop music scene unfolds with a DJ spinning tracks.",
-  "word_count": 38,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "It was spatially seated for a trial plant also. In the early days, when a yield of six or eight laps to the horse car was considered subject for congratulations.",
+    "sound_events": [
+      "Thunk",
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A horse-drawn carriage sits on a road, surrounded by lush greenery. In the background, a horse stands near a door, which has just been closed with a \"Thunk\". A hip-hop beat plays in the distance.",
+  "word_count": 35,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

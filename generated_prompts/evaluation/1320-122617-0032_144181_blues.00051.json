@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wise old man stands in a vast, open landscape, his voice booming as he shouts out a warning to unseen companions, a distant blues melody drifting through the air, with a rugged, windswept tree looming in the background.",
-  "word_count": 39,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Keep silent as long as may be, and it would be wise when you do speak to break out suddenly in one of your shoutings Which will serve to remind the Indians that you are not altogether as responsible as men should be",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A rugged outdoorsman stands at the edge of a dense forest, gazing out at a vast, misty valley below. In the distance, a lone figure on horseback rides towards a distant mountain range. A faint, melancholic melody drifts through the air, played on a worn, acoustic guitar.",
+  "word_count": 47,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

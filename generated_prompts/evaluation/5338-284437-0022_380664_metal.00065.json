@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A luxurious queen stands in a grand setting, surrounded by servants and costly gowns, with a police car and siren in the background, a vehicle nearby, and a person yelling in the distance.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "If I lived as luxurious as my people do and had servants and costly gowns, the good pinkies would say that their queen had more than they themselves and it would be true.",
+    "sound_events": [
+      "Police car (siren)",
+      "Emergency vehicle",
+      "Siren",
+      "Yell",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A queen stands in a lavish palace courtyard, surrounded by ornate fountains and intricately tiled walkways, with a police car speeding by in the distance, sirens blaring, and a crowd of people yelling in the background, amidst a disco dance party.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

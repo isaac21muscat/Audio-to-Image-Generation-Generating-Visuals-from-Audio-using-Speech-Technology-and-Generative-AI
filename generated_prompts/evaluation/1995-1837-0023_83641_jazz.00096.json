@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, seaside scene at dusk, with a woman standing on a rocky shore, gazing out at the ocean. In the distance, a mosquito buzzes around her head, and a jazz band plays in the background, with a saxophonist and a trumpeter visible in the fading light.",
-  "word_count": 48,
-  "clip_tokens": 62,
+  "llm_input": {
+    "speech": "The net and whale of endless things had been crawling and creeping around her. She had struggled in dumb speechless terror against some mighty grasping that stroll for her life, with gnarled and creeping fingers, but now at last, Quickly, she opened her eyes and questioned.",
+    "sound_events": [
+      "Mosquito"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A woman lies in a dimly lit, eerie, seaside-inspired setting, with a faint, serene jazz melody playing in the background. A small, buzzing mosquito hovers near her face.",
+  "word_count": 28,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

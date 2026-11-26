@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a gentle stream flowing through it, surrounded by lush greenery and a light drizzle of rain, with raindrops falling onto the surface below, and a distant waterfall in the background, set against a grey and misty sky.",
-  "word_count": 41,
+  "llm_input": {
+    "speech": "It is also noticeable that the serviceability of consumption is an means of acute, as well as the insistence on it as an element of decency, is that it's best in those portions of the community with a human contact of the individual's widest and the mobility of the population's greatest.",
+    "sound_events": [
+      "Stream",
+      "Rain",
+      "Rain on surface",
+      "Raindrop",
+      "Waterfall"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene waterfall cascades into a tranquil pool, surrounded by lush greenery, with raindrops gently falling onto the water's surface. In the distance, a gentle stream flows through the landscape, while a faint mist rises from the surrounding foliage.",
+  "word_count": 39,
   "clip_tokens": 49,
   "fits_clip_limit": true
 }

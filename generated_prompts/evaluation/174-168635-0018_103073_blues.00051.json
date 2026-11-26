@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, prison cell setting with a lone figure slumped on a narrow bed, surrounded by cold, grey stone walls and a single, flickering light bulb. In the background, a distant, rural landscape with rolling hills and a few, scattered trees.",
-  "word_count": 42,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "He had returned to prison, this time, for having done white. He had quacked fresh bitterness. Disgust and lassitude were overpowering him. Even the memory of the bishop, probably suffered a temporary eclipse, though sure to reappear later on, luminous as triumphant. But, after all, that sacred memory was growing dim.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A solemn, middle-aged man sits in a dimly lit, cold prison cell, surrounded by stone walls and iron bars. A dog lies at his feet. In the background, a lone guitarist plays a melancholic country tune on a worn, acoustic instrument.",
+  "word_count": 41,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

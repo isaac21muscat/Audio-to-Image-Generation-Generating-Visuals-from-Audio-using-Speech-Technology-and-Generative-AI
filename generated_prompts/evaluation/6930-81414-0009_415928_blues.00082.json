@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person, likely a male, stands in an urban or manmade outdoor setting, with a vehicle in the background, and a person running in the distance.",
-  "word_count": 26,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "I awoke to consciousness fighting at first it seemed as if I was fighting with the phantom but gradually my opponent became more real to me. It was caffer.",
+    "sound_events": [
+      "Run",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A lone figure, likely a man, stands in a dimly lit, possibly rural, landscape at dawn, with a hint of a cityscape in the distance. A vehicle speeds by in the background, while a person, possibly the figure, runs in the foreground. A guitar plays softly in the background.",
+  "word_count": 49,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

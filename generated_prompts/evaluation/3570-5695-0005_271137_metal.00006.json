@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a dimly lit, possibly run-down household, surrounded by a woman and children, with a faintly visible cityscape or slums in the background, amidst a subtle, hiphop-inspired atmosphere.",
-  "word_count": 31,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The man of the household also can do something in this direction and indeed he commonly does, but with a still lower descent into the levels of indigence along the margin of the slums, the man and presently also the children virtually cease to consume valuable goods for appearances, and the woman remains virtually the sole exponent of the household's peculiarity to see.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, urban alleyway with a woman standing at its center, surrounded by peeling walls and litter-filled streets, while a man and children sit on a nearby stoop, the only sound a faint, rhythmic beat emanating from a nearby speaker.",
+  "word_count": 41,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

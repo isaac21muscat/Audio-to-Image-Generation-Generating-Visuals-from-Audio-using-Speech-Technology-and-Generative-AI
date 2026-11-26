@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen with a father and son sitting at a table, surrounded by cutlery, glassware, and cooking utensils, amidst the faint echoes of clinking dishes.",
-  "word_count": 27,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The pain produced by an act of hasty and angry violence to which a father There suggests his son may soon pass away, but the memory of it does not pass away with the pain.",
+    "sound_events": [
+      "Cutlery, silverware",
+      "Glass",
+      "Chink, clink",
+      "Dishes, pots, and pans"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A father sits in a dimly lit, cluttered kitchen, surrounded by the remnants of a chaotic meal: a shattered glass, a pile of clinking dishes, and a sink full of pots and pans. A son stands nearby, looking worried.",
+  "word_count": 39,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

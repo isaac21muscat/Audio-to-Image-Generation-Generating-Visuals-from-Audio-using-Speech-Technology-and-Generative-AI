@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sheep grazes in a rugged, rocky landscape under a grey sky, with a distant figure in a hurry fleeing in the background, amidst scattered papers.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "He was in the midst of that when your return caused him to make a very hurried retreat. Very hurried, since he had not time to replace the papers which would tell you that he had been there.",
+    "sound_events": [
+      "Bleat",
+      "Sheep",
+      "Screaming"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A sheep grazes in a field, with a sheep nearby, while a person in the distance hastily gathers papers from the ground, as a screaming figure in the background watches with concern, amidst a lively rock concert in the background.",
+  "word_count": 40,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

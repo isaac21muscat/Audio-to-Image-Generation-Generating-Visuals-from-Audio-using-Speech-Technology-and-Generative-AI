@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with loose hair stands amidst a desolate landscape, surrounded by the ominous silhouettes of women, a bicycle leaning against a distant wall, under a dark and foreboding sky.",
-  "word_count": 30,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "And at the first it seemed to me that I saw certain faces of women with her hair loosened which caught out to me They'll shalt surely die After the witch other terrible and unknown appearances said unto me that art dead",
+    "sound_events": [
+      "Bicycle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A desolate, abandoned road stretches into the distance, lined with crumbling buildings. A lone bicycle stands still, its tires worn. In the background, a cityscape looms, with a woman's silhouette visible through a broken window, her hair loose and wild.",
+  "word_count": 40,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0017_52161_country.00085.wav",
+  "model": "Whisper base",
+  "transcription": "Sheriff Jones had his pockets always full of rits issued in the spirit of persecution but was often baffled by the sharp wits and ready resources of the free state people and sometimes defied outright.",
+  "combined_file": "7729-102255-0017_52161_country.00085.wav",
+  "condition": "evaluation",
+  "reference": "SHERIFF JONES HAD HIS POCKETS ALWAYS FULL OF WRITS ISSUED IN THE SPIRIT OF PERSECUTION BUT WAS OFTEN BAFFLED BY THE SHARP WITS AND READY RESOURCES OF THE FREE STATE PEOPLE AND SOMETIMES DEFIED OUTRIGHT",
+  "wer": 0.02857142857142857,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 35,
+  "utterance_id": "7729-102255-0017",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

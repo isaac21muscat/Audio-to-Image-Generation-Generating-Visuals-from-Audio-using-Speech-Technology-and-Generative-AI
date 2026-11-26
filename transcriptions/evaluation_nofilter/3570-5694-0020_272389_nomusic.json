@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5694-0020_272389_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "So, those offices which are by right the proper employment of the leisure class are noble, such as government fighting hunting the care of arms and accoutrements and the life. In short, those which may be classed as ostensibly predatory employment.",
+  "combined_file": "3570-5694-0020_272389_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "SO THOSE OFFICES WHICH ARE BY RIGHT THE PROPER EMPLOYMENT OF THE LEISURE CLASS ARE NOBLE SUCH AS GOVERNMENT FIGHTING HUNTING THE CARE OF ARMS AND ACCOUTREMENTS AND THE LIKE IN SHORT THOSE WHICH MAY BE CLASSED AS OSTENSIBLY PREDATORY EMPLOYMENTS",
+  "wer": 0.04878048780487805,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 41,
+  "utterance_id": "3570-5694-0020",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

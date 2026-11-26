@@ -9,10 +9,6 @@
       "score": 0.3438
     },
     {
-      "label": "Inside, small room",
-      "score": 0.1859
-    },
-    {
       "label": "Thunk",
       "score": 0.1792
     },
@@ -27,7 +23,6 @@
   ],
   "keywords": [
     "Drawer open or close",
-    "Inside, small room",
     "Thunk",
     "Door",
     "Sliding door"

@@ -23,10 +23,6 @@
     {
       "label": "Accelerating, revving, vroom",
       "score": 0.1464
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.1219
     }
   ],
   "keywords": [
@@ -34,8 +30,7 @@
     "Car",
     "Motorcycle",
     "Engine starting",
-    "Accelerating, revving, vroom",
-    "Outside, urban or manmade"
+    "Accelerating, revving, vroom"
   ],
   "reference": [
     "Accelerating, revving, vroom",

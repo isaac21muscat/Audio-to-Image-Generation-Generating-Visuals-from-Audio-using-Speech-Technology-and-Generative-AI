@@ -13,10 +13,6 @@
       "score": 0.1507
     },
     {
-      "label": "Inside, small room",
-      "score": 0.1481
-    },
-    {
       "label": "Chopping (food)",
       "score": 0.116
     }
@@ -24,7 +20,6 @@
   "keywords": [
     "Shuffling cards",
     "Camera",
-    "Inside, small room",
     "Chopping (food)"
   ],
   "reference": [

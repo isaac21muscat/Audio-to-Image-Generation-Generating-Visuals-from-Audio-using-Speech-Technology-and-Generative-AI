@@ -1,0 +1,20 @@
+{
+  "source_file": "8842-304647-0006_365568_rock.00076.wav",
+  "model": "Whisper base",
+  "transcription": "The people is a beast of muddy brain, but knows not its own force and therefore stands loaded with wood and stone, the powerless hands of a mere child guided with bit and rain. One kick would be enough to break the chain, but the beast fears and what the child demands. It does. Nor its own terror understands, confused and stupified by Budbear's vein.",
+  "combined_file": "8842-304647-0006_365568_rock.00076.wav",
+  "condition": "evaluation",
+  "reference": "THE PEOPLE IS A BEAST OF MUDDY BRAIN THAT KNOWS NOT ITS OWN FORCE AND THEREFORE STANDS LOADED WITH WOOD AND STONE THE POWERLESS HANDS OF A MERE CHILD GUIDE IT WITH BIT AND REIN ONE KICK WOULD BE ENOUGH TO BREAK THE CHAIN BUT THE BEAST FEARS AND WHAT THE CHILD DEMANDS IT DOES NOR ITS OWN TERROR UNDERSTANDS CONFUSED AND STUPEFIED BY BUGBEARS VAIN",
+  "wer": 0.12121212121212122,
+  "substitutions": 6,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 59,
+  "reference_words": 66,
+  "utterance_id": "8842-304647-0006",
+  "speaker_id": "8842",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

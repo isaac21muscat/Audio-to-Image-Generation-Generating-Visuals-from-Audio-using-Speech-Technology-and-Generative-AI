@@ -15,17 +15,12 @@
     {
       "label": "Fixed-wing aircraft, airplane",
       "score": 0.1592
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.1134
     }
   ],
   "keywords": [
     "Vehicle",
     "Aircraft",
-    "Fixed-wing aircraft, airplane",
-    "Outside, urban or manmade"
+    "Fixed-wing aircraft, airplane"
   ],
   "reference": [
     "Mechanisms"

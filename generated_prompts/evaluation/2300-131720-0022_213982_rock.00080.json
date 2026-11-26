@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a worn, wooden desk in the center, a single, flickering candle casting shadows on the walls. A man sits at the desk, a coin drops onto the wooden surface, and a book lies open, its pages rustling in the faint breeze. A faint, hiphop-inspired melody lingers in the air.",
-  "word_count": 55,
-  "clip_tokens": 76,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "Meanwhile, he had called upon me to make a report of the three-wire system known in England as the Hopkinson, both Dr. John Hopkinson and Mr. Edison being independent and veners at practically the same time.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, Victorian-era study with a gentleman sitting at a wooden desk, surrounded by papers and a single, flickering gas lamp. A nearby shelf holds a few leather-bound books and a small, antique clock. A coin lies on the floor, dropped from the gentleman's hand. In the background, a hip-hop music playlist plays on a vintage gramophone.",
+  "word_count": 58,
+  "clip_tokens": 80,
+  "fits_clip_limit": false
 }

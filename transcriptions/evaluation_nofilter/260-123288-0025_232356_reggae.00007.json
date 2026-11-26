@@ -1,0 +1,20 @@
+{
+  "source_file": "260-123288-0025_232356_reggae.00007.wav",
+  "model": "Whisper base",
+  "transcription": "Here it comes, there it glides. Now it is up the ragged stump of the mast. That's it lightly leaps on the provision bag. Descends with a light bound and just skims the powder magazine. Horrible!",
+  "combined_file": "260-123288-0025_232356_reggae.00007.wav",
+  "condition": "evaluation",
+  "reference": "HERE IT COMES THERE IT GLIDES NOW IT IS UP THE RAGGED STUMP OF THE MAST THENCE IT LIGHTLY LEAPS ON THE PROVISION BAG DESCENDS WITH A LIGHT BOUND AND JUST SKIMS THE POWDER MAGAZINE HORRIBLE",
+  "wer": 0.05555555555555555,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 35,
+  "reference_words": 36,
+  "utterance_id": "260-123288-0025",
+  "speaker_id": "260",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit alleyway with a bicycle and a vehicle in the background, a jackhammer on the ground, and a figure with a grotesquely altered face in the foreground, set against a backdrop of a cityscape at dusk.",
-  "word_count": 38,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "It seemed evident that a mysterious and probably occult science, which was to surgery what alchemy was to chemistry, had chiseled his flesh, evidently at a very tender age, and manufactured his countenance with premeditation.",
+    "sound_events": [
+      "Bicycle",
+      "Vehicle",
+      "Jackhammer"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A man with a chiseled, possibly occultly altered face stands in a city street amidst a jackhammer's rhythmic vibrations, a bicycle and vehicle passing by in the background, with a distant, unidentified music playing.",
+  "word_count": 34,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

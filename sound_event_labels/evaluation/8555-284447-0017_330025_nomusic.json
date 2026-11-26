@@ -27,10 +27,6 @@
     {
       "label": "Fill (with liquid)",
       "score": 0.2262
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1026
     }
   ],
   "keywords": [
@@ -39,8 +35,7 @@
     "Sink (filling or washing)",
     "Drip",
     "Liquid",
-    "Fill (with liquid)",
-    "Inside, small room"
+    "Fill (with liquid)"
   ],
   "reference": [
     "Fill (with liquid)",

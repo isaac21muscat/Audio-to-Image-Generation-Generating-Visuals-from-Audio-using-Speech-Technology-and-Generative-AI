@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A seagull perches on a rocky coastline, its fierce red eyes scanning the turbulent water below, where a large fish struggles to escape its beak. In the distance, a coin drops into the waves, and a rattle echoes through the air.",
-  "word_count": 41,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "But such was his keenness that even while the wide flukes of his engorged victim were still sticking out at the corners of his beak, his fierce red eyes were once more peering downward into the torrent and search of fresh prey.",
+    "sound_events": [
+      "Coin (dropping)",
+      "Rattle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A seagull perches on a rocky shoreline, its fierce red eyes scanning the turbulent water below. Nearby, a coin lies on the ground, and a rattle hangs from a nearby chain, as a faint melody drifts through the air.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

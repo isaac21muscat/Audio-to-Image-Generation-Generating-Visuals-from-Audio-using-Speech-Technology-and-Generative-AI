@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a small room, her head dropped and her body slumped forward, as if in a faint. Nearby, an electric shaver and an electric toothbrush sit on a countertop, while a drill lies on the floor.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "She reflected how near she stood to the crisis, which was to determine whether she was to be blessed or unhappy forever and racked by the intensity of her emotions. She suddenly changed color, her head dropped and she fell forward in the swoon into the arms of the dismay to Stefania.",
+    "sound_events": [
+      "Electric shaver, electric razor",
+      "Electric toothbrush",
+      "Drill"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman stands near a crisis, her emotions intense. In the background, a person lies on the floor, arms outstretched, holding another person. Nearby, a man stands with a drill, an electric toothbrush, and an electric shaver on a table.",
+  "word_count": 40,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

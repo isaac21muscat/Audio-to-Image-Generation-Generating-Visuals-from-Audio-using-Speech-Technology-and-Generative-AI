@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a lone bird perched on a branch, surrounded by lush greenery, with a subtle hint of a distant animal in the background, set against a clear blue sky.",
-  "word_count": 32,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The free state men had only their convictions, their intelligence, their courage, and the moral support of the North. The conspiracy had its secret combination, the territorial, officials, the legislature, the bogus laws, the courts, the militia officers, the president, and the army.",
+    "sound_events": [
+      "Bird",
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Animal"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a lone bird perched on a branch, its feathers a gentle brown, surrounded by lush green foliage, with a tranquil lake or river in the background, reflecting the sky's soft blue hue.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a dimly lit room, her hand grasping a sword, with a faintly lit window in the background. A faint rock music melody plays in the distance, and a faint smell of a fart lingers in the air.",
-  "word_count": 41,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "She struck the blow herself and the strength of purpose which led her to do this gave her the additional force to pull the weapon out and fling it from her.",
+    "sound_events": [
+      "Fart"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A determined woman stands in a dimly lit room, her face set with resolve, as she holds a sword and prepares to strike. In the background, a dog sits calmly, while a faint, amused smile plays on a bystander's face, as they listen to a rock band playing in the distance.",
+  "word_count": 51,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

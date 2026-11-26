@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a dimly lit room, surrounded by books and papers, with a faintly visible reggae music poster on the wall. A faint reggae beat resonates in the background. In the foreground, a person discreetly lets out a quiet fart, followed by a subtle burp.",
-  "word_count": 47,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "We may be stopped. The fact may be put to us in general terms, which is one way of attenuating it. We may be told that all trades, professions, it may be added, all the accidents of the social hierarchy and all forms of intelligence have their own slight.",
+    "sound_events": [
+      "Fart",
+      "Burping, eructation"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A person stands in a room, speaking to an unseen audience. A dog sits calmly nearby. In the background, a reggae band plays on a small stage, with a guitarist, drummer, and bassist.",
+  "word_count": 33,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

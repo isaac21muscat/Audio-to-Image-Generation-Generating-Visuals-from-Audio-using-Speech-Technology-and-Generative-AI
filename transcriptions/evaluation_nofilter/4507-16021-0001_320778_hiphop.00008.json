@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0001_320778_hiphop.00008.wav",
+  "model": "Whisper base",
+  "transcription": "It engenders a whole world, love, take for which red theft and be held, love, I'll take grin for which red hunger.",
+  "combined_file": "4507-16021-0001_320778_hiphop.00008.wav",
+  "condition": "evaluation",
+  "reference": "IT ENGENDERS A WHOLE WORLD LA PEGRE FOR WHICH READ THEFT AND A HELL LA PEGRENNE FOR WHICH READ HUNGER",
+  "wer": 0.55,
+  "substitutions": 8,
+  "deletions": 0,
+  "insertions": 3,
+  "hits": 12,
+  "reference_words": 20,
+  "utterance_id": "4507-16021-0001",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a grand, ornate throne room, a goat and a bull are led before a seated queen, amidst the sound of clinking glass and a nearby glass object.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "The guards had a terrible struggle with the goat, which was loose in the room and still wanted to fight. But finally they subdued the animal, and then they took the bullaroo out of the frame who was tied in and brought both him and the goat before Queen Trot, who awaited them in the throne room of the palace.",
+    "sound_events": [
+      "Chink, clink",
+      "Glass"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "In a grand palace, a goat and a bull are led before a regal figure, Queen Trot, in a throne room. A glass shatters on the floor, and nearby, a chink of metal echoes from a nearby struggle.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

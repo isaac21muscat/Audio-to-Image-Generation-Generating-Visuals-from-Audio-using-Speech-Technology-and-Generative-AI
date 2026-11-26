@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene lake scene with a rowboat on the water, surrounded by a misty landscape, with a distant mountain range in the background, and a faint metal music concert in the air.",
-  "word_count": 32,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "It is indeed true that the importance of attacking and skill in the training of the young and of cultivating their reason and securing their affection cannot be overrated.",
+    "sound_events": [
+      "Boat, Water vehicle",
+      "Vehicle",
+      "Rowboat, canoe, kayak",
+      "Slosh"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene lake scene with a rowboat or canoe gliding across the water, a distant boat or water vehicle in the background, and a vehicle on the shore. In the foreground, a sloshing sound emanates from the water's edge.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

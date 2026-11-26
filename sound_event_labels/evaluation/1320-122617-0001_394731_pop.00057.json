@@ -15,17 +15,12 @@
     {
       "label": "Car",
       "score": 0.1119
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.1058
     }
   ],
   "keywords": [
     "Vehicle",
     "Mouse",
-    "Car",
-    "Outside, urban or manmade"
+    "Car"
   ],
   "reference": [
     "Engine",

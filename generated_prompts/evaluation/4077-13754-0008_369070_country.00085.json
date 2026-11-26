@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, mountainous landscape with a lone figure standing at the edge of a valley, surrounded by a shattered glass or crystal fragment, set against a backdrop of a rocky outcropping, with a distant, rugged mountain range in the background, and a faint, rock-inspired silhouette in the foreground.",
-  "word_count": 48,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "It has been my privilege to tread the soil of many lands, to observe the customs and study the habits of more nations than one. I have yet to find the place and meet the people, where and with whom the purity of man and woman is held more precious than among the maligned Mormons and the mountain valleys of the west.",
+    "sound_events": [
+      "Shatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A rugged mountain valley landscape with a distant figure standing at the edge of a cliff, looking out over a vast expanse. In the foreground, a shattered window lies broken on the ground, and a guitar plays in the background.",
+  "word_count": 40,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

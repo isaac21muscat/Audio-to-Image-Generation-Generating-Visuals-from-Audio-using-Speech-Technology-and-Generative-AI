@@ -11,16 +11,11 @@
     {
       "label": "Screaming",
       "score": 0.1426
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1094
     }
   ],
   "keywords": [
     "Groan",
-    "Screaming",
-    "Inside, small room"
+    "Screaming"
   ],
   "reference": [
     "Screaming"

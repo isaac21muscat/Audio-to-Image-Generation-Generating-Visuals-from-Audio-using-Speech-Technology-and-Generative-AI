@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A king sits in a lavish cabinet, surrounded by tailors trying on a vibrant costume representing spring. Nearby, a snake slithers through the shadows, while a sizzling pan and a frying dish hint at a nearby kitchen, where a hissing sound echoes through the air.",
-  "word_count": 45,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "At the conclusion of the banquet, which was served at five o'clock, the king entered his cabinet, where his tailors were awaiting him for the purpose of trying on the celebrated costume representing spring, which was the result of so much imagination and had cost so many efforts of thought to the designers and ornament workers of the court.",
+    "sound_events": [
+      "Snake",
+      "Sizzle",
+      "Frying (food)",
+      "Hiss"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A king sits in a lavish cabinet, surrounded by tailors, with a spring-themed costume laid out before him. A snake slithers across the floor, while a sizzling frying pan and a hissing snake occupy the adjacent room.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

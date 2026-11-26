@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient temple with a colossal stone statue of a sun god in the background, a lone figure in a toga stands at the altar, surrounded by a faintly visible crowd, with a faint, hazy cityscape in the distance, under a dark, ominous sky.",
-  "word_count": 46,
-  "clip_tokens": 60,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "It was the season when the ancient sun god had been accustomed to receive his annual ablations, and we can well believe that those whose hearts still tremble that the name of Bell must have connected the eclipse and the plague with the revolution in the national worship, and the overthrow of the ancient gods on that plane of frustration, where they They had so long received the homage of an entire people.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, ancient temple with crumbling stone pillars and a faded fresco of a sun god on the wall, amidst a cityscape of worn, Gothic architecture. A lone figure sits on a worn, stone bench, surrounded by scattered, yellowed pages of an old book. In the background, a DJ spins a vinyl record, the hip-hop beats pulsating through the air.",
+  "word_count": 61,
+  "clip_tokens": 81,
+  "fits_clip_limit": false
 }

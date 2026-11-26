@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a dimly lit workshop, surrounded by wooden objects, with a hand holding a piece of wood and a tool in the other, as she rubs and sands the wood.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Oh, to shoot my soul's full meaning into future years, that they should lend it utterance, and salute, love that endures, from life that disappears.",
+    "sound_events": [
+      "Rub",
+      "Wood",
+      "Sanding"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a dimly lit room with a wooden workbench, surrounded by wooden shavings and scraps. A hand holds a piece of wood, and a nearby sander is in motion, producing a cloud of dust.",
+  "word_count": 37,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

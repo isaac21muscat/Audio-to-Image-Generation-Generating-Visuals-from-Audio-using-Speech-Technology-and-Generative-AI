@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits alone, surrounded by the sounds of tearing fabric and a zipper closing, with a scrape echoing in the background, amidst a dimly lit, empty room.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "His mother had left her to him as being her distant protector, but when she saw that he too was insensible, she was near making a third and would have done so, had he not come to himself.",
+    "sound_events": [
+      "Tearing",
+      "Scrape",
+      "Zipper (clothing)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A young boy sits on a floor, surrounded by torn fabric and a scrape on the wall. A zipper lies open on the floor nearby, its metal teeth exposed.",
+  "word_count": 29,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

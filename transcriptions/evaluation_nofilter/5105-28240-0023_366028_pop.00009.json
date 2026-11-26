@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28240-0023_366028_pop.00009.wav",
+  "model": "Whisper base",
+  "transcription": "A slight diminution in the excessively high temperature which had prevailed for the last few weeks Was the only apparent change in the general order of things But whether this was to be attributed to any alteration in the Earth's orbit was a question which would still require several days to decide",
+  "combined_file": "5105-28240-0023_366028_pop.00009.wav",
+  "condition": "evaluation",
+  "reference": "A SLIGHT DIMINUTION IN THE EXCESSIVELY HIGH TEMPERATURE WHICH HAD PREVAILED FOR THE LAST FEW WEEKS WAS THE ONLY APPARENT CHANGE IN THE GENERAL ORDER OF THINGS BUT WHETHER THIS WAS TO BE ATTRIBUTED TO ANY ALTERATION IN THE EARTH'S ORBIT WAS A QUESTION WHICH WOULD STILL REQUIRE SEVERAL DAYS TO DECIDE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 53,
+  "reference_words": 53,
+  "utterance_id": "5105-28240-0023",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

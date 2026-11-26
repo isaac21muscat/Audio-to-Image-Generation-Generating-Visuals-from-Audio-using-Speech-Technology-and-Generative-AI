@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet, possibly urban, setting, surrounded by the sounds of a distant ice cream truck, its colorful vehicle a vibrant splash of color against a muted background.",
-  "word_count": 31,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "He would be like a philologist refusing to examine a fact in language. A philosopher hesitating to scrutinize a fact in humanity.",
+    "sound_events": [
+      "Ice cream truck, ice cream van"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A colorful ice cream truck drives down a sunny street, its bright colors and cheerful melody drawing in children from the sidewalk.",
+  "word_count": 22,
+  "clip_tokens": 26,
   "fits_clip_limit": true
 }

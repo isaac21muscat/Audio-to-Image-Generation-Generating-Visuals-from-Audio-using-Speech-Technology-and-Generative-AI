@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, rocky landscape with a distant motor stronghold, a group of men in the foreground, and a faint, hazy atmosphere, with a subtle, atmospheric presence of a hiphop music scene in the background.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Two or three miles farther on is the main stronghold of the motor. Help the men so long and to fight against all the soldiers that could be brought to the attack.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A desolate, war-torn landscape with a distant motor stronghold in the background, a group of men fighting against soldiers in the foreground, and a hip-hop music performance underway, with a DJ or rapper at the center.",
+  "word_count": 36,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

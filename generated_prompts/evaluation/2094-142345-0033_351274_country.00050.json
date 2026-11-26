@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young girl stands in a quiet suburban street, surrounded by a skateboard and a distant vehicle, with a gentle rock melody playing in the background, evoking a sense of nostalgia and calmness.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "When she had that bad illness and I was only 11 years old, she used to say, you'll have a friend on earth in your aunt Rachel if I'm taken from you. For she has a kind heart and I'm sure I've found it so.",
+    "sound_events": [
+      "Skateboard",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A young girl, likely 11 years old, stands in a suburban neighborhood, surrounded by a sidewalk and a few trees, with a skateboard and a vehicle passing by in the background. In the distance, a woman, possibly the girl's aunt, sits on a porch, smiling warmly.",
+  "word_count": 46,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

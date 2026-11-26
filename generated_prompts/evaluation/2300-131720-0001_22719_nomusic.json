@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit street scene with a lone vehicle in the distance, a train whistle echoing in the background, and a historic London building in the foreground, with a faint glow of lamps illuminating the surrounding area.",
-  "word_count": 37,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "The London plant was less temporary, but not permanent. Supplying before it was torn out, no fewer than 3,000 lamps in hotels, churches, stores and dwellings in the vicinity of Holborn Viada.",
+    "sound_events": [
+      "Vehicle",
+      "Train whistle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit street scene at dusk, with a Victorian-era cityscape in the background, featuring a bustling road with horse-drawn carriages and old street lamps, a train station in the distance, and a few pedestrians walking along the sidewalk.",
+  "word_count": 39,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

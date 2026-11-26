@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a carriage, drawn by horses, drives up to a door, surrounded by a lush, green garden with a few trees, on a warm, sunny day.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "It was a comfort to her when scolded by miss Simmons to think of the day when she would drive up to the door in her own carriage To order her gowns from the hasty tempered yet kind dressmaker",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A woman stands in front of a door, awaiting a carriage. In the background, a kind but hasty dressmaker works on a sewing machine, surrounded by fabric rolls and half-finished gowns. A reggae band plays in the distance, with a guitarist and drummer visible.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

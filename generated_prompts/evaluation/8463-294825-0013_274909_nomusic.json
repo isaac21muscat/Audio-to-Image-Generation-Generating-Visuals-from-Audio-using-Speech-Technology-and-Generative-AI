@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A quiet, dimly lit room with a sewing machine on a table, surrounded by a vehicle parked outside through a window.",
-  "word_count": 21,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "For many then, this book has been a source of fascination, surely one of the most influential novels ever written, an inspiration for such scientists and discoverers as Engineer Simon Lake, Oceanographer William BB, Polar Travelers, or Ernest Shackleton.",
+    "sound_events": [
+      "Vehicle",
+      "Sewing machine"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A quiet library or study with a person sitting at a desk, surrounded by books, with a sewing machine on a nearby table and a vehicle parked outside a window.",
+  "word_count": 30,
+  "clip_tokens": 35,
   "fits_clip_limit": true
 }

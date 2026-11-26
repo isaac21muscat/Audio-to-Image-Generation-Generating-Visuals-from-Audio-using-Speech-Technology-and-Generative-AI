@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman and her companion stand in a snowy winter landscape, surrounded by a train and railroad cars, with a vehicle in the distance.",
-  "word_count": 24,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "The Christmas holidays came and she and Anne returned to the parsinage and to that happy home circle in which alone their nature is expanded. Amongst all other people they shriveled out more or less.",
+    "sound_events": [
+      "Train",
+      "Vehicle",
+      "Rail transport",
+      "Railroad car, train wagon"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman and a girl stand on a railroad platform, surrounded by a small, rural home in the distance. A train rumbles in the background, with a railroad car and train wagon visible on the tracks.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

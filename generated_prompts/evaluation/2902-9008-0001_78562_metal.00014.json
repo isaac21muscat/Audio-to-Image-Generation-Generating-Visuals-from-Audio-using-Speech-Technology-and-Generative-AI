@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a single armchair, a table, and a grandfather clock, set against a backdrop of a cold, stone wall, with an alarm clock and a fire alarm visible in the scene.",
-  "word_count": 35,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The room had neither carpets nor fireplace, and the only movables in it were a self-added, a table and an armchair. All of such delicate and graceful forms as may be seen on ancient bosses of a far earlier period than that whereup we write.",
+    "sound_events": [
+      "Alarm",
+      "Telephone bell ringing",
+      "Alarm clock",
+      "Fire alarm"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A modern, minimalist room with a lone armchair, a table, and a grandfather clock, illuminated by a faint glow. In the background, a fire alarm blares, while a telephone rings, and an alarm clock sits silently on the table. A metal band plays in the distance.",
+  "word_count": 46,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

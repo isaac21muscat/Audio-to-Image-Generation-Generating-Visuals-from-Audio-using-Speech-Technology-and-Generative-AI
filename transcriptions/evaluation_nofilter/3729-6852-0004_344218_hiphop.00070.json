@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0004_344218_hiphop.00070.wav",
+  "model": "Whisper base",
+  "transcription": "Her face was an enigma, for it inspired everyone with the warmest sympathy. And yet, if you examined it attentively, there was not one beautiful feature. She could not be called handsome, but no one could have thought her ugly.",
+  "combined_file": "3729-6852-0004_344218_hiphop.00070.wav",
+  "condition": "evaluation",
+  "reference": "HER FACE WAS AN ENIGMA FOR IT INSPIRED EVERYONE WITH THE WARMEST SYMPATHY AND YET IF YOU EXAMINED IT ATTENTIVELY THERE WAS NOT ONE BEAUTIFUL FEATURE SHE COULD NOT BE CALLED HANDSOME BUT NO ONE COULD HAVE THOUGHT HER UGLY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 40,
+  "reference_words": 40,
+  "utterance_id": "3729-6852-0004",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

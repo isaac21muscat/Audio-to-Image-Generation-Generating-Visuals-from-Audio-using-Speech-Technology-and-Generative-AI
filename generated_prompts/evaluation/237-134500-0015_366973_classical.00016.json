@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene summer landscape unfolds with a crack in the distance, a lone camera standing amidst a lush orchard that stretches into an exalted wilderness, set against a blues-infused sky.",
-  "word_count": 30,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "That summer the reins had been so many and opportune that it was almost more than Shabbata and his man could do to keep up with the corn. The orchard was an exalted wilderness.",
+    "sound_events": [
+      "Crack",
+      "Camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A rustic man, likely Shabbata, stands amidst a lush, overgrown orchard, with a wilderness-like atmosphere. In the background, a camera lies on the ground, and a tree branch has cracked, with splintered wood visible. A blues musician plays an instrument in the distance.",
+  "word_count": 43,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

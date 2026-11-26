@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a single, seated man surrounded by stacks of dusty books, a history of dancing and a key to Shakespeare's sonnets lying open on a nearby desk, a faintly lit fireplace in the background.",
-  "word_count": 39,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "He had written a number of books himself among them a history of dancing a history of costume a key to Shakespeare's sonnets a study of the poetry of Ernest Dousin etc",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, seated figure surrounded by stacks of dusty books, a grand piano softly playing in the background, its keys gently rising and falling.",
+  "word_count": 30,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

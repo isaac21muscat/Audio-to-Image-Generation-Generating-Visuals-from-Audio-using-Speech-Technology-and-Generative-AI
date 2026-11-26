@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style man, likely a noble, sits in a grand setting, surrounded by opulent furnishings, with a stern expression, as he speaks to a companion, with a nearby servant or lackey standing by, in a dimly lit, ornate room.",
-  "word_count": 39,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "Nobody need have any doubt about that, said Sancio. For my master has a very happy neck of matchmaking. It's not many days since he forced another man to marry, who, in the same way backfell of his promise to another man. And if it had not been for his persecutors, the enchanters, changing the man's proper shape into a lackeys, the said maiden would not be one this minute.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A medieval-style man, likely Sancio, stands in a courtyard, surrounded by stone walls and a tile roof, with a look of determination on his face, as he speaks to a group of people. In the background, a musician plays an instrument, the melody carried by the wind.",
+  "word_count": 47,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

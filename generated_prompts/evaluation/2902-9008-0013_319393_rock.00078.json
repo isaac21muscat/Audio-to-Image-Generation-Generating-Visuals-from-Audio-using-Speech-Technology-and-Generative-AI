@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a serene outdoor setting, surrounded by a distant vehicle and a car, with a rocky landscape in the background.",
-  "word_count": 23,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "Not that such a creature as that disturbs me. No creative thing I hope can move my equanimity But if I could stoop to hate I should hate her",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman stands on a deserted road, looking out at a distant landscape. A speeding car zooms by in the background, its tires screeching. In the foreground, a rock band plays a lively tune on instruments.",
+  "word_count": 36,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

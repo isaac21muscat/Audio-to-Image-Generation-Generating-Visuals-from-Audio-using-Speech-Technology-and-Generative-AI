@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a dimly lit, abandoned mine, two figures in worn, earth-stained clothing work together, their tools and headlamps casting eerie shadows on the walls, as a distant, heavy metal band plays in the background.",
-  "word_count": 34,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Their fingers are led, but still they worked down after a half an hour they had gone 3 feet deep. They perceived by the increased sharpness of the sounds that only a thin layer of earth prevented immediate communication.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "In a dimly lit, underground tunnel, two figures in hard hats and headlamps work together, their fingers moving in unison as they dig into the earth. A faint, eerie glow emanates from the headlamps, casting shadows on the walls.",
+  "word_count": 39,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

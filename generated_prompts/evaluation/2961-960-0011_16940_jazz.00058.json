@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old library setting with a lone figure sitting at a wooden desk, surrounded by dusty tomes and papers, as a faint image of children playing in the background, with a faint, uncertain presence of a rock band on a distant stage.",
-  "word_count": 44,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "With the raclots, he acknowledges the perpetual flux. Like an exagerus, he asserts the predominance of mind, although admitting an element of necessity which reason is incapable of subduing. Like the Pythagorean, he supposes the mystery of the world to be contained in number.",
+    "sound_events": [
+      "Children playing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene garden scene with a wise philosopher standing amidst lush greenery, surrounded by children playing tag in the distance, with a lively melody drifting from a nearby unseen source, its rhythm and tempo evoking a sense of carefree joy.",
+  "word_count": 40,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

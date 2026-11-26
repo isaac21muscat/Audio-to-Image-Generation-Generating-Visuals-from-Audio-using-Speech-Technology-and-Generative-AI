@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone figure stands at the base of a mountain, surrounded by a belt of juniper woods, with a rugged landscape stretching out in the distance.",
-  "word_count": 26,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "Regaining the low ground at the base of the mountain and holding on in your grand orbit, he passed through a belt of juniper woods called the Seaters to sheeprock at the foot of the Shasta Pass.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A lone figure stands at the base of a mountain, surrounded by a belt of juniper trees, with a rugged landscape stretching out in the distance. In the background, a figure passes through the trees, walking towards a mountain pass.",
+  "word_count": 40,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

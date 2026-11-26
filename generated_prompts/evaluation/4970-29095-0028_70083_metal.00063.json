@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, desert landscape unfolds under a vast, open sky, with a lone vehicle driving down a dusty road in the distance, set against a backdrop of rocky outcroppings and sparse, desert vegetation.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "He doesn't say, but it's on the frontier, and on the map, everything beyond it is marked Indians and desert, and looks as desolate as a Wednesday meeting. It was time for him to do something.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A rugged, sun-scorched frontier landscape stretches out before a lone vehicle, its dusty trail winding into the distance. In the foreground, a lone figure stands, gazing out at the desolate expanse. A pop song plays in the background, its upbeat melody carried on the wind.",
+  "word_count": 45,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

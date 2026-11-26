@@ -1,0 +1,20 @@
+{
+  "source_file": "237-134500-0018_385820_country.00032.wav",
+  "model": "Whisper base",
+  "transcription": "He reached up among the branches and began to pick the sweet, insipid fruit. Long, every colored berry, tipped with mate's peeps, like white coral, that fall to the ground and heated all summer through.",
+  "combined_file": "237-134500-0018_385820_country.00032.wav",
+  "condition": "evaluation",
+  "reference": "HE REACHED UP AMONG THE BRANCHES AND BEGAN TO PICK THE SWEET INSIPID FRUIT LONG IVORY COLORED BERRIES TIPPED WITH FAINT PINK LIKE WHITE CORAL THAT FALL TO THE GROUND UNHEEDED ALL SUMMER THROUGH",
+  "wer": 0.20588235294117646,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 29,
+  "reference_words": 34,
+  "utterance_id": "237-134500-0018",
+  "speaker_id": "237",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

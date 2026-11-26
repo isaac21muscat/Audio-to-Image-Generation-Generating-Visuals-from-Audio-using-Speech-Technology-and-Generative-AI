@@ -15,17 +15,12 @@
     {
       "label": "Walk, footsteps",
       "score": 0.1905
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1404
     }
   ],
   "keywords": [
     "Chopping (food)",
     "Tearing",
-    "Walk, footsteps",
-    "Inside, small room"
+    "Walk, footsteps"
   ],
   "reference": [
     "Run"

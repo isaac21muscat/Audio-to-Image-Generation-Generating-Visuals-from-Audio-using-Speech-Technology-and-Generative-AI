@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a lone figure sitting at a desk, surrounded by dusty tomes and papers, with a faintly visible dog lying at their feet, set against a backdrop of a cityscape at dusk.",
-  "word_count": 37,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "He passes abruptly from persons, the ideas and numbers, and from ideas and numbers to persons, from the heavens to man, from astronomy to physiology. He confuses, a rather, does not distinguish, subject and object, first and final causes, and is dreaming of geometrical figures lost in a flux of sense.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A man stands in a vast, open space, surrounded by celestial bodies and geometric shapes, with a cityscape in the background. He is lost in thought, with a distant cityscape visible behind him. A rock band plays in the foreground, with instruments and a crowd.",
+  "word_count": 45,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dragon with a long, jaded arm-like face and tweezers on it stands amidst a scene of destruction, with shards of glass and broken objects scattered around, as if a nearby window has shattered.",
-  "word_count": 34,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Indeed, the lower look of a dragon's life child might well frighten people. Part of its fasten on a long, jaded arm-like face that has tweezers on it with which it catches and holds its grip.",
+    "sound_events": [
+      "Shatter",
+      "Breaking",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dragon sits atop a rocky outcropping, its long, slender arm-like face with tweezers grasping a shattered, broken chalice on the ground below, amidst a hip-hop music performance.",
+  "word_count": 28,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

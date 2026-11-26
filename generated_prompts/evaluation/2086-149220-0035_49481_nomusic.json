@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene woman, Phoebe, stands in a grave yard, surrounded by a distant vehicle and a helicopter flying overhead, with an aircraft visible in the sky.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "Is there nothing wild in the eye? Continued whole grave? So earnestly that it embarrassed Phoebe? As did also the quiet freedom with which she presumed on their so recent acquaintance?",
+    "sound_events": [
+      "Vehicle",
+      "Helicopter",
+      "Aircraft"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a distant vehicle on a road, a helicopter hovering in the sky, and an aircraft flying overhead, with a lone figure, Phoebe, walking in the foreground, lost in thought.",
+  "word_count": 33,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

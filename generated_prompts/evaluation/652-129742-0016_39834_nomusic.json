@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene outdoor setting with a charming vegetable salad stand, featuring a large basket filled with tomatoes, surrounded by cucumbers, peppers, and asparagus, with a distant vehicle passing by on a quiet road.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Tomato baskets. Tomato baskets are charming accessories for holding vegetable salad, chicken, shrimps, cold beans, asparagus tips, shredded celery, cucumbers cut in cubes and minced peppers.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene outdoor setting with a charming picnic scene: a person sits amidst a lush green lawn, surrounded by a wicker basket overflowing with fresh vegetables, a vehicle drives by in the distance, and a gentle breeze rustles the nearby trees.",
+  "word_count": 41,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

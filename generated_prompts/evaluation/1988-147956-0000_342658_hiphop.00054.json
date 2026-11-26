@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A grandmother stands in a rustic setting, surrounded by a wagon, a sack of potatoes, a piece of cured pork, loaves of bread, a jar of butter, and several pumpkin pies, set against a warm, autumnal landscape.",
-  "word_count": 37,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Fooks brought up a sack of potatoes and a piece of cured pork from the seller. And a grandmother packed some loaves of Saturday's bread, a jar of butter, and several pumpkin pies in the straw of the wagon box.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rural landscape with a wagon in the foreground, its wooden box filled with a sack of potatoes, cured pork, loaves of bread, a jar of butter, and pumpkin pies. In the background, a lively street scene with people milling about, a seller standing behind a stall, and a grandmother packing the wagon.",
+  "word_count": 53,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

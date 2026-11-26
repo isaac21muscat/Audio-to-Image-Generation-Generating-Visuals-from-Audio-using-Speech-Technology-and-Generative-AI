@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged coastline scene unfolds, with a provision bag and powder magazine on a rocky shore. In the distance, a majestic ship's mast stands tall, while a small animal, perhaps a goat or sheep, grazes on the rocky terrain.",
-  "word_count": 39,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Here it comes, there it glides. Now it is up the ragged stump of the mast. That's it lightly leaps on the provision bag. Descends with a light bound and just skims the powder magazine. Horrible!",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A ship on a stormy sea, with a mast in the foreground, a provision bag nearby, and a powder magazine in the background. In the distance, a sailor stands on the deck, while a small dog leaps and plays around them, amidst a faintly visible, lively musical performance.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

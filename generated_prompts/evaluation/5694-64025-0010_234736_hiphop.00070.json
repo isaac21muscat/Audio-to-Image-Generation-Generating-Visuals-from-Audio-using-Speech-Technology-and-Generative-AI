@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A battlefield scene unfolds, with a vehicle and a car in the distance, amidst a desolate landscape strewn with the aftermath of war. A blues melody lingers in the air, its melancholic tone a poignant reflection of the chaos and destruction.",
-  "word_count": 41,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "I had heard and read of battlefields, seen pictures of battlefields, of horses and men of cannon and wagons all jumbled together while the ground was strewn with dead and dying and wounded. But I must confess that I never realized the pomp and circumstance of the thing called glorious war until I saw this.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A chaotic battlefield scene unfolds: a horse-drawn cannon and wagons are jumbled amidst the chaos, while the ground is strewn with the dead, dying, and wounded. A vehicle speeds by in the distance, and a car follows closely behind, amidst a lively blues soundtrack.",
+  "word_count": 44,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

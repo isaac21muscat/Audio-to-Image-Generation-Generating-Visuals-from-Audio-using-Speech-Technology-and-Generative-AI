@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene village scene unfolds at early prayers, with a cat standing on a stone wall, meowing loudly, surrounded by a few domestic animals, amidst a tranquil landscape with a monastery bell tower in the distance.",
-  "word_count": 36,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "The first thing either of them noticed was a new sound that broke into the clean air. Louder than they had ever heard it before, the bell of the monastery of their own village treatment for early prayers.",
+    "sound_events": [
+      "Meow",
+      "Cat",
+      "Animal",
+      "Domestic animals, pets",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A serene monastery village setting at dawn, with a large bell tower in the background. In the foreground, a domestic cat sits on a stone wall, caterwauling loudly, while in the distance, a pop music performance is underway, with a crowd of people gathered to enjoy the music.",
+  "word_count": 48,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

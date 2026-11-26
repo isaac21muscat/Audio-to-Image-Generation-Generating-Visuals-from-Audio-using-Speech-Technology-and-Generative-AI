@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits on a bridge with a companion, surrounded by a serene outdoor setting, with a door and a sliding door nearby, and a person knocking in the distance.",
-  "word_count": 30,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "One night when he and Winifred were sitting together on the bridge, he told me the things had happened while he was studying abroad, but he was sorry for. One thing in particular, and he asked her whether she thought she ought to know about them.",
+    "sound_events": [
+      "Door",
+      "Thunk",
+      "Sliding door",
+      "Knock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A couple sits together on a bridge at night, with a door and a sliding door in the background. A person stands nearby, knocking on the door.",
+  "word_count": 27,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

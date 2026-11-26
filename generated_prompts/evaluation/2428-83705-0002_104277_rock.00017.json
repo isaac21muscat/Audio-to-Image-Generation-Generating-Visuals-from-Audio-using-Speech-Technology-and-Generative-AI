@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a room, speaking into a microphone, with a single-lens reflex camera on a nearby table.",
-  "word_count": 19,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "I do not know when it is going to be, but it will be either next week or the week after, certainly at the earliest possible moment. And I shouldn't be at all surprised to learn that all Mary Ann's things have been already bought and perhaps some of them marked.",
+    "sound_events": [
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman stands in a room, surrounded by boxes and shopping bags, with a single-lens reflex camera on a table nearby. In the background, a radio plays country music.",
+  "word_count": 29,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

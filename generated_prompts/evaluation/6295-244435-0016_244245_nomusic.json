@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young soldier stands in a rustic, possibly 19th-century, setting, with a fatherly figure nearby, amidst a wooden table with a faint reflection of a glass or metal object, such as a cup or a knife, creating a subtle \"Chink, clink\" sound.",
-  "word_count": 42,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "We need Kentucky and I understand that a very little more may bring the state to us. Go with your father. I understand that you have been a brave young soldier here and may you do as well up there.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young soldier stands with his father, a table with glasses and bottles in the background, as a hip-hop tune plays in the distance, with a nearby table or counter featuring a row of glasses and bottles clinking together.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

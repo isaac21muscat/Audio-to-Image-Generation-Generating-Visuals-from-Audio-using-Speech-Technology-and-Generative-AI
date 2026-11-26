@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a serene outdoor setting, surrounded by a vehicle, a car, and a skateboarder in the distance.",
-  "word_count": 20,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "Her face was an enigma, for it inspired everyone with the warmest sympathy. And yet, if you examined it attentively, there was not one beautiful feature. She could not be called handsome, but no one could have thought her ugly.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman stands in a city street, surrounded by a vehicle and a skateboard. In the background, a disco dance party is in full swing, with people dancing and having fun.",
+  "word_count": 31,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

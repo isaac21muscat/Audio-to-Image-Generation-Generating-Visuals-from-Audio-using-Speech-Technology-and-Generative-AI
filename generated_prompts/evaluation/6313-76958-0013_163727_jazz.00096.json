@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside scene unfolds with a majestic horse standing in a lush green meadow, surrounded by a few cattle grazing in the distance, under a clear blue sky with fluffy white clouds.",
-  "word_count": 33,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "The horses of the octane saved those that were on night duty and two or three others that had developed a habit of straining had been turned to loops early in the evening for animals on the trail or seldom to take down.",
+    "sound_events": [
+      "Livestock, farm animals, working animals",
+      "Moo",
+      "Cattle, bovinae"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A serene countryside scene at dusk: a farm with a barn and rolling hills in the background, a few horses grazing in the foreground, and a cow standing nearby, with a distant jazz band playing in the evening air.",
+  "word_count": 39,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

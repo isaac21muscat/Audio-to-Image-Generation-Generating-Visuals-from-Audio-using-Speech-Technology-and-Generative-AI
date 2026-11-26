@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A reggae song plays in a dimly lit room with a single-lens reflex camera on a table, as a person sits in the background, speaking in a library-like setting.",
-  "word_count": 29,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "Before the settlement of terms, the administration must be possessed entirely by the parliaments of both kingdoms, and how incompatible that school with the liberty of the king is easily imagined.",
+    "sound_events": [
+      "Single-lens reflex camera",
+      "Camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a room, holding a Single-lens reflex camera, with a Camera visible in the background. A person in the foreground is speaking, while in the background, a person is likely dancing to a hip-hop beat.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

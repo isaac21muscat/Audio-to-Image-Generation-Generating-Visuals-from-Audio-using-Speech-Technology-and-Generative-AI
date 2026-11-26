@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0009_383732_jazz.00064.wav",
+  "model": "Whisper base",
+  "transcription": "Burn and calm, mossy, and trees and animals, all perfect, all beautiful, and yet all hidden away under this hill, and burn into shining black coal. Now, I can very well remember when I first saw a coal fire, and how odd it looked to see what seemed to be burning stone.",
+  "combined_file": "2803-161169-0009_383732_jazz.00064.wav",
+  "condition": "evaluation",
+  "reference": "FERNS AND PALMS MOSSES AND TREES AND ANIMALS ALL PERFECT ALL BEAUTIFUL AND YET ALL HIDDEN AWAY UNDER THIS HILL AND TURNED INTO SHINING BLACK COAL NOW I CAN VERY WELL REMEMBER WHEN I FIRST SAW A COAL FIRE AND HOW ODD IT LOOKED TO SEE WHAT SEEMED TO BE BURNING STONES",
+  "wer": 0.09615384615384616,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 47,
+  "reference_words": 52,
+  "utterance_id": "2803-161169-0009",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

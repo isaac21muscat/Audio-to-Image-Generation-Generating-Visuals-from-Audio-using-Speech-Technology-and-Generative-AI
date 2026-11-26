@@ -7,7 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a pond, surrounded by lush greenery, features a bird perched on a branch, its feathers a gentle brown, with a pigeon nearby, cooing softly in the distance.",
+  "llm_input": {
+    "speech": "Some of the touches, indeed, when the tint has been mixed with much water, have been laid in little drops or ponds, so that the pigment might crystallize hard at the edge.",
+    "sound_events": [
+      "Bird",
+      "Coo",
+      "Pigeon, dove",
+      "Bird vocalization, bird call, bird song"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a tranquil pond, surrounded by lush greenery, where a bird perches on a branch, its feathers a gentle brown, as a pigeon coos softly in the distance.",
   "word_count": 31,
   "clip_tokens": 40,
   "fits_clip_limit": true

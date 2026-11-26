@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young boy walks rapidly along a curve, passing a police barrack, as fireworks light up the night sky in the background.",
-  "word_count": 22,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "He set off abruptly for the bull, walking rapidly, lest his father's shrill whistle might call him back. And in a few moments he had rounded the curve and the police barrack. It was safe.",
+    "sound_events": [
+      "Fireworks",
+      "Firecracker"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A young boy walks rapidly towards a bull, rounding a curve past a police barrack, as fireworks and a firecracker explode in the background, with a blues musician playing in the distance.",
+  "word_count": 32,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

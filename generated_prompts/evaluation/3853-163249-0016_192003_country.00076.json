@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate room with a young man, David, standing amidst a crowd, his eyes fixed on a younger woman, with a faintly visible audience applauding in the background, set against a warm, muted color palette.",
-  "word_count": 37,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "David held it close in both of his, saying gratefully, thank you mother, then fixing his eyes on the younger, yet not dearer women. He added with a ring in his voice that made their hearts answer with a prompt, I, I, in spite of love or fear.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A young man stands in a dimly lit room, holding a bouquet of flowers, with a grateful expression on his face. A woman, likely his mother, stands beside him, smiling warmly. In the background, a crowd of people applaud enthusiastically, and a rock band performs on a stage.",
+  "word_count": 48,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

@@ -7,8 +7,24 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A train travels along a railroad track, with a train horn blowing in the distance, a train whistle echoing through the air, and a vehicle passing by in the foreground, set against a serene landscape with a faint rock music melody playing in the background.",
-  "word_count": 45,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "lives not alone, nor of itself. Fear not, and I will call. The weak worm from its lowly dead, and thou shall fear its horns.",
+    "sound_events": [
+      "Train",
+      "Rail transport",
+      "Train horn",
+      "Railroad car, train wagon",
+      "Vehicle",
+      "Clickety-clack",
+      "Train whistle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A train rumbles along a railroad track, a locomotive's wheels clicking out a rhythmic beat, as a train whistle pierces the air, its horn blaring in the distance, amidst a lively rock soundtrack.",
+  "word_count": 33,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

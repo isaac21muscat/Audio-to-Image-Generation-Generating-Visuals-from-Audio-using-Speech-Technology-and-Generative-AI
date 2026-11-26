@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty valley with a distant, 600-foot waterfall cascading into a rocky gorge, surrounded by lush, green vegetation, under a hazy sky.",
-  "word_count": 23,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Most of the drainage of the glacier vanishes once, and the porous rocks to appear in springs in the distant valley, and it is only in time of flood, at the channel carries much water. Then there are several fine falls in the gorge, 600 feet or more in height.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene, misty valley with a distant glacier, surrounded by towering cliffs and lush greenery, where a fast-moving river flows through a narrow gorge, creating several breathtaking waterfalls over 600 feet high, with a subtle, rhythmic presence of a hip-hop music performance in the background.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

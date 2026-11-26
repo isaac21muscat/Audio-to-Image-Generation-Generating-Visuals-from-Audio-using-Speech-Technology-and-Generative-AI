@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by a sink, a bathtub, and a water tap, with a glass of water on a nearby surface.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "They constitute two different orders of facts which force guns to each other, which are always interlaced, and which often bring forth results.",
+    "sound_events": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)",
+      "Bathtub (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene bathroom scene: a bathtub is filling with water, a sink is being washed, and a water tap is running in the background. A person sits on a stool, surrounded by soft, warm lighting, with a subtle, upbeat melody playing in the distance.",
+  "word_count": 44,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

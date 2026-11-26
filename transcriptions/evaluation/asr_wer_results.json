@@ -5,34 +5,36 @@
   "normaliser": "whisper.normalizers.EnglishTextNormalizer",
   "decode_options": {
     "temperature": 0.0,
-    "condition_on_previous_text": false
+    "condition_on_previous_text": false,
+    "word_timestamps": true,
+    "hallucination_silence_threshold": 2.0
   },
   "files_evaluated": 1000,
-  "corpus_wer": 0.10808896085823444,
-  "mean_wer": 0.10840143151571566,
-  "substitutions": 2606,
-  "deletions": 336,
-  "insertions": 1330,
+  "corpus_wer": 0.09245249601497862,
+  "mean_wer": 0.0947335917080589,
+  "substitutions": 2593,
+  "deletions": 411,
+  "insertions": 650,
   "reference_words": 39523,
   "language_mismatches": 0,
   "failed_transcriptions": 0,
   "by_gender": {
     "F": {
       "files": 468,
-      "corpus_wer": 0.12109312815070311,
-      "mean_wer": 0.12037133691884272,
-      "substitutions": 1282,
-      "deletions": 160,
-      "insertions": 840,
+      "corpus_wer": 0.09403024674980101,
+      "mean_wer": 0.09550889855077009,
+      "substitutions": 1277,
+      "deletions": 177,
+      "insertions": 318,
       "reference_words": 18845
     },
     "M": {
       "files": 532,
-      "corpus_wer": 0.09623754715156205,
-      "mean_wer": 0.09787151473251365,
-      "substitutions": 1324,
-      "deletions": 176,
-      "insertions": 490,
+      "corpus_wer": 0.09101460489409034,
+      "mean_wer": 0.09405155486146334,
+      "substitutions": 1316,
+      "deletions": 234,
+      "insertions": 332,
       "reference_words": 20678
     }
   },
@@ -52,11 +54,11 @@
       "failed": false
     },
     "1089-134686-0009_361117_rock.00017.wav": {
-      "wer": 0.1111111111111111,
-      "substitutions": 2,
-      "deletions": 0,
+      "wer": 0.4444444444444444,
+      "substitutions": 1,
+      "deletions": 10,
       "insertions": 1,
-      "hits": 25,
+      "hits": 16,
       "reference_words": 27,
       "utterance_id": "1089-134686-0009",
       "speaker_id": "1089",
@@ -136,11 +138,11 @@
       "failed": false
     },
     "1089-134686-0023_77527_disco.00010.wav": {
-      "wer": 0.027777777777777776,
-      "substitutions": 1,
+      "wer": 0.05555555555555555,
+      "substitutions": 0,
       "deletions": 0,
-      "insertions": 0,
-      "hits": 35,
+      "insertions": 2,
+      "hits": 36,
       "reference_words": 36,
       "utterance_id": "1089-134686-0023",
       "speaker_id": "1089",
@@ -248,10 +250,10 @@
       "failed": false
     },
     "1089-134691-0021_325952_country.00085.wav": {
-      "wer": 0.17647058823529413,
+      "wer": 0.11764705882352941,
       "substitutions": 3,
       "deletions": 0,
-      "insertions": 3,
+      "insertions": 1,
       "hits": 31,
       "reference_words": 34,
       "utterance_id": "1089-134691-0021",
@@ -290,11 +292,11 @@
       "failed": false
     },
     "1188-133604-0003_336792_hiphop.00067.wav": {
-      "wer": 0.03125,
-      "substitutions": 1,
-      "deletions": 0,
+      "wer": 0.125,
+      "substitutions": 0,
+      "deletions": 4,
       "insertions": 0,
-      "hits": 31,
+      "hits": 28,
       "reference_words": 32,
       "utterance_id": "1188-133604-0003",
       "speaker_id": "1188",
@@ -318,10 +320,10 @@
       "failed": false
     },
     "1188-133604-0008_345853_disco.00010.wav": {
-      "wer": 0.06896551724137931,
+      "wer": 0.08620689655172414,
       "substitutions": 4,
       "deletions": 0,
-      "insertions": 0,
+      "insertions": 1,
       "hits": 54,
       "reference_words": 58,
       "utterance_id": "1188-133604-0008",
@@ -346,11 +348,11 @@
       "failed": false
     },
     "1188-133604-0011_124533_jazz.00094.wav": {
-      "wer": 0.024390243902439025,
-      "substitutions": 1,
+      "wer": 0.14634146341463414,
+      "substitutions": 3,
       "deletions": 0,
-      "insertions": 0,
-      "hits": 40,
+      "insertions": 3,
+      "hits": 38,
       "reference_words": 41,
       "utterance_id": "1188-133604-0011",
       "speaker_id": "1188",
@@ -445,10 +447,10 @@
     },
     "1188-133604-0021_330395_metal.00072.wav": {
       "wer": 0.1111111111111111,
-      "substitutions": 3,
+      "substitutions": 4,
       "deletions": 0,
-      "insertions": 1,
-      "hits": 33,
+      "insertions": 0,
+      "hits": 32,
       "reference_words": 36,
       "utterance_id": "1188-133604-0021",
       "speaker_id": "1188",
@@ -514,10 +516,10 @@
       "failed": false
     },
     "1188-133604-0028_377083_nomusic.wav": {
-      "wer": 0.28888888888888886,
+      "wer": 0.08888888888888889,
       "substitutions": 3,
       "deletions": 1,
-      "insertions": 9,
+      "insertions": 0,
       "hits": 41,
       "reference_words": 45,
       "utterance_id": "1188-133604-0028",
@@ -1102,10 +1104,10 @@
       "failed": false
     },
     "1272-128104-0004_185226_disco.00090.wav": {
-      "wer": 0.1267605633802817,
+      "wer": 0.11267605633802817,
       "substitutions": 6,
       "deletions": 1,
-      "insertions": 2,
+      "insertions": 1,
       "hits": 64,
       "reference_words": 71,
       "utterance_id": "1272-128104-0004",
@@ -1130,10 +1132,10 @@
       "failed": false
     },
     "1272-128104-0011_403889_hiphop.00039.wav": {
-      "wer": 0.20588235294117646,
-      "substitutions": 4,
-      "deletions": 0,
-      "insertions": 3,
+      "wer": 0.11764705882352941,
+      "substitutions": 2,
+      "deletions": 2,
+      "insertions": 0,
       "hits": 30,
       "reference_words": 34,
       "utterance_id": "1272-128104-0011",
@@ -1186,11 +1188,11 @@
       "failed": false
     },
     "1272-141231-0002_26188_pop.00054.wav": {
-      "wer": 0.06451612903225806,
-      "substitutions": 0,
-      "deletions": 2,
-      "insertions": 0,
-      "hits": 29,
+      "wer": 0.12903225806451613,
+      "substitutions": 2,
+      "deletions": 1,
+      "insertions": 1,
+      "hits": 28,
       "reference_words": 31,
       "utterance_id": "1272-141231-0002",
       "speaker_id": "1272",
@@ -1368,10 +1370,10 @@
       "failed": false
     },
     "1284-134647-0006_109074_hiphop.00098.wav": {
-      "wer": 0.11538461538461539,
-      "substitutions": 1,
-      "deletions": 0,
-      "insertions": 2,
+      "wer": 0.038461538461538464,
+      "substitutions": 0,
+      "deletions": 1,
+      "insertions": 0,
       "hits": 25,
       "reference_words": 26,
       "utterance_id": "1284-134647-0006",
@@ -1928,11 +1930,11 @@
       "failed": false
     },
     "1673-143396-0020_359154_disco.00046.wav": {
-      "wer": 0.15,
-      "substitutions": 5,
-      "deletions": 0,
-      "insertions": 1,
-      "hits": 35,
+      "wer": 0.325,
+      "substitutions": 3,
+      "deletions": 10,
+      "insertions": 0,
+      "hits": 27,
       "reference_words": 40,
       "utterance_id": "1673-143396-0020",
       "speaker_id": "1673",
@@ -2152,10 +2154,10 @@
       "failed": false
     },
     "174-50561-0008_235506_hiphop.00008.wav": {
-      "wer": 0.1590909090909091,
+      "wer": 0.7954545454545454,
       "substitutions": 4,
       "deletions": 1,
-      "insertions": 2,
+      "insertions": 30,
       "hits": 39,
       "reference_words": 44,
       "utterance_id": "174-50561-0008",
@@ -2306,10 +2308,10 @@
       "failed": false
     },
     "1919-142785-0005_344603_jazz.00064.wav": {
-      "wer": 4.63265306122449,
+      "wer": 0.08163265306122448,
       "substitutions": 3,
       "deletions": 1,
-      "insertions": 223,
+      "insertions": 0,
       "hits": 45,
       "reference_words": 49,
       "utterance_id": "1919-142785-0005",
@@ -2460,10 +2462,10 @@
       "failed": false
     },
     "1988-147956-0001_60930_reggae.00011.wav": {
-      "wer": 0.2571428571428571,
+      "wer": 0.2857142857142857,
       "substitutions": 8,
       "deletions": 0,
-      "insertions": 1,
+      "insertions": 2,
       "hits": 27,
       "reference_words": 35,
       "utterance_id": "1988-147956-0001",
@@ -2474,11 +2476,11 @@
       "failed": false
     },
     "1988-147956-0008_231787_blues.00061.wav": {
-      "wer": 0.25,
-      "substitutions": 6,
+      "wer": 0.2222222222222222,
+      "substitutions": 5,
       "deletions": 1,
       "insertions": 2,
-      "hits": 29,
+      "hits": 30,
       "reference_words": 36,
       "utterance_id": "1988-147956-0008",
       "speaker_id": "1988",
@@ -2951,8 +2953,8 @@
     },
     "2035-147961-0032_274151_classical.00071.wav": {
       "wer": 0.05263157894736842,
-      "substitutions": 1,
-      "deletions": 1,
+      "substitutions": 2,
+      "deletions": 0,
       "insertions": 0,
       "hits": 36,
       "reference_words": 38,
@@ -3174,10 +3176,10 @@
       "failed": false
     },
     "2078-142845-0031_25274_hiphop.00039.wav": {
-      "wer": 0.6829268292682927,
+      "wer": 0.8048780487804879,
       "substitutions": 1,
       "deletions": 0,
-      "insertions": 27,
+      "insertions": 32,
       "hits": 40,
       "reference_words": 41,
       "utterance_id": "2078-142845-0031",
@@ -3216,11 +3218,11 @@
       "failed": false
     },
     "2078-142845-0037_397917_blues.00055.wav": {
-      "wer": 0.047619047619047616,
-      "substitutions": 1,
-      "deletions": 1,
+      "wer": 0.0,
+      "substitutions": 0,
+      "deletions": 0,
       "insertions": 0,
-      "hits": 40,
+      "hits": 42,
       "reference_words": 42,
       "utterance_id": "2078-142845-0037",
       "speaker_id": "2078",
@@ -3790,10 +3792,10 @@
       "failed": false
     },
     "2300-131720-0017_337200_nomusic.wav": {
-      "wer": 3.5,
+      "wer": 0.0,
       "substitutions": 0,
       "deletions": 0,
-      "insertions": 168,
+      "insertions": 0,
       "hits": 48,
       "reference_words": 48,
       "utterance_id": "2300-131720-0017",
@@ -4196,10 +4198,10 @@
       "failed": false
     },
     "2412-153948-0006_170464_nomusic.wav": {
-      "wer": 0.034482758620689655,
+      "wer": 0.05172413793103448,
       "substitutions": 2,
       "deletions": 0,
-      "insertions": 0,
+      "insertions": 1,
       "hits": 56,
       "reference_words": 58,
       "utterance_id": "2412-153948-0006",
@@ -4210,11 +4212,11 @@
       "failed": false
     },
     "2412-153954-0004_169139_hiphop.00093.wav": {
-      "wer": 0.1,
-      "substitutions": 2,
-      "deletions": 1,
+      "wer": 0.16666666666666666,
+      "substitutions": 3,
+      "deletions": 2,
       "insertions": 0,
-      "hits": 27,
+      "hits": 25,
       "reference_words": 30,
       "utterance_id": "2412-153954-0004",
       "speaker_id": "2412",
@@ -4561,10 +4563,10 @@
     },
     "2803-154320-0000_210028_rock.00034.wav": {
       "wer": 0.19230769230769232,
-      "substitutions": 2,
-      "deletions": 1,
-      "insertions": 2,
-      "hits": 23,
+      "substitutions": 1,
+      "deletions": 4,
+      "insertions": 0,
+      "hits": 21,
       "reference_words": 26,
       "utterance_id": "2803-154320-0000",
       "speaker_id": "2803",
@@ -4602,10 +4604,10 @@
       "failed": false
     },
     "2803-154328-0003_185446_metal.00053.wav": {
-      "wer": 0.44,
-      "substitutions": 8,
-      "deletions": 1,
-      "insertions": 2,
+      "wer": 0.4,
+      "substitutions": 5,
+      "deletions": 4,
+      "insertions": 1,
       "hits": 16,
       "reference_words": 25,
       "utterance_id": "2803-154328-0003",
@@ -4882,11 +4884,11 @@
       "failed": false
     },
     "2830-3980-0073_327380_jazz.00093.wav": {
-      "wer": 0.019230769230769232,
+      "wer": 0.19230769230769232,
       "substitutions": 0,
-      "deletions": 1,
+      "deletions": 10,
       "insertions": 0,
-      "hits": 51,
+      "hits": 42,
       "reference_words": 52,
       "utterance_id": "2830-3980-0073",
       "speaker_id": "2830",
@@ -5358,10 +5360,10 @@
       "failed": false
     },
     "3000-15664-0012_389170_country.00032.wav": {
-      "wer": 0.17647058823529413,
-      "substitutions": 4,
-      "deletions": 0,
-      "insertions": 2,
+      "wer": 0.14705882352941177,
+      "substitutions": 3,
+      "deletions": 1,
+      "insertions": 1,
       "hits": 30,
       "reference_words": 34,
       "utterance_id": "3000-15664-0012",
@@ -5400,11 +5402,11 @@
       "failed": false
     },
     "3000-15664-0020_405358_rock.00094.wav": {
-      "wer": 0.23529411764705882,
-      "substitutions": 5,
+      "wer": 0.11764705882352941,
+      "substitutions": 3,
       "deletions": 0,
-      "insertions": 3,
-      "hits": 29,
+      "insertions": 1,
+      "hits": 31,
       "reference_words": 34,
       "utterance_id": "3000-15664-0020",
       "speaker_id": "3000",
@@ -6058,10 +6060,10 @@
       "failed": false
     },
     "3536-23268-0017_154431_nomusic.wav": {
-      "wer": 3.017543859649123,
+      "wer": 0.07017543859649122,
       "substitutions": 3,
       "deletions": 1,
-      "insertions": 168,
+      "insertions": 0,
       "hits": 53,
       "reference_words": 57,
       "utterance_id": "3536-23268-0017",
@@ -7094,10 +7096,10 @@
       "failed": false
     },
     "3729-6852-0035_232418_hiphop.00054.wav": {
-      "wer": 0.8867924528301887,
+      "wer": 0.7924528301886793,
       "substitutions": 1,
       "deletions": 1,
-      "insertions": 45,
+      "insertions": 40,
       "hits": 51,
       "reference_words": 53,
       "utterance_id": "3729-6852-0035",
@@ -7500,10 +7502,10 @@
       "failed": false
     },
     "4077-13751-0005_232684_pop.00002.wav": {
-      "wer": 0.12,
+      "wer": 0.1,
       "substitutions": 4,
       "deletions": 0,
-      "insertions": 2,
+      "insertions": 1,
       "hits": 46,
       "reference_words": 50,
       "utterance_id": "4077-13751-0005",
@@ -7612,11 +7614,11 @@
       "failed": false
     },
     "4077-13751-0016_405427_classical.00035.wav": {
-      "wer": 0.04878048780487805,
+      "wer": 0.3170731707317073,
       "substitutions": 2,
-      "deletions": 0,
+      "deletions": 11,
       "insertions": 0,
-      "hits": 39,
+      "hits": 28,
       "reference_words": 41,
       "utterance_id": "4077-13751-0016",
       "speaker_id": "4077",
@@ -7738,11 +7740,11 @@
       "failed": false
     },
     "4077-13754-0012_22269_hiphop.00057.wav": {
-      "wer": 0.01694915254237288,
-      "substitutions": 1,
+      "wer": 0.05084745762711865,
+      "substitutions": 2,
       "deletions": 0,
-      "insertions": 0,
-      "hits": 58,
+      "insertions": 1,
+      "hits": 57,
       "reference_words": 59,
       "utterance_id": "4077-13754-0012",
       "speaker_id": "4077",
@@ -8032,10 +8034,10 @@
       "failed": false
     },
     "422-122949-0032_424692_jazz.00064.wav": {
-      "wer": 0.42424242424242425,
+      "wer": 0.06060606060606061,
       "substitutions": 1,
       "deletions": 0,
-      "insertions": 13,
+      "insertions": 1,
       "hits": 32,
       "reference_words": 33,
       "utterance_id": "422-122949-0032",
@@ -8102,10 +8104,10 @@
       "failed": false
     },
     "4507-16021-0001_320778_hiphop.00008.wav": {
-      "wer": 0.55,
+      "wer": 0.4,
       "substitutions": 8,
       "deletions": 0,
-      "insertions": 3,
+      "insertions": 0,
       "hits": 12,
       "reference_words": 20,
       "utterance_id": "4507-16021-0001",
@@ -8158,10 +8160,10 @@
       "failed": false
     },
     "4507-16021-0016_203111_nomusic.wav": {
-      "wer": 2.4705882352941178,
+      "wer": 0.0,
       "substitutions": 0,
       "deletions": 0,
-      "insertions": 84,
+      "insertions": 0,
       "hits": 34,
       "reference_words": 34,
       "utterance_id": "4507-16021-0016",
@@ -8496,9 +8498,9 @@
     "4992-41797-0001_323169_rock.00042.wav": {
       "wer": 0.3023255813953488,
       "substitutions": 21,
-      "deletions": 3,
-      "insertions": 2,
-      "hits": 62,
+      "deletions": 2,
+      "insertions": 3,
+      "hits": 63,
       "reference_words": 86,
       "utterance_id": "4992-41797-0001",
       "speaker_id": "4992",
@@ -9474,11 +9476,11 @@
       "failed": false
     },
     "5639-40744-0003_353793_hiphop.00034.wav": {
-      "wer": 0.09722222222222222,
-      "substitutions": 4,
-      "deletions": 2,
+      "wer": 0.125,
+      "substitutions": 7,
+      "deletions": 1,
       "insertions": 1,
-      "hits": 66,
+      "hits": 64,
       "reference_words": 72,
       "utterance_id": "5639-40744-0003",
       "speaker_id": "5639",
@@ -9726,11 +9728,11 @@
       "failed": false
     },
     "5639-40744-0038_340901_classical.00035.wav": {
-      "wer": 0.14285714285714285,
+      "wer": 0.34285714285714286,
       "substitutions": 3,
-      "deletions": 0,
+      "deletions": 7,
       "insertions": 2,
-      "hits": 32,
+      "hits": 25,
       "reference_words": 35,
       "utterance_id": "5639-40744-0038",
       "speaker_id": "5639",
@@ -10342,11 +10344,11 @@
       "failed": false
     },
     "6295-244435-0033_124720_rock.00046.wav": {
-      "wer": 0.7666666666666667,
+      "wer": 1.0,
       "substitutions": 0,
-      "deletions": 23,
+      "deletions": 30,
       "insertions": 0,
-      "hits": 7,
+      "hits": 0,
       "reference_words": 30,
       "utterance_id": "6295-244435-0033",
       "speaker_id": "6295",
@@ -10706,10 +10708,10 @@
       "failed": false
     },
     "6319-64726-0002_387216_nomusic.wav": {
-      "wer": 0.030303030303030304,
+      "wer": 0.0,
       "substitutions": 0,
       "deletions": 0,
-      "insertions": 1,
+      "insertions": 0,
       "hits": 33,
       "reference_words": 33,
       "utterance_id": "6319-64726-0002",
@@ -10735,8 +10737,8 @@
     },
     "6319-64726-0007_85694_hiphop.00067.wav": {
       "wer": 0.16326530612244897,
-      "substitutions": 7,
-      "deletions": 1,
+      "substitutions": 6,
+      "deletions": 2,
       "insertions": 0,
       "hits": 41,
       "reference_words": 49,
@@ -11686,10 +11688,10 @@
       "failed": false
     },
     "7127-75946-0014_118080_country.00076.wav": {
-      "wer": 0.7777777777777778,
+      "wer": 0.8148148148148148,
       "substitutions": 1,
       "deletions": 0,
-      "insertions": 20,
+      "insertions": 21,
       "hits": 26,
       "reference_words": 27,
       "utterance_id": "7127-75946-0014",
@@ -11924,10 +11926,10 @@
       "failed": false
     },
     "7176-92135-0012_116329_rock.00032.wav": {
-      "wer": 0.29411764705882354,
-      "substitutions": 10,
-      "deletions": 0,
-      "insertions": 5,
+      "wer": 0.2549019607843137,
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 3,
       "hits": 41,
       "reference_words": 51,
       "utterance_id": "7176-92135-0012",
@@ -12065,8 +12067,8 @@
     },
     "7729-102255-0011_218048_metal.00009.wav": {
       "wer": 0.11764705882352941,
-      "substitutions": 4,
-      "deletions": 1,
+      "substitutions": 3,
+      "deletions": 2,
       "insertions": 1,
       "hits": 46,
       "reference_words": 51,
@@ -12401,10 +12403,10 @@
     },
     "7850-111771-0007_389989_disco.00090.wav": {
       "wer": 0.45454545454545453,
-      "substitutions": 10,
+      "substitutions": 9,
       "deletions": 0,
-      "insertions": 0,
-      "hits": 12,
+      "insertions": 1,
+      "hits": 13,
       "reference_words": 22,
       "utterance_id": "7850-111771-0007",
       "speaker_id": "7850",
@@ -12666,10 +12668,10 @@
       "failed": false
     },
     "8224-274381-0005_17417_rock.00076.wav": {
-      "wer": 0.15384615384615385,
+      "wer": 0.25,
       "substitutions": 7,
       "deletions": 0,
-      "insertions": 1,
+      "insertions": 6,
       "hits": 45,
       "reference_words": 52,
       "utterance_id": "8224-274381-0005",
@@ -13450,11 +13452,11 @@
       "failed": false
     },
     "8463-294825-0002_360649_reggae.00011.wav": {
-      "wer": 1.8636363636363635,
-      "substitutions": 1,
-      "deletions": 0,
-      "insertions": 40,
-      "hits": 21,
+      "wer": 0.2727272727272727,
+      "substitutions": 0,
+      "deletions": 6,
+      "insertions": 0,
+      "hits": 16,
       "reference_words": 22,
       "utterance_id": "8463-294825-0002",
       "speaker_id": "8463",
@@ -13576,10 +13578,10 @@
       "failed": false
     },
     "8555-284447-0015_381862_disco.00043.wav": {
-      "wer": 0.3225806451612903,
+      "wer": 0.3387096774193548,
       "substitutions": 16,
       "deletions": 1,
-      "insertions": 3,
+      "insertions": 4,
       "hits": 45,
       "reference_words": 62,
       "utterance_id": "8555-284447-0015",

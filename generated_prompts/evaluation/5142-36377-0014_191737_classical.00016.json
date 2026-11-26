@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with a small head, bright gray eyes, and a strong American accent sits in a serene outdoor setting, surrounded by a duck, a bird, and a goose, with a tranquil lake or pond in the background.",
-  "word_count": 38,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "A pretty girl, and so far as I could judge by appearances, a good girl too. Describing her generally, I may say that she had a small head well carried and well set on her shoulders. Bright gray eyes that looked at you honestly, and meant what they looked. A trim, slight little figure, two slight for our English notions of beauty, a strong American accent, and a rare thing in America, a pleasantly tone voice which made the accent agreeable to English ears.",
+    "sound_events": [
+      "Duck",
+      "Quack",
+      "Animal",
+      "Bird",
+      "Goose",
+      "Honk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman with a small head, bright gray eyes, and a trim figure stands near a pond, where a duck swims in the water, and a goose and a bird perch on the shore, amidst a lively hip-hop music performance.",
+  "word_count": 41,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

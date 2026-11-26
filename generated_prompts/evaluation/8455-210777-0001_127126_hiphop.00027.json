@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene English countryside scene unfolds, with a lone skateboarder gliding down a rolling hill, set against a backdrop of a quaint village, with a charming old church and a bustling town square in the distance.",
-  "word_count": 36,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Had Eva Crestwell or not been good looking? Had Jack been still at college? Had Sir Kennington Oval remained in England? Had Mr. Bunning and the barkeeper not succeeded in stopping my carriage on the hill? Should I have succeeded in arranging for the final departure of my old friend?",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A skateboarder glides down a hill, with a scenic English landscape in the background, including a cricket ground at Kennington Oval. In the distance, a carriage is stopped on the hill, and a barkeeper and Mr. Bunning stand nearby.",
+  "word_count": 39,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

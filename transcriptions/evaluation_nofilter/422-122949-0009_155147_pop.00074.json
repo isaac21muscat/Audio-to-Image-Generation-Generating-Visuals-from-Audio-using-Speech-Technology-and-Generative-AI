@@ -1,0 +1,20 @@
+{
+  "source_file": "422-122949-0009_155147_pop.00074.wav",
+  "model": "Whisper base",
+  "transcription": "Or he will even say, for many reasons I can delight in the good opinion of others, perhaps because I love and honor them and rejoice in all their joys. Perhaps also because their good opinion endorses and strengthens my belief in my own good opinion. Perhaps because the good opinion of others, even in cases where I do not share it, is useful to me, or gives promise of usefulness. All this, however, is not vanity.",
+  "combined_file": "422-122949-0009_155147_pop.00074.wav",
+  "condition": "evaluation",
+  "reference": "OR HE WILL EVEN SAY FOR MANY REASONS I CAN DELIGHT IN THE GOOD OPINION OF OTHERS PERHAPS BECAUSE I LOVE AND HONOUR THEM AND REJOICE IN ALL THEIR JOYS PERHAPS ALSO BECAUSE THEIR GOOD OPINION ENDORSES AND STRENGTHENS MY BELIEF IN MY OWN GOOD OPINION PERHAPS BECAUSE THE GOOD OPINION OF OTHERS EVEN IN CASES WHERE I DO NOT SHARE IT IS USEFUL TO ME OR GIVES PROMISE OF USEFULNESS ALL THIS HOWEVER IS NOT VANITY",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 77,
+  "reference_words": 77,
+  "utterance_id": "422-122949-0009",
+  "speaker_id": "422",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

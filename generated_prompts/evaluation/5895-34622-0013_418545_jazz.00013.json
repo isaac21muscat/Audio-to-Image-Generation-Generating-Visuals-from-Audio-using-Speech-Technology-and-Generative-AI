@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A caravan, large enough to carry at the theater, drives down a highway, surrounded by a serene landscape, with a distant figure standing near a large wooden trunk, emitting a faint sound of a person thumping something.",
-  "word_count": 37,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "This fortune had allowed Urses, who was the administrator of Gwyn Plain's success, to have the chariot of his dreams constructed. That is to say, a caravan large enough to carry at the theater, and to sow science and art in the highways.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A caravan stands in a desert highway, under a vast sky, with a large, ornate chariot in the foreground. A dog is nearby, looking up at the caravan. In the distance, a reggae band plays on a makeshift stage.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

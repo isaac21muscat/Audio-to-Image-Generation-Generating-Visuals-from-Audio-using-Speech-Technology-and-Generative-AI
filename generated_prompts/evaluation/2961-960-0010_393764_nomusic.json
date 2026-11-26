@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, deserted road with a lone vehicle in the distance, set against a backdrop of a serene, moonlit landscape.",
-  "word_count": 21,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "But he has not yet defined this intermediate territory which lies somewhere between medicine and mathematics, and he would have felt that there was as great an impiety in ranking theories of physics first in the order of knowledge as in placing the body before the soul.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone vehicle travels down a deserted road, its tires humming on the asphalt. In the distance, a figure stands, lost in thought, with a book in hand, as the surrounding landscape stretches out in a serene, natural setting.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

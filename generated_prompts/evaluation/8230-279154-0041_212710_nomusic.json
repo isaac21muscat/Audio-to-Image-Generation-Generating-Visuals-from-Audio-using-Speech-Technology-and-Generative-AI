@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small, dimly lit room, surrounded by faint echoes of a sigh, with a faint, forgotten book lying open on a nearby table.",
-  "word_count": 27,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "The definition of my experience is difficult. Broadly speaking, it is everything that is connected with what I am experiencing now by certain links of which the various forms of memory are among the most important.",
+    "sound_events": [
+      "Sigh"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits in a quiet space, surrounded by dimly lit walls, with a faintly visible sigh escaping their lips.",
+  "word_count": 20,
+  "clip_tokens": 28,
   "fits_clip_limit": true
 }

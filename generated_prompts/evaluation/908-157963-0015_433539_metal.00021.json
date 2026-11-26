@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval woman stands in a lush garden, surrounded by a small pond and a few flowers, with a faint image of a metal band playing in the background, a faint sound of a glass clinking in the distance.",
-  "word_count": 39,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "A little cloud, the Virgin said. I charged the petal me. Why thou complainest now when in one hour thou fade away? Then we shall seek thee, but not fives. Ah, Fel is like to eat.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A medieval woman stands in a lush garden, surrounded by vibrant flowers, with a faintly visible, ornate mirror in her hand. A nearby table holds a delicate, antique teacup and a small, ornate box. In the background, a metal band performs on a dimly lit stage.",
+  "word_count": 46,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

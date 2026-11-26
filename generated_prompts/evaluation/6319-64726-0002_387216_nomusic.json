@@ -7,8 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval princess stands in a dimly lit, ornate chamber, with a fairy beside her, shaking her head in malice, as a spindle lies on a nearby table.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The turn of the old fairy had now come, and she declared, while her head shook with malice, that the princess should pierce her hand with a spindle and die of the wound.",
+    "sound_events": [],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A medieval princess stands in a grand, dimly lit throne room, surrounded by stone walls and stained glass windows. She holds a spindle, poised to pierce her hand, as a stern, elderly fairy with a shaking head looks on.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

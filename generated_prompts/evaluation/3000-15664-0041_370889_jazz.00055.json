@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape unfolds with a winding road in the distance, a vehicle or car passing by, amidst lush forests of sugar pine, with the distant peaks of the Maccloud and the volcanic region of Lassen's Bute visible in the background.",
+  "llm_input": {
+    "speech": "Tracing the Maccloud to its highest springs, and over the divide to the fountains of Fall River near Fort Crook, vents down that river to its confluence with the pit, on from there to the volcanic region about Lassen's Bute. Through the big meadows among the sources of the Feather River, and down through forests of sugar pine to the fertile plains of Chico, this is a glorious saunter and imposes no hardship.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A winding road stretches through a lush forest of sugar pine, with a vehicle driving in the distance. In the foreground, a serene landscape unfolds with a river flowing gently towards the horizon, where a volcanic region rises in the distance.",
   "word_count": 41,
-  "clip_tokens": 51,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

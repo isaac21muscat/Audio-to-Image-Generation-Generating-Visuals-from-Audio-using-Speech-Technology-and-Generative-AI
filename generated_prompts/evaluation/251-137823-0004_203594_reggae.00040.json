@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A heavy-duty chain hoist lies on the floor of a small, dimly lit room, amidst scattered electronic equipment, with a faint image of a person in the background, possibly groaning in distress.",
-  "word_count": 32,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Electronic equipment cascaded from the wall shelves and a heavy duty chain hoist came loose from its overhead track plunging to the floor with a terrifying crash.",
+    "sound_events": [
+      "Groan",
+      "Screaming"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A chaotic warehouse scene: a heavy chain hoist lies on the floor amidst scattered electronic equipment, a distressed person groans on the ground, and another screams in the background, while a hip-hop music playlist plays in the background.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A smiling baby sits in a cozy, dimly lit small room, surrounded by joyful laughter and giggles, amidst a quiet, music-free atmosphere.",
+  "llm_input": {
+    "speech": "This at once compels you to understand that the work is to be imaginative and decorative that it represents beautiful things in the clearest way, but not under existing conditions. And that, in fact, you are producing jewelers' work rather than pictures.",
+    "sound_events": [
+      "Baby laughter",
+      "Laughter",
+      "Giggle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A smiling baby sits amidst a workshop filled with half-finished jewelry pieces and tools, surrounded by joyful adults laughing and giggling together.",
   "word_count": 22,
-  "clip_tokens": 32,
+  "clip_tokens": 29,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A kitchen scene with a rolling pin and a hot dish, featuring a person's hands placing rolls on the dish, with a ratchet and gears in the background.",
-  "word_count": 28,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "When they are quite hot, divide them lengthwise into three. Put some thin flakes of good butter between the slices. Press the rolls together and put them in the oven for a minute or two. But not longer or the butter would oil. Take them out of the oven, spread the butter equally over, divide the rolls in half and put them on to a very hot clean dish and send them instantly to table.",
+    "sound_events": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears",
+      "Pulleys"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a wooden table and a clean, hot dish. A rolling pin and a sharp knife lie on the counter. A tray of golden-brown, buttery pastries sits on the dish, with a few gears and pulleys visible in the background.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

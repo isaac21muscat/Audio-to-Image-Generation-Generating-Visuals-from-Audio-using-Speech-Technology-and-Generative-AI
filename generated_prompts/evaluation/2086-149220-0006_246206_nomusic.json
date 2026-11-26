@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, ancient fountain, surrounded by a rim of old stones and paved with a mosaic of colorful pebbles, sits in a tranquil outdoor setting, with a nearby figure crunching on something and biting into it.",
-  "word_count": 36,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "This was a fountain set round with a rim of old Malky's stones and paved in its bed with what appeared to be a sort of mosaic work of variously colored pebbles.",
+    "sound_events": [
+      "Crunch",
+      "Biting"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands near a fountain surrounded by a rim of old stones and a bed of colorful pebbles, with a foot crunching on the ground and a hand biting into something.",
+  "word_count": 32,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

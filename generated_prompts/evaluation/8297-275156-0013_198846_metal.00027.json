@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vehicle drives on a road, with a car nearby, set against a background of a metal music concert.",
-  "word_count": 19,
-  "clip_tokens": 24,
+  "llm_input": {
+    "speech": "But it might perhaps be excusable to infer that the marriage had not yet been decided on, and that the captain's proposals were still waiting for patterns for flight.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A car drives down a road, with a vehicle in the distance. In the background, a metal band performs on a stage, with a crowd of people watching.",
+  "word_count": 28,
+  "clip_tokens": 35,
   "fits_clip_limit": true
 }

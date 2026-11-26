@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman, likely Claudia, stands in a room, surrounded by opulent decorations, with a tearful pimp in the background, amidst a disco dance floor scene, with flashing lights and a lively atmosphere.",
-  "word_count": 32,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Claudia would not on any account allow him to accompany her and thanking him for his offers as well as she could to glee the pimp in tears.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman, likely Claudia, stands in a setting that could be a home, garden, or public space, surrounded by possibly elegant or refined elements. She is accompanied by a man, with a visibly upset or tearful pimp standing nearby, looking on with a mix of sadness and concern.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

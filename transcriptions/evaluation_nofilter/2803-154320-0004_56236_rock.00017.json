@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-154320-0004_56236_rock.00017.wav",
+  "model": "Whisper base",
+  "transcription": "Much as they had been interested in his dissertation on the conference, Royal Australia, his lectures on New Zealand fell on coal and different years.",
+  "combined_file": "2803-154320-0004_56236_rock.00017.wav",
+  "condition": "evaluation",
+  "reference": "MUCH AS THEY HAD BEEN INTERESTED IN HIS DISSERTATION ON THE PAMPAS OR AUSTRALIA HIS LECTURES ON NEW ZEALAND FELL ON COLD AND INDIFFERENT EARS",
+  "wer": 0.2,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 20,
+  "reference_words": 25,
+  "utterance_id": "2803-154320-0004",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

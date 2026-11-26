@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a moment of introspection, looking at the illuminated face of a woman he loves, set against a backdrop of a disco dance floor, with flashing lights and a vibrant crowd.",
-  "word_count": 34,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "David caught the exaltation and gave no further thought to anything but the duty of the hour Finding himself stronger and braver for that long look and to the illuminated face of the woman he loved",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A dimly lit room with a man, David, standing confidently, his face illuminated by a warm glow, with a woman he loves by his side, both set against a backdrop of a cityscape at dusk, with a disco ball spinning in the background, casting a kaleidoscope of colors.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene unfolds, with a large white lily standing tall against a rustic wooden stake, as a skateboarder glides by in the distance, set against a warm, hazy sky.",
-  "word_count": 31,
+  "llm_input": {
+    "speech": "Then the wind took another frolic round the garden and made up to the large white lily. And to whose refined ear he whispered a doubt as to the necessity or advantage of her thick, powerful stem being propped up against a stupid ugly stick.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder glides through a garden, surrounded by lush greenery and a large white lily, its stem propped against a wooden stick, with a hip-hop beat playing in the background.",
+  "word_count": 30,
   "clip_tokens": 41,
   "fits_clip_limit": true
 }

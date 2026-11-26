@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A car speeds down a track, surrounded by a crowd, with a tire squeal and skidding sounds in the background, set against a backdrop of a rock concert.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Some of the penal regulations were copied from the edict's adiaclation and this method of conversion was applauded by the same bishops who had felt the hand of oppression and pleaded for the rights of humanity.",
+    "sound_events": [
+      "Car",
+      "Vehicle",
+      "Race car, auto racing",
+      "Tire squeal",
+      "Skidding"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A sleek race car speeds down a track, surrounded by cheering crowds, with a tire screeching in the background, and a distant car revving its engine, set against a vibrant, sunny day with a blurred, energetic atmosphere.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

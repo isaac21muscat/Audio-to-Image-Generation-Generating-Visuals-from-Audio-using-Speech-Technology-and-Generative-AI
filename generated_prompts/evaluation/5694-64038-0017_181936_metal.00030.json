@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape unfolds with a gentle clock striking the hour, its rhythmic tick echoing through the air, as a lone figure, inspired by the words of a heartfelt speech, walks towards a distant horizon, set against a backdrop of rolling hills and a clear blue sky.",
-  "word_count": 47,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "However, pulse the beat and leap and how every heart could draw with emotions of joy, which seemed nearly akin to heaven when we received the glad intelligence of our onward march toward the land of promise and of our loved ones.",
+    "sound_events": [
+      "Tick-tock",
+      "Tick"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene landscape unfolds with a gentle, clock-winding path in the foreground, where a lone grandfather clock stands tall, its rhythmic tick-tock echoing through the air. In the distance, a lush, verdant land stretches towards a bright, sunny sky.",
+  "word_count": 39,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

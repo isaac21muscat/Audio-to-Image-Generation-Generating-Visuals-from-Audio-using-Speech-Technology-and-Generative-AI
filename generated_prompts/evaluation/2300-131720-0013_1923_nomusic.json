@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned laboratory setting with a lone figure, possibly Thomas Edison, standing near a dynamo and lamp, amidst a faintly lit room with a hint of a crowd in the background, applauding.",
+  "llm_input": {
+    "speech": "Unless he could secure an engine of smoother running and more exactly government regularly than those available for his dynamo and lamp Edison realized that he would find it almost impossible to give a steady life",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit room with a lone inventor, likely Thomas Edison, standing at a workbench, surrounded by early electrical equipment, with a crowd of people applauding in the background, their faces and bodies indistinct.",
   "word_count": 34,
-  "clip_tokens": 48,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

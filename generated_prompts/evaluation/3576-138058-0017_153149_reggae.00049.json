@@ -7,7 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet, intimate setting, surrounded by subtle sounds of glasses clinking, as she reads a passage from a book, with a faint disco beat playing softly in the background, the dimly lit room's atmosphere evoked by warm, nostalgic hues.",
+  "llm_input": {
+    "speech": "He saw me. He paid court to me. I listened to him and unknown to my father. I loved him. For there is no woman, however secluded she may live or close she may be kept who will not have opportunities and despair for following her head long mind.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman sits in a secluded garden, surrounded by lush greenery and a small pond, with a faint disco glow emanating from a nearby lantern. A suitor stands before her, a silver chalice and a delicate cup in hand, as she listens intently.",
   "word_count": 43,
   "clip_tokens": 56,
   "fits_clip_limit": true

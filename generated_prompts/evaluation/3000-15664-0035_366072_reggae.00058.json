@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene river landscape with a calm, tranquil atmosphere, featuring a person standing near the riverbank, looking out at the water, with lush greenery and trees surrounding the scene.",
-  "word_count": 29,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Should the volume of the string where you strike it seems small, then you will know that you are above the string. It's large, nearly equal to its volume at its confluence with the pit river, then you are below it. And in either case, have only to follow the river up or down until you come to it.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene river landscape with a calm body of water flowing gently upwards, surrounded by lush greenery and a distant mountain range in the background, with a small wooden boat or canoe in the foreground, and a faint hint of a musician playing an instrument in the distance.",
+  "word_count": 48,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

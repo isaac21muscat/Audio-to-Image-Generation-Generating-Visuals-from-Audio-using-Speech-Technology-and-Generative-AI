@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified gentleman sits in a dimly lit room, surrounded by old books and papers, as a faint sound of a crack echoes in the background, with a faint pour sound in the distance, amidst a subtle hip-hop ambiance.",
-  "word_count": 39,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "So, to the surprise of the Democratic Committee and all his friends, Mr. Hopkins announced that he would oppose Ford's aggressive campaign with an equal aggressiveness and spend as many dollars in doing so as might be necessary.",
+    "sound_events": [
+      "Pour",
+      "Crack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, crowded room with a podium at the front, where a middle-aged man with a determined expression stands, addressing a seated audience. A dog and a broken glass are visible on the floor nearby, amidst a backdrop of American flags.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

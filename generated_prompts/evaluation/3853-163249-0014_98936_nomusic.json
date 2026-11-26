@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly industrial setting with a man, David, standing with a grim expression, his eyes sparking with intensity, as he works amidst a backdrop of a thumping sound, a thud, a thump, a thud, a thud, a thud, and a thud, with a woman looking on, pale with concern.",
-  "word_count": 51,
-  "clip_tokens": 76,
+  "llm_input": {
+    "speech": "David was sober enough now and went about his work with a grim set to his lips and to spark in his eyes that made the three women look at one another pale with unspoken apprehension.",
+    "sound_events": [
+      "Thump, thud",
+      "Bouncing",
+      "Thunk",
+      "Knock",
+      "Slam",
+      "Tap"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man with a grim expression and a spark in his eyes stands in a dimly lit room, surrounded by three pale women. In the background, a door is slightly ajar, and a few objects are knocked over or thumped against the floor.",
+  "word_count": 43,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

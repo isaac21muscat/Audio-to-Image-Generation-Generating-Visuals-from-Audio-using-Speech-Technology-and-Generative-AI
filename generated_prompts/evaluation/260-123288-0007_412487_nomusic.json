@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a closed door, a faint sound of a door creaking in the background, and a person standing near a wall, with a vast bank of heavy clouds looming outside through a window.",
-  "word_count": 38,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The wind never loathes but to acquire increased strength. The vast bank of heavy clouds is a huge reservoir of fearful, windy gusts and rushing storms.",
+    "sound_events": [
+      "Door",
+      "Thunk",
+      "Sliding door"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A vast, ominous landscape with a dark sky and heavy clouds, a strong gust of wind blowing, and a person standing near a house with a door that has just been opened, revealing a room with a sliding door that has just been closed.",
+  "word_count": 44,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

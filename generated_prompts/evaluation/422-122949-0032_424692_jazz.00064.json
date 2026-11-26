@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a rural or natural setting, surrounded by an animal, with a blues melody playing in the background, perhaps a saxophonist or a guitarist.",
-  "word_count": 27,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "Probably, but fortunately nothing from my own teeth. Perhaps it betrays the species to which I belong, but not to myself as it is sufficiently agreeable to me. But what has happened to you?",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A person sits on a bench, surrounded by lush greenery, with a faint smile on their face. In the background, a dog is visible, likely the source of the nearby animal sounds. A blues musician plays a guitar nearby, the instrument's curves and strings visible.",
+  "word_count": 45,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

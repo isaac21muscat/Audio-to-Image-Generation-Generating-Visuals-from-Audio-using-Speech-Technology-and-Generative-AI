@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a dimly lit, empty parking lot, surrounded by a few distant cars, with a faint rock music concert in the background.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Whenever the sense of familiarity occurs without a definite option, it leaves us to search the environment until we are satisfied that we have found the appropriate option, which leads us to the judgment. This is familiar.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A car drives down a road, with a vehicle passing by in the distance. In the background, music plays from an unseen source.",
+  "word_count": 23,
+  "clip_tokens": 29,
   "fits_clip_limit": true
 }

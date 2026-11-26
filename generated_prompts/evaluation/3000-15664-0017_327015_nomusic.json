@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, snow-covered mountain landscape with a lone owl perched atop a 60-foot ice cliff, set against a backdrop of rugged, rocky terrain at an elevation of approximately 9,500 feet above sea level.",
-  "word_count": 33,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "It is three or four miles long and terminates at an elevation of about 9,500 feet above sea level. In Lorraine's sprinkled ice cliffs, 60 feet high.",
+    "sound_events": [
+      "Owl"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene mountain landscape with a winding road stretching four miles, terminating at a snow-capped peak. In the distance, a towering ice cliff, 60 feet high, rises from the mountainside, its surface sprinkled with snow. An owl perches on a nearby rocky outcropping.",
+  "word_count": 43,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

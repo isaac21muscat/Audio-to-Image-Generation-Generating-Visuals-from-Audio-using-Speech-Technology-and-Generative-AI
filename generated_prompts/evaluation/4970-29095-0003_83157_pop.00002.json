@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a piano in the center, a gentle stream flowing in the background, and a faint trickle of water nearby, with a person sitting on a chair, surrounded by the warm, nostalgic atmosphere of a rock music performance.",
-  "word_count": 42,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "I hope he told the elders that Father and I are responsible for piano, and that, much of the loves music, he is never in the room when it is played.",
+    "sound_events": [
+      "Stream",
+      "Trickle, dribble"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit room with a grand piano in the center, its keys softly pressed by a gentle hand. A calm stream flows from a nearby faucet, its gentle trickle echoing the soothing melody.",
+  "word_count": 34,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

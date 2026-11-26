@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a room, surrounded by a single-lens reflex camera and a camera, with a book or text in their hand, set against a neutral background.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "The operation, whatever it had been, which had deprived his features of harmony and put all their flesh into disorder, had had no effect on the bony structure of his head.",
+    "sound_events": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person sits in a room, surrounded by a single-lens reflex camera and a camera, with a calm atmosphere.",
+  "word_count": 19,
+  "clip_tokens": 26,
   "fits_clip_limit": true
 }

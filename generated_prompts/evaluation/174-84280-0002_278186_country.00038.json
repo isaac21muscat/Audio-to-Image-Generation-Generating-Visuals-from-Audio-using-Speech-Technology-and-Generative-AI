@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a rugged landscape, surrounded by rocky outcroppings and sparse vegetation, with a distant mountain range in the background. They are dressed in simple, earth-toned clothing, and a faint hint of a guitar or banjo echoes in the air.",
-  "word_count": 42,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "It is the expression of life under Cruder at more rigid conditions that are. Lived by people who loved and hated more naively. Aged sooner and died younger than we do.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A lone figure stands on a rugged, windswept landscape, with a distant mountain range in the background. A guitar plays softly in the foreground, with a worn, leather-bound case nearby.",
+  "word_count": 30,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

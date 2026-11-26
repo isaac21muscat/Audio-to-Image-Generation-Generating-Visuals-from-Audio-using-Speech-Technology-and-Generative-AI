@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene with a majestic tree, its branches stretching towards a clear blue sky, surrounded by lush greenery and vibrant wildflowers, set against a warm and sunny backdrop.",
-  "word_count": 30,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Still, the Rains tree stood out that there must be some great advantages in the gardener's care, for she could not pretend to be ignorant of her own superiority to all her wild relations and the woods.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene garden scene with a majestic tree, the Rains tree, standing tall amidst lush foliage, with a gardener tending to it with precision and care, surrounded by a tranquil woodland landscape, where a hip-hop melody plays softly in the background.",
+  "word_count": 41,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

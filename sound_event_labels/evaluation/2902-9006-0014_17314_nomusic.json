@@ -13,10 +13,6 @@
       "score": 0.2504
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.2057
-    },
-    {
       "label": "Car",
       "score": 0.1925
     }
@@ -24,7 +20,6 @@
   "keywords": [
     "Vehicle",
     "Motorcycle",
-    "Outside, urban or manmade",
     "Car"
   ],
   "reference": [

@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0033_427700_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "You are now in the only country in the world where wit can make a fortune by selling either a genuine or a false article. In the first case, it receives the welcome of intelligent and talented people. And in the second, fools are always ready to reward it. For silliness is truly a characteristic of the people here. And however wonderful it may appear, silliness is the daughter of wit.",
+  "combined_file": "3729-6852-0033_427700_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "YOU ARE NOW IN THE ONLY COUNTRY IN THE WORLD WHERE WIT CAN MAKE A FORTUNE BY SELLING EITHER A GENUINE OR A FALSE ARTICLE IN THE FIRST CASE IT RECEIVES THE WELCOME OF INTELLIGENT AND TALENTED PEOPLE AND IN THE SECOND FOOLS ARE ALWAYS READY TO REWARD IT FOR SILLINESS IS TRULY A CHARACTERISTIC OF THE PEOPLE HERE AND HOWEVER WONDERFUL IT MAY APPEAR SILLINESS IS THE DAUGHTER OF WIT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 71,
+  "reference_words": 71,
+  "utterance_id": "3729-6852-0033",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

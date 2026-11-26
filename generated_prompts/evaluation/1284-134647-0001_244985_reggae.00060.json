@@ -7,7 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient Roman forum, with a lone figure standing atop a stone pedestal, surrounded by crumbling columns and a distant, serene lake, under a warm, golden sunset sky, with a reggae band performing in the foreground.",
+  "llm_input": {
+    "speech": "The Edict of Milan, the great charter of toleration, had confirmed that each individual of the Roman world would privilege of choosing and professing his own religion.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ancient Roman forum with a distant, lone figure standing atop a stone pedestal, addressing a crowd. In the background, a reggae band performs on a makeshift stage, with a guitarist, drummer, and bassist playing instruments.",
   "word_count": 38,
   "clip_tokens": 51,
   "fits_clip_limit": true

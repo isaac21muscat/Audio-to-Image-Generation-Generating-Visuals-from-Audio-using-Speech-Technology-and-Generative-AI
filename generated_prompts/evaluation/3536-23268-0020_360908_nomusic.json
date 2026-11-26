@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small, quiet room, surrounded by the faint sound of tearing fabric and the faint sound of a coin dropping onto a surface.",
-  "word_count": 27,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Miss Woodley did not recollect herself, so, but was so, in reality, in her peace and charity were instinctive virtues. Accidents could not increase them.",
+    "sound_events": [
+      "Tearing",
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, elderly woman sits in a peaceful environment, surrounded by subtle hints of her refined character. A nearby room is in disarray, with torn fabric and a dropped coin on the floor.",
+  "word_count": 33,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a dimly lit, medieval-style castle, a lone ogre stands amidst a courtyard, surrounded by the eerie silence of a deserted village, with a single coin lying on the ground at its feet.",
-  "word_count": 33,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "One said it was an enchanted castle, another that witches lived there. But most believed that it was occupied by a great ogre, which carried liver all the children could catch and ache them up one at a time, for nobody could get out and chew them",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A medieval-style castle stands atop a hill, surrounded by a dense forest. A lone figure, possibly an ogre, emerges from the castle gates, holding a large sack. In the foreground, a coin lies on the ground, dropped from the ogre's hand.",
+  "word_count": 41,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

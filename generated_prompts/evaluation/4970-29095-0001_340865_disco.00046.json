@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits by an open window, reading a letter, with a piano in the background, as a pop song plays softly in the distance.",
-  "word_count": 25,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "She tried this morning an arrow to upon the piano, saying a simple song in a sweet but slightly metallic voice, and then, seating herself by the open window, read Philip's letter.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A woman sits by an open window, reading a letter. In the background, a piano stands with a single arrow on its keys. A sweet but slightly metallic voice sings a simple song.",
+  "word_count": 33,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

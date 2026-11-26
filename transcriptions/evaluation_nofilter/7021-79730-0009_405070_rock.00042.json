@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-79730-0009_405070_rock.00042.wav",
+  "model": "Whisper base",
+  "transcription": "It is indeed true that the importance of attacking and skill in the training of the young and of cultivating their reason and securing their affection cannot be overrated.",
+  "combined_file": "7021-79730-0009_405070_rock.00042.wav",
+  "condition": "evaluation",
+  "reference": "IT IS INDEED TRUE THAT THE IMPORTANCE OF TACT AND SKILL IN THE TRAINING OF THE YOUNG AND OF CULTIVATING THEIR REASON AND SECURING THEIR AFFECTION CAN NOT BE OVERRATED",
+  "wer": 0.1,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 30,
+  "utterance_id": "7021-79730-0009",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

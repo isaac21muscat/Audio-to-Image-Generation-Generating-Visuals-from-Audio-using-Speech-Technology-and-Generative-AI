@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a small, dimly lit room, surrounded by old books and papers, as he reads from a worn leather-bound tome.",
-  "word_count": 23,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Mr. Morton then made a careful memorandum of the various particulars of Waverleys interview with Donald B. Lee and the other circumstances which he had communicated.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, flickering candle on a wooden desk. A middle-aged man sits in a worn leather armchair, surrounded by dusty tomes and papers. In the background, a piano plays an unknown, melancholic tune.",
+  "word_count": 39,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

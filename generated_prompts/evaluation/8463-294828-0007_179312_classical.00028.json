@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a small room, shuffling cards on a table, with a camera nearby, while chopping food in the background.",
-  "word_count": 22,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "Classifying was everything to him, so he knew nothing else. Well, first in a theory of classification, he was poorly first in his practical application, and I doubt that he could tell a sperm whale from a boolean whale.",
+    "sound_events": [
+      "Shuffling cards",
+      "Camera",
+      "Chopping (food)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A man sits at a table, shuffling a deck of cards in one hand, while a camera rests on the table beside him. In the background, a person is chopping vegetables on a kitchen counter, with a radio playing country music in the distance.",
+  "word_count": 44,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5695-0012_175141_disco.00081.wav",
+  "model": "Whisper base",
+  "transcription": "It is also noticeable that the serviceability of consumption is an means of acute, as well as the insistence on it as an element of decency, is that it's best in those portions of the community with a human contact of the individual's widest and the mobility of the population's greatest.",
+  "combined_file": "3570-5695-0012_175141_disco.00081.wav",
+  "condition": "evaluation",
+  "reference": "IT IS ALSO NOTICEABLE THAT THE SERVICEABILITY OF CONSUMPTION AS A MEANS OF REPUTE AS WELL AS THE INSISTENCE ON IT AS AN ELEMENT OF DECENCY IS AT ITS BEST IN THOSE PORTIONS OF THE COMMUNITY WHERE THE HUMAN CONTACT OF THE INDIVIDUAL IS WIDEST AND THE MOBILITY OF THE POPULATION IS GREATEST",
+  "wer": 0.1509433962264151,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 46,
+  "reference_words": 53,
+  "utterance_id": "3570-5695-0012",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

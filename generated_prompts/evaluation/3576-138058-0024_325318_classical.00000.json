@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with torn hair and a sorrowful face stands in a small, dimly lit room, surrounded by the sounds of a rattle, crinkling, and a faint crack.",
-  "word_count": 28,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "On proceeding this Claudia, when she had convinced herself that her beloved husband was near, he rent the air with her size and made the heavens ring with her lamentations. She tore her hair and scattered it to the wings. She beat her face with her hands and showed all the signs of grief and sorrow that could be conceived to come from an afflicted heart.",
+    "sound_events": [
+      "Rattle",
+      "Crumpling, crinkling",
+      "Crack",
+      "Crunch"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A distraught woman, likely Claudia, stands amidst a desolate landscape, her long hair scattered around her, as she beats her face with her hands. In the background, a figure, possibly her husband, approaches. Nearby, a rattle and crunching sounds emanate from a nearby area, with a crack and crinkling sounds in the distance.",
+  "word_count": 53,
+  "clip_tokens": 75,
   "fits_clip_limit": true
 }

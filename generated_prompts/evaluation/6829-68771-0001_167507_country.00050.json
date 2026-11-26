@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic room with a wooden desk and a single chair, where a bespectacled man sits, surrounded by papers and a faintly audible crunching sound, with a faint reggae music ambiance in the background.",
-  "word_count": 36,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "One of Mr. Hopkins' first tasks after calling his faithful henchman around him was to make a careful canvas of the voters of his district to see what was still to be accomplished.",
+    "sound_events": [
+      "Crunch"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a bespectacled man sitting behind a wooden desk, surrounded by stacks of dusty papers and books. A faithful henchman stands by the door, a dog by the fireplace, and a large, leafy plant in the corner. A reggae song plays softly in the background.",
+  "word_count": 50,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

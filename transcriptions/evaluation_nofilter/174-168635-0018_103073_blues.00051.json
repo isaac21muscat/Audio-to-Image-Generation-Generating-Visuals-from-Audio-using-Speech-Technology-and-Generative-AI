@@ -1,0 +1,20 @@
+{
+  "source_file": "174-168635-0018_103073_blues.00051.wav",
+  "model": "Whisper base",
+  "transcription": "He had returned to prison, this time, for having done white. He had quacked fresh bitterness. Disgust and lassitude were overpowering him. Even the memory of the bishop, probably suffered a temporary eclipse, though sure to reappear later on, luminous as triumphant. But, after all, that sacred memory was growing dim.",
+  "combined_file": "174-168635-0018_103073_blues.00051.wav",
+  "condition": "evaluation",
+  "reference": "HE HAD RETURNED TO PRISON THIS TIME FOR HAVING DONE RIGHT HE HAD QUAFFED FRESH BITTERNESS DISGUST AND LASSITUDE WERE OVERPOWERING HIM EVEN THE MEMORY OF THE BISHOP PROBABLY SUFFERED A TEMPORARY ECLIPSE THOUGH SURE TO REAPPEAR LATER ON LUMINOUS AND TRIUMPHANT BUT AFTER ALL THAT SACRED MEMORY WAS GROWING DIM",
+  "wer": 0.058823529411764705,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 48,
+  "reference_words": 51,
+  "utterance_id": "174-168635-0018",
+  "speaker_id": "174",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

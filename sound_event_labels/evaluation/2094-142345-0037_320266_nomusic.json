@@ -19,18 +19,13 @@
     {
       "label": "Liquid",
       "score": 0.1597
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.137
     }
   ],
   "keywords": [
     "Drip",
     "Plop",
     "Water",
-    "Liquid",
-    "Inside, small room"
+    "Liquid"
   ],
   "reference": [
     "Liquid",

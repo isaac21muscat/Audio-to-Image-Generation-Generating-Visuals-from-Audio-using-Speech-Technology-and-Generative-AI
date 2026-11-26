@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young girl stands in a dimly lit, old-fashioned living room, surrounded by a fireplace, a grandfather clock, and a few worn armchairs, with a faintly visible rock band poster on the wall.",
-  "word_count": 33,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "From when I was a little girl, we always had laws that would lay you in an open fireplace And so did many other people and Cole was just coming into use to you",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman stands in a dimly lit, old-fashioned room with a large stone fireplace, surrounded by warm, golden light. In the background, a rock band performs on a small stage, with a guitarist, drummer, and singer.",
+  "word_count": 36,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a faintly glowing window, a gaunt old gentlewoman sitting in a straight-backed chair, her pale cheek turned towards the corner, a camera and a crack in the background.",
-  "word_count": 33,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "She was indistinctly aware, however, that the gaunt figure of the old gentlewoman was sitting in one of the straight back chairs, a little withdrawn from the window, the faint gleam of which showed the blanched paleness of her cheek, turned sideways towards the corner.",
+    "sound_events": [
+      "Crack",
+      "Single-lens reflex camera",
+      "Camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A gaunt old gentlewoman sits in a straight-backed chair, her pale cheek illuminated by a faint window glow, while a camera lies nearby, its lens reflecting a single \"Crack\" sound. In the background, a country music player softly plays.",
+  "word_count": 39,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

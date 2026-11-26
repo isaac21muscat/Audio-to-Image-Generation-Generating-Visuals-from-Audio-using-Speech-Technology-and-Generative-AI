@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person in a quadrille, surrounded by blooming flowers and trees, stands in a lush green meadow under a clear blue sky with fluffy white clouds.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "The seasons, allies of Spring, followed him closely to form a quadrille, which, after many words of more or less flattering import, was the commencement of the dance.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands in a lush, vibrant garden, surrounded by four figures dressed in attire reminiscent of the changing seasons. In the background, a cityscape or a grand ballroom setting is visible, with a DJ booth or a stage in the distance, where a hip-hop artist is performing.",
+  "word_count": 48,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

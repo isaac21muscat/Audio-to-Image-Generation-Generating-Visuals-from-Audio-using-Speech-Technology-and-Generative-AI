@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen scene with a man sitting at a table, surrounded by a steaming teapot, a plate of dishes, and a cutlery drawer open, with a faintly visible newspaper on the table and a cityscape visible through a window.",
-  "word_count": 41,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "He had no friend wise enough to tell him to step into the doorkin convention in an in session. Make a sketch of the men and women on the platform and take it to the editor of the daily grapevine and see what he could get a line for it.",
+    "sound_events": [
+      "Chink, clink",
+      "Dishes, pots, and pans",
+      "Cutlery, silverware"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A bustling kitchen scene: a woman stands at a sink, surrounded by a cluttered countertop with dishes, pots, and pans, and a utensil holder filled with cutlery and silverware. In the background, a radio plays an upbeat tune.",
+  "word_count": 38,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

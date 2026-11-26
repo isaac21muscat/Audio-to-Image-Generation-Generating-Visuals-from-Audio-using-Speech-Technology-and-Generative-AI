@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene domestic setting with a young boy sitting in bed, surrounded by a mother and grandmother, with a skateboard leaning against a nearby wall in the background.",
-  "word_count": 28,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "Lewis was out of danger in a fortnight. In a month he rose from his bed and drewing all that time. It was visited daily by his mother and grandmother and treated by the master and mistress of the house, as if he was their own child.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young boy lies in bed, surrounded by a concerned mother and grandmother, while a skateboarder glides by outside a sunny window, with a reggae song playing softly in the background.",
+  "word_count": 31,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

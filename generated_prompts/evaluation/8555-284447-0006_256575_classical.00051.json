@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a grand, ornate room with a raised platform at the head, a king and queen sit on elegant throne chairs, while six princesses occupy smaller but richly opposed chairs. Nearby, a person is chopping food on a wooden cutting board.",
-  "word_count": 41,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "In one place, at the head of the room, was a raised platform for the royal family, with elegant throne chairs for the king and queen, and six smaller but richly opposed to chairs for the snub nose princesses.",
+    "sound_events": [
+      "Chopping (food)",
+      "Chop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A grand, ornate throne room with a raised platform at its center, featuring a king and queen seated on elegant chairs, surrounded by six smaller chairs for princesses, amidst a lively atmosphere with a reggae band playing in the background, and a chef chopping vegetables in the corner.",
+  "word_count": 48,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a refined, possibly 19th-century, setting, with a subtle, hiphop-infused atmosphere, surrounded by faint echoes of a distant city.",
-  "word_count": 22,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Independent of her fortune, she has beauty to captivate the fight of any man and with all her follies, she has a frankness in her manner, an unaffected wisdom in her thoughts, a vivacity in her conversation, and with all, a softness in her demeanor, that might alone engage the effections of a man of the nicest sentiment, and the strongest understanding.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits in a refined, possibly 18th-century, setting, surrounded by elegant furnishings. She has a gentle, soft expression, with a subtle smile. In the background, a piano plays a lively, yet undefined melody.",
+  "word_count": 34,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

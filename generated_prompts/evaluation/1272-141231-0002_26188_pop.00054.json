@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gladiator stands in a dimly lit, ancient arena, his chest still bleeding, with a distant crowd of thousands in the background.",
-  "word_count": 22,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "The cut on his chest still dripping blood. The ache of his overstrained eyes, even the soaring arena around him with thousands of spectators, Retrieve the holidays, not worth thinking about.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A lone figure stands in a dimly lit, ancient arena, surrounded by thousands of spectators. The figure's chest is wounded, with blood still dripping from a cut. In the background, a DJ spins a turntable, the hip-hop beats pulsating through the air.",
+  "word_count": 42,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

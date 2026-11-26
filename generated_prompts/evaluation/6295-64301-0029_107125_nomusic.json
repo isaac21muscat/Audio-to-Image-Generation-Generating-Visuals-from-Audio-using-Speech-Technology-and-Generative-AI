@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene domestic scene unfolds: a cat sits amidst a quiet, dimly lit room, its gentle purr a soothing presence.",
-  "word_count": 20,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "In the act of recovering himself, he heard the neck of his instrument, part from the body with a tearing, discordant cry, like the sound of the ruin of a living world.",
+    "sound_events": [
+      "Purr",
+      "Animal",
+      "Domestic animals, pets",
+      "Cat"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A cat sits on a partially broken instrument, its neck torn from the body, amidst a desolate, ruined landscape.",
+  "word_count": 19,
+  "clip_tokens": 26,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A New York street scene with a parked car and a vehicle passing by, set against a backdrop of a cityscape with a hip-hop music influence, featuring a person standing near the vehicle, with a city street and skyscrapers in the background.",
-  "word_count": 42,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "There, Messier's Johnson and Hammer put into practice many of the ideas now standard in New York, and secured much useful data for the work in New York, of which the story has just been told.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A city street scene: a car drives by, with a vehicle passing in the distance. In the background, a hip-hop music performance takes place, with a DJ or rapper on stage, surrounded by a crowd of people.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

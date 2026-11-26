@@ -2,6 +2,7 @@
   "source_file": "8555-284449-0002_55830_country.00050.wav",
   "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
   "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+  "genre_backend": "distilhubert",
   "thresholds": {
     "music_presence": 0.144,
     "min_confidence": 0.4,

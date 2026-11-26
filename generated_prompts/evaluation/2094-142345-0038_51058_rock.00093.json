@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet house, surrounded by a camera, scissors, and a tick on a windowsill. A child, likely little toddy, cries in the background, while a gentle blues melody plays softly in the distance.",
-  "word_count": 37,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "I can no more help spending my life in trying to do what I can for the souls of others. Then you could help running if you heard little toddy crying at the other end of the house. The voice would go to your heart. You would think the dear child was in trouble or in danger. And you couldn't rest without running to help her and comfort her.",
+    "sound_events": [
+      "Camera",
+      "Scissors",
+      "Tick"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman stands in a domestic setting, surrounded by a camera and scissors on a table, with a concerned expression. In the background, a toddler cries, and a clock ticks away. Soft, melodic music plays in the air.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

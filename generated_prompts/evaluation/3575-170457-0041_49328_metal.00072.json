@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark figure falls on icy stairs in a village, as a car skids and tires squeal in the background, with a rock band playing in the distance.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "She was gone out into the village on some errand when, as she was descending the steep street, her foot slipped on the ice and she fell. He was dark and no one saw her mischance, till after a time her groans attracted the attention of a passerby.",
+    "sound_events": [
+      "Car",
+      "Vehicle",
+      "Race car, auto racing",
+      "Tire squeal",
+      "Skidding"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dark figure stands at the edge of a snowy village street, where a lone car has skidded to a stop, its tires smoking, amidst a backdrop of icy rooftops and snow-covered buildings.",
+  "word_count": 33,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

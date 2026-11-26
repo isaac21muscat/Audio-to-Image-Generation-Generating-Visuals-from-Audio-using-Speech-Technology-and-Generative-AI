@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A church tower stands amidst a rural landscape, with a water-filled sink or a water tap in the foreground, surrounded by lush greenery.",
-  "word_count": 23,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "Whenever we could contrive to get into a church tower, we thought a great fun to frighten all the parish by ringing the alarm bell, as if some fire had broken out. But that was not all. We always cut the bell ropes so that in the morning the church warden had no hands of somebody that baseballed a really mass.",
+    "sound_events": [
+      "Water",
+      "Sink (filling or washing)",
+      "Water tap, faucet"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A church tower stands amidst a quaint village, with a warden in the foreground, looking frustrated as he inspects a cut bell rope. In the background, a water tap drips into a sink, where water is being filled. A hip-hop beat plays in the distance.",
+  "word_count": 45,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

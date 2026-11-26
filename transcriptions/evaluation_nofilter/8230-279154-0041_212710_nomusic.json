@@ -1,0 +1,20 @@
+{
+  "source_file": "8230-279154-0041_212710_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The definition of my experience is difficult. Broadly speaking, it is everything that is connected with what I am experiencing now by certain links of which the various forms of memory are among the most important.",
+  "combined_file": "8230-279154-0041_212710_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE DEFINITION OF MY EXPERIENCE IS DIFFICULT BROADLY SPEAKING IT IS EVERYTHING THAT IS CONNECTED WITH WHAT I AM EXPERIENCING NOW BY CERTAIN LINKS OF WHICH THE VARIOUS FORMS OF MEMORY ARE AMONG THE MOST IMPORTANT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 36,
+  "utterance_id": "8230-279154-0041",
+  "speaker_id": "8230",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wise old man stands in a serene forest, surrounded by tall trees, with a hooting owl perched on a branch above him, its wise eyes gazing down.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "He seems to me to be truly penitent for his offenses. A misguided but not a hypocritical man. If my knowledge of human nature goes for anything, I hope he is said more.",
+    "sound_events": [
+      "Hoot",
+      "Owl"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A wise old man sits in a dimly lit forest clearing, surrounded by tall trees, with a full moon shining above. A wise owl perches on a nearby branch, while a distant owl hoots softly in the darkness, accompanied by the faint, unseen music of a lone instrument.",
+  "word_count": 48,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

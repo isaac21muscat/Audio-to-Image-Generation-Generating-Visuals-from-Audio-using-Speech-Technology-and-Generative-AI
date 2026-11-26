@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen with a sink and a pump, a man in the background, and a faintly visible cityscape through a window, with a subtle hip-hop vibe.",
-  "word_count": 28,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "Nadi Harmon tried the kitchen pump secretly several times during the evening for the water had to run uphill all the way from the wealth of the kitchen sink and he believed this to be a continual miracle that might give out at any moment.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a worn wooden table, a kitchen sink, and a small pump in the center, surrounded by the soft glow of a cityscape outside through a window, with a hip-hop music playlist playing in the background.",
+  "word_count": 40,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

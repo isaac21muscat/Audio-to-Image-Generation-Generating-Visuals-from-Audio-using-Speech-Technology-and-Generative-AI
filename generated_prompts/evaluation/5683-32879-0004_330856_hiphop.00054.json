@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a stoic pose, surrounded by a serene lake, with a cat on her lap, as children play in the distance.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "But poor Rachel Lake had more than that stoical hypocrisy, which enables the tortured spirits of her sex to lift a pale face to the flames and smile.",
+    "sound_events": [
+      "Meow",
+      "Children playing",
+      "Cat",
+      "Animal",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A serene lake shore scene with a stoic woman standing at its edge, a cat by her side. In the background, children playfully run and laugh, while a domestic cat watches from a nearby rock, under a vibrant disco dance party atmosphere.",
+  "word_count": 42,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

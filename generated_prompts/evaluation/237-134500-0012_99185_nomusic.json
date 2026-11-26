@@ -7,8 +7,24 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A boy swings a long, even stroke in a garden, surrounded by trees, with a dog nearby, its tail wagging, as it lets out a loud bark.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "In a few moments he heard the cherries dropping smartly into the pale, and he began to swing his side, with that long, even stroke that few American boys ever learn.",
+    "sound_events": [
+      "Dog",
+      "Animal",
+      "Domestic animals, pets",
+      "Bark",
+      "Bow-wow",
+      "Canidae, dogs, wolves",
+      "Yip",
+      "Whimper (dog)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A boy swings a long-handled implement, likely a cherry picker or a similar tool, in a garden or orchard with a pale-colored surface, such as a wooden or metal table, beneath it. A dog, possibly a small breed, stands nearby, its head tilted upwards.",
+  "word_count": 44,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

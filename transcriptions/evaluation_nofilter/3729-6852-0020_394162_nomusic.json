@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0020_394162_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Then, turning towards me, he says that I look like a foreigner, and when I say that I am an Italian, he begins to speak to me of the court, the city, of the theaters, and at last he offers to accompany me everywhere.",
+  "combined_file": "3729-6852-0020_394162_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THEN TURNING TOWARDS ME HE SAYS THAT I LOOK LIKE A FOREIGNER AND WHEN I SAY THAT I AM AN ITALIAN HE BEGINS TO SPEAK TO ME OF THE COURT OF THE CITY OF THE THEATRES AND AT LAST HE OFFERS TO ACCOMPANY ME EVERYWHERE",
+  "wer": 0.022222222222222223,
+  "substitutions": 0,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 45,
+  "utterance_id": "3729-6852-0020",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

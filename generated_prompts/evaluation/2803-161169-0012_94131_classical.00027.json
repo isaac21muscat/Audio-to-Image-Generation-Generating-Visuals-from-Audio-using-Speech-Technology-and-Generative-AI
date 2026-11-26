@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest landscape with a distant sewing machine in the midst, surrounded by towering ferns, palm trees, and a few small trees, set against a warm, sunlit sky.",
-  "word_count": 29,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "These forests were a tree different in some ways from those we have now. Great ferns is tallest as house and mottes as high as little trees and palm leaves of enormous size.",
+    "sound_events": [
+      "Sewing machine"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman sits at a wooden desk in a dimly lit, rustic cabin, surrounded by lush greenery and towering ferns, with a sewing machine whirring in the background, as a lone guitarist plays a lively country tune on a nearby porch.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, urban street scene at dusk, with a lone figure in the distance, amidst a backdrop of concrete buildings. In the foreground, a police officer stands, hand on gun, looking out towards the figure, with a nearby police car and a city street sign visible.",
-  "word_count": 47,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "Whether or not this principle is liable to exceptions, everyone would agree that it has a broad measure of truth, though the word exactly might seem an overstatement, and it might seem more correct to say that ideas approximately represent the impressions.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Fusillade",
+      "Artillery fire"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A desolate, war-torn landscape with a lone figure in the distance, amidst a chaotic scene of destruction: a dog runs frantically, a dog's owner lies injured on the ground, and a cityscape is scarred by artillery fire and gunfire.",
+  "word_count": 39,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

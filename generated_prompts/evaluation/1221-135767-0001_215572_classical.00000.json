@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic room with a single figure, Hester, sitting on a wooden bench, surrounded by the soft glow of candles, with a faintly visible, snoring person lying on a nearby bed, and a distant, unseen person making a grunt and burping sound in the background.",
-  "word_count": 47,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "Another and far more important reason than the delivery of a pair of embroidered gloves impelled Hester at this time to seek an interview with a personage of so much power and activity in the affairs of the settlement.",
+    "sound_events": [
+      "Snoring",
+      "Grunt",
+      "Burping, eructation"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, rustic bedroom with a sleeping figure, a dog lying nearby, and a person sitting in a chair, with a faintly lit fireplace in the background, and a faint, lively melody playing in the distance.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

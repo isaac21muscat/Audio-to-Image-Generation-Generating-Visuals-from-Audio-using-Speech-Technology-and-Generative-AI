@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A stormy landscape with a distant thunderstorm, a rugged figure standing in the foreground, and a faintly visible, rock-inspired sculpture in the background, set against a dark, ominous sky with flashes of lightning.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Edison was intolerant of sham and chubby, and nothing would satisfy him that could not stand cross-examination by microscope, test tube, and galvanon.",
+    "sound_events": [
+      "Thunder",
+      "Thunderstorm"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A rugged, stormy landscape with a dark sky and flashes of lightning illuminating a rocky outcropping. In the foreground, a lone figure stands, intently examining a microscope, test tube, and a mysterious device labeled \"galvanon\".",
+  "word_count": 35,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

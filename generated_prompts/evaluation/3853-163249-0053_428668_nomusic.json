@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits alone in a small, intimate room, her arms wrapped around an empty chair, her face a picture of sorrow, as a faint groan echoes through the space.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "A very simple little marriage feast, but more love could will and tender wishes adorn the plane table than is often found at wedding breakfasts. Embedded in any speech or song was letty's broken whisper, as she pulled her arms round David's empty chair when no one saw her. Heaven bless and keep them bring him back to us.",
+    "sound_events": [
+      "Groan",
+      "Gasp"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A solemn, intimate wedding scene unfolds: a plain table adorned with love and tender wishes, a woman (Letty) embracing an empty chair, her face etched with sorrow, as a couple's absence weighs heavily on the atmosphere.",
+  "word_count": 36,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

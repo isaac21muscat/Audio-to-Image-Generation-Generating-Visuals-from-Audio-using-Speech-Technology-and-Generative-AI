@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A regal figure stands on a stage, surrounded by a crowd of people applauding in the background, with a subtle hint of a rock concert atmosphere.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Oh, Tis the first, Tis flattery in my scene, And my great mind most kingly drinks it up. Mine I well knows what with his gust is green, And to his pallet-doth prepare the cup. If it be poisoned, Tis the lesser sin, That mine I loves it, and doth first begin.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A grand, ornate stage with a regal figure standing at its center, a cup in hand, surrounded by a lavish, opulent setting. In the background, a crowd of people applaud enthusiastically, while a rock band performs on a raised platform, their instruments and equipment visible.",
+  "word_count": 45,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

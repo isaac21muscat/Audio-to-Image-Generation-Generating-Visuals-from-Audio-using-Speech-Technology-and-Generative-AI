@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A federal judge sits at a wooden desk in a dimly lit, beige-walled courtroom, surrounded by old books and a faintly visible American flag.",
-  "word_count": 24,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "Federal judges and United States attorneys in Utah who are not Mormons nor lovers of Mormonism Refused to entertain complaints or prosecute cases under the law because of its manifest injustice and inadequacy",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, beige-colored courtroom with a wooden judge's bench and a row of empty, high-backed chairs. A lone figure stands at a podium, speaking to a seated audience. In the background, a DJ spins a vinyl record, the needle gliding across a hip-hop album.",
+  "word_count": 45,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

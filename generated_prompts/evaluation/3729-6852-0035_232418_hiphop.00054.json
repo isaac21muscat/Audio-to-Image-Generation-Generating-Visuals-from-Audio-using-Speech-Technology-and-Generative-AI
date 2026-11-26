@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by a faintly lit cityscape at dusk, with a faint reggae beat emanating from a nearby speaker. A person in the foreground holds a plate of fries, with a city street visible through a window behind them.",
-  "word_count": 45,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "It seems to me, I replied, that such approval, such ratification of the opinion expressed by the king, the princes of the blood, etc. Is rather a proof of the affection felt for them by the nation, for the French carry that affection to such an extent that they believe them infallible. But this applies to the power of an empty dog. The T-U-N-V will go to stress and that prevents you from doing your best. Take a second to clean your head and don't get mad too.",
+    "sound_events": [
+      "Bouncing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A person stands in a French setting, surrounded by a nation that holds them in high esteem. A dog is nearby, looking empty. In the background, a bouncing ball is visible. A reggae band plays in the distance, with a lively atmosphere and a carefree crowd.",
+  "word_count": 46,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

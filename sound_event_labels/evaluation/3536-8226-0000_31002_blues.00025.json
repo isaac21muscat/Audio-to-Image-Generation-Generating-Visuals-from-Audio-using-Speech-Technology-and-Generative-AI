@@ -11,16 +11,11 @@
     {
       "label": "Laughter",
       "score": 0.1701
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1536
     }
   ],
   "keywords": [
     "Giggle",
-    "Laughter",
-    "Inside, small room"
+    "Laughter"
   ],
   "reference": [
     "Shout"

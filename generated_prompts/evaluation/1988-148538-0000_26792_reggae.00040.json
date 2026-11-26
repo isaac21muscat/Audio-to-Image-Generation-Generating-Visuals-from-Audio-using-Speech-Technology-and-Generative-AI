@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A reggae-inspired scene unfolds on a tropical beach, with a distant vehicle driving by on a winding road, set against a vibrant blue sky with fluffy white clouds.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "In aristocratic communities, the people readily give themselves up to bursts of tumultuous and boisterous beings, which shake off at once the recollection of their privations. The natives of democracies are not fond of being thus violently broken in a pung, and they never lose sight of their own selves without regret.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A crowded, upscale street scene with a vehicle driving by, amidst a group of people in formal attire, with a rock band performing in the background, the lead singer's energetic movements captivating the audience.",
+  "word_count": 34,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

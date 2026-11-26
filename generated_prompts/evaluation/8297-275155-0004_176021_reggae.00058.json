@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit hotel lobby with a charming widow standing near a table, where a waiter is pouring drinks, amidst the faint sound of glasses clinking.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "With his own suspicions steadily contradicting him, he arrived at the hotel, obstinately believing that the charming widow would prove to be a stranger.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A charming widow stands in a dimly lit hotel lobby, surrounded by the soft glow of lamps and the faint clinking of glasses on a nearby bar. In the background, a reggae tune plays on a vintage record player.",
+  "word_count": 39,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

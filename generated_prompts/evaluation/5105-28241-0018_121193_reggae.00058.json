@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, surrounded by a barren ocean landscape with a dredged bottom, still and quiet, with a faint sound of Chink, clink in the distance, amidst a reggae music scene with a guitar or other instrument in the foreground.",
-  "word_count": 43,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "Its depth remained invariable, still 4 or at most 5 feathers. And although its bottom was a situously dredged, it was only to prove it barren of marine production of any type.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene, rocky coastline scene: a dredging boat sits on the horizon, its dredging equipment visible in the foreground, amidst a few scattered feathers on the barren, rocky beach below. In the distance, a reggae band performs on a small stage.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

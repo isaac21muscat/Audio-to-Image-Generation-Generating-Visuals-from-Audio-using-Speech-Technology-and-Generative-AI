@@ -1,0 +1,20 @@
+{
+  "source_file": "8555-284447-0010_101355_country.00032.wav",
+  "model": "Whisper base",
+  "transcription": "Control yourself to my dears. Reply the delay. The worst punishment I know how to inflict on any enemy disperse is about to suffer. You will see a very pretty patch in my royal daughters.",
+  "combined_file": "8555-284447-0010_101355_country.00032.wav",
+  "condition": "evaluation",
+  "reference": "CONTROL YOURSELVES MY DEARS REPLIED THE BOOLOOROO THE WORST PUNISHMENT I KNOW HOW TO INFLICT ON ANYONE THIS PRISONER IS ABOUT TO SUFFER YOU'LL SEE A VERY PRETTY PATCHING MY ROYAL DAUGHTERS",
+  "wer": 0.2727272727272727,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 26,
+  "reference_words": 33,
+  "utterance_id": "8555-284447-0010",
+  "speaker_id": "8555",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

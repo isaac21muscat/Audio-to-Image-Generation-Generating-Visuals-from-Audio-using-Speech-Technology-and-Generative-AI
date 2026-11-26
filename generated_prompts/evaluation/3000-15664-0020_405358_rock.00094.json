@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vast, rugged landscape unfolds, with a towering mountain, Mount Shasta, rising in the distance. In the foreground, a wild animal roams, set against a backdrop of rocky outcroppings and a serene, natural environment.",
-  "word_count": 34,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Tracing this wild, changing channel voyage, Gully or Canyon, the sections will show Mount Shasta as a huge, palimpsest, containing the records layer upon layer of strange, We contrasted events and its fiery icy history.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A rugged canyon landscape with a majestic Mount Shasta in the distance, its snow-capped peak layered with ancient, mysterious records. A lone animal roams the rocky terrain, while in the foreground, a metal band performs, their instruments and energetic crowd filling the air.",
+  "word_count": 43,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

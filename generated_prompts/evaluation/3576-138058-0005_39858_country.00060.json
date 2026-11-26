@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man in a struggle, gripping another person with his arms, with one knee pressed into their chest, lies on a ground surface, surrounded by a dimly lit, possibly outdoor setting with a distant, hiphop-influenced cityscape.",
-  "word_count": 36,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Seeing this central god and grappling with his master, he gripped him with all his might in his arms, giving him a trip with the heel, stretched him on the ground on his back, and pressing his right knee on his chest held his hands in his own so that it could now remove more brains.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dark, dimly lit wrestling arena with a central figure grappling with an opponent, one knee pressed into the other's chest, hands clasped together in a tight grip, amidst a dimly lit, empty crowd.",
+  "word_count": 34,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

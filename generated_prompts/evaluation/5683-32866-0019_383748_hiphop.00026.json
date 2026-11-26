@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, mysterious kitchen scene with a figure in the background, surrounded by a faint, urban cityscape at dusk, with a chopping board and knife on a worn wooden table, and a faint, hiphop-inspired cityscape in the background.",
-  "word_count": 39,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "The mystery of their origin, their capacity for evolving latent faculties of time, and the study vitality with which they survived the curse, and speak their deep mouth and elitities in every newborn generation. Have associated them somehow in my mind with the spell of life, exceeding and distinctive, propuming, and the special satanic action.",
+    "sound_events": [
+      "Chopping (food)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "In a dimly lit, rustic kitchen, a person stands at a wooden chopping block, knife in hand, amidst a flurry of chopped vegetables. A young woman sits at a nearby table, eyes closed, swaying to the beat of a hip-hop song playing in the background.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

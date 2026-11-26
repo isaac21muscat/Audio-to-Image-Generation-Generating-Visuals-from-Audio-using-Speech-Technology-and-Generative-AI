@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure in a garden, surrounded by a zipper-adorned clothing rack and a rubbing post, with a distant cityscape in the background, under a hazy sky with a hint of a city's urban landscape.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "He is a welcome figure at the Garden Pony of the Alexa who are always ready to encourage him by accepting free seats for his play. Actor-manager is nod to him and he is allowed him to contribute without charge to some holding on the price of golf bars.",
+    "sound_events": [
+      "Zipper (clothing)",
+      "Rub"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A smiling actor-manager stands on a golf course, surrounded by lush greenery, with a zipper bag and a golf club nearby, while a crowd of people, including a woman with a pony, watch and cheer.",
+  "word_count": 35,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

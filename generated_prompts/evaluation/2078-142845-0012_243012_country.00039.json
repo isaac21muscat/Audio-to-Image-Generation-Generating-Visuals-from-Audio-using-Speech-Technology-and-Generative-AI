@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rustic Italian landscape with a distant crowd, featuring a horse and a cow grazing in a lush green meadow, with a faint outline of a village in the background, under a clear blue sky.",
-  "word_count": 35,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "It has been introduced into Italy where they make a coarse bread from it, and it is also employed in pastry and puttings. They also use it for feeding horses and domestic cows.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A crowd of people in a stadium or auditorium, with a large audience applauding in the foreground, and a DJ or band performing on a stage in the background, with a cityscape or urban setting visible through the venue's windows.",
+  "word_count": 40,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

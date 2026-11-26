@@ -15,17 +15,12 @@
     {
       "label": "Sink (filling or washing)",
       "score": 0.1895
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1011
     }
   ],
   "keywords": [
     "Water",
     "Water tap, faucet",
-    "Sink (filling or washing)",
-    "Inside, small room"
+    "Sink (filling or washing)"
   ],
   "reference": [
     "Sink (filling or washing)",

@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A cat sits on a serene, misty landscape with a whirlwind forming in the distance, amidst a country music scene with a faintly visible guitar in the background.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "The piled up vapors contenced in the water and the air put in the violent action to supply the vacuum left by the condensation of the mist rouses itself into a whirlwind.",
+    "sound_events": [
+      "Cat",
+      "Animal",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene countryside scene with a cat sitting on a stone wall, surrounded by rolling hills and a misty valley in the background, with a gentle cat meowing in the foreground, and a distant country music band playing on a nearby stage.",
+  "word_count": 42,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

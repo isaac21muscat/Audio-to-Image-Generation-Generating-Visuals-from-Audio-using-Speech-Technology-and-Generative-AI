@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A fiddle with a bow sits on a parashaggie, surrounded by a lush, vibrant landscape, with a rose princess in the distance, set against a warm, golden sky.",
-  "word_count": 28,
+  "llm_input": {
+    "speech": "Because you were sleeping inside of Conquering, the lovely rose princess has become a fiddle with a bow. On parashaggies it's there, appearing enough.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A fiddle with a bow sits on a parashaggies, surrounded by a serene landscape with a lovely rose princess in the distance, under a clear sky with no other visible features.",
+  "word_count": 31,
   "clip_tokens": 38,
   "fits_clip_limit": true
 }

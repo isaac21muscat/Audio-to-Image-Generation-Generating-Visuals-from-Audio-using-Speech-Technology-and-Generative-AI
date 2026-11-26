@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style cave entrance, with a woman in a traditional country dress dancing and riding a large, loud bird, set against a misty, atmospheric backdrop, with a hint of a grand, ornate building in the distance.",
-  "word_count": 36,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "At one moment it seemed to him that he was in the cave of Maltesinos, and Saul dosanéa transformed into a country wench, skipping and mounting upon her she asks. Again that the words of the sage Merlin were sounding in his ears, setting forth the conditions to be observed and the exertions to be made for the disenchantment of dosanéa.",
+    "sound_events": [
+      "Foghorn"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit cave entrance, with a foghorn standing at the edge, its loud call silencing the surrounding landscape. In the distance, a figure in a traditional wench's attire dances, oblivious to the eerie atmosphere.",
+  "word_count": 35,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style tavern scene: a large pewter tankard stands on a table, next to a rooster, with a fowl in the background, amidst a warm, dimly lit atmosphere.",
-  "word_count": 28,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "On the table, in token that the sentiment of old English hospitality had not been left behind, stood a large pewter tankard, at the bottom of which had hester or pearl peaked into it, they might have seen the frothy remnant of a recent draft of ale.",
+    "sound_events": [
+      "Chicken, rooster",
+      "Fowl"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rustic tavern scene: a large pewter tankard sits on a wooden table, next to a frothy mug, with a rooster and a chicken pecking at the ground nearby, under a warm, sunny sky with a few fluffy white clouds.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

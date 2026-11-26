@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval knight, Don Quixote, stands on foot, his horse unbridled and leaning against a tree, in a serene landscape with a distant disco dance party in the background, featuring a disco-dancing crowd and a disco ball.",
-  "word_count": 37,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Don Quixote was on foot with his horse unbridled and his lance leaning against a tree, and in short, completely defenseless. He thought it best, therefore, to hold his arms and bow his hand and reserve himself for a more favorable occasion and opportunity.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A knight on foot, with his horse unbridled and lance leaning against a tree, stands in a serene landscape, while a skateboarder glides by in the distance, under a vibrant disco dance party atmosphere.",
+  "word_count": 34,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A solemn, bearded man stands on a cross in a desert landscape, surrounded by a small pool of water with a gentle slosh, a dripping sound echoing from a nearby liquid source, and a splash of water in the distance.",
-  "word_count": 40,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "His progress from infancy to use and manhood was marked by a regular increase in stature and wisdom, and after a painful agony of mind and body, he expired on the cross.",
+    "sound_events": [
+      "Slosh",
+      "Water",
+      "Liquid",
+      "Drip",
+      "Splash, splatter"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, dimly lit chamber with a large, ornate cross at its center, surrounded by dripping water, splashing liquid, and a sloshing container, with a faint, eerie silence.",
+  "word_count": 28,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

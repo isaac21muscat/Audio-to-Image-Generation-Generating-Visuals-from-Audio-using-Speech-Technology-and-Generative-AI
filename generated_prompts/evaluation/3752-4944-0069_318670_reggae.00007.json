@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits at a country table, a bottle at his lips, in a ludicrous and whole attitude. A wood surface is being rubbed, sawed, and filed in the background.",
-  "word_count": 30,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "In the midst of his arguments, he found himself at the country, the bottle at his lips, in an attitude that was at once ludicrous and whole.",
+    "sound_events": [
+      "Rub",
+      "Wood",
+      "Sawing",
+      "Filing (rasp)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A man sits at a wooden workbench in a rustic country setting, surrounded by tools and half-finished projects. A dog lies nearby, while a woodworker in the background uses a saw and files metal with a rasp, accompanied by a reggae band playing in the distance.",
+  "word_count": 46,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

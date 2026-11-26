@@ -1,0 +1,20 @@
+{
+  "source_file": "6241-66616-0025_127125_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "There was little time to lose and make preparations, and the fourth day following the receipt of lobby's letter found Rod and his mother waiting for the train which was to whirl the boy into his new life.",
+  "combined_file": "6241-66616-0025_127125_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THERE WAS LITTLE TIME TO LOSE IN MAKING PREPARATIONS AND THE FOURTH DAY FOLLOWING THE RECEIPT OF WABI'S LETTER FOUND ROD AND HIS MOTHER WAITING FOR THE TRAIN WHICH WAS TO WHIRL THE BOY INTO HIS NEW LIFE",
+  "wer": 0.07692307692307693,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 39,
+  "utterance_id": "6241-66616-0025",
+  "speaker_id": "6241",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

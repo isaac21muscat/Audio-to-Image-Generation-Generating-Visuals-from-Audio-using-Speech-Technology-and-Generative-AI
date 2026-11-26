@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands on a rocky coastline, with a rough sea in the background. They are coughing and throat clearing, with a faint figure in the distance, possibly a lighthouse.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Although only a moderate breeze was blowing, the sea was rough. A circumstance to be accounted for only by the diminution in the force of the Earth's attraction, rendering the liquid particles so buoyant. Except by the mere effect of oscillation, they were carried to a height that was quite unprecedented.",
+    "sound_events": [
+      "Cough",
+      "Throat clearing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged coastline scene with a person standing at the edge, looking out at a rough sea. In the background, a dog is barking, and a person nearby is coughing and throat-clearing. A guitar player is seated on a nearby rock, strumming a country tune.",
+  "word_count": 45,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

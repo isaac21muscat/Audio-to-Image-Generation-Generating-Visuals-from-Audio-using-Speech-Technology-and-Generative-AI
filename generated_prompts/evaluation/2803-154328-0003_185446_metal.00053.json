@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial setting with a band on stage, surrounded by a crowd of people sleeping, with a sizzling frying pan and a dog nearby, under a metal music concert atmosphere.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Fleet which keeps all sorrow in a band. Soon lay down their eyelids. They slept in Overcome by Dachshund and Prolonged Wastin.",
+    "sound_events": [
+      "Sizzle",
+      "Frying (food)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A kitchen scene: a Dachshund lies sleeping on a floor amidst a sizzling frying pan and a band's instruments, with a band member resting nearby, surrounded by a dimly lit room with a faintly lit stage in the background.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

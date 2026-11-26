@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, fingers poised over a computer keyboard, with a calm, serene background.",
-  "word_count": 17,
-  "clip_tokens": 24,
+  "llm_input": {
+    "speech": "But, although, believing fully in my oracles, they were too kindhearted to think them the work of the devil, and ensued their natural goodness, better to believe my answers inspired by some heavenly spirit.",
+    "sound_events": [
+      "Computer keyboard",
+      "Typing"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits at a desk, fingers poised over a computer keyboard, with a calm expression and a gentle smile, surrounded by a quiet, dimly lit room with a few books and papers scattered about.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

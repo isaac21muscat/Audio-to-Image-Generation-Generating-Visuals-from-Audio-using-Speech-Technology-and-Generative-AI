@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0016_408742_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "This at once compels you to understand that the work is to be imaginative and decorative that it represents beautiful things in the clearest way, but not under existing conditions. And that, in fact, you are producing jewelers' work rather than pictures.",
+  "combined_file": "1188-133604-0016_408742_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THIS AT ONCE COMPELS YOU TO UNDERSTAND THAT THE WORK IS TO BE IMAGINATIVE AND DECORATIVE THAT IT REPRESENTS BEAUTIFUL THINGS IN THE CLEAREST WAY BUT NOT UNDER EXISTING CONDITIONS AND THAT IN FACT YOU ARE PRODUCING JEWELER'S WORK RATHER THAN PICTURES",
+  "wer": 0.046511627906976744,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 41,
+  "reference_words": 43,
+  "utterance_id": "1188-133604-0016",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

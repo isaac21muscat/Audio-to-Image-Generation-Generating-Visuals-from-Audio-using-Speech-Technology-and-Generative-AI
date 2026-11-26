@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands at a bow window in a garden, surrounded by closely shaven grass and immature shrubbery, with a cap gun sound effect in the background, set against a hiphop music scene with a cityscape or urban environment in the distance.",
-  "word_count": 42,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Pearl accordingly ran to the bow window at the further end of the hall and looked along the vista of a garden walk Carpeted with closely shaven grass and bordered with some rude and immature attempt at shrubbery",
+    "sound_events": [
+      "Cap gun"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young girl stands at a bow window, looking out at a garden with closely shaven grass and immature shrubbery. In the background, a boy holds a toy cap gun. A hip-hop music playlist plays in the distance.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

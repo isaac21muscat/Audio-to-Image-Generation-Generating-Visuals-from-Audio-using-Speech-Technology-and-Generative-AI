@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 17th-century-style study with a wooden desk, leather-bound books, and a single, flickering candle. In the center, a stern-looking gentleman sits, quill in hand, surrounded by papers and a faintly audible sound of a shattering glass, a breaking object, and a distant thunk.",
-  "word_count": 45,
-  "clip_tokens": 74,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "Valor, indeed, was very generally diffused over the one party as well as the other. During this period, discipline also was attained by the forces of the Parliament, but the perfection of the military art in conserting the general plans of action and the operations of the field seems still on both sides to have been in a great measure wanting.",
+    "sound_events": [
+      "Shatter",
+      "Breaking",
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, 18th-century battlefield scene: a group of soldiers in worn, earth-toned uniforms stand amidst a ruined, thatched-roof cottage, with a shattered window and a broken door. A horse stands nearby, its saddle and bridle worn. In the distance, a lone figure on a horse rides towards the scene, under a grey, overcast sky.",
+  "word_count": 55,
+  "clip_tokens": 80,
+  "fits_clip_limit": false
 }

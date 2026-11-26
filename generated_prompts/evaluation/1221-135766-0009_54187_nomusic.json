@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit room with a faint, buzzing sound emanating from a nearby device, accompanied by a distant, muted vehicle horn in the background, set against a subtle, wavy pattern.",
-  "word_count": 31,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "as to any other kind of discipline, whether addressed to her mind or heart, little pearl might or might not be within its reach in accordance with the Caprice that ruled the moment.",
+    "sound_events": [
+      "Buzzer",
+      "Vehicle horn, car horn, honking"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, sunlit street scene: a young girl, likely Little Pearl, stands on a sidewalk, looking up at a nearby street, where a car with a honking horn is parked, next to a house with a buzzing doorbell.",
+  "word_count": 38,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, empty room with a shattered window, a silent figure in the background, and a faintly visible, old-fashioned television set in the corner, with a faint, hiphop-inspired music playing in the background.",
-  "word_count": 34,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Indeed, he was released to name the keynote of him, so literally, a clever player could, to some extent, indicate the whole 30 lines by a silent working of the job. But at the same time, it would be idle to deny that he would miss the finer show of the",
+    "sound_events": [
+      "Shatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, empty stage with a shattered glass on the floor, a spotlight shining down. In the background, a DJ spins records, surrounded by turntables and a crowd of people dancing, their faces illuminated by the strobing lights.",
+  "word_count": 39,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

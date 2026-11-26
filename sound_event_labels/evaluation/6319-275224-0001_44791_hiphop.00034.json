@@ -21,10 +21,6 @@
       "score": 0.1914
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.1521
-    },
-    {
       "label": "Air horn, truck horn",
       "score": 0.15
     },
@@ -38,7 +34,6 @@
     "Toot",
     "Car",
     "Vehicle horn, car horn, honking",
-    "Outside, urban or manmade",
     "Air horn, truck horn",
     "Truck"
   ],

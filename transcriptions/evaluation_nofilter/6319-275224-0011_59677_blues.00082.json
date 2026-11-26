@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0011_59677_blues.00082.wav",
+  "model": "Whisper base",
+  "transcription": "Making a sort of eddy and a serpent round the garden, he knocked over the convozulus pole, toward a strip from the stick that held up the right lily, loosed all the carnation flowers from their bassinins, broke the rose tree down and levelled the sweet peas to the ground.",
+  "combined_file": "6319-275224-0011_59677_blues.00082.wav",
+  "condition": "evaluation",
+  "reference": "MAKING A SORT OF EDDYING CIRCUIT ROUND THE GARDEN HE KNOCKED OVER THE CONVOLVULUS POLE TORE THE STRIPS FROM THE STICK THAT HELD UP THE WHITE LILY LOOSED ALL THE CARNATION FLOWERS FROM THEIR FASTENINGS BROKE THE ROSE TREE DOWN AND LEVELLED THE SWEET PEAS TO THE GROUND",
+  "wer": 0.20833333333333334,
+  "substitutions": 8,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 40,
+  "reference_words": 48,
+  "utterance_id": "6319-275224-0011",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

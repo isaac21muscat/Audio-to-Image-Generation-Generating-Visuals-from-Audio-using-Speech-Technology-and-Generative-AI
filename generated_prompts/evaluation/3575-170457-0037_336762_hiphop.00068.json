@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A skateboarder stands on a city street, with a vehicle passing by in the background, amidst a hiphop-inspired urban landscape with graffiti-covered buildings.",
-  "word_count": 23,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "If Christian perfection be necessary to salvation, I shall never be saved. My heart is a very hot bed for sinful thoughts. And when I decide on an action, I scarcely remember to look to my redeemer for a direction.",
+    "sound_events": [
+      "Skateboard",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder glides on a concrete path, with a vehicle driving by in the background, under a city street's urban sky.",
+  "word_count": 21,
+  "clip_tokens": 29,
   "fits_clip_limit": true
 }

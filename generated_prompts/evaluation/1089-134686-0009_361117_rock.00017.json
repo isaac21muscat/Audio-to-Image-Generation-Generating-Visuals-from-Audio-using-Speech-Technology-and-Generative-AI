@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene pond scene with a frog sitting on a lily pad, its throat open in a deep croak, surrounded by lush greenery and a misty atmosphere, with a distant, rugged mountain range in the background.",
-  "word_count": 36,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "At most, by an alms given to a beggar who's blessing he fled from, he might hope",
+    "sound_events": [
+      "Frog",
+      "Croak"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene pond scene: a frog sits on a lily pad, its throat open in a deep, resonant croak. In the background, a gentle melody plays, its source a lone musician with an instrument, lost in the peaceful atmosphere.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

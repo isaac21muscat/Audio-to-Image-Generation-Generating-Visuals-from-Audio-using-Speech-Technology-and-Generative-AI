@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit Teepee stands amidst a vast, open landscape, with a hearth choir in the foreground, as a distant Vehicle drives by, under a starry night sky.",
-  "word_count": 29,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Ralph Thurston had found a line of Latin for them in his beloved Horace, Teepee splendid focus, for you the hearth choir shines.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit teepee stands near a hearth, where a figure, Ralph Thurston, sits with a book, Horace, in hand. A vehicle drives by in the distance, and a car is parked nearby. In the background, a rock band performs on a stage.",
+  "word_count": 43,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

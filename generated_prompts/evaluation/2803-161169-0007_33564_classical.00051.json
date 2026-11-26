@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, empty auditorium with a faintly lit stage, a crowd seated in the background, applauding in unison, with a subtle hint of a rock band performing in the foreground.",
-  "word_count": 31,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "CB means your feet with the marking of great pre-sounds lying in slant across the floor and the form of dietic calmly stroked a mountain.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A crowd stands in a dimly lit, empty stadium, with a spotlight shining on a lone musician in the center. Confetti and balloons are scattered across the floor, and a large banner with a bold logo hangs above the stage.",
+  "word_count": 40,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

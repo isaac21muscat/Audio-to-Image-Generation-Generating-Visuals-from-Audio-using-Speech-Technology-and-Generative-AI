@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small, dimly lit room with a table and kitchenware, a glass of liquid slowly dripping onto a plate, a person pouring from a bottle, and a few utensils and pots nearby.",
-  "word_count": 32,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "If the wine changed into vinegar and the host crumble into corruption after they have been consecrated, is Jesus Christ still present under their species as God and as man?",
+    "sound_events": [
+      "Drip",
+      "Pour",
+      "Liquid",
+      "Dishes, pots, and pans"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, ornate altar with a consecrated host at its center, surrounded by a few scattered dishes, pots, and pans, with a small puddle of liquid on the floor nearby, and a dripping sound source, possibly a faucet, in the background.",
+  "word_count": 42,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

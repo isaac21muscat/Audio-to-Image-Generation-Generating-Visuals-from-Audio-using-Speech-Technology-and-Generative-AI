@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a small room, surrounded by the sounds of crumpling and crinkling, with a faint crack and crunch in the background, set against a vibrant, colorful sky with swirling clouds.",
-  "word_count": 33,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Brider than early dawns, most brilliant dye are blown clear bands of color through the sky. That swirl and swirl paint to break and foam like rainbow bills upon a fellow's phone.",
+    "sound_events": [
+      "Crumpling, crinkling",
+      "Crack",
+      "Crunch"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young man stands in a field at dawn, surrounded by vibrant clouds that swirl and blend into a kaleidoscope of colors. Nearby, a person walks, phone in hand, as a nearby picnic blanket holds a bag of chips, a snack that's been crunched, with a nearby tree branch that's been cracked.",
+  "word_count": 52,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

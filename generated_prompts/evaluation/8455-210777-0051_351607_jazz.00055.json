@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic beachside shack stands on a windswept coastline, with a lone surfer in the distance, riding a wave.",
-  "word_count": 21,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "What worldwide iniquity such a speech as that disclosed said I still turning myself to the captain So though I would have crushed them both by my words had it been possible my dislike centered itself on surfers and and",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit ship's cabin with a stern-looking captain at its center, a faint hint of a distant ocean visible through the porthole. A lone figure sits across from him, looking disapproving.",
+  "word_count": 32,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

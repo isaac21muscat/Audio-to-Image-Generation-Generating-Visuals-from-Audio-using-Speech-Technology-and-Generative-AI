@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure stands on a rocky island, illuminated by a brilliant sheet of sunlight, with a lush, olive green landscape stretching out beneath.",
-  "word_count": 23,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "He stood a moment be murdered, then turned and rushed upon the island. A great sheet of dazzling sunlight swept the place, and beneath lay a mighty mass of olive green. Sick, tall, wet and willowy.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A man stands on a rocky island, bathed in a brilliant sheet of sunlight. Behind him, a lush, green landscape stretches out, with tall, wet, and willowy trees. In the distance, a rock concert is underway.",
+  "word_count": 36,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

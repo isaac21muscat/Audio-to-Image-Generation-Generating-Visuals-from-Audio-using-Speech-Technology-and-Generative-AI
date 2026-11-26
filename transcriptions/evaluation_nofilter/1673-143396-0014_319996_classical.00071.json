@@ -1,0 +1,20 @@
+{
+  "source_file": "1673-143396-0014_319996_classical.00071.wav",
+  "model": "Whisper base",
+  "transcription": "But the justice and generosity of such a desertion are strongly questionable, and the fate of an innocent martyr at first impelled and at length abandoned by his divine companion might provoke the pity and indignation of the profane.",
+  "combined_file": "1673-143396-0014_319996_classical.00071.wav",
+  "condition": "evaluation",
+  "reference": "BUT THE JUSTICE AND GENEROSITY OF SUCH A DESERTION ARE STRONGLY QUESTIONABLE AND THE FATE OF AN INNOCENT MARTYR AT FIRST IMPELLED AND AT LENGTH ABANDONED BY HIS DIVINE COMPANION MIGHT PROVOKE THE PITY AND INDIGNATION OF THE PROFANE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 39,
+  "utterance_id": "1673-143396-0014",
+  "speaker_id": "1673",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

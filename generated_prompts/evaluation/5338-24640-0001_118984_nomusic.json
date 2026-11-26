@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gentleman stands in a quiet, possibly outdoor setting, with a path or trail behind him. A man runs and walks in the distance, with footsteps echoing through the air.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Mr. Morton replied, the far from making any claim upon his good opinion, his only wish and the sole purpose of his visit was to find out the means of deserving it.",
+    "sound_events": [
+      "Run",
+      "Walk, footsteps"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A gentleman, Mr. Morton, walks on a path, with a determined look on his face, as he paces with purpose. In the background, a person runs, and another walks with steady footsteps. The atmosphere is serene and peaceful.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

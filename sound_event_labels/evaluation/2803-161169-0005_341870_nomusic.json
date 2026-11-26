@@ -7,15 +7,10 @@
     {
       "label": "Buzzer",
       "score": 0.5267
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1423
     }
   ],
   "keywords": [
-    "Buzzer",
-    "Inside, small room"
+    "Buzzer"
   ],
   "reference": [
     "Alarm",

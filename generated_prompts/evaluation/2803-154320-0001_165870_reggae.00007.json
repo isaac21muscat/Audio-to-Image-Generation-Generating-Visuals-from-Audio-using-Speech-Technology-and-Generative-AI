@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit galley on a ship, with a sailor, John Mangles, standing at a wooden counter, pouring water from a jug, while a sizzling frying pan containing food sits on a nearby stove, with a dog sitting nearby.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "John Mangles therefore hopes that the merchant hull would reach the port without accident, but it grieves him that his companions should have to suffer so much discomfort from the defective arrangements of the grave.",
+    "sound_events": [
+      "Frying (food)",
+      "Sizzle",
+      "Water",
+      "Pour"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a worn wooden table, a sizzling frying pan on the stovetop, and a person pouring water from a pitcher. In the background, a young man with a concerned expression sits on a chair, surrounded by the sea.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

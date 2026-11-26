@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, upscale restaurant interior with a bustling atmosphere, featuring a large wooden table, a row of patrons engaged in lively chatter, a waiter standing near a counter, and a large sign reading \"Snicker\" above a dessert display case.",
-  "word_count": 40,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Thompson opened a large restaurant in Oferrall Street just above Fillmore, and for two years or more did a thriving business His place being noted for its good cooking and its splendid service.",
+    "sound_events": [
+      "Snicker",
+      "Vehicle",
+      "Chatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A bustling street scene with a large restaurant at its center, its entrance bustling with patrons. A dog sits by the sidewalk, letting out a high-pitched snicker. A vehicle drives by, and people in the restaurant engage in lively chatter. In the background, a rock band plays music.",
+  "word_count": 48,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

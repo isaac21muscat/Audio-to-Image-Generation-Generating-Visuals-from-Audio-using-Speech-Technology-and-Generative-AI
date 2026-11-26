@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0017_153149_reggae.00049.wav",
+  "model": "Whisper base",
+  "transcription": "He saw me. He paid court to me. I listened to him and unknown to my father. I loved him. For there is no woman, however secluded she may live or close she may be kept who will not have opportunities and despair for following her head long mind.",
+  "combined_file": "3576-138058-0017_153149_reggae.00049.wav",
+  "condition": "evaluation",
+  "reference": "HE SAW ME HE PAID COURT TO ME I LISTENED TO HIM AND UNKNOWN TO MY FATHER I LOVED HIM FOR THERE IS NO WOMAN HOWEVER SECLUDED SHE MAY LIVE OR CLOSE SHE MAY BE KEPT WHO WILL NOT HAVE OPPORTUNITIES AND TO SPARE FOR FOLLOWING HER HEADLONG IMPULSES",
+  "wer": 0.10204081632653061,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 1,
+  "hits": 45,
+  "reference_words": 49,
+  "utterance_id": "3576-138058-0017",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

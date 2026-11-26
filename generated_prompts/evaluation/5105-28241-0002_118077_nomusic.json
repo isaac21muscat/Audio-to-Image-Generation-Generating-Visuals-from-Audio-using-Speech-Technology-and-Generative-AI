@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, deserted road at dusk, with a vehicle in the distance, its engine starting to roar, a car idling nearby, and a medium engine humming in the background, amidst a serene landscape.",
-  "word_count": 34,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The late astounding events, however, had rendered pro-cope manifestly uneasy, and not the less so from his consciousness that the Count secretly partook of his own anxiety.",
+    "sound_events": [
+      "Vehicle",
+      "Engine starting",
+      "Car",
+      "Engine",
+      "Idling",
+      "Medium engine (mid frequency)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A sleek car sits on a quiet road, engine idling in the distance, with a medium-sized vehicle nearby, its engine starting to hum.",
+  "word_count": 23,
+  "clip_tokens": 32,
   "fits_clip_limit": true
 }

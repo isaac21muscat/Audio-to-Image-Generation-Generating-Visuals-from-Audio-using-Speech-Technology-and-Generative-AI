@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old hotel lobby at night, with a lone figure in the shadows, a faint sizzle emanating from a nearby room, and a distant, heavy metal band playing in the background.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Once in a night I slipped away from the Biverwack and hurried to the old Tishamingo Hotel to see a lieutenant of my company who had been shot for the breath.",
+    "sound_events": [
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, smoke-filled hotel lobby at night, with a lone figure in the foreground, dressed in military attire, standing near a bar where a sizzling dish is being prepared, and a heavy metal band is playing in the background.",
+  "word_count": 40,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

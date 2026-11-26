@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Scottish gentleman stands near a serene stream, surrounded by the soothing sounds of gentle water. In the background, a metal band performs, with a guitarist and drummer visible, amidst a dimly lit, atmospheric setting.",
-  "word_count": 35,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "While the former foretold that the Scottish Covenanters were secretly forming a union with the English Parliament and inculcated the necessity of preventing them by some vigorous undertaking, the latter still insisted that every such attempt would precipitate them into measures to which otherwise they were not perhaps inclined.",
+    "sound_events": [
+      "Water",
+      "Stream"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene landscape with a gentle stream flowing through it, its surface reflecting the surrounding foliage. A dog stands by the water's edge, while in the distance, a metal band performs on a outdoor stage, with a crowd gathered to enjoy the music.",
+  "word_count": 43,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

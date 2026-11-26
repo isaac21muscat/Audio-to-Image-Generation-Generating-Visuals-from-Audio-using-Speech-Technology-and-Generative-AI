@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits at a table, surrounded by cutlery, dishes, and pots, with a faint reggae melody playing in the background, as she speaks with a calm, introspective tone.",
-  "word_count": 29,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "I can afford to smile because I am absolutely powerless before you. But I do not, the less, feel that in a matter of which the progress of the world is concerned, I, or rather we, have been put down by brute force.",
+    "sound_events": [
+      "Cutlery, silverware",
+      "Dishes, pots, and pans",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dignified figure stands in a kitchen, surrounded by the clinking of silverware and the gentle rhythm of a reggae melody emanates from a nearby radio.",
+  "word_count": 26,
+  "clip_tokens": 34,
   "fits_clip_limit": true
 }

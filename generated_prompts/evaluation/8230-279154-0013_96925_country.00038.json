@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by a well-known face, with a typewriter on a desk in the foreground, and a faintly visible rock music band on a stage in the background.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "In an image of a well-known face, for example, some parts may feel more familiar than others. When this happens, we have more belief in the accuracy of the familiar parts than in that of the unfamiliar parts.",
+    "sound_events": [
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person sits in front of a desk, surrounded by a dimly lit room. A well-known face is partially obscured by a faint image, with some features more defined than others. A typewriter sits on the desk, keys clacked by an unseen hand. A faint, unseen melody plays in the background.",
+  "word_count": 51,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

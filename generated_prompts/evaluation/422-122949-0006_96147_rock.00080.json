@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient library with worn, leather-bound tomes and a single, ornate chair sits in the center of a dimly lit room. A figure sits in the chair, surrounded by flickering candles, with a book open on a nearby pedestal.",
-  "word_count": 41,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "Here is the seat of the origin of the famous antithesis good and evil. Power and dangerousness are assumed to reside in the evil, a certain redfulness subtlety and strength, which do not admit it being despised.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, ancient stone monument stands amidst a misty, mystical landscape, with a lone figure sitting at its base. In the background, a rock band performs on a darkened stage, with a spotlight shining on the lead singer.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

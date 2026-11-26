@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly abandoned, outdoor setting with a lone figure, likely a male, sitting on a bench or steps, surrounded by a cityscape or urban environment, with a faint, distant sound of a gunshot or artillery fire echoing in the background.",
-  "word_count": 42,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "I am surprised, however, that the book at which such an example of the spacious misuse of analogy would seem most naturally leveled should have occurred to no reviewer. Neither shall I mention the name of the book here, though I should fancy that the hint given will suffice.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Fusillade",
+      "Artillery fire"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, war-torn cityscape with a lone figure standing amidst the ruins, looking surprised. In the background, a chaotic battlefield with soldiers firing guns, artillery blazing, and a fusillade of bullets ripping through the air. A distant, ominous melody plays in the air.",
+  "word_count": 44,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

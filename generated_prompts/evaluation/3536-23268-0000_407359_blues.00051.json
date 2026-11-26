@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate Victorian-era study with a fireplace, features a refined gentleman, Sir Edward, sitting in a plush armchair, surrounded by books and a grand piano, with a faintly visible, hip-hop influenced musical score playing softly in the background.",
-  "word_count": 40,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "Sir Edward, not wholly discouraged by the denial with which Doraphorth had with delicacy acquainted him, still hoped for a kind perception, and was so often at the house of Mrs. Horton that Lord Frederick's jealousy was excited, and the tortures he suffered in consequence convinced him beyond a doubt of the sincerity of his affection.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A refined gentleman, Sir Edward, stands in a lavish garden, surrounded by ornate fountains and manicured hedges, with a stately mansion in the background, while a young man, Lord Frederick, looks on with a mix of concern and longing, amidst a lively hip-hop music performance.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

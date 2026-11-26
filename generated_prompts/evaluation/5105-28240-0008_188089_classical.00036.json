@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rocky coastline with a calm, sheltered passage, where a vehicle drives by on a winding road, under a clear blue sky.",
-  "word_count": 22,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "A marrow channel formed a passage through the ridge of rocks that protected it from the open sea and which even in the roughest weather would ensure the calmness of its waters.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene, tranquil cove nestled within a rocky ridge, its calm waters protected from the open sea. A vehicle drives by on the distant shore, while in the background, a country band plays on a nearby stage.",
+  "word_count": 37,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

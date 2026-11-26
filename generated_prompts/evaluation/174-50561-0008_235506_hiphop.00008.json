@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, tropical landscape with a reggae-inspired vibe, featuring a serene lady standing on a beach, surrounded by lush greenery and a few palm trees, with a gentle ocean wave in the background.",
-  "word_count": 33,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "But if I play you around a lady, get me a gift from the Emperor's Lotter. Her finger ring for my finger ring, though she's pledged to thousands leagues over the water. Lady, lady, my fair lady, oh my rose white lady. You A C D N U T You're so cool! Let's just get cold! So we go! Let's just get cold! Let's just get cold!",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young man stands on a distant shore, gazing out at the sea, with a determined look on his face. In the background, a lone figure, possibly a lady, stands on a cliff, her back turned to the viewer. A reggae melody plays in the distance, with a prominent bass line.",
+  "word_count": 51,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

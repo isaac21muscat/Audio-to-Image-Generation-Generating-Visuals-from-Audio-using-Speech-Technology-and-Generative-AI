@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, natural landscape with a cricket, an insect, and a snake in a lush environment, surrounded by subtle hints of a hiphop-inspired cityscape in the distance.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "In aristocracies, every man has one soul object which he unceasingly pursues. But amongst democratic nations, the existence of man is more complex. The same mind will almost always embrace several objects at the same time, and these objects are frequently wholly foreign to each other. As it cannot know them all well, the mind is readily satisfied with imperfect notions of each.",
+    "sound_events": [
+      "Cricket",
+      "Insect",
+      "Snake"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a cricket perched on a leaf, an insect hovering near a snake basking in the sun, and a hip-hop music festival in the distance, with a crowd dancing and a DJ spinning tracks.",
+  "word_count": 37,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

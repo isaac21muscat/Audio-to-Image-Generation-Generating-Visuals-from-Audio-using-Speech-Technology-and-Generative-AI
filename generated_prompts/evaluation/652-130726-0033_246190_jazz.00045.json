@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lion in a coastal yacht club setting, with a chef standing nearby, surrounded by a blues-inspired atmosphere with a dimly lit, possibly rustic, outdoor space.",
-  "word_count": 26,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "They also have as the chef in charge of the Abelone dishes Herbert, formerly chef of one of the yacht clubs of the coast, who claims to have the only proper recipe for making Abelone's tender.",
+    "sound_events": [
+      "Roar",
+      "Animal",
+      "Groan",
+      "Roaring cats (lions, tigers)",
+      "Wild animals"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, seaside yacht club, with a chef, Herbert, standing proudly in the kitchen, surrounded by the trappings of a coastal culinary life. In the background, a roaring lion or tiger, its majestic form silhouetted against the evening sky, as a blues melody drifts lazily through the air.",
+  "word_count": 49,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

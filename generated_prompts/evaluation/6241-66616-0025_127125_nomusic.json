@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desolate landscape with artillery fire and smoke in the distance, a train station in the foreground with a mother and son waiting for a train, a dark and ominous sky with thunder clouds looming above.",
-  "word_count": 36,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "There was little time to lose and make preparations, and the fourth day following the receipt of lobby's letter found Rod and his mother waiting for the train which was to whirl the boy into his new life.",
+    "sound_events": [
+      "Artillery fire",
+      "Gunshot, gunfire",
+      "Eruption",
+      "Explosion",
+      "Thunder"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A boy and his mother stand on a train platform, surrounded by a cityscape, with a train in the background. A dark stormy sky looms above, with flashes of lightning illuminating the clouds, and distant artillery fire and explosions echo through the air.",
+  "word_count": 43,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

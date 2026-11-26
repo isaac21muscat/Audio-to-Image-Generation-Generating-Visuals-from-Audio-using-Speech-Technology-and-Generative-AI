@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A girl sits in a small room, surrounded by a patchwork quilt and a patchwork skirt, with a water tap and a sink nearby, as she fills a sink with water.",
+  "llm_input": {
+    "speech": "Margulott had first made the girl's form from the patchwork quilt and then she had dressed it with a patchwork skirt and an apron with pockets in it using the same game material throughout.",
+    "sound_events": [
+      "Sink (filling or washing)",
+      "Water",
+      "Water tap, faucet"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A girl sits on a patchwork quilt, dressed in a patchwork skirt and apron, surrounded by a kitchen setting with a sink, water flowing from a tap, and a water-filled basin.",
   "word_count": 31,
-  "clip_tokens": 37,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

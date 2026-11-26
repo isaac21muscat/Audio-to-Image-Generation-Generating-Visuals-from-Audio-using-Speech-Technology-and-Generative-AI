@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet, dimly lit room, surrounded by old books and papers, with a faintly visible cityscape outside the window. A faint, hip-hop beat resonates in the background, accompanied by a subtle, rhythmic hum.",
-  "word_count": 37,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "The distinctions of moral values have either originated in a ruling caste, pleasantly conscious of being different from the ruled, or among the ruled class, the slaves and dependents of all sorts.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, minimalist study with a lone figure sitting at a desk, surrounded by stacks of dusty books, with a faintly lit cityscape visible through a window in the background, and a faint, pulsating glow emanating from a nearby speaker.",
+  "word_count": 41,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

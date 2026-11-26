@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Scottish general stands guard in a dimly lit, ornate room, surrounded by a faintly visible guard, with a distant, rugged landscape visible through a window in the background, set against a warm, earthy tone.",
-  "word_count": 35,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The Scottish generals and commissioners affected great surprise on the appearance of the King, and though they paid him all the exterior respect due to his dignity, they instantly set a guard upon him under colour of protection, and made him in reality a prisoner.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, 18th-century-style castle corridor with a stern-looking guard standing at attention, flanked by two Scottish generals and commissioners, with a regal figure, the King, being escorted by them, his dignity evident despite the surrounding tension.",
+  "word_count": 37,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

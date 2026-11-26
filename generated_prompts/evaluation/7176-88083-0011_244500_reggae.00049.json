@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A reggae-inspired scene unfolds on a serene lake shore, with a lone fisherman standing at the water's edge, surrounded by lush greenery and towering trees. In the distance, a crowd applauds, and a hawk soars overhead.",
-  "word_count": 36,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "In fact, he had just finished it. The last of the trout's tail had just been ash with a spasm down his strained gallot. When the baffled hawk caught sight of him and swooped.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands on a riverbank, surrounded by lush greenery, with a fishing rod in hand. In the background, a hawk soars through the sky. A crowd of people applauds in the distance, and a lively hip-hop concert is underway.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

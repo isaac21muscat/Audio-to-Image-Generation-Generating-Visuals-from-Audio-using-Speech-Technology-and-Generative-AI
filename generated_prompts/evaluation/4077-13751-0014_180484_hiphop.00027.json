@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person is eating, with a crunchy texture, near a river, in a rural landscape with a city in the distance, surrounded by people.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "Making their way across the river, most of the refugees found shelter among the more hospitable people of Clay County. And afterward established themselves in Caldwell County. They rent down the city of far west.",
+    "sound_events": [
+      "Crunch",
+      "Chewing, mastication",
+      "Biting"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A group of people, likely refugees, stand near a riverbank, with some individuals sheltered among a nearby community. Nearby, a person is eating, with food being bitten into and chewed. In the distance, a cityscape unfolds, with a hip-hop music performance underway.",
+  "word_count": 42,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

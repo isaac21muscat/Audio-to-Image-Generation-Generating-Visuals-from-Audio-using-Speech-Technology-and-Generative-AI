@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0034_325655_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Exquisite order and universal with eternal life and light. This is the faith and effort of the schools of Christa. And you may describe and complete their work quite literally by taking any verses of Chaucer in his tender mood and observing how he insists on the clearness and brightness first and then on the order.",
+  "combined_file": "1188-133604-0034_325655_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "EXQUISITE ORDER AND UNIVERSAL WITH ETERNAL LIFE AND LIGHT THIS IS THE FAITH AND EFFORT OF THE SCHOOLS OF CRYSTAL AND YOU MAY DESCRIBE AND COMPLETE THEIR WORK QUITE LITERALLY BY TAKING ANY VERSES OF CHAUCER IN HIS TENDER MOOD AND OBSERVING HOW HE INSISTS ON THE CLEARNESS AND BRIGHTNESS FIRST AND THEN ON THE ORDER",
+  "wer": 0.017857142857142856,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 55,
+  "reference_words": 56,
+  "utterance_id": "1188-133604-0034",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

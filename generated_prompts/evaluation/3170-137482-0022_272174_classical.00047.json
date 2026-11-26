@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gondola sits on a serene canal, surrounded by historic architecture, with a cityscape in the background. In the foreground, a man stands, looking around, with a coffee house nearby.",
-  "word_count": 30,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "I jumped out of the gondola and found myself on the very spot where three years before I had taught Resetta such a forcible lesson. I inquired for a surgeon at the first coffee house and ran to the house that was pointed out to me.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, 18th-century Italian city street scene: a lone figure, dressed in period attire, rushes towards a house, with a nearby coffee house in the background, while in the distance, a rock band performs on a small outdoor stage.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by a faintly audible burp and a distant clicking sound, with a book or speech notes in hand, looking introspective.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Idol and imbitering, finally, to argue against his own dispassionate certitude, that the commandment of love bait us not to love our neighbor as ourselves with the same amount and intensity of love, but to love him as ourselves with the same kind of love.",
+    "sound_events": [
+      "Burping, eructation",
+      "Clicking"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books and a faintly lit window, with a subtle hint of a person nearby, possibly engaged in a conversation, while a nearby individual discreetly burps and clicks their tongue.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

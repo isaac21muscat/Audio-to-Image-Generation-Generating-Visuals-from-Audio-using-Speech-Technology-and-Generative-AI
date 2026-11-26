@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, surrounded by books and sewing materials, with an alarm clock and a telephone nearby, amidst a quiet, empty room.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "I don't always succeed. For sometimes when I'm teaching or sewing, I would rather be reading or writing. But I try to deny myself and my father's app probation, Amplie rewarded me for the Provation.",
+    "sound_events": [
+      "Alarm",
+      "Alarm clock",
+      "Telephone bell ringing"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by books and a sewing machine, with a clock and a telephone nearby.",
+  "word_count": 20,
+  "clip_tokens": 25,
   "fits_clip_limit": true
 }

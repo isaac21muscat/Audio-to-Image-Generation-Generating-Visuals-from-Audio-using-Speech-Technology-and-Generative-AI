@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294825-0007_254351_rock.00094.wav",
+  "model": "Whisper base",
+  "transcription": "Even the supporting cast is rudely drawn. Professor Aranax, the career scientist, caught in an ethical conflict. Kase, the Compulsive Classifier, who supplies humorous taglines for Verne's fast facts. The Harpooner Ned Land, a creature of constant appetites, man as heroic animal.",
+  "combined_file": "8463-294825-0007_254351_rock.00094.wav",
+  "condition": "evaluation",
+  "reference": "EVEN THE SUPPORTING CAST IS SHREWDLY DRAWN PROFESSOR ARONNAX THE CAREER SCIENTIST CAUGHT IN AN ETHICAL CONFLICT CONSEIL THE COMPULSIVE CLASSIFIER WHO SUPPLIES HUMOROUS TAG LINES FOR VERNE'S FAST FACTS THE HARPOONER NED LAND A CREATURE OF CONSTANT APPETITES MAN AS HEROIC ANIMAL",
+  "wer": 0.11363636363636363,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 44,
+  "utterance_id": "8463-294825-0007",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

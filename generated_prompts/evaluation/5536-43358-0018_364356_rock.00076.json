@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty landscape with a gentle waterfall cascading into a tranquil pool, surrounded by lush greenery, with a subtle hint of a rustic, country-style cabin in the distance.",
-  "word_count": 29,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "In his own thought, he wrote a superior to them, he formed them even as lofty spirit absorbs in its stern task rejects the soft beds to their cleanest food, the pleasure worshipping the allureans of the rich neighbor.",
+    "sound_events": [
+      "Water",
+      "Trickle, dribble",
+      "Liquid",
+      "Pour"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene, moonlit lake scene unfolds: a tranquil body of water laps gently against its shore, with a small stream trickling in the distance, its liquid flow pouring into the lake. In the background, a lone figure sits on a bench, strumming a guitar, under a starry night sky.",
+  "word_count": 49,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

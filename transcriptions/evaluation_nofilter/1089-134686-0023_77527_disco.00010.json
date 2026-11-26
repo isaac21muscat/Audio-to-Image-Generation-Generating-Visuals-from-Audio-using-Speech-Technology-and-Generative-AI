@@ -1,0 +1,20 @@
+{
+  "source_file": "1089-134686-0023_77527_disco.00010.wav",
+  "model": "Whisper base",
+  "transcription": "Why was the sacrament of the Eucharist instituted under the two species of bread and wine if Jesus Christ The present body and blood, soul and divinity in the bread alone and in the wine alone.",
+  "combined_file": "1089-134686-0023_77527_disco.00010.wav",
+  "condition": "evaluation",
+  "reference": "WHY WAS THE SACRAMENT OF THE EUCHARIST INSTITUTED UNDER THE TWO SPECIES OF BREAD AND WINE IF JESUS CHRIST BE PRESENT BODY AND BLOOD SOUL AND DIVINITY IN THE BREAD ALONE AND IN THE WINE ALONE",
+  "wer": 0.027777777777777776,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 36,
+  "utterance_id": "1089-134686-0023",
+  "speaker_id": "1089",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

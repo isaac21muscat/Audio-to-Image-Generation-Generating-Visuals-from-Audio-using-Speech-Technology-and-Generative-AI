@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, worn bathroom with a sink, a water tap, and a water-filled sink basin, set against a faded, possibly old, background, with a faint, forgotten memory lingering in the air.",
-  "word_count": 32,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "His sister and his sister's children had left him only a vague and far off memory, which had finally almost completely vanished. He had made every effort to find them, and not having been able to find them, he had forgotten them.",
+    "sound_events": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, worn bathroom with a rusty sink, a dripping faucet, and a filled sink basin, surrounded by peeling tiles and a single, flickering light bulb.",
+  "word_count": 27,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

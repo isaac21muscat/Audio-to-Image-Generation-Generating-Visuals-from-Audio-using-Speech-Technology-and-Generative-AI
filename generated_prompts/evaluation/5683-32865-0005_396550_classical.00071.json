@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pale and proud woman stands outside in an urban or manmade setting, surrounded by the vibrant colors and chaotic atmosphere of a fireworks display, with a firecracker exploding in the distance.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "But her greeting to Captain Leak was more than usually hotty and frozen and her features I fancied particularly proud and pale.",
+    "sound_events": [
+      "Fireworks",
+      "Firecracker"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman stands proudly, her pale features illuminated by a night sky filled with fireworks exploding in the distance, their vibrant colors reflected in a frozen lake. In the foreground, a lone firecracker lies on the ground, its fuse still smoldering.",
+  "word_count": 41,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

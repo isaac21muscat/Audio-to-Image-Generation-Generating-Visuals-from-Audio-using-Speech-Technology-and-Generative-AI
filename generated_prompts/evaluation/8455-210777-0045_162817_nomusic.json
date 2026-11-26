@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by the faint glow of a telephone, its receiver lifted, and a dial tone echoes through the space, with a telephone bell ringing softly in the background.",
-  "word_count": 35,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Then, the Republic of Britain, Nula, was to be declared as non-existent, and the British flag was to be exalted, and the British governor installed in the executive chambers.",
+    "sound_events": [
+      "Telephone bell ringing",
+      "Dial tone",
+      "Telephone"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A British governor sits in an executive chamber, with a telephone on a desk, its receiver lifted, and a ringing telephone bell nearby, amidst a British flag exalted in the background.",
+  "word_count": 31,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by books and papers, with a faint image of a person in the background, possibly a reflection. In the foreground, a person is burping, with a look of slight discomfort on their face.",
-  "word_count": 41,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "What is called perception differs from sensation by the fact that the sensational ingredients bring up habitual associates, images and expectations of their usual correlates, all of which are subjectively indistinguishable from the sensation.",
+    "sound_events": [
+      "Burping, eructation"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books and a desk, with a faintly visible glass of liquid on the table, as a nearby person discreetly burps, with a subtle, empty space beside them where music would be if it were playing.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

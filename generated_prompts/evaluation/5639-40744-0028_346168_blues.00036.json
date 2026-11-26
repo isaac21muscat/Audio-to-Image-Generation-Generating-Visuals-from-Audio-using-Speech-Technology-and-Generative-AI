@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate Spanish-style room with a fainting girl and a boy in the foreground, a grandfather in the background, and a grandfather's hand dropping a coin on a nearby table.",
-  "word_count": 32,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "I have great things to tell you, Senor, Sardona, Estafaña to her husband. The cream and substance of which is this, the fainting girl before you is your daughter, and the boy is your grandson.",
+    "sound_events": [
+      "Coin (dropping)",
+      "Rattle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, ornate Spanish courtyard with a fainting girl lying on a stone bench, a young boy standing beside her, and a middle-aged man with a concerned expression, in the background a grandfatherly figure with a hint of a smile, amidst a warm, golden light.",
+  "word_count": 46,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

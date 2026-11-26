@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43358-0017_221518_metal.00024.wav",
+  "model": "Whisper base",
+  "transcription": "Here's the Supreme Mystery that is the essence of worship. Without which there can be no religion and in the presence of this mystery our attitudes cannot be very unlike that of the natural philosopher who beholds with awe the divine and all I'll free you a show.",
+  "combined_file": "5536-43358-0017_221518_metal.00024.wav",
+  "condition": "evaluation",
+  "reference": "HERE IS THE SUPREME MYSTERY THAT IS THE ESSENCE OF WORSHIP WITHOUT WHICH THERE CAN BE NO RELIGION AND IN THE PRESENCE OF THIS MYSTERY OUR ATTITUDE CANNOT BE VERY UNLIKE THAT OF THE NATURAL PHILOSOPHER WHO BEHOLDS WITH AWE THE DIVINE IN ALL CREATION",
+  "wer": 0.17777777777777778,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 5,
+  "hits": 42,
+  "reference_words": 45,
+  "utterance_id": "5536-43358-0017",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

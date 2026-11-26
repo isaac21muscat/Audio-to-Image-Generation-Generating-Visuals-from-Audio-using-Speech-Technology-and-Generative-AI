@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a room, surrounded by the faint glow of a computer keyboard and the soft hum of a typing sound, with a faint disco dance floor ambiance in the background, featuring a pop music scene with a subtle dance crowd.",
-  "word_count": 43,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Yet did the watchful Miss Whitley oftentimes hear a si-escape from her unknown to herself, till she was reminded of it, and then a sudden blush would instantly overspread her face.",
+    "sound_events": [
+      "Typing",
+      "Computer keyboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A young woman sits in a quiet room, her face flushed with a sudden blush, as she types away on a computer keyboard, the soft glow of the screen illuminating her features, with a pop song playing softly in the background.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

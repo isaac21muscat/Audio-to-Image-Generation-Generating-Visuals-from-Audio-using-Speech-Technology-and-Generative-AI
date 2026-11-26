@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient library setting with a lone, robed figure standing near a wooden door, which is slightly ajar, as if recently opened with a loud thunk.",
-  "word_count": 28,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "But the rashness of these concessions has encouraged on milder sentiment of those of the dosi who taught not that Christ was a phantom, but that he was clothed with an impassable and incorruptible body.",
+    "sound_events": [
+      "Thunk",
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ancient library with dusty tomes and worn leather armchairs. A lone scholar sits at a wooden desk, surrounded by candles, with a dog lying at their feet. A reggae band plays in the background, with a bassist and guitarist on a small stage.",
+  "word_count": 46,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, war-torn landscape with a lone figure, likely a soldier, standing amidst the ruins, with a distant artillery fire and a faint sound of a machine gun in the background, set against a backdrop of a rocky, barren terrain.",
-  "word_count": 41,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "He suffered all the pangs of a mother, and he knew not what it meant. For that great and singular movement of a heart which begins to love, it's a very obscure and a very sweet thing.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Artillery fire"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A mother cradles a child amidst a war-torn landscape, with a distant artillery battery firing in the background, and a rock band performing in the foreground, their instruments and energetic crowd visible amidst the chaos.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

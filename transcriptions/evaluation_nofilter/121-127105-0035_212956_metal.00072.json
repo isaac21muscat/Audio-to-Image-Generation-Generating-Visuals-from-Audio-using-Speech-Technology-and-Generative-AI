@@ -1,0 +1,20 @@
+{
+  "source_file": "121-127105-0035_212956_metal.00072.wav",
+  "model": "Whisper base",
+  "transcription": "She promised to do this, and she mentioned to me that when for a moment, disburdened, delighted, he held her hand, thanking her for the sacrifice. She already felt rewarded.",
+  "combined_file": "121-127105-0035_212956_metal.00072.wav",
+  "condition": "evaluation",
+  "reference": "SHE PROMISED TO DO THIS AND SHE MENTIONED TO ME THAT WHEN FOR A MOMENT DISBURDENED DELIGHTED HE HELD HER HAND THANKING HER FOR THE SACRIFICE SHE ALREADY FELT REWARDED",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 30,
+  "utterance_id": "121-127105-0035",
+  "speaker_id": "121",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, moonlit garden scene unfolds, with a serene singer standing on a lush, shady lawn, surrounded by a tranquil apple orchard, where a gardener is chopping apples, amidst a reggae melody.",
-  "word_count": 32,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Now you may play a serena singer, a dream of ninth for an apple gold lady. For the fruit is now on the apple bow, and the moon is up and the lawn is shady. Singer, singer, wondering singer, oh my honey sweet singer.",
+    "sound_events": [
+      "Chopping (food)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene woman stands on a lush, shady lawn under the light of a full moon, surrounded by a lush garden with a fruit tree in the background. A chopping board and knife lie nearby, with a basket of fresh fruit beside them. A reggae band plays in the distance.",
+  "word_count": 50,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

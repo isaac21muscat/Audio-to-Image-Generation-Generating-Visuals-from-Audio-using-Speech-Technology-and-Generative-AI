@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands near a street food stall in a bustling urban market, with a sign reading \"The flytrap\" above a soup and salad stand. In the background, a crowd applauds and cheers, with people running towards the scene.",
-  "word_count": 39,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "The flytrap and Charlottes fashion, the first in Sutter Street near Kierley and the other in Market near Sutter serve well-cooked foods especially soup, salads and fish.",
+    "sound_events": [
+      "Run",
+      "Applause",
+      "Clapping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit restaurant interior with a bustling atmosphere, featuring a large flytrap plant and a woman in 19th-century fashion. In the background, a crowd of people are seated at tables, with some standing and clapping, while others cheer and applaud. A metal band is performing on a stage in the foreground.",
+  "word_count": 52,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

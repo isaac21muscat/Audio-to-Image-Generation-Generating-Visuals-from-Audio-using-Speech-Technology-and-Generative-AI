@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dollhouse, blushing, with a man holding her in his arms, set in a warm, dimly lit room with a radio playing softly in the background, an alarm clock nearby.",
-  "word_count": 34,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "When she came to her senses and blushing to find herself in her doll for arms, would have disengaged herself. No, Sidney. He said, that must not be, strive not to withdraw from the arms of him who holds you in his soul.",
+    "sound_events": [
+      "Radio",
+      "Alarm clock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman sits in a dollhouse, her arms outstretched, with a man standing beside her, holding her gently. A radio plays softly in the background, and an alarm clock sits on a nearby table, its digital display glowing.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

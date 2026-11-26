@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone traveler walks down a winding road through the Cloud Fields, a rustic house visible in the distance. In the foreground, a person's hand holds a set of keys, jangling softly as they walk. Nearby, a rattle echoes through the air.",
-  "word_count": 42,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "No one had come to meet me. The village was about a half a mile and hang our Dean the house for which my steps were bent about four miles by the road. How far it was across the Cloud Fields my informant did not mention.",
+    "sound_events": [
+      "Keys jangling",
+      "Rattle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone traveler walks down a winding road, surrounded by the vast Cloud Fields. In the distance, a small village comes into view, with a single house standing out. Nearby, a person approaches, keys jangling from a belt or pocket, with a rattle of some unknown object in hand.",
+  "word_count": 49,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

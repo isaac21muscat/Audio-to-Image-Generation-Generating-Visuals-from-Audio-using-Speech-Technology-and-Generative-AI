@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene unfolds, with a staff amidst lush greenery, its leaves glistening with morning dew. In the distance, a coin drops onto a stone path, sending ripples through the tranquil atmosphere.",
-  "word_count": 33,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Then I, long tried by natural beings, received the comfort fast while budding. At the eyesight my program staff gave out green leaves with morning dew and fur.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene garden scene unfolds: a staff stands amidst lush greenery, its leaves glistening with morning dew. Nearby, a coin lies on the ground, dropped from a careless hand. In the distance, a lively rock band performs, their instruments at the ready.",
+  "word_count": 42,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

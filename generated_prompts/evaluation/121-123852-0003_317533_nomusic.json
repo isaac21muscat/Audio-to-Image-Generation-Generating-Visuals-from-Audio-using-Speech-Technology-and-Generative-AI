@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone figure stands on a desolate, open road, surrounded by vast expanses of earth and water, with a vehicle in the distance, its horn blaring loudly.",
-  "word_count": 27,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Thought kills me that I am not thought, to leave large lengths of miles when thou art gone, but that so much of earth and water wrought, I must attend, times leisure with my moan. Receiving not by elements so slow, but heavy tears, badges of either's woe.",
+    "sound_events": [
+      "Toot",
+      "Vehicle",
+      "Vehicle horn, car horn, honking",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rural road at dusk, with a lone car driving away in the distance, its headlights casting a warm glow. A roadside diner's neon sign flickers in the fading light, while a lone figure stands outside, lost in thought, with a look of melancholy on their face.",
+  "word_count": 47,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

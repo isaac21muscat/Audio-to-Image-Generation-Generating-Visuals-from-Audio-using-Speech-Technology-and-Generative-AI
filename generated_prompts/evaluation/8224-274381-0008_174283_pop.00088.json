@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ruined Scottish village lies in the foreground, with a lone, imposing figure, Montrose, standing amidst the smoldering remains of thatched cottages, while in the background, a distant cityscape glows with the faint light of torches and lanterns.",
-  "word_count": 40,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "With these and some reinforcements of the Atholmen and McDonald's who he had recalled, Montrose fell suddenly upon our Guiles country and let loose upon it all the rage of war, carrying off the cattle, burning the houses and putting the inhabitants to the sword.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rugged, windswept landscape of rolling hills and charred, ruined cottages, with a lone, imposing figure on horseback, Montrose, in the foreground, amidst a scattered herd of cattle, while in the background, a cityscape smolders in the distance, with smoke billowing into the sky.",
+  "word_count": 44,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

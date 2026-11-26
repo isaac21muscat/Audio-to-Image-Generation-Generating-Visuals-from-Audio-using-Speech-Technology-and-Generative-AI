@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a smoke detector and a vehicle parked outside, a child sits at a desk, surrounded by books, with a faint alarm and a distant buzzer in the background.",
-  "word_count": 34,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "The children proved themselves unusually bright pupils, and by the time Wabi was 16 and Minotaki 12, one would not have known from their manner of speech that Indian blood ran in their veins.",
+    "sound_events": [
+      "Smoke detector, smoke alarm",
+      "Vehicle",
+      "Alarm",
+      "Buzzer"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit hallway with a smoke detector in the center, its alarm blaring loudly. A vehicle drives by outside, its distant hum and passing lights visible through a window. A person stands nearby, looking concerned, with a nearby alarm clock and a buzzing phone on a nearby table.",
+  "word_count": 49,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

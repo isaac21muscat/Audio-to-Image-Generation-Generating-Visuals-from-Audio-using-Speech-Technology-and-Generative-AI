@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person in an elevator, with a sloshing liquid nearby, a zipper sound coming from a clothing item, and a person gurgling in the background, set against a reggae music backdrop with a hint of hiphop and disco.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "But Vigor returned to him before he had well reached the door, and he showed some of his old spirit as he thanked Miss Clark and turned to take the elevator.",
+    "sound_events": [
+      "Slosh",
+      "Zipper (clothing)",
+      "Gurgling"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A man stands in a dimly lit elevator, a hint of nostalgia on his face as he glances back at a woman, Miss Clark, who smiles warmly. Nearby, a dripping faucet and a person zipping up a jacket create a sense of quiet, everyday life, while in the background, a reggae song plays softly.",
+  "word_count": 54,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

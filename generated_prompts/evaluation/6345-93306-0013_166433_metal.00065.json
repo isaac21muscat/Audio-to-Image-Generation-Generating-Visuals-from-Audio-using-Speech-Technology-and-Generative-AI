@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit hotel lobby at night, with a lone figure sitting on a worn couch, surrounded by a faintly lit stage in the background, where a rock band performs, with a crowd of people in the audience.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Take me to stay on at the hotel and I did and then one night when I was at the theater and I made Poor French thing we got in Paris packed up all my chunks and took all my money. He paid the bill and went",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit hotel room with a lone figure sitting on a bed, surrounded by scattered luggage and a suitcase open on the floor. A cityscape outside the window at dusk, with a faint glow of streetlights and a distant theater.",
+  "word_count": 41,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, crowded auditorium with a raised stage at the front, where a speaker stands confidently addressing a diverse audience, with a few scattered applause in the background, and a subtle, energetic vibe emanating from the atmosphere.",
-  "word_count": 38,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "They asserted with confidence and almost with exaltation that the Apostle's succession was interrupted, that all the bishops of Europe and Asia were infected by the contagion of guilt and schism, and that the prerogatives of the Catholic Church were confined to the chosen portion of the African believers who alone had preserved in violet the integrity of their faith and discipline.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A podium stands on a stage, with a speaker confidently addressing a crowd. A crowd of people applauds in the foreground, their hands raised in approval. In the background, a DJ spins records, the turntables and speakers a blur of color and light.",
+  "word_count": 43,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

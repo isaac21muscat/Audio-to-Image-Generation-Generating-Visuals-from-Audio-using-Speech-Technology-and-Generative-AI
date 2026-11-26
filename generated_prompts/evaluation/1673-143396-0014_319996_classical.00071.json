@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly industrial setting with a large, old-fashioned alarm clock in the foreground, its face glowing softly. In the background, a ratchet and pawl mechanism is visible, with gears and other mechanical components nearby.",
-  "word_count": 36,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "But the justice and generosity of such a desertion are strongly questionable, and the fate of an innocent martyr at first impelled and at length abandoned by his divine companion might provoke the pity and indignation of the profane.",
+    "sound_events": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears",
+      "Alarm"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, abandoned clockwork workshop, with a lone, rusted gear lying on the ground, surrounded by a ratchet and pawl mechanism, a dog, and a broken alarm clock, while a reggae band plays in the background, with a spotlight shining on the scene.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

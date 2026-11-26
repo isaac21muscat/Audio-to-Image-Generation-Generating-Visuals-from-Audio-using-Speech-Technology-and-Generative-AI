@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, rural landscape with a small village, surrounded by 70 wooden stakes and 700 people, some of whom are gathered near a table with glasses and a pitcher, amidst a gentle, reggae-inspired atmosphere with a few scattered trees.",
-  "word_count": 39,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "In place have a single hamlet, in the smallest corner of which the members could have congregated. There now are about 70 stakes of Zion and about 700 organized wards, each ward and stake with its full complement of officers and priesthood organizations.",
+    "sound_events": [
+      "Chink, clink",
+      "Glass"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene, rural village scene with a small, quaint gathering of people in the corner, surrounded by 70 rustic homes and 700 nearby buildings, with a nearby table featuring glasses and a pitcher, and in the distance, a reggae band performing on a outdoor stage.",
+  "word_count": 45,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

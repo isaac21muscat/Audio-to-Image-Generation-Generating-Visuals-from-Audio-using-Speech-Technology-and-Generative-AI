@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gentle woman, Donna Estafania, holds a fainting girl in her arms, with a computer keyboard and a typist in the background, amidst a subtle reggae-inspired atmosphere with a hint of a tropical setting.",
-  "word_count": 34,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Thus saying, and pressing the crucifix to her breast, she fell fainting into the arms of Donna Estafania, who as a gentle woman, to whose sex pity is a natural as cruelty as to man, instantly pressed her lips to those of the fainting girl, shedding over her so many tears that there needed no other sprinkling of water to recover Le Okaria from her soon.",
+    "sound_events": [
+      "Computer keyboard",
+      "Typing",
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A woman, possibly Le Okaria, lies fainting in the arms of a gentle woman, Donna Estafania, who kisses her lips. A nearby typist sits at a desk, fingers poised over a vintage typewriter, with a computer keyboard nearby, amidst a warm, dimly lit room with a faint reggae melody playing softly in the background.",
+  "word_count": 54,
+  "clip_tokens": 74,
   "fits_clip_limit": true
 }

@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a chair, gently pushing another chair towards a man with a bundle of plates, in a room with a subtle disco atmosphere, a cat meows on the floor nearby.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "This is very good of you. He began glancing down at the age to detect his bundle of plates and gently pushing a chair towards him.",
+    "sound_events": [
+      "Meow",
+      "Cat",
+      "Domestic animals, pets",
+      "Animal",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A domestic cat sits in a chair, surrounded by a bundle of plates, in a dimly lit room with a disco ball spinning above, casting a colorful glow.",
+  "word_count": 28,
+  "clip_tokens": 35,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate room with a large, intricately carved wooden chair at its center, a grandiose chandelier hanging from the ceiling, and a faintly visible, suited figure standing beside the chair, with a subtle, hiphop-inspired background.",
-  "word_count": 37,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "It limits most bitterly the divorce that has been made between decorative art and what we usually call pictures. Makes the customary appeal to the last judgment and reminds us that in the great days of art Michael Angelo was the furnishing upholsterer.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with a grand, intricately carved wooden chair at its center, surrounded by lavish furnishings and a faintly visible, suited figure standing near a large, ornate cabinet, with a subtle, rhythmic glow emanating from a nearby speaker.",
+  "word_count": 41,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

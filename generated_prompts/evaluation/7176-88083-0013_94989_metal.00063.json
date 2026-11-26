@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark, over-hanging bank, deep-slooming with weeds, is shrouded in a misty atmosphere, with a distant Vehicle and Car visible in the background, while a Mosquito buzzes nearby, and a figure sits alone, reading a book.",
-  "word_count": 36,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "Like his unfortunate little cousin, Matiel, he too had felt a fear of death smitten into his heart, and was heading desperately for the refuge of some dark over-hanging bank, deep-slooming with weeds, for the dreadful eye of the hop should not discern him.",
+    "sound_events": [
+      "Vehicle",
+      "Fart",
+      "Car",
+      "Mosquito"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dark, over-hanging bank, deep-sloping with weeds, is shrouded in a misty atmosphere. A vehicle speeds by, a car follows, and a mosquito buzzes in the air. In the distance, a person runs frantically, while a faint, rhythmic beat pulses in the background.",
+  "word_count": 43,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

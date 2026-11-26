@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A village setting with a thatched roof cottage, a garden, and a cat sitting on a windowsill, surrounded by a woman in a long dress, with a dog and a cat in the foreground, amidst a serene English countryside.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "A good neighbor of the Brontes, a clever, intelligent Yorkshire woman who keeps a drug as shop and haw worth. From her occupation, her experience and excellent sense holds the position of village doctrine and nurse. And as such has been a friend in many a time of trial and sickness and death in the household around. Told me a characteristic little incident connected with Tabby's fractured leg.",
+    "sound_events": [
+      "Howl",
+      "Animal",
+      "Domestic animals, pets",
+      "Cat",
+      "Dog"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A village woman stands in a small cottage, surrounded by domestic animals, with a cat on her lap and a dog by her side, amidst a rustic, rural landscape with a thatched roof and a garden.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

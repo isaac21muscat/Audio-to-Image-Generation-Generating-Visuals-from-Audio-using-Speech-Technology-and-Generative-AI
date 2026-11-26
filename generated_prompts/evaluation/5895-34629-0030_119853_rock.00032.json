@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen with a green box in the background, a man standing near it, and a pair of scissors on a nearby surface, set against a warm, rustic backdrop reminiscent of country music.",
-  "word_count": 35,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "One evening, Ursa's was in the side scene, which was the kitchen door of the green box. Seeing Master Nicholas standing by him, showed him this man in the crowd and asked him.",
+    "sound_events": [
+      "Scissors"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit kitchen door, partially hidden by a green box, stands in a crowded scene. A man, likely Master Nicholas, stands nearby. In the foreground, a pair of scissors lies still, their blades closed. In the background, a country music performance is underway.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

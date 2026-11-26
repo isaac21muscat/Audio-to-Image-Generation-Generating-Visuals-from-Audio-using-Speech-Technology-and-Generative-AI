@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit small room with a dripping liquid sound, a plop of water, and a small container filled with water, its surface reflecting the faint light.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "We can all be servants of God wherever our lot is cast But he gives us different sorts of work according as he fits us for it and calls us to it",
+    "sound_events": [
+      "Drip",
+      "Plop",
+      "Water",
+      "Liquid"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, misty forest with a tranquil pond at its center, where a gentle waterfall cascades into the water, creating ripples and a few droplets falling from a nearby leaf.",
+  "word_count": 30,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits at home surrounded by 20 cats, with a pipe in his mouth, as a car drives by outside, with a race car speeding in the distance, and a tire squealing in the background, set against a backdrop of a rock music scene.",
-  "word_count": 45,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "He had a good appetite, could tell a good story without laughing, was celebrated for his witty repartee and his sociable manners, but he spent his life at home. Sell them going out and seeing hardly anyone, because he always had a pipe in his mouth and was surrounded by at least 20 cats with which he would amuse himself all day.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Race car, auto racing",
+      "Tire squeal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A man sits at home surrounded by at least 20 cats, a pipe in his mouth, with a vehicle and a race car speeding by outside, tires squealing in the distance.",
+  "word_count": 31,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

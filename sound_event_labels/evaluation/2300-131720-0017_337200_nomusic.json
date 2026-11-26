@@ -11,16 +11,11 @@
     {
       "label": "Stomach rumble",
       "score": 0.3185
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1004
     }
   ],
   "keywords": [
     "Purr",
-    "Stomach rumble",
-    "Inside, small room"
+    "Stomach rumble"
   ],
   "reference": [
     "Animal",

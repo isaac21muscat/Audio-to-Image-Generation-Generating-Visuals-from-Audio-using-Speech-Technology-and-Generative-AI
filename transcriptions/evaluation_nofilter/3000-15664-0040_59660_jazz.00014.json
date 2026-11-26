@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0040_59660_jazz.00014.wav",
+  "model": "Whisper base",
+  "transcription": "As the lightblood of the landscapes, the best of the wilderness come to their banks, and not one dough passage is found in all their eventful history.",
+  "combined_file": "3000-15664-0040_59660_jazz.00014.wav",
+  "condition": "evaluation",
+  "reference": "AS THE LIFE BLOOD OF THE LANDSCAPES THE BEST OF THE WILDERNESS COMES TO THEIR BANKS AND NOT ONE DULL PASSAGE IS FOUND IN ALL THEIR EVENTFUL HISTORIES",
+  "wer": 0.17857142857142858,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 23,
+  "reference_words": 28,
+  "utterance_id": "3000-15664-0040",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

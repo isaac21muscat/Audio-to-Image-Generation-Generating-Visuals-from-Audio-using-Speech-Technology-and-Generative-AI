@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by books and papers, with a faint image of a cough in the background. A reggae music scene unfolds, with a guitarist playing a laid-back melody.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "But the actual course of development has been somewhat different from this ideal scheme. Leisure held the first place at the start and came to hold a rank very much above wasteful consumption of goods. Both as a direct exponent of wealth and as an element in the standard of decency during the course I piece will culture.",
+    "sound_events": [
+      "Cough"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books and a desk, with a calm expression. A nearby chair has a faintly wrinkled cushion, and a cup lies on the floor. In the background, a reggae band plays softly, with a guitarist and a drummer.",
+  "word_count": 46,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

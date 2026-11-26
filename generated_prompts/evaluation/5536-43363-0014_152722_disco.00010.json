@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A 75-year-old man stands in a serene landscape, surrounded by a bird perched on a branch, its beak open in a loud squawk, with a smaller bird nearby, chirping softly.",
-  "word_count": 30,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "At the age of about 75 years, he saved his band from other destruction into hands of their ancestral enemies, by suddenly getting warning received in a dream of the approach of a large warfighter.",
+    "sound_events": [
+      "Squawk",
+      "Chirp, tweet"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene landscape with a wise elder standing at its center, surrounded by a tranquil lake and lush greenery. In the distance, a majestic bird soars overhead, its wings spread wide, while another perches on a nearby branch, singing a sweet melody.",
+  "word_count": 42,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A smiling woman stands in a doorway, with a doorbell and a door behind her, set against a subtle background of a hip-hop influenced urban scene, with a cityscape or a street visible through the door.",
-  "word_count": 36,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "The mother, as soon as the chase is so far turned that Mary can no longer watch the expression of her continents, goes away from the door with a smile of complacency and satisfaction on her face at the ingenuity and success of her little artifice.",
+    "sound_events": [
+      "Doorbell",
+      "Ding-dong"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A smiling woman stands near a doorway, with a doorbell and a door in the background. A city street scene unfolds outside, with a mother and child watching from a distance. A hip-hop music playlist plays in the background.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

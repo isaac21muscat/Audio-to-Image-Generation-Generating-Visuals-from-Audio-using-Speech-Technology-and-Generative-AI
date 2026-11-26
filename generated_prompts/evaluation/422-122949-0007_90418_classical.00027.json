@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A roaring lion stands in a dimly lit, misty savannah at sunset, with a distant rocky outcropping in the background.",
-  "word_count": 20,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "According to slave morality, therefore, the evil man arouses fear. According to Master morality, it is precisely the good man who arouses fear and seeks to arouse it, while the bad man is regarded as the despicable being.",
+    "sound_events": [
+      "Wild animals",
+      "Animal",
+      "Roar",
+      "Roaring cats (lions, tigers)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A lion or tiger stands in a dark, misty savannah, surrounded by twisted acacia trees, with a distant cityscape visible on the horizon. In the foreground, a faint spotlight shines on the animal, casting a warm glow.",
+  "word_count": 37,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

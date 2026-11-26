@@ -7,15 +7,10 @@
     {
       "label": "Knock",
       "score": 0.3
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1948
     }
   ],
   "keywords": [
-    "Knock",
-    "Inside, small room"
+    "Knock"
   ],
   "reference": [
     "Door",

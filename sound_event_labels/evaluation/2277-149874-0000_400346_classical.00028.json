@@ -19,18 +19,13 @@
     {
       "label": "Bathtub (filling or washing)",
       "score": 0.1221
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1038
     }
   ],
   "keywords": [
     "Gargling",
     "Drip",
     "Water",
-    "Bathtub (filling or washing)",
-    "Inside, small room"
+    "Bathtub (filling or washing)"
   ],
   "reference": [
     "Bathtub (filling or washing)"

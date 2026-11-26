@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest scene unfolds, with a small cottage in the distance, surrounded by lush greenery and wild strawberries. A gentle stream runs through the woods, and rain falls from the sky, with raindrops glistening on the forest floor.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "He did not think of the warm sun and of the fresh air. He did not care for the little cottage children that ran about and crattled when they were in the woods looking for wild strawberries.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop",
+      "Stream"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene woods scene: a small cottage in the distance, surrounded by lush greenery and wild strawberries. A gentle stream runs nearby, its surface reflecting the sky. Rain falls from above, with raindrops hitting the ground. In the background, a metal band plays, with energetic musicians on stage.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

@@ -15,17 +15,12 @@
     {
       "label": "Snake",
       "score": 0.1461
-    },
-    {
-      "label": "Environmental noise",
-      "score": 0.1053
     }
   ],
   "keywords": [
     "Cricket",
     "Insect",
-    "Snake",
-    "Environmental noise"
+    "Snake"
   ],
   "reference": [
     "Animal",

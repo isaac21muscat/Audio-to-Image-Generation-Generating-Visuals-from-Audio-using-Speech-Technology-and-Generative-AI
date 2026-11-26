@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a room with a wooden board, a door, and power windows, surrounded by a subtle jazz atmosphere with a hint of a thunk sound.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "The board, not so formidable as she had imagined, had inquired into her case, and instead of sending her to stoke claypole, her husband's buchy-m-shire parish, as she had dreaded, had agreed to pay her rent.",
+    "sound_events": [
+      "Thunk",
+      "Power windows, electric windows",
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits in a room with a wooden door, its metal handle visible. A car's power windows are rolled up, and a car's door is closed. In the background, a person plays an instrument, surrounded by a faint, blurred atmosphere of music.",
+  "word_count": 43,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

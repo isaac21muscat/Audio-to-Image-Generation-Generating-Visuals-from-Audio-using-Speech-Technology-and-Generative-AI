@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a lavish, ornate room, a regal woman sits on a throne, cradling a newborn baby, surrounded by opulent furnishings and a grand, ornate christening piece.",
-  "word_count": 26,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "When at last the Queen gave birth to a daughter, the King was so overjoyed that he gave a great christening piece, a like of which had never before been known.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A regal couple stands in a grand, ornate throne room, surrounded by lavish decorations and a large crowd of courtiers and nobles. The King holds a newborn baby girl, beaming with joy, while the Queen looks on with a warm smile. A DJ spins a lively hip-hop track in the background.",
+  "word_count": 51,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

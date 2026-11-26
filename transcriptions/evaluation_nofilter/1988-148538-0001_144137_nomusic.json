@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-148538-0001_144137_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "An American, instead of going in a leisure hour to dance merrily at some place of public resort, as the fellows of his calling continue to do throughout the greater part of Europe, should himself up at home to drink.",
+  "combined_file": "1988-148538-0001_144137_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "AN AMERICAN INSTEAD OF GOING IN A LEISURE HOUR TO DANCE MERRILY AT SOME PLACE OF PUBLIC RESORT AS THE FELLOWS OF HIS CALLING CONTINUE TO DO THROUGHOUT THE GREATER PART OF EUROPE SHUTS HIMSELF UP AT HOME TO DRINK",
+  "wer": 0.025,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 40,
+  "utterance_id": "1988-148538-0001",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

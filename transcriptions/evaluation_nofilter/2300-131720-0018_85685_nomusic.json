@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0018_85685_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "He soon foresaw that still greater economy would be necessary for commercial success, not alone for the larger territory opening, but for the compact district of large cities.",
+  "combined_file": "2300-131720-0018_85685_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "HE SOON FORESAW THAT STILL GREATER ECONOMY WOULD BE NECESSARY FOR COMMERCIAL SUCCESS NOT ALONE FOR THE LARGER TERRITORY OPENING BUT FOR THE COMPACT DISTRICTS OF LARGE CITIES",
+  "wer": 0.03571428571428571,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 28,
+  "utterance_id": "2300-131720-0018",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

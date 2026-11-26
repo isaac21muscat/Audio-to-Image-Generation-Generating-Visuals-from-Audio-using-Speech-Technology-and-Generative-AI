@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A skateboarder descends a mountain, casting the bones of their mother behind them, as a hiphop beat plays in the background, with a cityscape or wilderness setting.",
-  "word_count": 27,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Go on down the mountain, set an artillery. And as you go, cast the bones of your mother over your shoulders behind you. And with these words, he leapt into the air and was seen no more.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder leaps into the air, disappearing from view, with a cityscape or mountainous terrain in the background. In the foreground, a skateboard lies abandoned, and in the distance, a figure is seen casting something over their shoulder, possibly bones. A hip-hop music playlist is playing in the background.",
+  "word_count": 49,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

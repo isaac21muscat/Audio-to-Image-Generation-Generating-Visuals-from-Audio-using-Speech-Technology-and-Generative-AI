@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate room with a lone figure sitting at a table, surrounded by faint reflections of glasses clinking, with a disco ball spinning in the background, casting a kaleidoscope of colors across the space.",
-  "word_count": 36,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "But don't kio te, in this thoughts far more than hunger kept awake could not close an eye and Roamed in fancy to and fro through all sorts of places",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A person sits in a dimly lit room, surrounded by old books and papers, with a faint glow of a nearby lamp casting shadows on their face. In the background, a disco ball spins, casting a kaleidoscope of colors across the space. A nearby table holds a pair of glasses and a wine glass, with a faint clinking sound coming from a nearby bottle.",
+  "word_count": 64,
+  "clip_tokens": 77,
   "fits_clip_limit": true
 }

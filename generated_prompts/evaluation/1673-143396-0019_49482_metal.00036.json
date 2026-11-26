@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit, medieval-style chamber with a single, ornate, wooden chair in the center, a large, leather-bound book lying open on a nearby pedestal, and a faintly visible, old-fashioned, horse-drawn carriage passing by through a window in the background.",
-  "word_count": 40,
-  "clip_tokens": 64,
+  "llm_input": {
+    "speech": "But instead of a temporary and occasional alliance, they established and we-Zillim Brace, the substantial, indesoluble and everlasting union of a perfect God with a perfect man, of the second person of the Trinity with a reasonable soul and human flesh.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a lone figure standing in the distance, surrounded by a tranquil lake and lush greenery. In the foreground, a sleek car drives by, its tires kicking up dust. In the background, a rock band performs on a stage, with a lead singer belting out a powerful tune.",
+  "word_count": 51,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

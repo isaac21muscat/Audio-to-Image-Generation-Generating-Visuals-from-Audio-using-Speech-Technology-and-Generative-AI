@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits at a wooden table, surrounded by a warm, dimly lit kitchen, with a large, frothy glass of beer in front of her, amidst a quiet, blues-filled evening.",
-  "word_count": 30,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Look at it from time to time when it has been laid for nearly an hour and when the yeast has risen and broken through the flower So that bubbles appear in it you will know that it is ready to be made up into dull",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a wooden table and a mixing bowl with a risen dough, bubbles visible on its surface. A radio plays in the background, a vintage blues record spinning on its turntable.",
+  "word_count": 38,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

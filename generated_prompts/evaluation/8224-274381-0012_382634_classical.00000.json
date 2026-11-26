@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A horseback army lines up troops on a battlefield, with infantry and cavalry units, amidst a hissing steam engine, a sizzling snake, and a distant steam sound, set against a backdrop of a rolling landscape.",
-  "word_count": 35,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Mantroes, wheat, and cavalry, here lined his troops of horse with infantry, and after putting the enemy's horse to route, fell with the united force upon their foot, who were entirely cut in pieces, and with the loss of the gallant Lord Gordon on the part of the Royal Estes.",
+    "sound_events": [
+      "Hiss",
+      "Sizzle",
+      "Steam",
+      "Snake"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A stern, 18th-century military commander stands on a battlefield, surrounded by the wreckage of a defeated army. In the foreground, a snake slithers through the grass, while in the background, a hissing steam engine and a sizzling fire crackle and spit. A lively, but unidentified, melody plays in the distance.",
+  "word_count": 50,
+  "clip_tokens": 70,
   "fits_clip_limit": true
 }

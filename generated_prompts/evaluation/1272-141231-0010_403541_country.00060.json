@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, empty office with rows of dark cubicles, one of which has a person sitting, with a faint sound of a door creaking in the background, accompanied by a lone figure standing near a desk.",
-  "word_count": 37,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Particularly so, on this last night, when only two of the little cubicles were occupied, the thousands of others standing with dark empty doors.",
+    "sound_events": [
+      "Thunk",
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, empty office with rows of cubicles, each with a dark door. A person sits at a desk in one cubicle, and another in a nearby one. A door slams shut, and a person walks away from a nearby cubicle, leaving a faint echo of a \"Thunk\" behind.",
+  "word_count": 50,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

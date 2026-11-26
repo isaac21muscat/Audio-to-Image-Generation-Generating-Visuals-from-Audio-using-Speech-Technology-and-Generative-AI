@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rocky shoreline with tightly packed masses and a long peninsula, set against a backdrop of a cityscape, with a distant Abraham Lincoln statue.",
-  "word_count": 24,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "Thousands of hanker chips were waving above these tightly packed masses, failing the Abraham Lincoln until it reached the waters of the Hudson River at the tip of the long peninsula that forms New York City.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dense crowd of people waves flags above a historic figure, Abraham Lincoln, as it is carried through the streets, eventually reaching the Hudson River, with the New York City skyline visible in the background, amidst a lively rock concert.",
+  "word_count": 40,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desolate urban landscape with a lone vehicle and motorcycle on a distant road, set against a backdrop of a city's concrete and steel architecture.",
-  "word_count": 25,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "How aniquitous was the conduct of the sons of Theodosius in refusing the usual bounty by which the gods were bribed not to attack the Empire. The whole pent-up day-lunch burst off the plains of Italy, and the Western Empire became from that day for the dying idiot, while the new invaders divided Europe among themselves.",
+    "sound_events": [
+      "Vehicle",
+      "Motorcycle",
+      "Car"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A desolate, war-torn Italian landscape with a lone vehicle speeding across the plains, a motorcycle and car in the distance, amidst a backdrop of crumbling ancient ruins and a dying Western Empire.",
+  "word_count": 32,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

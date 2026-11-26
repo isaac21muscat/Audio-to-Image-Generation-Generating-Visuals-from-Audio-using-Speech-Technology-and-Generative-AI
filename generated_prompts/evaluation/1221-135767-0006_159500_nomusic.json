@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest glade with a bird perched on a branch, surrounded by lush greenery, with a subtle hint of environmental noise in the background, set against a soft, muted sky.",
+  "llm_input": {
+    "speech": "The mother herself, as if the red ignominy were so deeply scorched into her brain that all her conceptions assumed its form, had carefully wrought out the similitude, lavishing many hours of morbid ingenuity to create an analogy between the object of her affection and the emblem of her guilt and torture.",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene forest glade with a mother bird perched on a branch, surrounded by lush greenery and vibrant wildflowers, as she sings a sweet melody with her chick by her side.",
   "word_count": 31,
-  "clip_tokens": 39,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

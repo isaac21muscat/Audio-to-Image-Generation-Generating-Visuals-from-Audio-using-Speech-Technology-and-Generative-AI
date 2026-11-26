@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged trail winds through a dense forest, with a figure in the distance, pointing north and south. In the foreground, a person is engaged in Rub and Sanding activities, with tools scattered nearby. A rock concert is underway, with a crowd in the background.",
-  "word_count": 45,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "C. said Uncus, pointing north and south at the evident marks of the broad trail on either side of him. The dark hair has gone toward the forest.",
+    "sound_events": [
+      "Rub",
+      "Sanding"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A lone figure, likely C, stands in a clearing, pointing at a broad trail leading into the forest, with dark hair disappearing into the trees. In the background, a person is sanding something, and a person in the distance is rubbing something. A rock music playlist is playing in the background.",
+  "word_count": 51,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

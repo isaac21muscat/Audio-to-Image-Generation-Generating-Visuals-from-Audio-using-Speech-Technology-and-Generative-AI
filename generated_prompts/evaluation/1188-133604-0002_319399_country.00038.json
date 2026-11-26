@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, tropical landscape with a reggae-inspired vibe, featuring a serene lake with a distant island, a few palm trees swaying gently in the breeze, and a serene, tranquil atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "By being studious of color they are studious of division, and while the Kiraoschurus devotes himself to the representation of degrees of force in one thing, unseparated light, the colorists have for their function the attainment of beauty by arrangement of the divisions of light.",
+    "sound_events": [
+      "Whip",
+      "Cap gun"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene landscape with a lone figure, likely a painter or artist, standing in a tranquil outdoor setting, surrounded by a whip and a cap gun lying on the ground, with a reggae music playing in the background, perhaps with a subtle hint of a colorful palette or an easel nearby.",
+  "word_count": 51,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

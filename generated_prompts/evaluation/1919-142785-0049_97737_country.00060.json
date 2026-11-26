@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside setting with a frog perched on a lily pad in a tranquil pond, surrounded by lush greenery and a distant farmhouse with an oink sound coming from a nearby pigpen.",
-  "word_count": 33,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "It will be well to state in the beginning of this recipe that French force meat or canals consists of the blending of three separate processes, namely, panada, udder, and whatever meat you intend using. Panada.",
+    "sound_events": [
+      "Frog",
+      "Oink",
+      "Croak"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene countryside scene unfolds: a tranquil pond surrounded by lush greenery, a frog perched on a lily pad, a piglet rooting in the underbrush, and a nearby tree branch resonating with the melodic chirp of a bird.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

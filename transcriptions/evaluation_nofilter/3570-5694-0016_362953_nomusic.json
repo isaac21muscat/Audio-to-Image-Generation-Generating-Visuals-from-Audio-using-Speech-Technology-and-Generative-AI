@@ -1,0 +1,20 @@
+{
+  "source_file": "3570-5694-0016_362953_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Many of these again, and also many of the other aristocracy of Les Degree, have in turn attached to their persons a more or less comprehensive group of bicarious consumers in the persons of their wives and children, their servants, retainers, etc.",
+  "combined_file": "3570-5694-0016_362953_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "MANY OF THESE AGAIN AND ALSO MANY OF THE OTHER ARISTOCRACY OF LESS DEGREE HAVE IN TURN ATTACHED TO THEIR PERSONS A MORE OR LESS COMPREHENSIVE GROUP OF VICARIOUS CONSUMER IN THE PERSONS OF THEIR WIVES AND CHILDREN THEIR SERVANTS RETAINERS ET CETERA",
+  "wer": 0.11627906976744186,
+  "substitutions": 4,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 43,
+  "utterance_id": "3570-5694-0016",
+  "speaker_id": "3570",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

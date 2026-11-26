@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, urban alleyway at dusk, with a lone skateboarder in the foreground, gliding effortlessly across the pavement, under the vibrant glow of a disco-era streetlight.",
-  "word_count": 27,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Not having heard from Captain Benedict for some little time, Randall thought it desirable in Sydney's interest to make inquiries at his club.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A dimly lit, urban club setting with a lone patron, Randall, sitting at a table. In the background, a skateboarder glides across a concrete floor, and a disco ball spins above the dance floor, casting a kaleidoscope of colors.",
+  "word_count": 39,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

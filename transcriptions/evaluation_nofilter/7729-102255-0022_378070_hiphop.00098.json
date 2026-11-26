@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0022_378070_hiphop.00098.wav",
+  "model": "Whisper base",
+  "transcription": "From these again, spring barricaded and fortified dwellings. Camps and scout parties, finally culminating in roving guerrilla vans, half partisan, half predatory.",
+  "combined_file": "7729-102255-0022_378070_hiphop.00098.wav",
+  "condition": "evaluation",
+  "reference": "FROM THESE AGAIN SPRANG BARRICADED AND FORTIFIED DWELLINGS CAMPS AND SCOUTING PARTIES FINALLY CULMINATING IN ROVING GUERRILLA BANDS HALF PARTISAN HALF PREDATORY",
+  "wer": 0.13636363636363635,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 19,
+  "reference_words": 22,
+  "utterance_id": "7729-102255-0022",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

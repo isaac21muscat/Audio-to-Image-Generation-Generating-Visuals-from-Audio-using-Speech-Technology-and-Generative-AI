@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A police car drives down a city street, sirens blaring, with an ambulance following closely behind, a vehicle speeding by in the distance.",
-  "word_count": 23,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "Of what Mrs. Neverven had gone through in providing birds, beasts, and fishes, not to talk of tarts and jellies for the dinner of that day, no one but myself can have any idea. But it must be admitted that she accomplished her task with thorough success.",
+    "sound_events": [
+      "Police car (siren)",
+      "Emergency vehicle",
+      "Siren",
+      "Vehicle",
+      "Ambulance (siren)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A police car with flashing lights and a siren blaring, speeding down a city street, with a crowd of people watching from the sidewalk, as a distant ambulance rushes by with its own siren, amidst a lively urban scene with a faint, pulsating glow of music emanating from a nearby source.",
+  "word_count": 51,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

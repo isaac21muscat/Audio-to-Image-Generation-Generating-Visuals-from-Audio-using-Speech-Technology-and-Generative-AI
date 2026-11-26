@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest scene unfolds: a spring surrounded by scattered deer offels and trees bearing signs of horse browsing, with a distant figure standing near a wooden trunk, amidst a subtle, atmospheric presence of a hiphop music performance.",
-  "word_count": 38,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Extinguished brands were lying around a spring. The offels of a deer were scattered about the place, and the trees bore evident marks of having been browsed by the horses.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene forest glade with a spring at its center, surrounded by trees bearing signs of horse grazing. A deer lies lifeless, its offels scattered about. In the distance, a lone figure stands near a fallen object, its impact marked by a single \"Thunk\".",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

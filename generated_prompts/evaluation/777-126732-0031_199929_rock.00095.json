@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A tourist stands frozen, staring at a sheet of paper with circles, as a drill and ratchet lie nearby, surrounded by tools and mechanisms in a dimly lit, possibly industrial setting.",
+  "llm_input": {
+    "speech": "The sheet of paper covered with circles dropped out of his fingers, and here remains staring at the old tourist, as if rooted suddenly to the spot by his morbid horror and dreaded physical pain.",
+    "sound_events": [
+      "Drill",
+      "Ratchet, pawl",
+      "Tools",
+      "Power tool",
+      "Mechanisms"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A man stands frozen, staring at a spot, as a nearby workbench holds a drill, ratchet, and tools, with a power tool and mechanisms in motion, amidst a rock music performance.",
   "word_count": 31,
-  "clip_tokens": 39,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

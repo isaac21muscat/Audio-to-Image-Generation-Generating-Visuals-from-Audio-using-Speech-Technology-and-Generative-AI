@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a room, surrounded by old books and papers, with a faint reggae rhythm playing in the background, a stereo or record player visible in the corner, and a few scattered notes and pens on a nearby desk.",
-  "word_count": 41,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "I made a few further very trifling alterations before molds were taken, but since the summer of 1872, as new additions were from time to time wanted, they had been printed from stereos that made.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person sits in a room, surrounded by old furniture and books, with a desk in the foreground where a pen lies next to a sheet of paper. A stereo equipment is visible in the background, with a record playing.",
+  "word_count": 40,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

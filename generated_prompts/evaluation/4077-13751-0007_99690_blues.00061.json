@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a single, worn armchair sits beside a cluttered desk, where a vintage typewriter rests, its keys worn from years of use, amidst stacks of dusty books and papers.",
-  "word_count": 34,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The Book of Mormon had taught the people the true origin and destiny of the American Indians. And toward this dark-skinned rendition of a once mighty people, the missionaries of Mormonism early turned their eyes and with their eyes went their hearts and their hopes.",
+    "sound_events": [
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, focused missionary sits at a wooden desk, surrounded by dusty tomes and papers, typing away on a vintage typewriter, while a faint, pulsating glow emanates from a nearby radio playing a hip-hop beat.",
+  "word_count": 41,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

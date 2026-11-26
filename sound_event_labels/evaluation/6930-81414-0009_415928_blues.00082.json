@@ -11,16 +11,11 @@
     {
       "label": "Vehicle",
       "score": 0.3552
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.1862
     }
   ],
   "keywords": [
     "Run",
-    "Vehicle",
-    "Outside, urban or manmade"
+    "Vehicle"
   ],
   "reference": [
     "Boiling",

@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned bathroom with a sink, water tap, and a person pouring liquid from a container, surrounded by a faintly visible, urban cityscape at dusk.",
-  "word_count": 27,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "In 1862, a lot was enacted with the purpose of suppressing coral marriage, and has been predicted in the National Senate prior to its passage, it lay for many years at dead letter.",
+    "sound_events": [
+      "Water",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Pour",
+      "Liquid"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a wooden desk and a leather armchair, a water tap slowly filling a sink in the background, a person pouring liquid from a container, and a faint, atmospheric glow emanating from a nearby speaker playing a low-key hip-hop beat.",
+  "word_count": 45,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

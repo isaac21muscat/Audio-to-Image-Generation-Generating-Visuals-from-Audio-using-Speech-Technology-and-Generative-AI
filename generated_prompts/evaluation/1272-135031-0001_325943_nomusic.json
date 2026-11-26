@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A room beside a dragon, with a person, polychrome, sitting beside it, showing interest in the occurrences. A person is wearing a zipper-adorned clothing item, and a faint outline of a person is in the background, possibly letting out a small fart.",
-  "word_count": 42,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "He has gone and gone for good, answered polychrome who had managed to squeeze into the room beside the dragon and had witnessed the occurrences with much interest.",
+    "sound_events": [
+      "Zipper (clothing)",
+      "Fart"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A room with a dragon, a person named polychrome beside it, and a zipper sound coming from a person wearing clothing, with a nearby figure making a farting sound.",
+  "word_count": 29,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

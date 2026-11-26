@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0020_334228_hiphop.00093.wav",
+  "model": "Whisper base",
+  "transcription": "But observe, you can only do this on one condition, that of striving also to create in reality the beauty which you seek in imagination.",
+  "combined_file": "1188-133604-0020_334228_hiphop.00093.wav",
+  "condition": "evaluation",
+  "reference": "BUT OBSERVE YOU CAN ONLY DO THIS ON ONE CONDITION THAT OF STRIVING ALSO TO CREATE IN REALITY THE BEAUTY WHICH YOU SEEK IN IMAGINATION",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 25,
+  "reference_words": 25,
+  "utterance_id": "1188-133604-0020",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

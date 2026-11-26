@@ -17,10 +17,6 @@
       "score": 0.1103
     },
     {
-      "label": "Inside, small room",
-      "score": 0.1084
-    },
-    {
       "label": "Fowl",
       "score": 0.1032
     }
@@ -29,7 +25,6 @@
     "Screaming",
     "Snicker",
     "Laughter",
-    "Inside, small room",
     "Fowl"
   ],
   "reference": [

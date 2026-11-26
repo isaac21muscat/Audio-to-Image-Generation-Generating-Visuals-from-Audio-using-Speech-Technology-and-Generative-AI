@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, smoke-filled room with a lone figure slumped in a chair, surrounded by empty bottles and glasses, with a faint image of a person in the background, partially obscured by a haze of cigarette smoke, and a faint outline of a table with a half-empty bottle in the foreground.",
-  "word_count": 51,
-  "clip_tokens": 66,
+  "llm_input": {
+    "speech": "Drunkenness and the other pathological consequences of the free use of stimulants therefore tend in their turn to become unerithic as being a mark at the second remove of the superior status of those who are able to afford the indulgence.",
+    "sound_events": [
+      "Burping, eructation",
+      "Grunt"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, smoke-filled room with a lone figure slumped on a worn couch, surrounded by empty bottles and glasses. A person burps loudly, and another grunts in the background, while a third individual sits nearby, oblivious to the commotion.",
+  "word_count": 40,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

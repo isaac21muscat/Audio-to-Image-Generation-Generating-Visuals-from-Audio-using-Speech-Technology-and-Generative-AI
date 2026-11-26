@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A city street scene with a vehicle passing by, set against a backdrop of a hiphop-inspired urban landscape, with a well-dressed Hidalgo standing confidently in the foreground, surrounded by the city's inhabitants.",
-  "word_count": 32,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Secure as he thought, and the careful administration of justice in that city, and the character of its well-disposed inhabitants. The good Hidalgo was far from thinking that any disaster could befall this family.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A city street scene at dusk, with a lone figure, Hidalgo, walking in the distance. A vehicle drives by, casting a long shadow. In the background, a hip-hop music video is being filmed, with a DJ spinning tracks and dancers moving to the beat.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

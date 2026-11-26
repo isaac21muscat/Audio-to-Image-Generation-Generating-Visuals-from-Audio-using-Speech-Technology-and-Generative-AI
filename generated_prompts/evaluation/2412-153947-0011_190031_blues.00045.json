@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A 19th-century gentleman sits at a desk, surrounded by a dimly lit, ornate room, with a coin lying on the floor nearby, and a faintly visible, old-fashioned clock ticking in the background.",
-  "word_count": 32,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "I attribute its unlooked for success mainly to two early favorable reviews. The first in the Palm Alcazette of April 12th and the second in the Spectator of April 20th.",
+    "sound_events": [
+      "Coin (dropping)",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person sits in a dimly lit room, surrounded by old books and papers, with a faint smile on their face. A nearby table holds a newspaper, and a coin lies on the floor, next to a cup with a few coins in it. In the background, a hip-hop music video plays on a TV.",
+  "word_count": 55,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

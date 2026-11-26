@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside scene unfolds with a big red barn in the distance, its gilded weather veins glinting in the sunlight. A dozen farmhouses, their galley-painted facades a mix of green, brown, and yellow, stand amidst the rolling fields. Birds perch on the barn's roof, their chirps and tweets filling the air.",
-  "word_count": 52,
-  "clip_tokens": 72,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "From the graveyard gate, one can count, the dozen galley painted farmhouses. The gilded weather veins on the big red barns wink at each other across the green and brown and yellow fields.",
+    "sound_events": [
+      "Bird",
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Squawk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene countryside scene unfolds: a dozen galley-painted farmhouses stand near a graveyard gate, surrounded by green, brown, and yellow fields. A big red barn in the distance catches the eye, its gilded weather veins winking at each other. Birds perch on the farmhouses, their songs a lively \"Chirp, tweet\" and \"Squawk\" fill the air, accompanied by a blues melody.",
+  "word_count": 60,
+  "clip_tokens": 85,
+  "fits_clip_limit": false
 }

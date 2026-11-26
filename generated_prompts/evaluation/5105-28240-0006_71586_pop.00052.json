@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sailboat, the Dobrina, navigates a calm sea with a few clouds in the sky, set against a backdrop of a small, enclosed room with a crunchy, crinkling sound emanating from within.",
-  "word_count": 32,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The wind being adverse, the Dobrina did not make very rapid progress, but as the weather in spite of a few clouds remained calm and the sea was quite smooth, she was enabled to hold a steady course.",
+    "sound_events": [
+      "Crunch",
+      "Crumpling, crinkling"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A sailboat, the Dobrina, glides steadily across a calm sea with a few clouds in the sky. On the deck, a person steps on a crunchy object, and nearby, a package is crumpled and crinkled. In the background, a hip-hop music session is underway.",
+  "word_count": 44,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

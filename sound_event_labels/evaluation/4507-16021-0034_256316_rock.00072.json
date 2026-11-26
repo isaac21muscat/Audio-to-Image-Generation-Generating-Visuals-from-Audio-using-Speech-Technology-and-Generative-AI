@@ -19,18 +19,13 @@
     {
       "label": "Bathtub (filling or washing)",
       "score": 0.1619
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1158
     }
   ],
   "keywords": [
     "Water",
     "Water tap, faucet",
     "Sink (filling or washing)",
-    "Bathtub (filling or washing)",
-    "Inside, small room"
+    "Bathtub (filling or washing)"
   ],
   "reference": [
     "Bathtub (filling or washing)",

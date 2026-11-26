@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty landscape with a gentle rain falling on a tranquil surface, a lone raindrop suspended in mid-air, and a distant, rugged terrain in the background, under a melancholic, hiphop-inspired sky.",
-  "word_count": 32,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "God, as a direct consequence of the sin which man thus punished, had given her a lovely child, whose place was on that same dishonored bosom to connect her parent forever with the race and descent of mortals, and to be finally a blessed soul in heaven.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman sits on a rainy porch, cradling a baby, with a gentle rain falling around her, amidst a serene and peaceful atmosphere, with a subtle hip-hop melody playing softly in the background.",
+  "word_count": 33,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

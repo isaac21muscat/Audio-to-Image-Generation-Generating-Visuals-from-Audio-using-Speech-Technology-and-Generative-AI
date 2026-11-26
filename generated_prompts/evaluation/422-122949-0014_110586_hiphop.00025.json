@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wise figure stands amidst a lush, vibrant landscape, with a majestic rooster strutting in the foreground, surrounded by autumnal foliage and the first hints of spring, amidst a serene and peaceful atmosphere.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Nothing but new wise, nothing but new hauls, no common formulas any longer. Misunderstanding and disregard in league with each other, decay, deterioration, and the loftiest desires frightfully entangled, the genius of the race overflowing from all the conucopias of good and bad, a portentious simultaneousness of spring and autumn, full of new charms and mysteries peculiar to the fresh, still exhausted, still unwirried corruption.",
+    "sound_events": [
+      "Fowl",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a lone bird perched on a branch, surrounded by vibrant flowers of spring, amidst a backdrop of withered autumn leaves, with a subtle cityscape in the distance, and a faint, rhythmic glow emanating from a nearby street.",
+  "word_count": 41,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits on a riverbank, overlooking the Missouri River, with a faintly visible figure in the distance. In the foreground, a person gasps for air, their face contorted in a mixture of shock and exertion.",
-  "word_count": 36,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Coming by way of the Missouri River teens, he fell first among border-reffey in companionship and influences, and perhaps having his inclinations already molded by his Washington instructions, his early impressions were decided to go to the first to the free-state cause.",
+    "sound_events": [
+      "Gasp"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A young man stands on the banks of the Missouri River, surrounded by dense foliage, with a look of surprise on his face, as if he has just gasped for air.",
+  "word_count": 31,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

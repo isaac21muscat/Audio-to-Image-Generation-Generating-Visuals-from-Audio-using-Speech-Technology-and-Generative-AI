@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet, dimly lit study, surrounded by old books and papers, as a faint sound of a breaking glass echoes in the background, with a nearby chink of a spoon on a cup.",
-  "word_count": 37,
+  "llm_input": {
+    "speech": "Without saying it positively, she made me understand that being herself an illustrious member of the Republic of Letters, she was well aware that she was speaking to an insect.",
+    "sound_events": [
+      "Breaking",
+      "Shatter",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A refined woman sits in a lavish study, surrounded by old books and a faintly visible grand piano, with a delicate vase on a nearby table slowly shattering into pieces, amidst a subtle hip-hop melody.",
+  "word_count": 35,
   "clip_tokens": 46,
   "fits_clip_limit": true
 }

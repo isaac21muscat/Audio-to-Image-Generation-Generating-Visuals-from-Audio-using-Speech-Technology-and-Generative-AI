@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A princess in a lavish setting, surrounded by cakes and a heavy gold chain, bends down to kiss a young man, with a glass nearby and a coin lying on the ground, amidst a disco dance party atmosphere.",
-  "word_count": 38,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Well, but now said the princess, and she filled his pockets with cakes and put her own heavy gold chain around his neck and bent down and kissed him.",
+    "sound_events": [
+      "Chink, clink",
+      "Coin (dropping)",
+      "Glass"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A princess in a lavish setting, surrounded by cakes and a heavy gold chain, bends down to kiss a young man, while a nearby table holds a glass and a coin lies on the floor, amidst a disco dance party in full swing.",
+  "word_count": 43,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

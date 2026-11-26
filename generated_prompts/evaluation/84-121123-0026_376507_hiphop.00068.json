@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gentle gentleman stands in a doorway, holding a key, with a domestic animal, possibly a dog, by his side, in a warm and inviting setting, with a subtle hiphop vibe in the background.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Davenin said a little quote. He so kind I will see you as to accompany this gentleman. Here is the key of the door so that you can go in and out as you please. You'll bring the Christopher and little Blightman by introducing him into my child's room. Do you wish to see him?",
+    "sound_events": [
+      "Pant",
+      "Dog",
+      "Animal",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A kindly gentleman stands in a warm, inviting room, surrounded by the gentle hum of a hip-hop melody. A domesticated dog lies nearby, its panting subsiding as it watches a child play in the adjacent room.",
+  "word_count": 36,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

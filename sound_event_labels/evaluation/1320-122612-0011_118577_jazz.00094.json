@@ -15,22 +15,12 @@
     {
       "label": "Bird",
       "score": 0.5217
-    },
-    {
-      "label": "Outside, rural or natural",
-      "score": 0.1292
-    },
-    {
-      "label": "Environmental noise",
-      "score": 0.1284
     }
   ],
   "keywords": [
     "Chirp, tweet",
     "Bird vocalization, bird call, bird song",
-    "Bird",
-    "Outside, rural or natural",
-    "Environmental noise"
+    "Bird"
   ],
   "reference": [
     "Alarm",

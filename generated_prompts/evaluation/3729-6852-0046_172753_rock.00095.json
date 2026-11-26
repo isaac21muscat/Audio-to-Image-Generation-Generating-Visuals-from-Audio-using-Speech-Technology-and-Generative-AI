@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned house with a stern-looking housekeeper standing in the doorway, surrounded by dusty bookshelves and a faintly lit fireplace, with a faintly visible, middle-aged man sitting in a worn armchair in the background.",
-  "word_count": 36,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "His housekeeper had the management of everything. She never allowed him to be in need of anything But she gave no account of his money, which she kept all together Because he never asked her to render any accounts",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A man sits in a dimly lit, ornate study with a fireplace, surrounded by bookshelves and a large wooden desk. A housekeeper stands nearby, her back to the viewer, as she tends to a task. A faint glow emanates from a nearby candelabra, casting warm shadows on the walls.",
+  "word_count": 49,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

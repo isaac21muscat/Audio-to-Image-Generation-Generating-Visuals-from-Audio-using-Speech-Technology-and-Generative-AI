@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit nursery with a baby lying in a crib, surrounded by toys and a few books on a shelf. A baby is crying on the crib, while another baby laughs in the background, and a caregiver is comforting the crying infant.",
-  "word_count": 44,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "To some easy as the most charming letters, as well as to those who visit our good appetit of the Lucian group, I beg leave to refer those readers who wish for further information about the private life of the fifth section.",
+    "sound_events": [
+      "Baby cry, infant cry",
+      "Baby laughter",
+      "Crying, sobbing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A mother sits in a park with a baby, surrounded by lush greenery and vibrant flowers. A baby lies in a stroller, crying, while a caregiver tends to them. In the background, a reggae band plays music on a nearby stage.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

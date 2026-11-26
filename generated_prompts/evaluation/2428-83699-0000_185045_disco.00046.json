@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Victorian-era gentleman sits in a dimly lit chamber, surrounded by the faint sounds of a cash register and a distant coin drop, amidst a subtle hip-hop beat.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "I imagine there were several kinds of old-fashioned Christmas's, but it could hardly be worse than a chop at my chambers, or horror or horrors at the club, where my cousin Lucy's notion of what she calls the festive season.",
+    "sound_events": [
+      "Coin (dropping)",
+      "Cash register"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned office with a Christmas tree in the corner, features a young man sitting at a desk, surrounded by papers and a faintly lit fireplace. A cash register and a coin on the floor nearby, suggest a holiday market or store. A hip-hop music playlist is playing in the background.",
+  "word_count": 53,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

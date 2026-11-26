@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pregnant woman stands in a kitchen, surrounded by a sizzling frying pan and a stirring spoon, with a hip-hop music background.",
-  "word_count": 22,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "A fetus that could increase from an invisible point to its full maturity. A child that could attain the satchere of perfect manhood without deriving any nourishment from the ordinary sources might continue to exist without repairing a daily waste by a daily supply of external matter.",
+    "sound_events": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A kitchen scene: a woman stirs a sizzling pan of food on the stovetop, with a frying spatula in her hand. In the background, a hip-hop music video plays on a TV.",
+  "word_count": 32,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

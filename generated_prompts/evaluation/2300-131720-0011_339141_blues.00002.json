@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rural farmhouse stands amidst a scattered suburb, with a vehicle and a boat parked in the distance, under a clear sky.",
-  "word_count": 22,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "But when it came to be a question of lighting a scattered suburb, a group of dwellings on the outskirts, a remote country residence, or a farmhouse, the alternating currents in all elements save its danger was Andean's idea.",
+    "sound_events": [
+      "Vehicle",
+      "Boat, Water vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rural farmhouse stands amidst a scattered suburb, with a vehicle and a boat parked in the distance. A country music band plays on the porch, surrounded by a few trees and a distant hillside.",
+  "word_count": 35,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

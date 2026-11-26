@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, cold winter night coachbox scene with a coachman, a frozen corpse in the background, and a distant ocean with waves crashing against the shore, set against a backdrop of a pink noise-filled, starry night sky.",
-  "word_count": 38,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "A few years back, one of their slaves, a coachman, was kept on the coachbox one cold night when they were out at a ball until he became almost frozen to death. In fact, he did die in the infirmary from the effects of the frost about one week after.",
+    "sound_events": [
+      "Waves, surf"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A grand ball is taking place on a cold winter's night, with a lavish coach parked outside, its coachman standing by, bundled up against the frost. In the background, a serene beach scene unfolds, with gentle waves and surf lapping at the shore, as a lively orchestra plays in the distance.",
+  "word_count": 51,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

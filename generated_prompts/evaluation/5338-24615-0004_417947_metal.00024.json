@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young woman with intelligent, rough features and a nervous demeanor stands in a dimly lit, possibly rural setting, surrounded by people with similar characteristics, amidst a faintly blues-infused atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Yet the physiognomy of the people, when more closely examined, was far from exhibiting the indifference of stupidity. Their features were rough, but remarkably intelligent. Gray, but the very reverse of stupid, and from among the young women, an artist might have chosen more than one model whose features and form resembled those of the nervous.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A rugged landscape with a group of intelligent-looking people, their rough features a testament to their robust environment. In the distance, a lively scene unfolds with people of all ages moving to the beat of an unknown melody, their faces set in energetic expressions.",
+  "word_count": 44,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

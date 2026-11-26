@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vintage sailing vessel, with a wooden hull, sails through rough seas under a cloudy sky, as a vehicle drives by on a distant shore, with a basketball bouncing in the foreground.",
-  "word_count": 32,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "Before starting, it was indispensable that the engine of the Dobrinas should be repaired. To sail under canvas only wood in contrary winds and rough seas be both tedious and difficult.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged sailing ship, the Dobrinas, at sea in rough waters, with a vehicle or car in the distance on a rocky coastline, and a basketball bouncing on a nearby dock.",
+  "word_count": 31,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

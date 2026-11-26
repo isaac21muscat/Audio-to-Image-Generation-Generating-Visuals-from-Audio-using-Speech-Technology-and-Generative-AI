@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a dimly lit room, surrounded by books and papers, with a skeptical expression on his face, as a faintly lit cityscape glows through a window behind him, with a faint hint of a city street in the background.",
+  "llm_input": {
+    "speech": "In other words, while he had implicit faith in the ability of Balam's asked speak, he was somewhat skeptical on the subject of a bear's seeing, and yet he had been assured of the latter on the testimony of his own exquisite organs.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands in a serene, possibly forested, environment, with a thoughtful expression. He is surrounded by trees, and a faintly visible, atmospheric mist lingers in the air. A subtle, rhythmic glow emanates from a nearby, unseen source, evoking a hip-hop beat.",
   "word_count": 42,
-  "clip_tokens": 52,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

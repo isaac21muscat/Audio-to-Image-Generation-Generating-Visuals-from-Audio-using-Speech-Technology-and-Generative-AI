@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a bathroom, surrounded by a toilet and a sink, with a water-filled container nearby. A toilet flush and water sounds are present, while a person is gargling. The atmosphere is calm, with a subtle hip-hop vibe.",
-  "word_count": 40,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "Long pepper. This is the produce of a different plant and that which produces the black. It consists of half-frike flourheads of what naturalists call pepper longum and chaba.",
+    "sound_events": [
+      "Toilet flush",
+      "Water",
+      "Gargling"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a bathroom, surrounded by a toilet and a sink, with a water bottle nearby. A toilet flush and water are visible, while a person gargles in the sink. In the background, a hip-hop music video plays on a TV.",
+  "word_count": 43,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

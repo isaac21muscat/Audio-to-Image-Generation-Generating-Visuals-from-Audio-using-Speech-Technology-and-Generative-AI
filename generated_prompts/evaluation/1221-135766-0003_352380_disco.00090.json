@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A child stands in a serene outdoor setting, surrounded by lush greenery, with a worn tire lying nearby, its faded colors blending into the natural surroundings.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "The child had a native grace which does not invariably coexist with faultless beauty. It's a tire, however simple, always impressed the beholder as if it were the very garb that precisely became it best.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young child stands in a lush, vibrant garden, surrounded by blooming flowers and a worn, colorful tire leaning against a tree, its simple yet charming design a perfect fit for its surroundings, with a gentle reggae melody playing softly in the background.",
+  "word_count": 43,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

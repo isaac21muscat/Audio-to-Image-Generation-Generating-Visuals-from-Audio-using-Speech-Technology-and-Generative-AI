@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A room filled with large easy chairs, silk sofas, and tables full of picture books and toys, with a faint presence of a person in the background, surrounded by subtle hints of a blues-inspired atmosphere.",
-  "word_count": 35,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "There too were large easy chairs, silk and sofas, large tables full of picture books and full of toys worth hundreds and hundreds of crowds at least the children's episode.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A luxurious living room with a large, ornate piano in the center, surrounded by plush silk sofas and easy chairs, with a few children engrossed in picture books and toys scattered about the large, ornate coffee tables.",
+  "word_count": 37,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

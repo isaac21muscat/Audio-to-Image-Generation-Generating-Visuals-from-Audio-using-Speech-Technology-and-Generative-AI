@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, smoke-filled room with a man sitting on a worn couch, snoring softly, a half-empty glass of brandy on a nearby table, and a clay pipe on the floor beside him. In the background, a faint image of a dog is visible, and a faint sound of burping echoes through the air.",
-  "word_count": 54,
-  "clip_tokens": 70,
+  "llm_input": {
+    "speech": "The Reverend Meacon I, his clerical brother with poor, the Reverend Meacon was not accustomed to purging the war black neckties, smoke clay pipes, chewed tobacco and drank neat brandy out of pumblets.",
+    "sound_events": [
+      "Snoring",
+      "Burping, eructation",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, smoke-filled room with two clerical brothers seated on a worn couch, one with a clay pipe and the other with a glass of brandy, surrounded by the faint silhouette of a sleeping animal and a distant, dimly lit cityscape.",
+  "word_count": 42,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

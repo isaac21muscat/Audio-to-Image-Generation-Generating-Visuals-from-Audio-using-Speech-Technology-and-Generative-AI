@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient library setting with a lone, robed figure seated at a wooden desk, surrounded by dusty tomes and illuminated manuscripts, as a faint, reggae-inspired melody drifts through the air, accompanied by a faint, unseen crowd murmuring in the background.",
-  "word_count": 42,
-  "clip_tokens": 60,
+  "llm_input": {
+    "speech": "Many among the Gentile Prozolites refused to believe that a celestial spirit, an undivided portion of the first essence, had been personally united with a massive, impure and contaminated flesh, and in their zeal for the divinity, they priestly abdurred the humanity of Christ.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ancient temple interior with a lone figure, Christ, standing at the altar, surrounded by Gentile Prozolites in a state of fervent prayer, with a faint reggae melody playing softly in the background.",
+  "word_count": 35,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

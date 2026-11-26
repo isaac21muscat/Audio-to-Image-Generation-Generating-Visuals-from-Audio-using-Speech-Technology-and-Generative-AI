@@ -1,0 +1,20 @@
+{
+  "source_file": "7021-85628-0015_201895_classical.00028.wav",
+  "model": "Whisper base",
+  "transcription": "Well, but now said the princess, and she filled his pockets with cakes and put her own heavy gold chain around his neck and bent down and kissed him.",
+  "combined_file": "7021-85628-0015_201895_classical.00028.wav",
+  "condition": "evaluation",
+  "reference": "WELL BUT NOW SAID THE PRINCESS AND SHE FILLED HIS POCKETS WITH CAKES AND PUT HER OWN HEAVY GOLD CHAIN AROUND HIS NECK AND BENT DOWN AND KISSED HIM",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 29,
+  "utterance_id": "7021-85628-0015",
+  "speaker_id": "7021",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

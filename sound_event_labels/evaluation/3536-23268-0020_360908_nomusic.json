@@ -11,16 +11,11 @@
     {
       "label": "Coin (dropping)",
       "score": 0.1745
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1536
     }
   ],
   "keywords": [
     "Tearing",
-    "Coin (dropping)",
-    "Inside, small room"
+    "Coin (dropping)"
   ],
   "reference": [
     "Coin (dropping)"

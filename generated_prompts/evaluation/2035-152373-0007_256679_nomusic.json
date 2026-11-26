@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by scissors, amidst a dimly lit, empty space.",
-  "word_count": 16,
-  "clip_tokens": 23,
+  "llm_input": {
+    "speech": "The only conflicts that occurred on Irish soil with a pictiche or an Anglo-Saxon force. If we accept those who formed a contingent of Congol's army at Moira, occurred in the of the hospitable finnactor.",
+    "sound_events": [
+      "Scissors"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by a cluttered room, with a pair of scissors on a nearby table, and a bookshelf in the background, with a faint hint of a room beyond the doorway.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

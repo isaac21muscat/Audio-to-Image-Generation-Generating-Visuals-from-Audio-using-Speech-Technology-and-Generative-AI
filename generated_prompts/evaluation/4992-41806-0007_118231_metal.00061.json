@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style chamber with a long, narrow panel of canvas on a wall, a fire crackling in the hearth, and a figure standing by the fire, surrounded by a faintly visible, metal-themed soundscape.",
-  "word_count": 35,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "Olive had painted the motto on a long, narrow panel of canvas, and giving it to Mr. Poppom stood by the fire sign while he kept located it into the place prepared for it.",
+    "sound_events": [
+      "Machine gun",
+      "Gunshot, gunfire",
+      "Fusillade"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, war-torn alleyway with a long, narrow canvas panel leaning against a brick wall, a figure standing by the fire sign, and a distant, rugged landscape in the background, with a faint, industrial cityscape in the distance, and a faint, ominous, metal music playing in the air.",
+  "word_count": 49,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

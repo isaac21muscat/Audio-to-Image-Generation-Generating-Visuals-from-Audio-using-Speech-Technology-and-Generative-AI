@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit Norwegian graveyard overlooks a vast checkerboard of wheat and corn fields, with a telephone standing in one square, its bell ringing in the distance.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "From the Norwegian graveyard, one looks out over a vast checkerboard, marked off in squares of wheat and corn, light and dark, dark and light.",
+    "sound_events": [
+      "Telephone bell ringing",
+      "Telephone"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone figure stands at the edge of a vast, checkerboard-patterned landscape, with fields of wheat and corn stretching out in alternating light and dark squares. In the distance, a telephone stands on a wooden pole, its bell ringing out.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits alone in a dimly lit room, surrounded by old books and a faintly visible cat on her lap, purring softly.",
-  "word_count": 23,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "You are my all the world and I must strive to know my shames and praises from your tongue. None else to me nor I to none alive, that my steeled sense or changes right or wrong.",
+    "sound_events": [
+      "Purr",
+      "Animal",
+      "Cat",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene domestic setting with a cat lounging on a windowsill, surrounded by a warm and cozy interior. A gentle cat purrs softly, while a faint melody plays in the background, its source a mysterious instrument.",
+  "word_count": 36,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

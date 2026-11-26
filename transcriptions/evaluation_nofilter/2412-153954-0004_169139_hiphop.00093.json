@@ -1,0 +1,20 @@
+{
+  "source_file": "2412-153954-0004_169139_hiphop.00093.wav",
+  "model": "Whisper base",
+  "transcription": "Even on this ledge of human society, there was a stunted grog of shoplets, which had taken and vegetated somehow, though as in an air mercantile of the bleakers.",
+  "combined_file": "2412-153954-0004_169139_hiphop.00093.wav",
+  "condition": "evaluation",
+  "reference": "EVEN ON THIS LEDGE OF HUMAN SOCIETY THERE WAS A STUNTED GROWTH OF SHOPLETS WHICH HAD TAKEN ROOT AND VEGETATED SOMEHOW THOUGH AS IN AN AIR MERCANTILE OF THE BLEAKEST",
+  "wer": 0.1,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 30,
+  "utterance_id": "2412-153954-0004",
+  "speaker_id": "2412",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style monastery with a grand wooden door, partially ajar, and a sliding door in the background, set amidst a serene, misty landscape.",
-  "word_count": 25,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Quaddea told him she meant to go to a monastery of which an antipers was a base where she intended to pass her life with a better and everlasting spouse.",
+    "sound_events": [
+      "Door",
+      "Sliding door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman stands in front of a sliding door, with a monastery in the background. A hip-hop music playlist is playing in the distance, with a DJ spinning tracks in a nearby room.",
+  "word_count": 33,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

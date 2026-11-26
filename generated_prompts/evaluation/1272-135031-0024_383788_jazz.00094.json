@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit, ornate room, wearing a discarded ruby crown and holding a reggato, a traditional instrument, in her hand, surrounded by the warm, rich tones of a blues-inspired soundscape.",
-  "word_count": 34,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Having returned to the Royal Cavern, Calico first pounded the gong and then sat in this room, wearing reggados discarded ruby crown and holding in his hand to accept her which reggato had so often thrown at his head.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A regal figure sits in a dimly lit room, wearing a discarded ruby crown and holding a regatta trophy in hand, with a gong resting against the wall behind them, amidst a dimly lit cavernous setting with a faint blues melody playing in the background.",
+  "word_count": 45,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

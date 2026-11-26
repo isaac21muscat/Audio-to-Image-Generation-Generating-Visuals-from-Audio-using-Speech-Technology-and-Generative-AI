@@ -7,8 +7,24 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned train station at dusk, with a hissing steam engine in the background, a snake slithering across the platform, and a woman sitting on a bench, looking concerned, while a man in a long coat stands nearby, lost in thought.",
-  "word_count": 43,
-  "clip_tokens": 58,
+  "llm_input": {
+    "speech": "The ingenious Hawkeye, who recalled the hasty manner in which the other had abandoned his post at the bedside of the sick woman, was not without his suspicions concerning the subject of so much solemn deliberation.",
+    "sound_events": [
+      "Hiss",
+      "Train",
+      "Snake",
+      "Rail transport",
+      "Railroad car, train wagon",
+      "Vehicle",
+      "Steam",
+      "Breathing"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman lies in bed, surrounded by dimly lit, old-fashioned medical equipment. In the background, a steam-powered train rumbles along a railroad track, its cars and wagons passing by. A snake slithers through the underbrush nearby.",
+  "word_count": 36,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rustic kitchen scene with a wooden basin, a bowl of grated chestnuts, a pat of melted butter, lemons, and a pinch of salt and pepper on a wooden table, amidst a faintly lit, cozy room with a hint of a country music-inspired atmosphere.",
-  "word_count": 44,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "Put the pulp into a basin with two ounces of melted butter, two tablespoonfuls of lemon juice, half a pound of chestnuts poiled and grated, and seasoning of salt and white pepper to taste.",
+    "sound_events": [
+      "Thunk",
+      "Thump, thud",
+      "Tap"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a basin, a block of butter, a lemon, a bowl of grated chestnuts, and a salt and pepper shaker. In the background, a musician plays an instrument, with a faint melody filling the air.",
+  "word_count": 42,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

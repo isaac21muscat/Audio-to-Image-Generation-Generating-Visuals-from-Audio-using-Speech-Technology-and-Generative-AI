@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A solemn woman sits in a dimly lit, small room, her face downcast, as a distraught figure screams in the background, with a child crying nearby.",
-  "word_count": 26,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "The captain showed plainly the concern they felt. The regents lady was downcast, and the pilgrims did not at all enjoy seeing their property confiscated.",
+    "sound_events": [
+      "Screaming",
+      "Crying, sobbing"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A solemn, seaside village scene: a regent's lady stands with a downcast expression, surrounded by distraught pilgrims. In the background, a group of people scream and cry, their faces contorted in anguish.",
+  "word_count": 32,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

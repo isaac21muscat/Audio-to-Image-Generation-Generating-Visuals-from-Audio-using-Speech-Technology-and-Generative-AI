@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sailing vessel, with a tall mast and billowing sails, sits at dock, surrounded by a bustling port with warehouses and ships in the background.",
-  "word_count": 25,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "The sailing master announced that he had orders to take the vessel back to her port, with no other explanation than that the cruise was over.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A sailing vessel on a calm sea, with a figure standing at the helm, looking out towards a distant shore. In the background, a small town comes into view, with a few buildings and a dock. A person plays a guitar on the dock, surrounded by a few onlookers.",
+  "word_count": 49,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

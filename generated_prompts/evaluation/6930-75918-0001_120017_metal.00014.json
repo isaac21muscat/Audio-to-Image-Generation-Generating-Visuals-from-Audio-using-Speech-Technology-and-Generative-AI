@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young princess stands in a garden, surrounded by English and French dignitaries, with a domestic cat lounging nearby, amidst a serene countryside setting under a clear blue sky.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "The English forwarded to the French baskets of flowers of which they had made a plentiful provision to greet the arrival of the young princess. The French in return invited the English to a supper, which was to be given the next day.",
+    "sound_events": [
+      "Cat",
+      "Domestic animals, pets",
+      "Meow",
+      "Animal",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A young princess stands amidst a garden, surrounded by English men holding baskets of flowers. In the background, a cat perches on a windowsill, meowing softly. Nearby, a supper is being prepared for the next day, with a lively country band playing in the distance.",
+  "word_count": 45,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

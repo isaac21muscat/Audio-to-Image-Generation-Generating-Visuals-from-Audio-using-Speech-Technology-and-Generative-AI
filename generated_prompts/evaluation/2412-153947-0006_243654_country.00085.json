@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, speaking in a calm tone, with a faint pop music background, featuring a vocalist in a dimly lit setting, surrounded by subtle hints of a neutral-colored interior.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "But this had an effect in which I have little reason to complain, where I was allowed almost to call them lifelong self-dosevers to their faces. And they said it was quite true, but that it did not matter.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A person stands in a room, speaking to others with a calm expression, while a radio or music player in the background plays upbeat pop music.",
+  "word_count": 26,
+  "clip_tokens": 31,
   "fits_clip_limit": true
 }

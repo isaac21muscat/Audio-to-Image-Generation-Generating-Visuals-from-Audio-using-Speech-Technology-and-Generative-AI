@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A cowboy, dressed in a sombrero, stands in a field with long grass, one hand sweeping down and up in a gesture, as he utters a loud yell. In the background, a rattle lies on the ground, partially hidden by the tall grass.",
-  "word_count": 43,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "They saw his long hair almost brush the grass. One of his hands swept down and up, and once more Ted Butler rose standing in his strokes, uttering a cowboy yell as he waved his sombrero on high.",
+    "sound_events": [
+      "Rattle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A rugged cowboy, wearing a sombrero, stands in a field, one hand sweeping down and up, the other hand waving his hat high, amidst a lively reggae party with a rattle instrument in the foreground.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

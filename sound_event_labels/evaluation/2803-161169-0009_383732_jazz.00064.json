@@ -5,16 +5,11 @@
   "top_k": 10,
   "detections": [
     {
-      "label": "Pink noise",
-      "score": 0.5038
-    },
-    {
       "label": "Waterfall",
       "score": 0.118
     }
   ],
   "keywords": [
-    "Pink noise",
     "Waterfall"
   ],
   "reference": [

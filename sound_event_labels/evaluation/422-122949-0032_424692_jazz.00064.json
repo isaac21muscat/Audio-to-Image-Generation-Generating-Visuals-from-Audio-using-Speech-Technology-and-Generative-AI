@@ -5,16 +5,11 @@
   "top_k": 10,
   "detections": [
     {
-      "label": "Outside, rural or natural",
-      "score": 0.1737
-    },
-    {
       "label": "Animal",
       "score": 0.1056
     }
   ],
   "keywords": [
-    "Outside, rural or natural",
     "Animal"
   ],
   "reference": [

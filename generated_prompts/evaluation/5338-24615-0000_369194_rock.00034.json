@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A village or hamlet with a large mansion, situated near a road where a vehicle, possibly a car, is driving by, under a sky with a rock music-inspired atmosphere.",
-  "word_count": 29,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "It was about noon when Captain Waverly entered the straggling village or rather hamlet up to the very line. Closer which was situated the mansion of the proprietor.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A grand, 19th-century mansion stands at the edge of a quaint, rural village, with a winding road leading up to its entrance. In the distance, a horseless carriage moves along the road, its metal body glinting in the sunlight. A rock band plays in the background.",
+  "word_count": 46,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

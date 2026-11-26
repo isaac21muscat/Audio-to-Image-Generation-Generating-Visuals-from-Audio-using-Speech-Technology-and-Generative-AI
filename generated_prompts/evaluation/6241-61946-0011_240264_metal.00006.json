@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desolate, rural landscape with a solitary farm and a lone bird perched on a wooden, lava-rock structure, set against a backdrop of a distant, barren highway.",
-  "word_count": 27,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Here and there could be seen an isolated farm. Some solitary bird or Icelandic house built of wood, earth, fragments of lava. Looking like beggars in the highway of life.",
+    "sound_events": [
+      "Firecracker"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A solitary farm stands amidst a barren landscape, with a small wooden house and a bird perched on a rocky outcropping. In the distance, a lone figure walks along a desolate road, while a firework explodes in the air, sending sparks flying.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

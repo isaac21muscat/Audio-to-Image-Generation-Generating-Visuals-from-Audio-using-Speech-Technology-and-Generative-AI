@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a distant vehicle on a road, set against a backdrop of rolling hills and a clear blue sky, with a subtle hint of a rock band performing in the distance.",
-  "word_count": 34,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "In their eyes, Jesus of Nazareth was a mere mortal. The legitimate son of Joseph and Mary, but he was the best and wisest of human race. Selected as the worthy instruments to restore upon earth, the worship of the true and supreme deity.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, dimly lit, ancient temple interior with a wise, bearded man, Jesus of Nazareth, standing at the altar, surrounded by soft, golden candlelight, with a distant cityscape visible through a stained glass window, and a faint, instrumental melody playing in the background.",
+  "word_count": 43,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -1,0 +1,20 @@
+{
+  "source_file": "8455-210777-0003_408561_hiphop.00026.wav",
+  "model": "Whisper base",
+  "transcription": "As I spoke, I made him a gracious bow, and I think I showed him by my mode of address that I did not bear any grudge as to my individual self.",
+  "combined_file": "8455-210777-0003_408561_hiphop.00026.wav",
+  "condition": "evaluation",
+  "reference": "AS I SPOKE I MADE HIM A GRACIOUS BOW AND I THINK I SHOWED HIM BY MY MODE OF ADDRESS THAT I DID NOT BEAR ANY GRUDGE AS TO MY INDIVIDUAL SELF",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "8455-210777-0003",
+  "speaker_id": "8455",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

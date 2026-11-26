@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A police car with sirens drives down a street, past a scene of chaos with an explosion in the background, as a person, Harry, is escorted by Captain Martin of the Pickupoo Rangers, amidst a crowd of people.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Harry was placed in the custody of Captain Martin of the Pickupoo Rangers who proved a kind jailer and materially assisted in protecting him from the dangerous intentions of the mob, which at that time held Levinworth under the reign of terror.",
+    "sound_events": [
+      "Police car (siren)",
+      "Siren",
+      "Emergency vehicle",
+      "Explosion",
+      "Gunshot, gunfire"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A rugged, desert landscape with a lone figure, Harry, being escorted by a kind-hearted Captain Martin, standing alongside a dusty, worn-down pickup truck, with a police car speeding by in the distance, sirens blaring, and a dark cloud of smoke rising from a nearby explosion.",
+  "word_count": 45,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

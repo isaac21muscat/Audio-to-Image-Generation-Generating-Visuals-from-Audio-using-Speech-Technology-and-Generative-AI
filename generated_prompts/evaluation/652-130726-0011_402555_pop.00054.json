@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-world street scene unfolds, with a historic building in the background, a cobblestone street, and a lone figure standing outside a restaurant, likely Felix, in the midst of a lively, urban atmosphere, with a faint, hiphop-inspired musical influence.",
-  "word_count": 41,
-  "clip_tokens": 60,
+  "llm_input": {
+    "speech": "The restaurants of the present day that approach nearest the old Bohemian restaurants of pre-fire days of the French class are jacks in Sacramento street between Montgomery and Kearney, Felix in Montgomery street between Clay and Washington and the Poodle dog Berga's Franks in Bush Street between Kearney and Grant Avenue.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-world style street scene in San Francisco, with ornate Victorian-era buildings and gas lamps, features a bustling Sacramento street, lined with lively restaurants like jacks, Felix, and Berga's Franks, while a young person in a hip-hop inspired outfit dances to the beat.",
+  "word_count": 45,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

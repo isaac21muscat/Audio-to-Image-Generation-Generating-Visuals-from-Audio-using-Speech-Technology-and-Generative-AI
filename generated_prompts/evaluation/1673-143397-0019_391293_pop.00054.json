@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a dimly lit, ornate room, surrounded by ancient tomes and flickering candles, with a faintly visible, old-fashioned clock on the wall, as a faint, hiphop beat resonates in the background.",
-  "word_count": 34,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "The past he regretted he was discontent with the present and the future he had reason to dread the Oriental Bishops successively disengaged their cause from his unpopular name and each day decreased the number of the schismatics who revered The story is as the confessor of the faith.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, ornate church interior with a lone, elderly bishop standing at the altar, his expression somber. In the background, a cityscape at dusk with a faint, pulsating glow emanating from a nearby club, where a hip-hop DJ spins a lively beat.",
+  "word_count": 43,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

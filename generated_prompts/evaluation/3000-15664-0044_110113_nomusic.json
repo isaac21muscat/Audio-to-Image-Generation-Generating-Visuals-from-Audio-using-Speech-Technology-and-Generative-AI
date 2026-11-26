@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene mountain basin, surrounded by richly forested peaks, lies near the foot of Lassen's butte. In the distance, a lone figure stands amidst a clearing, with a distant artillery fire and fusillade echoing through the valley.",
-  "word_count": 37,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "The big meadows lie near the foot of Lassen's butte, a beautiful spacious basin set in the heart of the richly forested mountains, scarcely surpassed in the grandeur of its surroundings by Tahoe.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Explosion",
+      "Artillery fire",
+      "Fusillade"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A barren landscape with a butte in the distance, surrounded by richly forested mountains. In the foreground, a chaotic scene unfolds: a figure lies amidst a fusillade of gunfire, artillery fire, and explosions, with a distant machine gun firing in the background.",
+  "word_count": 42,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman, Mary Grant, stands near a hut, with a man, Bernardin, in the background, stained with earth on his hand, which she teases and kisses. Nearby, an electric toothbrush, power tool, and tools are present, with a drill and wood in the vicinity.",
+  "llm_input": {
+    "speech": "But softly as the name was breathed, Mary Grant already awakened by the sound of the hut, slipped over toward Bernardin and teased the hand, all stained with earth. She covered it with kisses.",
+    "sound_events": [
+      "Electric toothbrush",
+      "Power tool",
+      "Tools",
+      "Drill",
+      "Rub",
+      "Wood"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A young girl, Mary Grant, stands near a man, Bernardin, in a rustic hut, surrounded by tools and wood, with a drill and power tool nearby, as she playfully kisses his hand stained with earth, while a country music plays softly in the background.",
   "word_count": 44,
-  "clip_tokens": 61,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

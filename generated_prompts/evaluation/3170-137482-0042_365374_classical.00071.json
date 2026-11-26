@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person, likely standing outside in an urban or manmade environment, is heard running and tapping, with a distant animal in the background, set against a backdrop of a rock music performance.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "As for the Eucharist, Transubstantiation, the real presence, it was all no mystery to them, but palpable evidence, and yet they were not Jesuits.",
+    "sound_events": [
+      "Run",
+      "Tap",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A person stands in a room, speaking with a calm expression, while a dog runs freely nearby. In the background, a rock band performs on a dimly lit stage, with a guitarist tapping their fingers on a fretboard.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

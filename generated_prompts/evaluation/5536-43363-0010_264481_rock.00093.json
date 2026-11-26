@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bird perches on a branch amidst a serene landscape, with a subtle hint of a rock concert in the distance, featuring a guitarist and a drummer.",
-  "word_count": 27,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "No doubt many predictions have been colored to suit the new age and then questionably false prophets, bakers and congers had become the test of the tribe during the transition period.",
+    "sound_events": [
+      "Bird vocalization, bird call, bird song",
+      "Chirp, tweet",
+      "Bird"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene forest glade with a bird perched on a branch, singing a melodic tune, accompanied by a nearby bird in a lively chirp, with a distant landscape of trees and foliage in the background, under a clear blue sky.",
+  "word_count": 40,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

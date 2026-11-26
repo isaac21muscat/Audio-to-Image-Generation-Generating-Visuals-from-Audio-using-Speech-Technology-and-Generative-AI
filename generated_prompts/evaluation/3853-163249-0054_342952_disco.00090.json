@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desolate, war-torn street scene unfolds, with a lone figure standing amidst the ruins, as a reggae soundtrack plays in the background, a distant machine gun and gunshot echoes in the air, a cityscape scarred by conflict and violence.",
+  "llm_input": {
+    "speech": "I'll watch with quick and breath and proud souls that living waves flew below and bright with a steely glitter above as it flowed down the street in a way to join the sea of don'tless hearts that for months had rolled up against the south and ebbed back reddened with the blood of men like these.",
+    "sound_events": [
+      "Machine gun",
+      "Gunshot, gunfire"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A war-torn street scene unfolds, with a lone figure standing amidst the chaos. In the distance, a dog runs freely, while a cityscape looms in the background. A reggae band plays in the foreground, their instruments at the ready.",
   "word_count": 39,
-  "clip_tokens": 52,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

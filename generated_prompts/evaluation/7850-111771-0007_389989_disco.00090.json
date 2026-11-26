@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a kitchen, surrounded by a sink, a stove, and a kitchen counter, with a frying pan on the stove, and a pot of water on the counter, as a hip hop song plays in the background.",
-  "word_count": 40,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Time war away and on the 9th of April 8265 grants capture the Confederate Army under be stuffed virtually and in the form.",
+    "sound_events": [
+      "Frying (food)",
+      "Water",
+      "Sizzle",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, industrial kitchen with a large sink in the center, surrounded by worn metal countertops and old-fashioned appliances. A sizzling pan of food sits on the stovetop, while a person in the background fills a sink with water, and a frying pan crackles with a sizzling snack.",
+  "word_count": 49,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

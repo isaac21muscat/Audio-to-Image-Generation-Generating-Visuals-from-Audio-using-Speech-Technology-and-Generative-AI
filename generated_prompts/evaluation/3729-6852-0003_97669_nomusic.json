@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined Parisian woman stands in a room, surrounded by the soft clinking of glass and the faint sound of a spoon hitting a glass, as she corrects a young student's pronunciation of the word \"Squevra\".",
-  "word_count": 36,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Madame corrected me with a patronizing air for my pronunciation of the word «Squevra», which means divided, saying that it ought to be pronounced «Squeurra», and she added that I ought to be very glad to have learned so much on the first day of my arrival in Paris telling me that it would be an important day in my life.",
+    "sound_events": [
+      "Glass",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A young person sits in a Parisian setting, looking corrected by a woman with a patronizing air. A glass lies broken on the floor, surrounded by shards, with a nearby glass chinking against another.",
+  "word_count": 34,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

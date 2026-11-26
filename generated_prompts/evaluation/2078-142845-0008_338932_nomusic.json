@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a small, tidy kitchen, surrounded by wooden utensils and a large, clean dresser. She holds a large, sharp knife and a loaf of bread, with a few crumbs and a torn piece of paper on the counter nearby.",
-  "word_count": 42,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Turn it then onto a paste board or very clean dresser, and with a large sharp knife divided in two, make it up quickly into loaves and dispatch it to the oven. Make one or two incisions across the top of the loaves as they will rise more easily if this be done.",
+    "sound_events": [
+      "Tearing",
+      "Crumpling, crinkling",
+      "Crunch"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a clean dresser and a paste board, with a large sharp knife in hand, cutting a loaf of bread in two. Nearby, a loaf is placed in the oven, with incisions across its top. On the counter, tearing, crumpling, and crunching sounds emanate from various objects.",
+  "word_count": 54,
+  "clip_tokens": 71,
   "fits_clip_limit": true
 }

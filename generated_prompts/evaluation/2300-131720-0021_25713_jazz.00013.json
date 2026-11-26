@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A street scene with a frog perched on a utility pole, surrounded by insects and a fly hovering nearby, set against a backdrop of a city's central stations.",
-  "word_count": 28,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "The street conductors were of the overhead pole line construction. And were installed by the construction company that had been organized by Edison to build and equip central stations.",
+    "sound_events": [
+      "Frog",
+      "Insect",
+      "Fly, housefly",
+      "Croak",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene street scene at dusk, with a lone streetlamp casting a warm glow. In the foreground, a frog perches on a lamppost, while a housefly buzzes nearby. In the background, a group of insects gather on a wire, and a distant animal stirs in the shadows.",
+  "word_count": 47,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

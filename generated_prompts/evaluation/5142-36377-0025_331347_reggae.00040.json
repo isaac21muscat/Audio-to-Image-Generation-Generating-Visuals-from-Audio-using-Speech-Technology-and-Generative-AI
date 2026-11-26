@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a glass door at its lower end, where a man stands facing another man, who is making a piece of art, while a third person walks aside, set against a backdrop of a wooden floor with a faint sound of a Thunk, Breaking, and Crack emanating from the scene.",
-  "word_count": 54,
-  "clip_tokens": 66,
+  "llm_input": {
+    "speech": "Silas, wonka away without a word of protest. Ambrose stood his ground, evidently bent on making his piece for Naomi before he left her. Seeing that I was in the way, I walked aside toward a glass door, a lower end of the room.",
+    "sound_events": [
+      "Thunk",
+      "Breaking",
+      "Crack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit room with a glass door at the far end, a wooden floor creaking beneath a lone figure standing firm, while another person walks calmly towards the exit, amidst the faint glow of a distant cityscape outside.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

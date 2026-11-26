@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval monk stands in a dimly lit, stone-walled scriptorium, surrounded by ancient tomes and quills, with a faint crack in the wooden floorboards and a distant, upbeat pop song playing softly in the background, featuring a saxophonist.",
-  "word_count": 38,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "The Saxons of Kent and the Southern Kingdoms generally were converted by missionaries from France or Rome, or native preachers of the first or second Christian generation. Those of Northumbria recognize as their apostles, St. Aiden and St. Cuckbert, two fathers from my own home.",
+    "sound_events": [
+      "Crack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A monk stands in a dimly lit, medieval-style monastery, surrounded by stone walls and stained glass windows. A crack splits a wooden beam above him. In the background, a pop music performance takes place, with a spotlight shining on a saxophonist.",
+  "word_count": 41,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

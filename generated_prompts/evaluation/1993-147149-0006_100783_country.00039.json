@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with an old rocking chair and a worn sofa-satee in the corner, where a frail woman sits with a sick child on her knee, while another child lies lifeless on a board in the background. A bird perches nearby, softly chirping.",
-  "word_count": 45,
-  "clip_tokens": 60,
+  "llm_input": {
+    "speech": "She opened the door softly. There, sat Mrs. Wilson in the old rocking chair. With one sick, death-like boy lying on her knee, crying without let off all the sudden. But softly, gently, as fearing to disturb the troubled gasping child while behind her, old Alice let her fast-dropping tears fall down on the dead body of the other twin, which she was laying out on a board-place on a sort of sofa-satee in the corner of the room.",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird",
+      "Bird vocalization, bird call, bird song",
+      "Mouse"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "In a dimly lit room, an elderly woman sits in a worn rocking chair, cradling a distressed child on her knee. A lifeless body lies on a nearby board-covered sofa, while a mouse scurries across the floor, amidst a bird perched on a windowsill, softly singing its morning song.",
+  "word_count": 49,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

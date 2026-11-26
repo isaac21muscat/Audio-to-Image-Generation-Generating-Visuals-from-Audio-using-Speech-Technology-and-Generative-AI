@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A clock sits on a table, surrounded by a dimly lit room with a faint, old-fashioned timepiece ticking away.",
-  "word_count": 19,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "It could not be used for electroplating or deposition. Nor could it charge storage batteries, all of which are easily within the ability of the direct current.",
+    "sound_events": [
+      "Tick-tock",
+      "Tick",
+      "Clock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A grandfather clock stands in a dimly lit room, its wooden face and ornate hands illuminated by a faint glow. A clock's gentle tick and occasional tock emanate from its mechanism.",
+  "word_count": 31,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

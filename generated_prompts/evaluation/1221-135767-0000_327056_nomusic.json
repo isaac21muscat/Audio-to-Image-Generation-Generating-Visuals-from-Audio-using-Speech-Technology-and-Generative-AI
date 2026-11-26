@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A colonial mansion stands amidst a serene landscape, with a pair of gloves laid out on a nearby table. In the distance, a vehicle is parked, its engine idling softly.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Hester Friend went one day to the mansion of Governor Bellingham with a pair of gloves which she had fringed and embroidered to his order, and which were to be worn on some great occasion of state. For though the chances of a popular election had caused this former ruler to descend a step or two from the highest rank, he still held an honorable and influential place among the colonial majesty.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Engine starting",
+      "Engine",
+      "Medium engine (mid frequency)",
+      "Idling"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A colonial-era mansion stands on a tree-lined street, with a grand entrance and a driveway where a vehicle is parked, its engine idling. A woman, Hester Friend, walks towards the mansion, wearing a pair of gloves she has fringed and embroidered.",
+  "word_count": 41,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a serene outdoor setting, surrounded by lush greenery, with a gentle, rock-inspired melody playing in the background.",
-  "word_count": 21,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "In Mary, it seems to me, I found those womanhood and fellowship. I found what many have dreamt of, love and friendship freely given, and I could do nothing but clutch up her to make her my possession.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene woman stands in a lush green meadow, surrounded by wildflowers, with a gentle lake in the background. She's embracing another woman, with a warm smile on her face, as a lively rock band plays in the distance, with a crowd of people dancing and singing along.",
+  "word_count": 48,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

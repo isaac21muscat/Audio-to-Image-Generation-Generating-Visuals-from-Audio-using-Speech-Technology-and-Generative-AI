@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person, likely a man, stands in a formal setting, possibly a military uniform, with a background of general scenery, amidst a lively atmosphere with a reggae band performing in the distance.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Besides, I was of opinion that a man's profession, whatever it might be, ought to supply him with enough money to satisfy all his wants. And the very poor pay of an officer would never have been sufficient to cover my expenses. Because my education had given me greater wants than those of officers of general.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ornate study with a lone figure sitting at a desk, surrounded by books and papers, a faint smile on their face, with a faint reggae-inspired melody drifting from a nearby radio in the background.",
+  "word_count": 37,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with a bright complexion, intense eyes, and deep, glossy brown hair stands in a serene, possibly outdoor setting, with a distant figure in the background, possibly screaming or yelling, while a rock band plays in the foreground.",
-  "word_count": 39,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "We have spoken of Pearl's rich and luxuriant beauty, a beauty that's shown with deep and vivid tints, a bright complexion, eyes possessing intensity both of depth and glow, and hair already of a deep glossy brown, and which in after years would be nearly akin to black.",
+    "sound_events": [
+      "Screaming",
+      "Whoop",
+      "Yell"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman with a bright complexion, intense eyes, and deep, glossy brown hair stands amidst a chaotic scene, with a screaming person in the background, a person whooping in the distance, and another yelling nearby, as a lively melody plays in the air.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

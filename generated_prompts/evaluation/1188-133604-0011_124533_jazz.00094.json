@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit workshop with a wooden workbench, a rubbing block, and a partially sawn wooden plank, with a filing rasp and a wooden filing board nearby, illuminated by the soft light of dawn or twilight.",
-  "word_count": 36,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "They are beyond all other works that I know existent, dependent for their effect on low subdued tones. Their favorite choice in time of day being either dawn or twilight, and even their brightest The sun sets produce a chiefly out of gray paper.",
+    "sound_events": [
+      "Rub",
+      "Wood",
+      "Sawing",
+      "Filing (rasp)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit workshop at twilight, with a partially constructed wooden object on a workbench, surrounded by scraps of gray paper and tools: a handsaw, a file, and a wooden mallet.",
+  "word_count": 31,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

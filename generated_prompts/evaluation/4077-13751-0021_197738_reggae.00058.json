@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 19th-century American street scene with a lone figure, possibly a governor, standing amidst a crowd of people, some of whom are holding cups or glasses that produce a faint \"Chink, clink\" sound.",
-  "word_count": 35,
-  "clip_tokens": 52,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "It will be observed that an organized mob, aided by many of the civil and military officers of Missouri, with governor Boggs at their head, have been the prominent actors in this business. Insighted, too, it appears against the Mormons by political hatred, and by the additional motives of Flunther and Revenge.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, rustic town square at dusk, with a group of rough-looking men, possibly including a governor, standing amidst a crowd, while a lone figure, likely a Mormon, watches from the shadows. In the background, a lone figure, possibly a blacksmith, hammers away at a metal object, producing a rhythmic \"chink, clink\" sound.",
+  "word_count": 54,
+  "clip_tokens": 78,
+  "fits_clip_limit": false
 }

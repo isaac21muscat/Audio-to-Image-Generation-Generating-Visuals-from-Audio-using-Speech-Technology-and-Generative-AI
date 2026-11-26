@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0000_327665_metal.00051.wav",
+  "model": "Whisper base",
+  "transcription": "One was the father who thought he would kill for his children a beautiful home Putting into it everything they could mean or desires throughout their lives",
+  "combined_file": "2803-161169-0000_327665_metal.00051.wav",
+  "condition": "evaluation",
+  "reference": "ONCE THERE WAS A FATHER WHO THOUGHT HE WOULD BUILD FOR HIS CHILDREN A BEAUTIFUL HOME PUTTING INTO IT EVERY THING THEY COULD NEED OR DESIRE THROUGHOUT THEIR LIVES",
+  "wer": 0.27586206896551724,
+  "substitutions": 6,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 29,
+  "utterance_id": "2803-161169-0000",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

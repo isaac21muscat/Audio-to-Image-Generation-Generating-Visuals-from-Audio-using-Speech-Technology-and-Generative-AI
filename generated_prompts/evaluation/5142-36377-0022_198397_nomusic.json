@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a worn, wooden chair in the center, its back partially hidden by a figure's bony hands resting on it. A glass object sits on a nearby surface, partially reflected in its smooth surface.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "I wish you good night. She laid her bony hands on the back of Mr. Metacross Invalid Chair, cut him short in his farewell soluteation to me, and wheeled him out to his bed as if she were wheeling him out to his grave.",
+    "sound_events": [
+      "Glass"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A frail elderly man sits in a worn, invalid chair, with a stern caregiver standing behind him, her hands grasping the chair's back. A glass lies shattered on the floor nearby.",
+  "word_count": 31,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

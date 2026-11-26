@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a small, dimly lit room with a cheerful atmosphere, a door creaking open behind her, and a faint sound of a heavy object thudding onto the floor.",
-  "word_count": 31,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "When she opened the door of it, the bright fire which Viny undesired had kindled there startled her. The room looked unnatural, uncanny, because it was cheerful.",
+    "sound_events": [
+      "Door",
+      "Thunk"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A young woman stands in a doorway, startled by a bright fire in a room that looks unnatural and uncanny, with a cheerful atmosphere. A door lies open behind her, and a nearby object has fallen with a loud thunk.",
+  "word_count": 40,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

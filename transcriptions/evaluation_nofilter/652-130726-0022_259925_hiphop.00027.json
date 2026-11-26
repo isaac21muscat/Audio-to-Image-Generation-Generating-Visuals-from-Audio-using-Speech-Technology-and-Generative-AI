@@ -1,0 +1,20 @@
+{
+  "source_file": "652-130726-0022_259925_hiphop.00027.wav",
+  "model": "Whisper base",
+  "transcription": "But if you really love good music, music that has melody and rhythm and soothing cadences, go to the Heidelberg Inn and listen to the concert, which is a feature of the place every evening.",
+  "combined_file": "652-130726-0022_259925_hiphop.00027.wav",
+  "condition": "evaluation",
+  "reference": "BUT IF YOU REALLY LOVE GOOD MUSIC MUSIC THAT HAS MELODY AND RHYTHM AND SOOTHING CADENCES GO TO THE HEIDELBERG INN AND LISTEN TO THE CONCERT WHICH IS A FEATURE OF THE PLACE EVERY EVENING",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 35,
+  "utterance_id": "652-130726-0022",
+  "speaker_id": "652",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

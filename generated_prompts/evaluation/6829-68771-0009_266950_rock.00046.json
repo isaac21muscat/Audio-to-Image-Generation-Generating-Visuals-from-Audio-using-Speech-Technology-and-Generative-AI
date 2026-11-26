@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a sheep grazing in a lush green meadow, surrounded by rolling hills and a clear blue sky, with a distant rocky outcropping in the background.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Louise hoped for excellent results from this organization and wished the entertainment to be so effective in winning their goodwill that they would work earnestly for the cause in which they were enlisted.",
+    "sound_events": [
+      "Bleat",
+      "Sheep"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene landscape with a sheep grazing in the distance, surrounded by lush green hills and a clear blue sky. In the foreground, a lone sheep bleats softly, its woolly coat glistening in the sunlight. A lively melody plays in the background, its rhythm and tempo evoking a sense of joy and optimism.",
+  "word_count": 53,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

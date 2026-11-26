@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest landscape with a luxurious fringe of splenium, hippolobium, huchera, hazel, dogwood, and alder trees, and a tranquil riverbank along which stands a majestic Douglas fir, its branches stretching towards a clear blue sky.",
-  "word_count": 36,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "A splenium, hippolobium, huchera, hazel, dogwood, and alder make a luxurious fringe and setting. And the forests of Douglas Bruce along the banks are the finest I have ever seen in this year.",
+    "sound_events": [
+      "Cap gun",
+      "Whip"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene forest landscape with a lush, verdant fringe of splenium, hippolobium, huchera, hazel, dogwood, and alder trees along a tranquil riverbank. In the distance, a figure stands near a Douglas fir forest, while a cap gun and whip lie nearby, amidst a reggae soundtrack playing softly in the background.",
+  "word_count": 50,
+  "clip_tokens": 72,
   "fits_clip_limit": true
 }

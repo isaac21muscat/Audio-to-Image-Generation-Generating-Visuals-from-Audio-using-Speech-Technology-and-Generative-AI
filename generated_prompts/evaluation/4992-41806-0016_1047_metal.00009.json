@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A shaman sits in a serene, natural setting, surrounded by lush foliage, with a piano in the background. A family enjoys a meal nearby, while a person in the distance smashes or whacks something with a loud, forceful motion.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "The face of the Mahogany shaman's delight and why not? When it was doing everything, almost everything within the scope of a piano, and yet the family had enjoyed weeks of good, nourishing meals on what had been saved by its exertions.",
+    "sound_events": [
+      "Smash, crash",
+      "Whack, thwack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A shaman stands in front of a mahogany piano, its keys worn from years of use. In the background, a family enjoys a meal together. A chaotic scene unfolds as a person smashes and whacks something with a large object.",
+  "word_count": 40,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

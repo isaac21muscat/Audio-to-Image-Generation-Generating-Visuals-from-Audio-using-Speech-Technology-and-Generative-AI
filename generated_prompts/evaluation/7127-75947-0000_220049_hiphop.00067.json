@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits with his arms hanging listlessly by his side, his head bewildered, and his bright intelligent eyes dimmed, in a dimly lit room with a faintly visible background.",
-  "word_count": 30,
+  "llm_input": {
+    "speech": "Everyone could observe his agitation and frustration, a frustration which was indeed the more remarkable since people were not accustomed to see him with his arms hanging listlessly by his side. His head be wildered, and his eyes with all their bright intelligence be dimmed.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A man sits with his arms hanging listlessly by his side, his head bewildered, eyes dimmed, in a dimly lit room with a faint, unseen melody playing softly in the background.",
+  "word_count": 31,
   "clip_tokens": 43,
   "fits_clip_limit": true
 }

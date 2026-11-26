@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a dimly lit room, surrounded by tools and a partially assembled wooden object, with a bushel basket and a few scattered wooden pieces on a nearby table.",
-  "word_count": 31,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "I think side of myself, I've never seen anything else pop a good man if he took time enough and blew enough. So I carried this little fellow home in a bushel basket one night last month. And I've spent 11 evenings putting him together.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands in a dimly lit room, surrounded by tools and a partially assembled wooden object, with a bushel basket and a few scattered wooden pieces on a nearby table. A radio plays hip-hop music in the background.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

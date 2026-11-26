@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a workshop, surrounded by wood, tools, and a saw in motion, with a wooden object being rubbed.",
-  "word_count": 21,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "I think he was perhaps more appreciative that I was of the discipline of the Edison construction department and thought it would be well for us to wait until the morning and the fourth before we started up.",
+    "sound_events": [
+      "Wood",
+      "Tools",
+      "Sawing",
+      "Rub"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands in a wood workshop, surrounded by wooden planks and tools. A saw cuts through a wooden beam, and a man rubs a piece of wood with a tool.",
+  "word_count": 31,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

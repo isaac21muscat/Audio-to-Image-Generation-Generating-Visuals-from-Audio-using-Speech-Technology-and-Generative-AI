@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A cozy room with a roaring blue fireplace, four bubbling kettles, and a person clapping in the background, surrounded by a warm, dimly lit atmosphere with a hint of a rock concert.",
+  "llm_input": {
+    "speech": "At one end stood a great fireplace in which a blue log was blazing with a blue flame and over the fire hung four kettles in a row all bubbling and steaming at a great rate.",
+    "sound_events": [
+      "Clapping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A cozy room with a roaring blue fireplace, four bubbling kettles suspended above the flames, and a lively crowd clapping in the background, surrounded by the energetic atmosphere of a rock concert.",
   "word_count": 32,
-  "clip_tokens": 43,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

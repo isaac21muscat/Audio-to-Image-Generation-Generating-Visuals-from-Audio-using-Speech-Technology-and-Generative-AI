@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by subtle hints of blues music, with a faint smile on their face as they recall a memory, amidst the gentle sound of a baby's laughter in the background.",
+  "llm_input": {
+    "speech": "There is, of course, a difference between knowing the temporal relation of a remembered event to the present and knowing the time order of two remembered events.",
+    "sound_events": [
+      "Baby laughter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A woman sits in a cozy living room, surrounded by books and a warm fireplace. A baby plays on the floor, laughing and smiling. In the background, a blues musician plays a soulful melody on a guitar.",
   "word_count": 37,
-  "clip_tokens": 44,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

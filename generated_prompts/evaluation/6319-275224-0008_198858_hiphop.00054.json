@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, natural landscape with a lone figure reclining on a lush green hillside, surrounded by a distant vehicle, with a subtle, atmospheric presence of a hiphop music scene in the background.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Did that lovely creature suppose that nature, who had done so much for her, that the fame of her beauty extended throughout the world, had yet left her so weak and feeble that she could not support herself in the position most calculated to give her ease and pleasure?",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene woman stands on a tranquil shore, surrounded by lush greenery, with a gentle breeze rustling her hair. In the distance, a sleek vehicle drives by, and in the background, a lively hip-hop party is underway, with a DJ spinning tracks.",
+  "word_count": 42,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

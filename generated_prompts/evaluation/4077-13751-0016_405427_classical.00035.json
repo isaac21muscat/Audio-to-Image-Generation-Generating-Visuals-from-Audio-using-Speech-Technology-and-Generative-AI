@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified officer stands in a dimly lit, old-fashioned study, surrounded by books and papers, with a typewriter on a nearby desk and a rattle on a shelf, set against a backdrop of a warm, muted reggae-inspired color palette.",
-  "word_count": 39,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Be it said to the honor of some of the officers entrusted with a terrible commission, that when they learned its true significance, they resign their authority rather than have",
+    "sound_events": [
+      "Typewriter",
+      "Rattle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned office with a typewriter on a worn wooden desk, its keys clacking away. A rattle echoes from a nearby vase. In the background, a reggae band plays, with a guitarist strumming a laid-back melody.",
+  "word_count": 38,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

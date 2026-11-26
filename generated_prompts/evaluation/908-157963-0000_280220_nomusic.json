@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene riverbank scene unfolds, with a woman standing by the water's edge, her gentle voice echoing softly. Nearby, a splash of water creates ripples, and a sloshing sound resonates through the air, as water flows gently into the river.",
+  "llm_input": {
+    "speech": "to fade away like morning beauty from her mortal day. Down by the river of Adana, her soft voice is heard, and thus her gentle lamentation falls like morning dew.",
+    "sound_events": [
+      "Splash, splatter",
+      "Slosh",
+      "Water"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene woman stands by a riverbank, her gentle voice fading into the distance. In the foreground, a dog laps from the water's edge, while a second dog splashes and sloshes in the river, creating ripples on the calm surface.",
   "word_count": 40,
-  "clip_tokens": 56,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

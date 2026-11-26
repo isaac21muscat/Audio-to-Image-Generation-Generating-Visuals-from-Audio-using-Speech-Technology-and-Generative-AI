@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene seaside scene unfolds, with children playing near a diving stone and breakwater, amidst a tranquil atmosphere, with a distant horse in the background, set against a clear blue sky with fluffy white clouds.",
-  "word_count": 35,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Their diving stone poised on its rude supports and rocking under their plunges and the rough humed stones of the sloping breakwater over which they scrambled in their horse play, bleamed with cold wet luster.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene lake scene: a diving stone poised on its supports, children playing on the sloping breakwater, scrambling over rough humed stones, their faces bleamed with cold wet luster, set against a backdrop of a rustic countryside with a distant farmhouse.",
+  "word_count": 41,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

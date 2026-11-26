@@ -1,0 +1,20 @@
+{
+  "source_file": "5536-43359-0003_83467_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "This wild mother has not only the experience of her mother and grandmother, and the accepted rules of her people for a guide, but she humbly seeks to learn a lesson from ants, bees, spiders, beavers, and badgers.",
+  "combined_file": "5536-43359-0003_83467_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THIS WILD MOTHER HAS NOT ONLY THE EXPERIENCE OF HER MOTHER AND GRANDMOTHER AND THE ACCEPTED RULES OF HER PEOPLE FOR A GUIDE BUT SHE HUMBLY SEEKS TO LEARN A LESSON FROM ANTS BEES SPIDERS BEAVERS AND BADGERS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 38,
+  "reference_words": 38,
+  "utterance_id": "5536-43359-0003",
+  "speaker_id": "5536",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

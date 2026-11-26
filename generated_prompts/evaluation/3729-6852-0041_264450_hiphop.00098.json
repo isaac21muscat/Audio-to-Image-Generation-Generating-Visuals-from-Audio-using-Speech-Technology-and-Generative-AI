@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by books, with a faint image of a bird in flight visible through a window, a distant vehicle passing by, and a duck standing on a nearby table.",
-  "word_count": 36,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "I believe it, sir, and that is what I fear. Therefore, the principal object of my visit here is to devote myself entirely to the study of the French language.",
+    "sound_events": [
+      "Caw",
+      "Vehicle",
+      "Quack",
+      "Duck"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by books and papers, with a determined expression. In the background, a duck swims in a serene lake, while a bird perches on a nearby tree branch. A vehicle drives by on a distant road, and a rock band plays in a nearby park.",
+  "word_count": 51,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

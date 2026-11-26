@@ -17,10 +17,6 @@
       "score": 0.2243
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.219
-    },
-    {
       "label": "Car alarm",
       "score": 0.1789
     },
@@ -33,7 +29,6 @@
     "Toot",
     "Vehicle",
     "Car",
-    "Outside, urban or manmade",
     "Car alarm",
     "Vehicle horn, car horn, honking"
   ],

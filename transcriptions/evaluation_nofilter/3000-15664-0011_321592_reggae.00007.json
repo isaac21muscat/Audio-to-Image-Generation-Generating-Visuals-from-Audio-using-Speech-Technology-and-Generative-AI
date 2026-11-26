@@ -1,0 +1,20 @@
+{
+  "source_file": "3000-15664-0011_321592_reggae.00007.wav",
+  "model": "Whisper base",
+  "transcription": "Slight rainstorms are likely to be encountered in a trip around the mountain, but one may easily find shelter in the 12-fetched trees that shed the rain like a roof.",
+  "combined_file": "3000-15664-0011_321592_reggae.00007.wav",
+  "condition": "evaluation",
+  "reference": "SLIGHT RAINSTORMS ARE LIKELY TO BE ENCOUNTERED IN A TRIP ROUND THE MOUNTAIN BUT ONE MAY EASILY FIND SHELTER BENEATH WELL THATCHED TREES THAT SHED THE RAIN LIKE A ROOF",
+  "wer": 0.16666666666666666,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 26,
+  "reference_words": 30,
+  "utterance_id": "3000-15664-0011",
+  "speaker_id": "3000",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

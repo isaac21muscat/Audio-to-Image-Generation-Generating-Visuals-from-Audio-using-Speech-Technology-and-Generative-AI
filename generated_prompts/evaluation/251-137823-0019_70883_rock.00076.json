@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rescue scene unfolds on a rural road, with a steady stream of vehicles arriving from Harkness: Firetrucks, Three Ambulances, and Private Cars driven by volunteers, set against a blues backdrop.",
-  "word_count": 31,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The telephone line was soon repaired and a steady stream of rescue vehicles began arriving from Harkness, Firetrucks, Three Ambulances and Private Cars driven by volunteers.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A convoy of rescue vehicles, including Firetrucks, Ambulances, and Private Cars, drives down a road towards a town, with a steady stream of volunteers arriving to help. In the background, a blues band plays on a stage.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

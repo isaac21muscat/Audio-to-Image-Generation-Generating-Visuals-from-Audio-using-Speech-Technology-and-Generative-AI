@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned laboratory setting with a lone figure standing near a complex, steam-powered apparatus, surrounded by various contraptions and tools. In the background, a group of people are clapping and applauding, with a faintly visible DJ or musician in the distance, spinning a hiphop record.",
-  "word_count": 47,
-  "clip_tokens": 67,
+  "llm_input": {
+    "speech": "Associated with this simple form of apparatus, were various ingenious details and refinements to secure regularity of operation, freedom from inaccuracy, and immunity from such tampering as would permit theft of courage or death.",
+    "sound_events": [
+      "Clapping",
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A crowd of people in a dimly lit, possibly underground setting, with a DJ or performer at the center, surrounded by a haze of smoke and a sea of outstretched hands, amidst a backdrop of a cityscape or graffiti-covered walls, with a faint glow of a stage or dance floor in the background.",
+  "word_count": 53,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

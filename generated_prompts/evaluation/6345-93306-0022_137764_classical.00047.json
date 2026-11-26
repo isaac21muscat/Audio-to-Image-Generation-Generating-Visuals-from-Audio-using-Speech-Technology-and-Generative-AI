@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a serene outdoor setting, her hand extended to a man who holds it gently. A duck and a goose waddle in the background, amidst a tranquil lake with a few trees and a sunny sky.",
-  "word_count": 39,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "He R kind, she said for the third time and reached her hand out to him. He did not kiss at them, only took it in his and felt how small and cold it was. Then it was taken away.",
+    "sound_events": [
+      "Duck",
+      "Honk",
+      "Goose",
+      "Quack",
+      "Fowl",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman stands in a serene outdoor setting, her hand extended to a man who holds it gently, his expression introspective. In the background, a duck, a goose, and other waterfowl swim peacefully on a tranquil lake, surrounded by lush greenery and a clear blue sky.",
+  "word_count": 46,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

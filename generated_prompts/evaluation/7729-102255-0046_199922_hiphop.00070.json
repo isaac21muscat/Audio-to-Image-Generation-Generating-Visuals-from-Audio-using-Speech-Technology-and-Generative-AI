@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A company of dragones with one empty saddle descends from a fort, accompanied by a prisoner and his escort, as they journey across the prairies. In the background, a coin drops to the ground. A blues melody fills the air, with a faint hint of a prairie landscape.",
-  "word_count": 48,
-  "clip_tokens": 60,
+  "llm_input": {
+    "speech": "In the early morning of the next day, May 29, a company of dragones with one empty saddle came down from the fort. And while the pro-slavery men still slept, the prisoner and his escort were on their way across the prairies to LeCompden in the charge of officers of the United States Army.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A lone horse, saddle empty, descends from a fort, accompanied by a company of dragons. In the background, a group of people, likely officers, escort a prisoner across the open prairies. A coin lies on the ground, dropped nearby. In the distance, a blues musician plays a lively tune on an instrument.",
+  "word_count": 52,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

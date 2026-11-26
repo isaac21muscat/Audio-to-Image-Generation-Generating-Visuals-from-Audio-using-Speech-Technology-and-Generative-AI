@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a dimly lit, possibly urban, alleyway, with a faintly visible cityscape in the background. They are surrounded by a faint aura of a hiphop music scene, with a subtle, muted tone. A person in the foreground is about to let out a loud fart, with a nearby crack in the ground and a crunchy, possibly edible, object nearby.",
-  "word_count": 62,
-  "clip_tokens": 79,
-  "fits_clip_limit": false
+  "llm_input": {
+    "speech": "It engenders a whole world, love, take for which red theft and be held, love, when for which red hunger.",
+    "sound_events": [
+      "Fart",
+      "Crack",
+      "Crunch"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, urban alleyway with a lone figure in the distance, surrounded by graffiti-covered walls. In the foreground, a person sits on a bench, eating a snack, with a faintly visible trash can nearby, and a distant, dimly lit streetlight casting long shadows.",
+  "word_count": 44,
+  "clip_tokens": 63,
+  "fits_clip_limit": true
 }

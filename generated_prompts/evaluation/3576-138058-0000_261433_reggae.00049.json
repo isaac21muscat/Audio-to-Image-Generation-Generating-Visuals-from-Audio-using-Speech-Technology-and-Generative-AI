@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest glade at dusk, with a gentle stream running through it, features a horse and rider, Sancho, resting beneath the trees, surrounded by a tranquil atmosphere, with a subtle disco ambiance.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Master and man dismounted from their beasts, and as soon as they had settled themselves at the foot of the trees, Sancho, who had had a good new time meal that day, let himself, without more ado, passed the gates of sleep.",
+    "sound_events": [
+      "Drip",
+      "Squish",
+      "Liquid",
+      "Slosh"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A serene forest glade with two figures, a man and a companion, seated at the base of trees, surrounded by a tranquil pond with a gentle ripple, where water is dripping, squishing, and sloshing into the calm surface, under a warm disco ambiance.",
+  "word_count": 43,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A queen sits on a throne, surrounded by French guards, in a lavish 18th-century palace interior, with a large window behind her showing a cloudy English sky.",
-  "word_count": 27,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "From the respect paid her on all sides, she seemed like a queen. And from the adoration with which she was treated by two or three, she appeared an object of worship. The Queen Mother gave the French the most affectionate reception. France was her native country, and she has suffered too much unhappiness in England for England to have made her forget France.",
+    "sound_events": [],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A regal woman stands in a grand, ornate room, surrounded by people paying her respects. She receives affectionate greetings from a dignified woman, likely a queen, while a few individuals nearby display adoration.",
+  "word_count": 33,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

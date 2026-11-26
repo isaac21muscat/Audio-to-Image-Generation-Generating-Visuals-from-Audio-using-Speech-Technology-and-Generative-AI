@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate Italian city street at dusk, with a lone figure standing at a doorway, looking out towards the viewer, as a knock is heard from the other side of the door.",
-  "word_count": 34,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Then, turning towards me, he says that I look like a foreigner, and when I say that I am an Italian, he begins to speak to me of the court, the city, of the theaters, and at last he offers to accompany me everywhere.",
+    "sound_events": [
+      "Knock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands in a city setting, speaking to another person. He is gesturing towards the city's theaters. In the background, a door is being knocked on.",
+  "word_count": 27,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

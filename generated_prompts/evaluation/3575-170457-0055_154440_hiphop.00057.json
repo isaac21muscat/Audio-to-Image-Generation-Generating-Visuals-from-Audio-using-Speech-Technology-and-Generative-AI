@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit room with a woman sitting on a couch, surrounded by a faintly lit fireplace, a bookshelf, and a window with a cityscape outside, as a dog quietly thuds its tail on the floor nearby, with a faint reggae melody playing softly in the background.",
-  "word_count": 48,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "Still, her heart had received a shock in the perception of Anne's delicacy. In all these holidays, she watched over her with a longing-fawned anxiety, which is so full of sudden pangs of fear.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young woman sits in a garden, surrounded by lush greenery, with a look of concern on her face, as she gazes at a delicate flower. In the background, a reggae band plays on a nearby stage, with a musician striking a guitar with a loud \"Thunk\".",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

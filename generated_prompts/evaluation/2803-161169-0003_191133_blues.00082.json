@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by books and papers, with a faint image of a chef in the background, chopping vegetables on a wooden cutting board.",
-  "word_count": 29,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "And so, through many questions and many experiments, they learn at last how to use the contents of this one storehouse.",
+    "sound_events": [
+      "Chop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by utensils and a chopping board, with a knife in hand, about to chop ingredients. In the background, a rock band performs on a dimly lit stage.",
+  "word_count": 34,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

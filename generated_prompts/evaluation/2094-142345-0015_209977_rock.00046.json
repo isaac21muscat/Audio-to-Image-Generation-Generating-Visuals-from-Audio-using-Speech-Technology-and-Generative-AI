@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits at a spinning wheel in a dimly lit room, surrounded by the soft glow of candles, with a calm domestic scene unfolding in the background.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "To all appearance, Molly had got through her after dinner work in an exemplary manner, had cleaned herself with great dispatch, and now came to ask submissively if she should sit down to her spinning to Milkington.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A Victorian-era woman in a domestic setting, sitting on a chair, with a spinning wheel in the background, and a dog by her side, looking up at her with interest.",
+  "word_count": 30,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

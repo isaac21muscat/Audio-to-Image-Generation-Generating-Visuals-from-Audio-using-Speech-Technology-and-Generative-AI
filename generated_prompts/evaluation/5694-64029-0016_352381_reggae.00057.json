@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Lieutenant Colonel stands in a doorway, with a door creaking shut behind him, set against a backdrop of a reggae-inspired scene with a hint of a cityscape in the distance.",
-  "word_count": 31,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "I caught a Lieutenant Colonel Fryerson's attention to the Yankees and he remarked, well I don't know whether they are Yankees or not, but if they are they will come out of their mighty quick.",
+    "sound_events": [
+      "Thunk",
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A military officer stands in a doorway, looking out at a group of people, likely in a colonial or historical setting, with a door and possibly a wall visible behind them. A reggae song plays in the background, with a speaker or radio visible nearby.",
+  "word_count": 45,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

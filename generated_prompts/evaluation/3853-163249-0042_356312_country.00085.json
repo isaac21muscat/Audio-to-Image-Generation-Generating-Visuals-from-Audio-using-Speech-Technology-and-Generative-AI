@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A married woman stands in a dimly lit room, surrounded by the sound of breaking glass, a shattering object, and the faint clinking of dishes. A country music melody plays softly in the background.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "As a married woman, you will get on better. As my wife, you will be allowed to come to me if I need you. And as my... He stopped here for he could not add. As my widow, you will have my pension to support you.",
+    "sound_events": [
+      "Breaking",
+      "Shatter",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman stands in a dimly lit room, surrounded by shards of broken glass on a table. A dog sits by her side, looking up. In the background, a lone figure sits on a couch, a faint smile on their face, with a piano playing softly in the corner.",
+  "word_count": 49,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

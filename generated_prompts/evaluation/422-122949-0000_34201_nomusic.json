@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified gentleman stands in a refined, aristocratic setting, surrounded by the sound of breaking glass and the faint echoes of shattering objects, with a nearby glass chinking softly.",
-  "word_count": 29,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "Every elevation of the type man has either too been the work of an aristocratic society, and so it will always be, a society believing in a long scale of gradations of rank and differences of worth among human beings and requiring slavery in some form or other.",
+    "sound_events": [
+      "Breaking",
+      "Glass",
+      "Shatter",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands in a room with a broken glass on the floor, shards scattered around him. In the background, a chandelier with a few glasses hangs from the ceiling, some of them still intact.",
+  "word_count": 35,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

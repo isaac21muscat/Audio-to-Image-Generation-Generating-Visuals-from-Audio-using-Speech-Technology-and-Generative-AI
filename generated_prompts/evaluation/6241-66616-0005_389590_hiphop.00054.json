@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-world trading company office, circa 19th century, with a lone figure seated at a wooden desk, surrounded by dusty tomes and papers, amidst a faintly lit, hiphop-inspired soundscape featuring a lone individual speaking in a hushed tone.",
-  "word_count": 40,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "From that hour, dated one of the most sangrenary feuds in the history of the great trading company. A feud which, as we shall see, was destined to live even under the second generation.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-world trading company office, with a lone figure sitting at a wooden desk, surrounded by dusty ledgers and flickering candles. In the background, a young man stands, gesturing emphatically, as a faint, rhythmic beat emanates from a nearby phonograph.",
+  "word_count": 42,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

@@ -1,0 +1,20 @@
+{
+  "source_file": "1188-133604-0002_319399_country.00038.wav",
+  "model": "Whisper base",
+  "transcription": "By being studious of color they are studious of division, and while the Kiraoschurus devotes himself to the representation of degrees of force in one thing, unseparated light, the colorists have for their function the attainment of beauty by arrangement of the divisions of light.",
+  "combined_file": "1188-133604-0002_319399_country.00038.wav",
+  "condition": "evaluation",
+  "reference": "BY BEING STUDIOUS OF COLOR THEY ARE STUDIOUS OF DIVISION AND WHILE THE CHIAROSCURIST DEVOTES HIMSELF TO THE REPRESENTATION OF DEGREES OF FORCE IN ONE THING UNSEPARATED LIGHT THE COLORISTS HAVE FOR THEIR FUNCTION THE ATTAINMENT OF BEAUTY BY ARRANGEMENT OF THE DIVISIONS OF LIGHT",
+  "wer": 0.022222222222222223,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 44,
+  "reference_words": 45,
+  "utterance_id": "1188-133604-0002",
+  "speaker_id": "1188",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

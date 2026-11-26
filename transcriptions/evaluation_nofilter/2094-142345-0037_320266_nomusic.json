@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0037_320266_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "We can all be servants of God wherever our lot is cast But he gives us different sorts of work according as he fits us for it and calls us to it",
+  "combined_file": "2094-142345-0037_320266_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "WE CAN ALL BE SERVANTS OF GOD WHEREVER OUR LOT IS CAST BUT HE GIVES US DIFFERENT SORTS OF WORK ACCORDING AS HE FITS US FOR IT AND CALLS US TO IT",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "2094-142345-0037",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

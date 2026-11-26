@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit cave entrance with a sloping floor, a narrow path ahead, and a skateboard leaning against the wall in the distance, under a metal music concert scene with a crowd in the background.",
-  "word_count": 35,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "The entrance is light because it opens so wide, but we can see that the floor slopes downwards and the way looks dark and narrow before us.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit passageway with a sloping floor, a wide entrance, and a narrow, dark path ahead. A skateboarder glides through the entrance, wheels clicking on the floor. In the background, a metal band plays, with a guitarist and drummer performing energetic movements.",
+  "word_count": 43,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

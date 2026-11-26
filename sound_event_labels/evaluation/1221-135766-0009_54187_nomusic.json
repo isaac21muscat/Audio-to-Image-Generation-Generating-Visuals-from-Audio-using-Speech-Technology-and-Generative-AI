@@ -11,16 +11,11 @@
     {
       "label": "Vehicle horn, car horn, honking",
       "score": 0.1198
-    },
-    {
-      "label": "Sine wave",
-      "score": 0.1079
     }
   ],
   "keywords": [
     "Buzzer",
-    "Vehicle horn, car horn, honking",
-    "Sine wave"
+    "Vehicle horn, car horn, honking"
   ],
   "reference": [
     "Alarm",

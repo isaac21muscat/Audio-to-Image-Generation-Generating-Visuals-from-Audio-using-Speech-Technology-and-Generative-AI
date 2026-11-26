@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty waterfall cascades into a tranquil pool, surrounded by lush greenery, with a subtle cat sitting on a rocky outcropping in the foreground, amidst a blues-inspired soundscape.",
-  "word_count": 29,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The visored green is the boulders beneath the water is very striking and colors the entire stream with the exception of the portions broken into foam.",
+    "sound_events": [
+      "Purr",
+      "Animal",
+      "Cat"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene stream flows over moss-covered boulders, its tranquil surface broken by foamy rapids. A cat sits on a nearby rock, its fur a soothing green. In the distance, a blues musician plays a soulful melody on a guitar.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

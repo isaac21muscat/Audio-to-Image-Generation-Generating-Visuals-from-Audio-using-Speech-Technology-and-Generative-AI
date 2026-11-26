@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A nobleman stands in a dimly lit, possibly 17th-century, outdoor setting, with a distant landscape behind him. A dog is present, and a blues melody plays in the background.",
-  "word_count": 29,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "This nobleman's character, though celebrated for political courage and conduct, was very low for military prowess, and after some skirmishes in which he was worsted, he here allowed Montrose to escape him.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, 17th-century castle corridor with a lone, middle-aged nobleman in a worn, ornate suit, standing at a window, looking out at a distant, rolling landscape. A faint, blues-inspired melody drifts from a nearby, ornate music box.",
+  "word_count": 38,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

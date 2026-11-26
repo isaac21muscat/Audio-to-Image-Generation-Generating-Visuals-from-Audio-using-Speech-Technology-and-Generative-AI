@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, hushed circle of people sits on a night, with a figure reading aloud from a manuscript, as a distant crowd murmurs in the background, set against a backdrop of a cityscape or a similar urban environment.",
-  "word_count": 39,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "poor darkness, before his death, when it was inside, committed to me the manuscript that reached him on the third of these days and that, on the same spot, with immense effect, he began to read to our hushed little circle, on the night of the fourth.",
+    "sound_events": [
+      "Crowd"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, hushed circle of people sit together, surrounded by a murmuring crowd, as a figure in the center reads from a manuscript, with a faint, pulsating glow of a music system in the background, its speakers emitting a low, rhythmic beat.",
+  "word_count": 43,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

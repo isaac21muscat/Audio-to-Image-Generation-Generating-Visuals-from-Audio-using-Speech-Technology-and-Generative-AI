@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, elegantly dressed gentleman stands with his arms hanging heavily by his sides, his head bowed as if in deep thought, amidst a subtle, rustic country landscape with a distant, rolling hill and a few sparse trees.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "By degrees all his happiness, all his brilliancy, subsided into regret and uneasiness, so that his limbs lost their power, his arms hung heavily by his sides, and his head grouped as though he was stupified.",
+    "sound_events": [
+      "Boom"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, rustic room with a lone figure slumped in a chair, head bowed, arms limp by their sides. A faint, melancholic glow emanates from a nearby fireplace. In the background, a lone musician plays a country tune on a worn, acoustic guitar.",
+  "word_count": 44,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

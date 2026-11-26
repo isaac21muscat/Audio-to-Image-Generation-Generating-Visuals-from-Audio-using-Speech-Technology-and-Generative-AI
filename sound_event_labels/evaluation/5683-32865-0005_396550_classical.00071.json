@@ -9,17 +9,12 @@
       "score": 0.1167
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.1051
-    },
-    {
       "label": "Firecracker",
       "score": 0.1043
     }
   ],
   "keywords": [
     "Fireworks",
-    "Outside, urban or manmade",
     "Firecracker"
   ],
   "reference": [

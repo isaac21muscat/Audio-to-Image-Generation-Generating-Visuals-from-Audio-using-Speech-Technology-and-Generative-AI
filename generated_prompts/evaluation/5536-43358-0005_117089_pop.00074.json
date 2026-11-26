@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, tropical island setting with a lone figure standing on a rocky shore, surrounded by lush greenery and a faint, distant disco dance party in the background, with a person in the foreground reading a book.",
-  "word_count": 37,
+  "llm_input": {
+    "speech": "That solitary communion with the unseen, which was the highest expression of our religious life, is partly described in the word Bambaday, literally mysterious healing, which has been variously translated, fasting and dreaming.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, dimly lit, ancient temple interior with a lone figure in contemplation, surrounded by candles and mysterious symbols etched into the walls, with a faint, unseen musician playing an instrument in the background.",
+  "word_count": 34,
   "clip_tokens": 44,
   "fits_clip_limit": true
 }

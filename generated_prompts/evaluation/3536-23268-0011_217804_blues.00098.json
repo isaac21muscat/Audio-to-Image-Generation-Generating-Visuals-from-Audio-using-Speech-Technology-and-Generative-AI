@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits motionless, holding something, in a dimly lit room with a faintly lit window in the background, amidst a subtle, reggae-inspired atmosphere.",
-  "word_count": 24,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Her hand fell motionless from that which she held. She appeared motionless herself, tell Mrs. Horton, the teaching her not to be uneasy at the treatment she had received, made her tears flow as if her heart was breaking.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits motionless, her hand limp, in a dimly lit room with a faintly visible piano in the background, its keys slightly depressed as if music is being played.",
+  "word_count": 30,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

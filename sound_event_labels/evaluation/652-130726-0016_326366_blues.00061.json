@@ -9,10 +9,6 @@
       "score": 0.5839
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.2316
-    },
-    {
       "label": "Applause",
       "score": 0.1719
     },
@@ -23,7 +19,6 @@
   ],
   "keywords": [
     "Run",
-    "Outside, urban or manmade",
     "Applause",
     "Clapping"
   ],

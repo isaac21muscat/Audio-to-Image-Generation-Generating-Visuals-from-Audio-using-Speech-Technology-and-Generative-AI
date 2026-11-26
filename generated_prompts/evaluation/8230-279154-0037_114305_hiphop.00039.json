@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A cat sits on a skateboard in a dimly lit alleyway, surrounded by graffiti-covered walls and urban decay.",
-  "word_count": 18,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "Recognition in this sense does not necessarily involve more than a habit of association. The kind of object we are seeing at the moment is associated with the word cat or with an auditory image occurring. Or whatever other characteristic we may happen to recognize in the cat of the moment.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder in a city street, with a cat sitting on the ground nearby, looking up at the skateboarder. In the background, a person is standing, and a cat is visible in the distance, with a cityscape and a few trees.",
+  "word_count": 41,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

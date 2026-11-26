@@ -11,16 +11,11 @@
     {
       "label": "Gasp",
       "score": 0.1046
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1034
     }
   ],
   "keywords": [
     "Groan",
-    "Gasp",
-    "Inside, small room"
+    "Gasp"
   ],
   "reference": [
     "Shout",

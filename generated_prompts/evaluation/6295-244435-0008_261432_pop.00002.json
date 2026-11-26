@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A historic figure stands in a lush, green landscape, with a wooden chopping block and a large, squished object in the foreground, set against a warm, sunny sky with a few wispy clouds.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "The great state of Virginia, mother of presidents, went out of the Union at last. At North Carolina, Tennessee and Arkansas followed her, but Maryland, Kentucky and Missouri still hung in the balance.",
+    "sound_events": [
+      "Chop",
+      "Squish"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A historic figure stands in a lush, green landscape, with a colonial-style building in the background, amidst a serene lake and a few trees. A chopping motion is visible in the foreground, with a squished object nearby. A hip-hop music playlist is being played in the distance.",
+  "word_count": 47,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

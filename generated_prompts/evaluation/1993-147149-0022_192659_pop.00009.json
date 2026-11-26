@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman steps out into a bright morning, surrounded by a skateboard and a vehicle, set against a backdrop of a suburban or urban landscape.",
-  "word_count": 25,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "So leaving kind messages to George and Jane Wilson and hesitating whether she might dare to send a few kind words to Jen and deciding that she had better not. She stepped out into the bright morning light, so fresh a contrast to the dark and room where death had been.",
+    "sound_events": [
+      "Skateboard",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman steps out of a dimly lit room into a bright morning, surrounded by a skateboarder and a passing vehicle, with the distant rhythms of a hip-hop song playing in the background.",
+  "word_count": 34,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A train chugs along a railroad track, with a subway or underground train in the distance, amidst a cityscape with a vehicle or railroad car in the foreground.",
-  "word_count": 28,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "After Jupiter had bound Prometheus on Mount Caucasus and had sent diseases and cares into the world, men became very very wicked.",
+    "sound_events": [
+      "Train",
+      "Rail transport",
+      "Vehicle",
+      "Railroad car, train wagon",
+      "Subway, metro, underground",
+      "Clickety-clack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned train station at dusk, with a vintage train chugging along the tracks, its rhythmic motion evoked by the clicking of wheels on rails. In the background, a lone figure sits, reading a worn, leather-bound book.",
+  "word_count": 39,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

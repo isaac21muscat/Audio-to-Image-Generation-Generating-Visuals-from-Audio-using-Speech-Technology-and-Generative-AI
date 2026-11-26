@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0033_341043_pop.00052.wav",
+  "model": "Whisper base",
+  "transcription": "He says that by cutting through four or five slices at a time all the butter is squeezed out of the upper ones while the bottom one is swimming in fat liquid",
+  "combined_file": "2078-142845-0033_341043_pop.00052.wav",
+  "condition": "evaluation",
+  "reference": "HE SAYS THAT BY CUTTING THROUGH FOUR OR FIVE SLICES AT A TIME ALL THE BUTTER IS SQUEEZED OUT OF THE UPPER ONES WHILE THE BOTTOM ONE IS SWIMMING IN FAT LIQUID",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 32,
+  "utterance_id": "2078-142845-0033",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

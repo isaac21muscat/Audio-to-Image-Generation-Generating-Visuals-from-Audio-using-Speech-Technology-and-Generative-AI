@@ -1,0 +1,20 @@
+{
+  "source_file": "652-130726-0001_72843_classical.00047.wav",
+  "model": "Whisper base",
+  "transcription": "Thompson opened a large restaurant in Oferrall Street just above Fillmore, and for two years or more did a thriving business His place being noted for its good cooking and its splendid service.",
+  "combined_file": "652-130726-0001_72843_classical.00047.wav",
+  "condition": "evaluation",
+  "reference": "THOMPSON OPENED A LARGE RESTAURANT IN O'FARRELL STREET JUST ABOVE FILLMORE AND FOR TWO YEARS OR MORE DID A THRIVING BUSINESS HIS PLACE BEING NOTED FOR ITS GOOD COOKING AND ITS SPLENDID SERVICE",
+  "wer": 0.058823529411764705,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 32,
+  "reference_words": 34,
+  "utterance_id": "652-130726-0001",
+  "speaker_id": "652",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

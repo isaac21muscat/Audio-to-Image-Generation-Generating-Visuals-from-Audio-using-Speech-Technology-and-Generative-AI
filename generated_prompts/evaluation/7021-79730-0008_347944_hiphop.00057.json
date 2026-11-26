@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet room, surrounded by books, with a door creaking open in the background, as a faint hip hop beat plays softly in the distance.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "But this last supposition is almost always unnecessary. For if Mary has been habitually managed on this principle, she will not make any trouble.",
+    "sound_events": [
+      "Knock"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman sits in a room, reading a book, with a calm expression. In the background, a door is slightly ajar, with a faint shadow of a hand on the door handle, as if someone has just knocked. A hip-hop music playlist is playing softly in the background.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

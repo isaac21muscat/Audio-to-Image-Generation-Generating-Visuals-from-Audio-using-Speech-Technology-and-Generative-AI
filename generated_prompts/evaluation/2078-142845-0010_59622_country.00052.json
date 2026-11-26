@@ -7,8 +7,24 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A train is parked on a railroad track, with a railroad car in the background, near a cityscape with a subway entrance.",
-  "word_count": 22,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "Italian Melat or Great Indian Melat is cultivated in Egypt and Newvia where it is called Dura and is used as human food as well as for the fermentation of beer.",
+    "sound_events": [
+      "Train wheels squealing",
+      "Train",
+      "Rail transport",
+      "Railroad car, train wagon",
+      "Vehicle",
+      "Subway, metro, underground",
+      "Air brake"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A train travels along a railroad track, with a subway or metro in the background, as a country music plays in the distance, with a person standing near a railroad car, and a vehicle passing by in the foreground.",
+  "word_count": 39,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

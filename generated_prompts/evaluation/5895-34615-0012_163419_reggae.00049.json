@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, tropical landscape with a reggae-inspired vibe, featuring a pig (Oink) in the foreground, surrounded by lush greenery, with a subtle hint of a person in the distance, perhaps a musician, and a faint, distant figure in the background, possibly a person letting out a discreet fart.",
-  "word_count": 48,
-  "clip_tokens": 65,
+  "llm_input": {
+    "speech": "The Manikians believed the Absolute Occasionally gives way and that God Himself sometimes abdicates for a time. So also of the will.",
+    "sound_events": [
+      "Fart",
+      "Mechanisms",
+      "Oink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene, tropical landscape with a reggae band performing on a beachside stage, surrounded by palm trees and a clear blue sky. A pig stands on the stage, oinking into a microphone, while a man in the background lets out a loud fart.",
+  "word_count": 43,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A weakened virgin stands before a risen sun, surrounded by Bommi flowers, with a fair eye shining in the distance, while a duck approaches, quacking softly in the serene landscape of a metal music scene.",
-  "word_count": 35,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "It is to tenfold life to love, to kiss and rapture, hope. Unseen descendant, way my life wings upon Bommi flowers, and caught the fair eye due to take me to her shining tent, a weakened virgin trembling in meals before the risen sun began.",
+    "sound_events": [
+      "Quack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene landscape unfolds with a lone figure standing near a tranquil lake, surrounded by vibrant Bommi flowers. In the distance, a duck swims on the water's edge, its feathers glistening in the morning light. A faint, energetic melody drifts through the air, with a heavy metal band performing in the background.",
+  "word_count": 52,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

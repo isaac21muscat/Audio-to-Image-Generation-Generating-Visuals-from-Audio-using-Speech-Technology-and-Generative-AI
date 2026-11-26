@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen with a sizzling frying pan on the stovetop, a plate of food nearby, and a person sitting at a table, reading a book with a passage about British constitutional history.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "But in their selection of a constitution, the Britain new-lists have unfortunately allowed themselves but one deliberate assembly, and hence has sprung their present difficulties.",
+    "sound_events": [
+      "Sizzle",
+      "Frying (food)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a sizzling frying pan on the stovetop, a plate of food awaiting its turn to be cooked. In the background, a person sits at a table, reading a book or newspaper, with a faintly visible radio or music player emitting an unknown genre of music.",
+  "word_count": 50,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

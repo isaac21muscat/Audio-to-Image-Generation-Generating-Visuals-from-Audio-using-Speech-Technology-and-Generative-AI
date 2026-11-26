@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient Greek-style amphitheater with a central stage, surrounded by a sea of seated figures, some of whom are standing and applauding enthusiastically.",
-  "word_count": 25,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Such crimes would have deserved the animated version of the magistrate, but in this promiscuous outrage, the innocent were confronted with the guilty, and Alexandria was encouraged by the loss of a wealthy and industrious colony.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit ancient Greek amphitheater, with a crowd of people seated in the foreground, enthusiastically applauding in unison, their hands raised in approval, as a lone figure stands at the center, addressing the audience.",
+  "word_count": 35,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

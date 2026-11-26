@@ -19,18 +19,13 @@
     {
       "label": "Engine",
       "score": 0.1455
-    },
-    {
-      "label": "Outside, urban or manmade",
-      "score": 0.1407
     }
   ],
   "keywords": [
     "Vehicle",
     "Motorcycle",
     "Engine starting",
-    "Engine",
-    "Outside, urban or manmade"
+    "Engine"
   ],
   "reference": [
     "Accelerating, revving, vroom",

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands outdoors, looking up at a helicopter hovering in the sky above a construction site, where a drill and power tool are in use.",
-  "word_count": 26,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "Miss Clark started and her sweet face showed a moment's complexity. Did I? She queried musingly.",
+    "sound_events": [
+      "Helicopter",
+      "Drill",
+      "Power tool",
+      "Aircraft"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A woman, likely Miss Clark, stands in a complex outdoor setting, with a helicopter and an aircraft flying overhead. In the foreground, a person operates a drill and power tool. A metal band plays in the background.",
+  "word_count": 37,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

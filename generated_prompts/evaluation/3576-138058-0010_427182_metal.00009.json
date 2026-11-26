@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure stands in a forest clearing, leaning against a tree, with a person's feet in shoes and stockings touching their head. In the background, a dog is present, and a distant cityscape is faintly visible through the trees.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Sancho rose and removed some distance from the spot, but as he was about to place himself leaning against another tree, he felt something touch his head, and putting up his hands encountered somebody's two feet with shoes and stockings on them.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands near trees in a forest, looking up with his hands raised. A dog is nearby, its paws touching his head. In the background, a hip-hop music party is in full swing, with a DJ or a band playing instruments.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a gentleman sitting at a wooden desk, surrounded by dusty books and papers, as a faint, shattered glass lies on the floor nearby, with a faint hint of a cityscape outside the window.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Many of these affiliated gentlemen of leisure are at the same time less than men of substance in their own right So that some of them are scarce at all others only partially to be raised as vicarious consumers",
+    "sound_events": [
+      "Shatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with a shattered glass vase on a dusty, intricately carved wooden table. A partially dressed, young man sits on a worn, velvet couch, surrounded by opulent, yet faded, furnishings. A hip-hop music playlist plays softly in the background.",
+  "word_count": 43,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

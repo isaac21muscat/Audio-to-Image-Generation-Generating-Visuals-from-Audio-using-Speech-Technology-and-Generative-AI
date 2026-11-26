@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A grand hall with marble steps and courtiers in silk and velvet, where a person in a formal setting stands near a typewriter, surrounded by the subtle presence of a hiphop music scene.",
-  "word_count": 33,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "And she took Anders Han and walked between up the broad marble spares, where soldiers were posted at every third step. And through the magnificent halls where courtiers in silk and velvet stood bowing wherever he went.",
+    "sound_events": [
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A grand, ornate hallway with marble floors and broad steps, lined with soldiers at regular intervals, as courtiers in luxurious silk and velvet attire bow in respect. A typewriter sits on a nearby table, and in the background, a hip-hop music performance is underway.",
+  "word_count": 44,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

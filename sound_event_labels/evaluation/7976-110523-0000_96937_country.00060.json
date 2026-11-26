@@ -9,22 +9,12 @@
       "score": 0.4887
     },
     {
-      "label": "Inside, public space",
-      "score": 0.2562
-    },
-    {
-      "label": "Inside, large room or hall",
-      "score": 0.1945
-    },
-    {
       "label": "Crowd",
       "score": 0.1295
     }
   ],
   "keywords": [
     "Chatter",
-    "Inside, public space",
-    "Inside, large room or hall",
     "Crowd"
   ],
   "reference": [

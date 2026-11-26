@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A regal servant, dressed in formal attire, stands in a grand, dimly lit hall, with a large wooden door and ornate stone walls in the background, amidst a sense of anticipation and formality.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Sire, he said, your majesty's most devoted servant approaches to perform a service on this occasion with some of her zeal that he has already shown on the field of battle.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A regal figure sits on a throne, surrounded by opulent furnishings, with a devoted servant approaching to perform a service. In the background, a lone musician plays a country-style instrument, with a rustic landscape visible through a grand window.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

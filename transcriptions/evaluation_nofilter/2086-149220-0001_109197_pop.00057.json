@@ -1,0 +1,20 @@
+{
+  "source_file": "2086-149220-0001_109197_pop.00057.wav",
+  "model": "Whisper base",
+  "transcription": "The white double rose bush had evidently been cropped up a new against the house since the commencement of the season and the pear tree and three damson trees, which accept the row of current bushes, constituted the only varieties of fruit for marks of the recent antitation of several superfluous or defective limbs.",
+  "combined_file": "2086-149220-0001_109197_pop.00057.wav",
+  "condition": "evaluation",
+  "reference": "THE WHITE DOUBLE ROSEBUSH HAD EVIDENTLY BEEN PROPPED UP ANEW AGAINST THE HOUSE SINCE THE COMMENCEMENT OF THE SEASON AND A PEAR TREE AND THREE DAMSON TREES WHICH EXCEPT A ROW OF CURRANT BUSHES CONSTITUTED THE ONLY VARIETIES OF FRUIT BORE MARKS OF THE RECENT AMPUTATION OF SEVERAL SUPERFLUOUS OR DEFECTIVE LIMBS",
+  "wer": 0.21153846153846154,
+  "substitutions": 9,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 43,
+  "reference_words": 52,
+  "utterance_id": "2086-149220-0001",
+  "speaker_id": "2086",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

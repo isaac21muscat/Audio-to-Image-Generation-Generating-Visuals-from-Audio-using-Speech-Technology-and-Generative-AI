@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, verdant landscape with a gentle, tranquil lake in the distance, surrounded by lush greenery and a few trees, with a subtle, rhythmic figure in the foreground, perhaps a person playing a musical instrument, set against a warm, sunny sky.",
+  "llm_input": {
+    "speech": "Those pretty wrongs that Liberty commits. When I am sometime absent from thy heart, Thy beauty and thy years fall well-befits. For still temptation follows where thou art. Spring, our humble bow, Green, green, green. What I love in there for you and me today",
+    "sound_events": [
+      "Tick"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene spring landscape with a lush green meadow, a gentle stream running through it, and a lone figure standing on the shore, looking out at the viewer. In the distance, a clock tower stands tall, its face reading 3 o'clock.",
   "word_count": 41,
-  "clip_tokens": 53,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

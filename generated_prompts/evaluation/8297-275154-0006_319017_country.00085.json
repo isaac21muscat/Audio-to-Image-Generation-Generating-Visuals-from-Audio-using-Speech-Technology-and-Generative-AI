@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen with a person stirring a sizzling pan containing food, as a blues melody plays softly in the background.",
-  "word_count": 22,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "Randall wrote to accept the invitation, determining to present himself before the appointed hour, and to question Katherine privately, without giving her the advantage over him of preparing herself for the interview.",
+    "sound_events": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a warm, golden glow, features a person, Randall, standing at a stove, where a sizzling pan of food is being stirred. A dog sits calmly on the floor nearby, as a gentle blues melody plays softly in the background.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit restaurant interior with a waiter, Phil Tyson, standing near a counter, surrounded by empty tables and a faintly lit stage in the background, with a subtle, hiphop-inspired ambiance.",
-  "word_count": 31,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "One of his waiters, Phil Tyson, was one of the earlier ones to go back into the Bern District to begin business. And he opened a restaurant called the Del Monte in Pauel Street near Margon. But it was too early for success and closed after a short career.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit restaurant interior, with a lone waiter standing near a counter, surrounded by empty tables and chairs, in a quiet, dimly lit street at night, with a faint glow of a cityscape in the background, and a faint, pulsing light emanating from a nearby music system.",
+  "word_count": 48,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

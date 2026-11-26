@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small room with a sink, a water tap, and a water source, possibly a bathroom, with a man standing, giving instructions to proprietors.",
-  "word_count": 24,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "Half an hour later, turning a deaf ear to all remonstrants, he gave the proprietors until five o'clock to remove their families and personal property from the free state hotel.",
+    "sound_events": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit hotel lobby with a worn, wooden reception desk, a row of worn armchairs, and a faded sign reading \"Free State Hotel\". In the background, a sink is filling with water, and a water tap is running. A heavy metal band is playing in the distance.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

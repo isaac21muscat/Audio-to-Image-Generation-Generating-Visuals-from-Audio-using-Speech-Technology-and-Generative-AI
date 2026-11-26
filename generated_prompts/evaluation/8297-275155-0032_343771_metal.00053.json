@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands on a train platform, looking anxious, with a cityscape in the background. A drill and power tools are nearby, and a person in the distance is screaming. The atmosphere is tense, with a hip-hop beat playing in the background.",
-  "word_count": 42,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "While he was walking up and down the platform with a mind doubly distressed by anxiety about his brother and anxiety about sitting, the train from London came in.",
+    "sound_events": [
+      "Drill",
+      "Tools",
+      "Power tool",
+      "Screaming"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man walks on a train platform, looking anxious. In the background, a drill and power tools are in use, with a person nearby screaming. A hip-hop music playlist is playing in the distance.",
+  "word_count": 34,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

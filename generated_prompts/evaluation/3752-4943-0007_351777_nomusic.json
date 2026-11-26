@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, eerie prison cell with a man, Kirkland, clinging to the bars, his pale face and wide, terrified blue eyes visible in the faint light. A gun lies on the floor nearby.",
-  "word_count": 34,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Kirkland, ghastly pale bleeding with his will and shirt torn and his blue eyes wide open with terror, was clinging to the bars.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Cap gun"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man, pale and bleeding, with his shirt torn, clings to metal bars, his blue eyes wide with terror. A gun lies nearby, with a cap gun and a machine gun in the background, a single gunshot echoing through the scene.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

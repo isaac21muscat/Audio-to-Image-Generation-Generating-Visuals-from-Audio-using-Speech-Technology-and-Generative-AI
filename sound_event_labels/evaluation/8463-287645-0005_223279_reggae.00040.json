@@ -5,16 +5,11 @@
   "top_k": 10,
   "detections": [
     {
-      "label": "Pink noise",
-      "score": 0.2628
-    },
-    {
       "label": "Waves, surf",
       "score": 0.1063
     }
   ],
   "keywords": [
-    "Pink noise",
     "Waves, surf"
   ],
   "reference": [

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient Italian cityscape with a rich history, featuring a sturdy door and a mysterious, unseen figure in the distance, amidst a warm, blues-inspired evening atmosphere.",
-  "word_count": 28,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "The Huns, singly their infiruses, pressed them from behind with the irresistible weight of numbers. Italy, within rich cities and fertile lowlands, bent them on to cundered. As auxiliaries, they had learned their own strength at the Roman weakness. Acausus Belly was soon found.",
+    "sound_events": [
+      "Thunk",
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, ancient Italian cityscape with crumbling architecture and a distant, dimly lit, blues music venue in the background, where a lone figure sits on a worn, wooden bench, surrounded by a dog and a person standing near a door, with a city gate looming in the distance.",
+  "word_count": 49,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

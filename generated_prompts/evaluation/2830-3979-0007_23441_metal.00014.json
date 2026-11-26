@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a home circle, surrounded by books, with a friend in the process of preparing an addition of his Latin works. In the background, a person presses buttons on a device emitting a beep, while a radio or music system plays a hiphop song with a man dancing in the distance.",
-  "word_count": 54,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "Much later, when a friend of his was preparing an addition of all his Latin works, he remarked to his home circle. If I had my way about it, they would republish only those of my books, which have doctrine, my Galatians, for instance.",
+    "sound_events": [
+      "Beep, bleep"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A bespectacled man sits in a dimly lit study, surrounded by stacks of dusty books, with a faint smile on his face. A vintage computer beeps and blinks in the background, while a hip-hop music playlist plays softly in the distance.",
+  "word_count": 41,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

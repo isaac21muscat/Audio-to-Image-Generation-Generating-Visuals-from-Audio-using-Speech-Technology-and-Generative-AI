@@ -7,15 +7,10 @@
     {
       "label": "Basketball bounce",
       "score": 0.1978
-    },
-    {
-      "label": "Inside, public space",
-      "score": 0.1128
     }
   ],
   "keywords": [
-    "Basketball bounce",
-    "Inside, public space"
+    "Basketball bounce"
   ],
   "reference": [
     "Chatter",

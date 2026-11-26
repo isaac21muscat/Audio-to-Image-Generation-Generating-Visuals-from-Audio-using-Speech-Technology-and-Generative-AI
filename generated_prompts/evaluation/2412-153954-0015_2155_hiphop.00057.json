@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit apartment with two other people, a man and a woman, standing near a stove where a pan is sizzling with food, a spatula lies nearby.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "The vise that I found myself taken before the chief magistrate and by his orders was placed in an apartment with two other people. So we're the first I had seen looking anything but well in handsome.",
+    "sound_events": [
+      "Sizzle",
+      "Frying (food)",
+      "Stir"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a worn wooden table, two people sitting on a bench, and a third person standing by the stove, where a sizzling pan of food is being stirred, with a hip-hop beat playing in the background.",
+  "word_count": 40,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a grand, old castle, a grand almener marries royal lovers in a chapel, surrounded by a grand piano, a glass vase, and a dinner table with fine china, as a violinist and a hoboys player sit nearby, with a glass, a violin, and a hoboys instrument on the table.",
-  "word_count": 50,
-  "clip_tokens": 66,
+  "llm_input": {
+    "speech": "The violins and hoboys played old but excellent pieces of music, and after supper, to lose no time, the grand almener married the royal lovers and the chapel of the castle.",
+    "sound_events": [
+      "Chink, clink",
+      "Glass",
+      "Ding"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A grand almener stands in a castle chapel, marrying royal lovers, as a violinist and a hoboist play old music on their instruments. In the background, a person breaks a glass, and a door or a glass hits something else, producing a metallic ding.",
+  "word_count": 44,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

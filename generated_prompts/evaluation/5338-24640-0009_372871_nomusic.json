@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A historic figure stands in a rural Western county, surrounded by rolling hills and old trees, with a horse and carriage in the background. In the distance, a cheerful ice cream truck drives by, its colorful decorations and music drawing a crowd.",
-  "word_count": 42,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Since that time, their numbers have gradually diminished. But a good many are still to be found in the Western counties and several with a better temper than in 1707 have now taken arms for government.",
+    "sound_events": [
+      "Ice cream truck, ice cream van",
+      "Doorbell"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a rural landscape, surrounded by rolling hills and trees, with a doorbell ringing in the distance. In the background, a colorful ice cream truck drives down a winding road, its melody fading into the air.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

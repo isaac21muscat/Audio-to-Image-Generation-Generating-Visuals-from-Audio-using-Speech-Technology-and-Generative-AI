@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined woman stands in a grand, ancient Egyptian-inspired setting, surrounded by ornate pillars and intricate hieroglyphics, with a distant, gleaming disco ball suspended above her.",
-  "word_count": 26,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "I have always delighted in it and reverenced beauty. But I felt simply a bastion of presents of such a splendid type, a compound of all that is best in Egyptian Greek and Italian.",
+    "sound_events": [
+      "Snicker"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A refined woman sits amidst a lavish, ancient Egyptian-inspired setting, surrounded by ornate Greek and Italian architectural elements. A sleek, modern disco ball hangs from the ceiling, casting a glittering light on the scene. A small, amused dog stands nearby, its mouth curled into a playful snicker.",
+  "word_count": 47,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

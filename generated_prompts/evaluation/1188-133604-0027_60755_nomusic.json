@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by trees, with a misty landscape in the distance. A telephone is on a table, with a dial tone and a busy signal. A radio plays softly in the background.",
-  "word_count": 38,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Now here's Raphael, exactly between the two. Trees still drawn, leaf by leaf, holy formal. But beautiful mist coming gradually into the distance.",
+    "sound_events": [
+      "Dial tone",
+      "Telephone",
+      "Telephone dialing, DTMF",
+      "Busy signal",
+      "Radio"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands between two trees in a misty landscape, with a telephone in hand, surrounded by a distant cityscape with a radio playing in the background.",
+  "word_count": 27,
+  "clip_tokens": 32,
   "fits_clip_limit": true
 }

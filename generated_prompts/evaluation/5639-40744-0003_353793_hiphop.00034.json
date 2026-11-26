@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic cabin setting with a lone figure, likely a man, sitting at a wooden table, surrounded by the faint sounds of clinking glasses and a distant, hiphop-inspired melody, with a faint hint of a cityscape in the background.",
+  "llm_input": {
+    "speech": "In a moment he communicated his thoughts to his companions and in the next moment they resolved to turn back and carry her off to freeze with all. For the rich who are open-handed always find parasites ready to encourage their bad propensities and thus to conceive this wicked design to communicate it, approve it, resolve unwrapped visually okay to carry that design into effect, plus the work of a movie.",
+    "sound_events": [
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A group of people stand together in a cold environment, with a woman in their midst. A nearby table holds two glasses clinking together. In the background, a hip-hop music performance is underway, with a DJ or artist at the center.",
   "word_count": 41,
-  "clip_tokens": 54,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

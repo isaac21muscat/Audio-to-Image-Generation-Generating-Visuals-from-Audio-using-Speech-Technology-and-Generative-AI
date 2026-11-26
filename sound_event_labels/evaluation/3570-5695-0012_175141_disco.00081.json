@@ -23,10 +23,6 @@
     {
       "label": "Waterfall",
       "score": 0.13
-    },
-    {
-      "label": "Pink noise",
-      "score": 0.1126
     }
   ],
   "keywords": [
@@ -34,8 +30,7 @@
     "Rain",
     "Rain on surface",
     "Raindrop",
-    "Waterfall",
-    "Pink noise"
+    "Waterfall"
   ],
   "reference": [
     "Stream",

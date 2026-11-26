@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval knight on horseback, with a cow grazing in the background, stands in a lush green meadow amidst a few scattered blades of grass, with a distant fireworks explosion in the sky.",
-  "word_count": 33,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "which thou dost scat your on every little blade of grass that springs, revives the milked cow and tames the fire-breathing steed.",
+    "sound_events": [
+      "Tap",
+      "Fireworks",
+      "Firecracker"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a cow grazing peacefully in a lush green meadow, a small tap in the distance, and fireworks exploding in the sky above, their vibrant colors illuminating the scene.",
+  "word_count": 32,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

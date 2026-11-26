@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a cellar window, a whisk broom, and dust pan on a table, a door slightly ajar, and a person, Cynthia, standing nearby, looking concerned.",
-  "word_count": 30,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Smuggling the house-cleaning paraphernalia into the cellar window unobserved that afternoon proved no easy task for Cynthia had added a whisk broom and dust pan to the outfit.",
+    "sound_events": [
+      "Knock",
+      "Thunk",
+      "Door"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman, Cynthia, stands beside a cellar window, surrounded by a dimly lit, possibly old, house interior. A whisk broom and dust pan lie at her feet. In the background, a door is slightly ajar, with a faint outline of a room beyond.",
+  "word_count": 43,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

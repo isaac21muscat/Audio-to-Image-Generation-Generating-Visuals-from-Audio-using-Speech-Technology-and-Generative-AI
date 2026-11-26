@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sturdy little pony stands on a separate stone, like a colossus, in a coastal landscape with waves and surf crashing in the background, a vehicle driving along a nearby road, and a distant ocean stretching out to the horizon.",
-  "word_count": 40,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "At length, the sturdy little pony, spreading out his legs in a stiff and ludicrous attitude, got from under the professor's legs and left him standing, with both feet on a separate stone, like the colossus of roads.",
+    "sound_events": [
+      "Waves, surf",
+      "Vehicle",
+      "Ocean",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged coastline scene unfolds: a sturdy little pony stands on a rocky shore, one hoof on a separate stone, with waves and surf crashing in the background. A car drives along the coastal road, while a distant ocean stretches out to the horizon.",
+  "word_count": 44,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

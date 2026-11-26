@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned library setting with a single, bespectacled man sitting at a wooden desk, surrounded by dusty tomes and papers, as a small bird perches on the edge of the desk, making a faint squeak.",
-  "word_count": 37,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "In December 1888, Mr. W.J. Janks read an interesting paper before the American Institute of Electrical Engineers on the six years of practical experience had up to that time with the media, then more generally in use than any other.",
+    "sound_events": [
+      "Squeak",
+      "Squawk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned lecture hall with a wooden podium at the front, where a bespectacled man in a suit stands, addressing a small audience. A bird perches on a windowsill, and a small, rusty bicycle with a squeaky wheel leans against the wall.",
+  "word_count": 44,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bicycle is parked in a dimly lit, industrial setting with a ratchet and gear system visible in the background, amidst a cityscape at dusk.",
-  "word_count": 25,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "I did not pretend to tell of what command distinguished itself of heroes of blood and wounds of shrieks and groans of brilliant charges and cannon capture this summer.",
+    "sound_events": [
+      "Bicycle",
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A bicycle rider on a city street, with a background of industrial machinery, including a ratchet and gears, amidst a summer day with a hip-hop soundtrack playing in the distance.",
+  "word_count": 30,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

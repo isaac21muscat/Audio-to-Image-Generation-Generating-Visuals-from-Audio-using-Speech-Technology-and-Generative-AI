@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small, dimly lit room, surrounded by the faint sound of footsteps echoing from outside, as she reads a passage from a book.",
-  "word_count": 27,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "She was destroyed, not merely by the unconsidered, undisciplined passions of her husband and her lover, but by the vast tradition that sustains and enforces the subjugation of her sex.",
+    "sound_events": [
+      "Walk, footsteps"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman stands in a dimly lit, ornate hallway, surrounded by faded portraits and dusty chandeliers. She sits on a worn, velvet sofa, her face etched with sorrow. Footsteps echo from a nearby corridor, a man's steady pace.",
+  "word_count": 38,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style battle scene unfolds, with a distant crow perched atop a stone wall, amidst a misty landscape, under a grey sky. In the foreground, a lone figure, dressed in armor, charges forward, valor and fortune guiding their path.",
-  "word_count": 39,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Historians, at least, perhaps from their own ignorance and inexperience, have not remarked anything but a headlong and petuous condo. Each party, hurrying to a battle, were valor and fortune, chiefly determining the success.",
+    "sound_events": [
+      "Caw",
+      "Crow",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A medieval battlefield scene: knights on horseback charge towards each other, with a lone bird perched atop a stone monument in the distance, amidst a misty landscape. In the foreground, a metal band performs on a makeshift stage, with a crowd of people gathered around.",
+  "word_count": 45,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

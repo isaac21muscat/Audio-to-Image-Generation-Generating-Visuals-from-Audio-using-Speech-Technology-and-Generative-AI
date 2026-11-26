@@ -15,17 +15,12 @@
     {
       "label": "Door",
       "score": 0.1651
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.147
     }
   ],
   "keywords": [
     "Knock",
     "Thunk",
-    "Door",
-    "Inside, small room"
+    "Door"
   ],
   "reference": [
     "Door",

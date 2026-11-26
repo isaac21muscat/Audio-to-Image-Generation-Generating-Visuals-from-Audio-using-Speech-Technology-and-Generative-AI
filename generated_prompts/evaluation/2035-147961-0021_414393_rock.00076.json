@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, snow-covered forest with a horse-drawn sled overturned in the trees, surrounded by a serene waterfall, with a stream running nearby, and pink noise filling the air.",
-  "word_count": 28,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "Something happened to the hindmost ledge, the driver lost control. He was probably very drunk. The horses left the road, the sled just caught out in his comfy trees and overturned.",
+    "sound_events": [
+      "Waterfall",
+      "Stream",
+      "Waves, surf"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A rugged winter landscape with a overturned sled caught in a dense forest, surrounded by a serene lake with a gentle waterfall cascading into the water, where a stream flows into the lake and waves lap at the shore, with a faint melody playing in the distance.",
+  "word_count": 47,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

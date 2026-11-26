@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a natural setting, surrounded by mud and a larva, with a nearby artist in the process of sanding and rubbing.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "He began to draw his legs very very slowly and just this is great part. Lowell shall touch the mud the last larva crawled out under his tail.",
+    "sound_events": [
+      "Sanding",
+      "Rub"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man sits on the ground, drawing in the dirt with his legs. In the background, a person is sanding and another is rubbing something. A hip-hop beat plays in the distance, with a DJ spinning tracks.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

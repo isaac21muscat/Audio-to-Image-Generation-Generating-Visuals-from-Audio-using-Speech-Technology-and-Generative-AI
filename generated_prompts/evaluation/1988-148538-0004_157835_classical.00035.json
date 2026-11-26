@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a large wooden desk, a sink, and a water tap, features a man sitting at the desk, engrossed in a book, with a toilet in the background.",
-  "word_count": 33,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Then there are two classes, a very large number of men constantly occupied with the series of affairs of the government, and those whose thoughts are not engaged in the direction of the Commonwealth are wholly engrossed by the acquisition of a private culture.",
+    "sound_events": [
+      "Water",
+      "Liquid",
+      "Fill (with liquid)",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Toilet flush"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A grand, dimly lit study with a large wooden desk at its center, surrounded by rows of old leather-bound books. A water tap, faucet, and toilet are visible in the background, with a sink and toilet bowl partially filled with water. A faintly lit rock concert is playing in the background.",
+  "word_count": 51,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

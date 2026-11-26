@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style merchant's daughter stands in a dimly lit, tile-roofed house, as a storm rages outside, with a faintly visible, seated figure in the background, amidst a faintly jazz-inspired atmosphere, with a faint, awkwardly placed, seated figure in the foreground, looking embarrassed.",
+  "llm_input": {
+    "speech": "It's surely a terrible storm outside, so the merchant's eldest daughter, as the wind rattled the tiles of the roof and the rain beat in torrents against the doors and windows.",
+    "sound_events": [
+      "Fart"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A medieval-style merchant's house, with a thatched roof and wooden shutters, battered by a stormy night: rain pounds against the doors and windows, while a lone figure sits inside, surrounded by candles and a faint, mysterious glow emanates from a nearby instrument.",
   "word_count": 42,
-  "clip_tokens": 68,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

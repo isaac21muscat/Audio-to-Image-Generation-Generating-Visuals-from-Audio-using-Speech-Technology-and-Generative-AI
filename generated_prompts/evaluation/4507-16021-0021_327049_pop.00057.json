@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A car speeds by a city street, with a blender and a tire squeal in the background, as a painter and a hairdresser converse in a nearby alleyway, amidst a rock music performance.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The painter who says, my grinder, the notary who says, my skip of the gutter, the hairdresser who says, my meal be back, the cobbler who says, my cub, talks, flying.",
+    "sound_events": [
+      "Car",
+      "Vehicle",
+      "Tire squeal",
+      "Blender",
+      "Race car, auto racing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A car speeds by a city street, with a nearby blender whirring in a kitchen window. A cobbler sits at a workbench, surrounded by tools and a cub, a small dog, by their side. In the distance, a crowd watches a race car on a track, with a tire squeal echoing through the air.",
+  "word_count": 54,
+  "clip_tokens": 70,
   "fits_clip_limit": true
 }

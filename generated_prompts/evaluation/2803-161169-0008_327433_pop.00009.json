@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet, possibly natural setting, with a rounded object resembling a nut shell in front of them. The object has a split, revealing a line that echoes the shape of a test nut.",
-  "word_count": 37,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Here is something different. Rounded like a nut shell you can split off one side and behold there is the nut line snuggling as does any test nut in its first.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a quiet, rounded space, reminiscent of a nut shell, with a split opening. In the background, a person is snuggled up, likely a test subject, while in the foreground, a hip-hop music playlist is playing on a nearby device.",
+  "word_count": 43,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

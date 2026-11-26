@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 18th-century style room with a fireplace, a young man standing by the window, gazing out at a serene lake with a sloshing boat and a skateboard lying on the grass nearby, amidst a warm, rock-inspired atmosphere.",
-  "word_count": 39,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "Every time he beheld the object of his passion, or he still continued his visits, though not so frequently as here to for, he pleaded his cause with such ardor that Miss Woodley, who was sometimes present and ever compassionate, could not resist wishing his success.",
+    "sound_events": [
+      "Slosh",
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A young man stands in a serene outdoor setting, surrounded by lush greenery, with a tranquil lake in the background. A skateboarder glides across the lake's surface, creating ripples in the water. In the distance, a rock band performs on a makeshift stage.",
+  "word_count": 43,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

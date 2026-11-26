@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined aristocrat sits in a small, elegant room, surrounded by a domestic cat, with a hint of a hip-hop beat in the background.",
-  "word_count": 24,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "Many of these again, and also many of the other aristocracy of Les Degree, have in turn attached to their persons a more or less comprehensive group of bicarious consumers in the persons of their wives and children, their servants, retainers, etc.",
+    "sound_events": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman sits in a lavish room, surrounded by servants and children, with a cat on her lap, looking out a large window with a cityscape beyond. A hip-hop music playlist plays in the background.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

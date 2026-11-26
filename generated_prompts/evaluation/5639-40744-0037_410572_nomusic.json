@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A reggae-inspired scene unfolds: a fainting lady, dressed in period attire, lies on a lavish couch, surrounded by opulent furnishings, with a gentleman, likely her suitor, standing beside her, both set against a warm, golden background.",
-  "word_count": 36,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "Know then, son of my heart, that this fainting lady is your real bride. I say real because she is the one whom your father and I have chosen for you, and the portrait was a pretense.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with a fainting lady on a couch, a concerned gentleman standing beside her, and a portrait on the wall. A reggae band plays in the background, with a guitarist, drummer, and bassist.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

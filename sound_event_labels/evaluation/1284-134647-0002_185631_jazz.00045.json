@@ -15,17 +15,12 @@
     {
       "label": "Ringtone",
       "score": 0.3412
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1061
     }
   ],
   "keywords": [
     "Telephone bell ringing",
     "Telephone",
-    "Ringtone",
-    "Inside, small room"
+    "Ringtone"
   ],
   "reference": [
     "Alarm",

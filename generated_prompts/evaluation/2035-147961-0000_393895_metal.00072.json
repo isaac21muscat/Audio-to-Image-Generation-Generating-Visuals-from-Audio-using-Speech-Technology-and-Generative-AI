@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic farmhouse setting with a worried-looking man, Peter, standing in the doorway, surrounded by a horse, a cow, and a mortgage document, with a faintly visible cityscape in the background.",
-  "word_count": 33,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Peter told his troubles to Mr. Shamarita. He was unable to meet a note which fell due on the 1st of November, had to pay an inconsorbidant bonus on renewing it, and to give a mortgage on his pay, his in-horses, and even his milk cow.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands in a rural yard, surrounded by a horse and a cow, with a worried expression on his face, as a piano sits in the background, its lid open, with a due note lying on the floor.",
+  "word_count": 39,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

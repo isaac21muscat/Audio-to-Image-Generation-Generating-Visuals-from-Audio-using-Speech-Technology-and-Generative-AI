@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a quiet, possibly urban, setting, with a vehicle passing by in the distance. In the foreground, a person is speaking, with a Bible in hand, looking upwards in reverence.",
-  "word_count": 33,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "And meantime, I know the greatness of Jehovah. I acknowledge the perfection of his word. I adore the purity of the Christian faith. My theory is right, my practice, is curvy wrong.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a winding road in the distance, where a vehicle travels along, leaving behind a trail of disturbed dust. In the foreground, a person stands, looking out at the scene, with a subtle background of trees and hills.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

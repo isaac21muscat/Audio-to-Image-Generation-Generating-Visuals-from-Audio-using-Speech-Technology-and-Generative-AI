@@ -1,0 +1,20 @@
+{
+  "source_file": "672-122797-0001_26216_pop.00088.wav",
+  "model": "Whisper base",
+  "transcription": "The place he had was a very good one. The sun shown on him. As to fresh air, there was enough of that. And round him grew many large, sized comrades, pines as well as first.",
+  "combined_file": "672-122797-0001_26216_pop.00088.wav",
+  "condition": "evaluation",
+  "reference": "THE PLACE HE HAD WAS A VERY GOOD ONE THE SUN SHONE ON HIM AS TO FRESH AIR THERE WAS ENOUGH OF THAT AND ROUND HIM GREW MANY LARGE SIZED COMRADES PINES AS WELL AS FIRS",
+  "wer": 0.05555555555555555,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 36,
+  "utterance_id": "672-122797-0001",
+  "speaker_id": "672",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

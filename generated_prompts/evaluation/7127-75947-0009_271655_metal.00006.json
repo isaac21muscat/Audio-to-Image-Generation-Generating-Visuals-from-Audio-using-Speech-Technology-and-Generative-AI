@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate theater with a chandelier and a doorbell, a person in the background, and a faint image of a person sitting in the audience, with a faintly visible glass or cup making a \"Chink, clink\" sound on a nearby table.",
-  "word_count": 43,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "A quarter of an hour afterwards, he returned to the theater. But it will be readily believed that it was only a powerful effort of reason over his great excitement that enabled him to go back. Or perhaps, who or love is thus strangely constituted, he found it impossible even to remain much longer separated from the presence of one who had broken his heart.",
+    "sound_events": [
+      "Chink, clink",
+      "Doorbell"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A man stands alone in a dimly lit theater, his back to the audience. A doorbell rings in the background, and a faint chinking sound comes from a nearby table. A blues melody plays softly in the air.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

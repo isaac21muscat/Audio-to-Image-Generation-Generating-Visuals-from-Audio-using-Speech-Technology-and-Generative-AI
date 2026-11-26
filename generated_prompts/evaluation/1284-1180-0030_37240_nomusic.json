@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A servant girl stands in a small, dimly lit room, surrounded by a blue glass cat and a mixture of vibrant, discouraging colors, with a faint smile on her face as she giggles and chuckles.",
-  "word_count": 35,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "When I found it, I said to myself that it would do nicely for my servant girl, for when she was brought to life she would not be proud nor haughty as the glass cat is. For such a dreadful mixture of colors would discourage her from trying to be as dignified as the blue munchkins are.",
+    "sound_events": [
+      "Snicker",
+      "Giggle",
+      "Laughter",
+      "Chuckle, chortle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A servant girl stands in a garden, surrounded by a blue glass cat and a vibrant, colorful mixture of flowers and foliage, with a subtle hint of a nearby forest in the distance, amidst joyful scenes of a snickering child, a giggling friend, and a group laughing together.",
+  "word_count": 48,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

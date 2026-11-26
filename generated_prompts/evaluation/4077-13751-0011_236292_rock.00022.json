@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rainy scene unfolds with a house in its center, surrounded by homes in Missouri, as a rock band performs in the background, with a dog standing nearby, amidst a rainy day with raindrops falling gently.",
-  "word_count": 36,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Soon thousands of converts had rented or purchased homes in Missouri, independent of Jackson County, to be in their center. But from the first, they were unpopular among the Missourians.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman stands in a rain-soaked garden, surrounded by homes in a small town, with a distant cityscape in the background. Raindrops fall from the sky, and a rock band plays in the distance, with a crowd gathered to enjoy the music.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

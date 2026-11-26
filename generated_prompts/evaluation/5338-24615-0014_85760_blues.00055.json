@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, solitary monk stands beside a tranquil fountain in a peaceful, monastic setting, with a skateboarder gliding in the distance, under a blues-inspired sky.",
-  "word_count": 25,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Everything around appeared solitary and would have been silent but for the continued plashing of the fountain and the whole scene still maintained the monastic illusion which the fancy of way really had conjured up.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene, monastic courtyard with a tranquil fountain at its center, its waters gently splashing into a small pool. In the distance, a skateboarder glides effortlessly across the stone pavement, the rhythmic thud of wheels on stone echoing through the stillness.",
+  "word_count": 41,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

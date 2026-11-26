@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a sheep grazing in a lush green meadow, surrounded by a few trees, under a clear blue sky with a few wispy clouds.",
-  "word_count": 27,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "It seems to me more and more as I live longer. The most poetry and most literature, and particularly the literature of the past, is discordant with the vastness and variety, the reserves and resources and recuperations of life as we live it today.",
+    "sound_events": [
+      "Sheep",
+      "Bleat",
+      "Animal",
+      "Goat"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a distant flock of sheep grazing on a lush green hillside, surrounded by a few goats roaming freely. In the background, a lively rock concert is underway, with a band performing on a stage amidst a crowd of enthusiastic fans.",
+  "word_count": 44,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

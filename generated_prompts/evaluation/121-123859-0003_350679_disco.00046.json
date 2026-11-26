@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a dimly lit room, surrounded by a faint disco ball glow, with a book in her hand, quoting a poetic phrase.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Love is a babe, then might I not say so to give full growth to that which still does grow?",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, candlelit library with a lone reader, surrounded by stacks of old books, a soft, instrumental melody playing in the background, the warm glow of a single lamp casting a gentle light on the reader's face.",
+  "word_count": 37,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

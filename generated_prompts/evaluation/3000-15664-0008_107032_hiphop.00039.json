@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene mountain landscape with a distant, uncommunicative peak, set against a clear blue sky. In the foreground, a small frog sits on a rocky outcropping, its green skin blending into the surroundings.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Yet strange to say there are days even here somewhat Bill looking when the mountain seems uncommunicative sending out no appreciable",
+    "sound_events": [
+      "Frog",
+      "Croak"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene mountain landscape with a lone figure, Bill, standing at its base, looking up at the uncommunicative peak. In the foreground, a small pond reflects the sky, with a frog perched on a nearby lily pad, letting out a deep, raspy croak. In the distance, a hip-hop beat plays from unseen speakers.",
+  "word_count": 53,
+  "clip_tokens": 72,
   "fits_clip_limit": true
 }

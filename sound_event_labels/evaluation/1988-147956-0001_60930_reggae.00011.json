@@ -13,14 +13,6 @@
       "score": 0.5744
     },
     {
-      "label": "Outside, rural or natural",
-      "score": 0.1411
-    },
-    {
-      "label": "Environmental noise",
-      "score": 0.1221
-    },
-    {
       "label": "Animal",
       "score": 0.1074
     }
@@ -28,8 +20,6 @@
   "keywords": [
     "Insect",
     "Cricket",
-    "Outside, rural or natural",
-    "Environmental noise",
     "Animal"
   ],
   "reference": [

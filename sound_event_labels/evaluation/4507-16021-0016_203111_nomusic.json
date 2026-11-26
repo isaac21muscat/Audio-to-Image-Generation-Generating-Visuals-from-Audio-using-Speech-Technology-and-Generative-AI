@@ -11,16 +11,11 @@
     {
       "label": "Clicking",
       "score": 0.2743
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1023
     }
   ],
   "keywords": [
     "Scissors",
-    "Clicking",
-    "Inside, small room"
+    "Clicking"
   ],
   "reference": [
     "Scissors"

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small room, surrounded by a half-packed trunk and a hospital gown laid out on a table, with an electric toothbrush and shaver nearby, amidst the sizzle of frying food on a stovetop, set against a blues-inspired backdrop.",
-  "word_count": 42,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "But I think few broads dress with a brave or happier heart than mine, though I do choose this over wedding gown and for Christy smiling again. As she took from the half-packed trunk her new hospital to soft grey wool and stuff.",
+    "sound_events": [
+      "Sizzle",
+      "Frying (food)",
+      "Electric shaver, electric razor",
+      "Electric toothbrush"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A woman stands in a cozy room, surrounded by a half-packed trunk and a hospital bed, wearing a soft grey wool dress, with a frying pan sizzling on the stove, an electric shaver and toothbrush on a nearby counter, and a gentle blues melody playing in the background.",
+  "word_count": 48,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

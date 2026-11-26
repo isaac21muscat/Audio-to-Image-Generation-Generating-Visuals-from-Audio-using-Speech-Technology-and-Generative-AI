@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desert landscape with a distant vehicle and a car in the foreground, set against a clear blue sky with a few scattered clouds.",
-  "word_count": 24,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "The civilian specialists in other fields and the space force people who have been holding tape lines and making sketches and snapping cameras were all flying to lower serites to find out how much oxygen there was and what kind of life it supported.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A desert landscape with a distant vehicle driving down a sandy road, kicking up clouds of dust. In the foreground, a group of people in space suits, some holding tape lines and cameras, others making sketches, fly towards a lower terrain.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

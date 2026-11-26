@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient library setting with a lone, robed figure sitting at a wooden desk, surrounded by dusty tomes and a faintly visible, worn coin on the floor, as a nearby chink of a glass or metal echoes in the silence.",
-  "word_count": 42,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "The fancies of the Neo-plagnost are only interesting to us because they exhibit a phase of the human mind Which prevailed widely in the first centuries of the Christian era and is not wholly extinct in our own day",
+    "sound_events": [
+      "Coin (dropping)",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, ancient library with dusty tomes and a lone, hooded figure sitting at a wooden desk, surrounded by flickering candles, a small, ornate box on the desk containing a shiny coin, and a nearby, ornate music box playing a lively rock tune.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

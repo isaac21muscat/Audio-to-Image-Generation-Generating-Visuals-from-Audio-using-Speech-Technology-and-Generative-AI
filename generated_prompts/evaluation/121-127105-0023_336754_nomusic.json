@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone figure stands on a rocky coastline, overlooking vast ocean waves crashing against the shore. In the distance, a sailboat glides across the water, its sails billowing in the wind. Nearby, a microphone lies on the ground, partially buried in the sand.",
-  "word_count": 43,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "Let me say here distinctly to have done with it that this narrative from an exact transcript of my own made much later is what I shall presently give.",
+    "sound_events": [
+      "Waves, surf",
+      "Ocean",
+      "Wind",
+      "Wind noise (microphone)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone figure stands on a windswept beach, gazing out at the ocean as waves crash against the shore. In the distance, a sailboat glides across the water, its sails billowing in the breeze.",
+  "word_count": 34,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

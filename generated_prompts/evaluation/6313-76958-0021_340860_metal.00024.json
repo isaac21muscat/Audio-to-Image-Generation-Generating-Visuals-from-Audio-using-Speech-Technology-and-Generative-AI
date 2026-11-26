@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged cowman on horseback, riding through a dusty open range, with a herd of cattle in the background, as a smash or crash sound effect echoes in the distance, amidst a country music scene with a lone rider on horseback in the foreground.",
-  "word_count": 44,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Keep it going and if you're lucky, you'll run plum into them. Was the jeering answers, the sleepy cowman spurred their ponies on a dork camp, lettering their disapproval of taking a lot of bunch of boys on the cattle drive.",
+    "sound_events": [
+      "Smash, crash",
+      "Whack, thwack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged cowman on horseback, riding through a dusty open plain, with a herd of cattle in the background. In the foreground, a group of boys on horseback, looking energetic and adventurous. A lively country band plays in the distance, with a banjo and guitar visible.",
+  "word_count": 46,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

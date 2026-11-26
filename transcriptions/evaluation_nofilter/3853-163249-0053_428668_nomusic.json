@@ -1,0 +1,20 @@
+{
+  "source_file": "3853-163249-0053_428668_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "A very simple little marriage feast, but more love could will and tender wishes adorn the plane table than is often found at wedding breakfasts. Embedded in any speech or song was letty's broken whisper, as she pulled her arms round David's empty chair when no one saw her. Heaven bless and keep them bring him back to us.",
+  "combined_file": "3853-163249-0053_428668_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "A VERY SIMPLE LITTLE MARRIAGE FEAST BUT MORE LOVE GOOD WILL AND TENDER WISHES ADORNED THE PLAIN TABLE THAN IS OFTEN FOUND AT WEDDING BREAKFASTS AND BETTER THAN ANY SPEECH OR SONG WAS LETTY'S BROKEN WHISPER AS SHE FOLDED HER ARMS ROUND DAVID'S EMPTY CHAIR WHEN NO ONE SAW HER HEAVEN BLESS AND KEEP AND BRING HIM BACK TO US",
+  "wer": 0.12903225806451613,
+  "substitutions": 7,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 54,
+  "reference_words": 62,
+  "utterance_id": "3853-163249-0053",
+  "speaker_id": "3853",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

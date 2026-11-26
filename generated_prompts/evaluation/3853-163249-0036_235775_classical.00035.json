@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a kitchen, surrounded by his children, with a sink in the background, where water is being filled or washed.",
-  "word_count": 23,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "His wife said him with the fatifiland, regardless of consequences, his children revolved about him with tireless curiosity and wonder. His neighbors slopped into a plot, advised and admire. Everyone treated him with respect most grateful to his feelings. He was an object of interest, and with every hour his importance increased. So that by night he felt like a commander in chief and bore himself accordingly.",
+    "sound_events": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A man stands in a domestic setting, surrounded by his children and neighbors, with a water tap running in the background, its faucet dripping into a sink. In the distance, a blues band plays, with a charismatic leader, dressed in formal attire, confidently gesturing to the crowd.",
+  "word_count": 47,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

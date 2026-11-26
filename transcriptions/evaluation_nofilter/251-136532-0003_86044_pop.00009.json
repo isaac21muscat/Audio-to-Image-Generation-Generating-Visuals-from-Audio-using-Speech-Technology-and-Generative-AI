@@ -1,0 +1,20 @@
+{
+  "source_file": "251-136532-0003_86044_pop.00009.wav",
+  "model": "Whisper base",
+  "transcription": "The civilian specialists in other fields and the space force people who have been holding tape lines and making sketches and snapping cameras were all flying to lower serites to find out how much oxygen there was and what kind of life it supported.",
+  "combined_file": "251-136532-0003_86044_pop.00009.wav",
+  "condition": "evaluation",
+  "reference": "THE CIVILIAN SPECIALISTS IN OTHER FIELDS AND THE SPACE FORCE PEOPLE WHO HAD BEEN HOLDING TAPE LINES AND MAKING SKETCHES AND SNAPPING CAMERAS WERE ALL FLYING TO LOWER SYRTIS TO FIND OUT HOW MUCH OXYGEN THERE WAS AND WHAT KIND OF LIFE IT SUPPORTED",
+  "wer": 0.045454545454545456,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 44,
+  "utterance_id": "251-136532-0003",
+  "speaker_id": "251",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

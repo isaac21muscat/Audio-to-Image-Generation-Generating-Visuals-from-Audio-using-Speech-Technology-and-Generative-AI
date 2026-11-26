@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122617-0002_414357_disco.00024.wav",
+  "model": "Whisper base",
+  "transcription": "In other words, while he had implicit faith in the ability of Balam's asked speak, he was somewhat skeptical on the subject of a bear's seeing, and yet he had been assured of the latter on the testimony of his own exquisite organs.",
+  "combined_file": "1320-122617-0002_414357_disco.00024.wav",
+  "condition": "evaluation",
+  "reference": "IN OTHER WORDS WHILE HE HAD IMPLICIT FAITH IN THE ABILITY OF BALAAM'S ASS TO SPEAK HE WAS SOMEWHAT SKEPTICAL ON THE SUBJECT OF A BEAR'S SINGING AND YET HE HAD BEEN ASSURED OF THE LATTER ON THE TESTIMONY OF HIS OWN EXQUISITE ORGANS",
+  "wer": 0.08695652173913043,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 42,
+  "reference_words": 46,
+  "utterance_id": "1320-122617-0002",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

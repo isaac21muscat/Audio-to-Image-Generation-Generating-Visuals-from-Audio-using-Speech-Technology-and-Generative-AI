@@ -15,17 +15,12 @@
     {
       "label": "Bird",
       "score": 0.773
-    },
-    {
-      "label": "Outside, rural or natural",
-      "score": 0.1172
     }
   ],
   "keywords": [
     "Chirp, tweet",
     "Bird vocalization, bird call, bird song",
-    "Bird",
-    "Outside, rural or natural"
+    "Bird"
   ],
   "reference": [
     "Animal",

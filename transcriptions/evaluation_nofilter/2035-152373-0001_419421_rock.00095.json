@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-152373-0001_419421_rock.00095.wav",
+  "model": "Whisper base",
+  "transcription": "The ancestors of the present pretender, Congo, surnamed the squint-eyed, had twice received and cherished the licentious bards when under the ban of Tara, and his popularity with that still powerful order was one prop of his ambitions.",
+  "combined_file": "2035-152373-0001_419421_rock.00095.wav",
+  "condition": "evaluation",
+  "reference": "THE ANCESTORS OF THE PRESENT PRETENDER CONGAL SURNAMED THE SQUINT EYED HAD TWICE RECEIVED AND CHERISHED THE LICENTIOUS BARDS WHEN UNDER THE BAN OF TARA AND HIS POPULARITY WITH THAT STILL POWERFUL ORDER WAS ONE PROP OF HIS AMBITION",
+  "wer": 0.05128205128205128,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 37,
+  "reference_words": 39,
+  "utterance_id": "2035-152373-0001",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

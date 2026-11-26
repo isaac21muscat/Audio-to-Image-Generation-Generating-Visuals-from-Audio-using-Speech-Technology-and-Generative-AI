@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene with a broken rose tree and carnation flowers scattered on the ground, surrounded by a lily and a strip of fabric, with a distant vehicle or car passing by in the background.",
-  "word_count": 36,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Making a sort of eddy and a serpent round the garden, he knocked over the convozulus pole, toward a strip from the stick that held up the right lily, loosed all the carnation flowers from their bassinins, broke the rose tree down and levelled the sweet peas to the ground.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A chaotic garden scene: a figure in the foreground, amidst overturned plants and debris, with a broken rose tree and carnation flowers scattered around. In the background, a speeding car or vehicle rushes by, leaving a trail of dust. A rock music playlist plays in the distance.",
+  "word_count": 47,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

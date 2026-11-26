@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A professor stands on a vast ocean-side beach, surrounded by a cricket and an insect, with a distant blues music scene unfolding in the background.",
-  "word_count": 25,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "I suppose Professor Leidenbrock was of my opinion too and even shared my fears. For after having examined the pig his eyes traverse the ocean from side to side.",
+    "sound_events": [
+      "Insect",
+      "Cricket"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene beach scene at sunset: a calm ocean stretches to the horizon, with a few seagulls flying overhead. In the foreground, a man stands near a beachside hut, looking out at the water. Nearby, a cricket and an insect are perched on a rock, singing softly.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

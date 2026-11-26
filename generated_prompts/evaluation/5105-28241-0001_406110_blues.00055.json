@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A yacht, cruising in the Mediterranean, with a Power tool and a Vehicle in the background, a Drill nearby, and a person standing on the deck, surrounded by Tools.",
-  "word_count": 29,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "After an apprenticeship on a merchant ship, he had entered the Imperial Navy and had already reached the rank of lieutenant and the count appointed him to charge of his own private yacht, in which he was accustomed to spend by far the greater part of his time. Throughout the winter, generally cruising in the Mediterranean, whilst in the summer he visited more northern waters.",
+    "sound_events": [
+      "Power tool",
+      "Vehicle",
+      "Drill",
+      "Tools"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A sleek yacht navigates the Mediterranean, with a lieutenant at the helm, surrounded by tools and equipment, including a power tool and drill, on a sunny summer day, with a rock band playing in the background.",
+  "word_count": 36,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

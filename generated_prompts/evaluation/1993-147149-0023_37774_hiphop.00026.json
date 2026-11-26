@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a serene outdoor setting, surrounded by trees, with a distant thunderstorm brewing in the sky. A skateboarder glides by in the foreground, while a burst of colorful balloons floats above.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Her thoughts ran on Jim's manner in words. Not but what she had known the tale they told for many a day. But still she wished he had not put it so plainly.",
+    "sound_events": [
+      "Thunder",
+      "Thunderstorm",
+      "Skateboard",
+      "Burst, pop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman stands in a stormy weather, with a thunderstorm raging behind her. A skateboarder zooms by, and a burst of colorful balloons explodes in the distance. In the foreground, a hip-hop music playlist plays on a nearby boombox.",
+  "word_count": 39,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

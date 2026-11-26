@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a courtyard surrounded by trees, with a zipper sound and a faint roar in the background, amidst a hiphop music scene with a cityscape in the distance.",
-  "word_count": 31,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "The tree only came to itself when he was unloaded in a courtyard with the other trees and heard a man say, that one is splendid. We don't want the others.",
+    "sound_events": [
+      "Roar",
+      "Zipper (clothing)",
+      "Fart"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A courtyard with trees, a man standing near one tree, admiring it, while others stand nearby, a person in the background wearing a garment with a zipper, and a figure in the distance letting out a flatulence sound, with a hip-hop music playing in the background.",
+  "word_count": 46,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

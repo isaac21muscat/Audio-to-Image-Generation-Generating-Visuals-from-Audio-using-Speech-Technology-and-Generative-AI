@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial room with a lone figure sitting at a desk, surrounded by papers and a glass of water, with a faintly visible liquid splash on the floor nearby, set against a backdrop of a metal music-inspired soundscape.",
+  "llm_input": {
+    "speech": "Ah, he did not depend upon emotional excitement to keep up his belief. Intercomations, no anger, no visions of blood-red flags waving, or metaphorical lurid sons of vengeance rising above the horizon of a doomed society. Not he.",
+    "sound_events": [
+      "Liquid",
+      "Water"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A calm, bespectacled man sits in a dimly lit, minimalist room, surrounded by books and a faintly lit aquarium, with a serene lake scene visible through a window behind him, and a faintly pulsing metal music playing in the background.",
   "word_count": 40,
-  "clip_tokens": 53,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

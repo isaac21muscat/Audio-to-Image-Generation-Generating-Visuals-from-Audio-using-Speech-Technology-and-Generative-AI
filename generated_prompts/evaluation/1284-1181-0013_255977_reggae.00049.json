@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic dish sits on a worn wooden table, with a small, ornate box and a steaming bowl nearby. A nervous, elderly man with a kind face stands beside the table, looking uneasy. In the background, a distant vehicle drives by, its headlights casting a faint glow.",
-  "word_count": 49,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "Ojo became a bit uneasy at this, for he had already put quite a lot of the cleverness powder in the dish, but he dared not interfere, and so he comforted himself with the thought that one cannot have too much cleverness.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene country road at dusk, with a vehicle driving by in the distance. A car is parked on the side of the road, its engine running. In the foreground, a man stands near a dish, looking uneasy, with a thought bubble above his head.",
+  "word_count": 45,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A hipped-up skateboarder stands on a city street, with a car parked nearby, amidst a backdrop of urban architecture.",
-  "word_count": 19,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "bishops, virgins, and even spotless infants were subjected to the disgrace of a public penance before they could be admitted to the communion of the",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A medieval procession unfolds on a cobblestone street, with bishops, virgins, and infants in the foreground, proceeding towards a grand cathedral. In the background, a vehicle drives by, while a skateboarder glides along the street, amidst a lively atmosphere with music playing.",
+  "word_count": 42,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

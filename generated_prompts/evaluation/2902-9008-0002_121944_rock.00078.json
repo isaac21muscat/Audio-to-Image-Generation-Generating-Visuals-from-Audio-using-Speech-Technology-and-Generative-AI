@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A room with rich, lavish decor, a sparkling Mediterranean view, and a treasure in the foreground, surrounded by a serene, rainy landscape with a gentle stream and a distant vehicle.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "But at most probably had any of us at that room that morning, we should not have been able to spare a look either for the furniture or the general effect or the museum gardens or the sparkling Mediterranean beyond. But we should have agreed that the room was quite rich enough for human eyes, for the sake of one treasure which is possessed, and beside which, not taking to work a moment to class.",
+    "sound_events": [
+      "Rain",
+      "Rain on surface",
+      "Stream",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene Mediterranean landscape with lush gardens and a sparkling sea in the distance. In the foreground, a room filled with opulent furniture, a single treasure standing out amidst the lavish decor. A gentle rain falls from the sky, with a nearby stream and a distant vehicle, while a person walks beside a puddle of rain on the ground.",
+  "word_count": 59,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

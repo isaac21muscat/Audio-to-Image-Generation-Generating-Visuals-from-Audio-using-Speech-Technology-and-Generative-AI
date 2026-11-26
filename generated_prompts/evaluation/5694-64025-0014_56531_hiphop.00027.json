@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A private soldier stands in a dimly lit basketball court, surrounded by empty bleachers, with a basketball lying on the floor.",
-  "word_count": 21,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "But as I said before Reader, a private soldier is but an automaton. And there was nothing of what is going on among the generals. And I am only giving the Chronicles a little things in events that came under my own observation as I saw them then and remember them now.",
+    "sound_events": [
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit basketball court, with a lone figure in the foreground, bouncing a basketball. In the background, a cityscape at dusk, with a faint glow of streetlights and a distant, thumping music festival.",
+  "word_count": 34,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

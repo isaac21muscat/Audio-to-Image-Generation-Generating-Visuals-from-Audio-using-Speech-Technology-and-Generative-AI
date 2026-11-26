@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gentleman with a telescope in the upper circle stands in a room with a tray, an empty teapot, and a cup painted brown inside. A dog sits nearby, looking up at the gentleman. The room is dimly lit, with a subtle background of a hiphop-inspired cityscape.",
-  "word_count": 47,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "Posis replaces lumps and inclines empty-teapot over tray for a moment, then hands him a cup painted brown inside. Thus, you see in the gentleman with the telescope in the upper circle.",
+    "sound_events": [
+      "Bow-wow"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A gentleman stands in an upper circle, holding a telescope, with a cup painted brown inside in his hand. A dog sits nearby, looking up at him. In the background, a hip-hop music performance is underway, with a lively atmosphere and energetic crowd.",
+  "word_count": 43,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

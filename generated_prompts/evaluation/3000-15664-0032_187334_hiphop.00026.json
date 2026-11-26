@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene pond scene unfolds, with ducks swimming in and out through openings in the rushes, rippling the glassy water and raising spangles in their wake, amidst a subtle, hiphop-infused atmosphere.",
-  "word_count": 31,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The ducks must wear a capter places really swimming in and out through openings in the rushes rippling the glassy water and raising spangles in their way",
+    "sound_events": [
+      "Burping, eructation"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene lake scene with ducks swimming in and out of rushes, rippling the water and creating spangles. In the background, a person sits on a bench, quietly enjoying a picnic, with a faintly visible hip-hop music player nearby, and a nearby person burps, leaning against a nearby tree.",
+  "word_count": 49,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

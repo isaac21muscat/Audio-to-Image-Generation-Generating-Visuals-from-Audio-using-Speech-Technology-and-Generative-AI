@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene with a white double rose bush, a pear tree, and three damson trees, set against a house, with a subtle splash of water in the foreground.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The white double rose bush had evidently been cropped up a new against the house since the commencement of the season and the pear tree and three damson trees, which accept the row of current bushes, constituted the only varieties of fruit for marks of the recent antitation of several superfluous or defective limbs.",
+    "sound_events": [
+      "Slosh"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands near a house with a cropped white rose bush, a pear tree, and three damson trees, amidst a row of bushes. In the background, a person is near a body of water, with a splash occurring in the distance. A person is dancing to music.",
+  "word_count": 48,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

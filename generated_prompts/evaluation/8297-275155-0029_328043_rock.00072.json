@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person, likely a man, sits in a dimly lit, possibly 18th-century-style, London room, surrounded by old furniture, with a bookshelf in the background, as a rock music performance takes place in the foreground.",
-  "word_count": 34,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "It was a relief to Randall in the present state of Catherine's relations toward Benedict, to return to London without having seen his friend.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, foggy London street at dusk, with a lone figure walking in the distance. In the foreground, a young man, likely Randall, stands on the sidewalk, looking at a street sign. A rock band plays in the background, with a crowd gathered near the stage.",
+  "word_count": 47,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

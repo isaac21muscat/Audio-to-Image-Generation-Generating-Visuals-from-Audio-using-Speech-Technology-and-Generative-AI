@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A fantastical island scene unfolds, with a parrot perched on the shoulder of a pirate, Captain Coralie, standing alongside Captain Tintant and Rosalie the Witch, set against a backdrop of a rocky coastline and a clear blue sky.",
-  "word_count": 38,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "At the head of the Pinkies were Gipkiss Isle and button bright who had the parrot on his shoulder and they were supported by Captain Coralie and Captain Tintant and Rosalie the Witch.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, seaside village scene: a parrot perches on a man's shoulder, while a woman in a naval uniform stands beside him, both surrounded by a group of people in naval attire, with a distant, dimly lit, rock music venue in the background.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a small, shaded garden, surrounded by a lawn and a nearby kitchen where food is being cooked, with a sizzling pan and a stirring utensil on the counter.",
-  "word_count": 32,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "I'll play for you now, need the apple bow. And you shall dream of the lawn so shady. Lady, lady, my fair lady. Oh, my apple gold lady.",
+    "sound_events": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman stands in a lush, green garden surrounded by a vibrant, colorful lawn, with a warm, golden light shining down. In the background, a kitchen is visible, with a sizzling pan on the stove, and a chef stirring the contents with a spatula, while a frying pan containing a meal cooks on the stovetop.",
+  "word_count": 55,
+  "clip_tokens": 71,
   "fits_clip_limit": true
 }

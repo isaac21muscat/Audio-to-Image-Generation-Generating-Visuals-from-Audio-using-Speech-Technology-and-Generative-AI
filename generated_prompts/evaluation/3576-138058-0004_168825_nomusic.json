@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a single figure, a person of indeterminate age and gender, standing with their back to the viewer, receiving lashes from an unseen hand, amidst a faint beep and the distant sound of a telephone dialing.",
-  "word_count": 41,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Dossenea is perishing. Thou art living on regardless. I am dying of hope deferred. Therefore, untrust thyself with a goodwill. For mine it is, here, in this retired spot, to give thee at least 2,000 lashes.",
+    "sound_events": [
+      "Beep, bleep",
+      "Telephone dialing, DTMF"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a secluded, possibly rural, area with a backdrop of foliage, surrounded by a few scattered trees. In the distance, a figure is tied to a post, while another person holds a whip, ready to strike. Nearby, a phone is on a small table, with a hand dialing a number.",
+  "word_count": 53,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

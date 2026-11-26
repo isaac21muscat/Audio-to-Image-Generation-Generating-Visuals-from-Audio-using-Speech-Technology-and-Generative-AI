@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark alleyway scene unfolds, with a menacing figure, a cafer, standing tall, his black eyes shining, a gleaming knife held high. In the background, a person pours a drink, amidst a hiphop music backdrop, with a cityscape or urban environment in the distance.",
-  "word_count": 44,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "I heard a noise behind. I turned and saw a cafer, his black eyes shining. Wall in his hand held a gleaming knife. He lifted it above his head as if to strike, but I had the strength of ten men and I hurled him from me.",
+    "sound_events": [
+      "Pour"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dark alleyway at dusk, with a menacing figure in the foreground: a man with a gleaming knife raised above his head, his black eyes shining with intensity. In the background, a hip-hop party is in full swing, with a DJ spinning tracks.",
+  "word_count": 43,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

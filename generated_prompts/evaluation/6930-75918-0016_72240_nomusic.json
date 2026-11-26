@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a quiet, urban or manmade outdoor setting, with a car alarm blaring in the distance, a vehicle horn honking faintly, and a faint toot echoing through the air.",
-  "word_count": 32,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Yes, I need to repose. Many things have agitated me today, both in mind and body. When you return tomorrow, I shall no longer be the same man.",
+    "sound_events": [
+      "Toot",
+      "Vehicle",
+      "Car",
+      "Car alarm",
+      "Vehicle horn, car horn, honking"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man sits on a bench, looking worn and troubled, with a cityscape behind him. A car alarm blares from a nearby vehicle, its owner frantically waving a hand, while another car honks in the distance.",
+  "word_count": 36,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

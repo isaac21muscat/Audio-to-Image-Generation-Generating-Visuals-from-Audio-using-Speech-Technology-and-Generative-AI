@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly cramped room with a figure slowly rising from a chair, their hand grasping for something with a gouty, swollen palm. In the background, an electric toothbrush sits on a nearby surface.",
-  "word_count": 35,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "When he rose painfully, the thrusting forward of his skinny, groping hand formed by gouty swelling suggested the effort of a more bend murderer, summoning all his remaining strength for a last stab.",
+    "sound_events": [
+      "Electric toothbrush"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A gaunt figure, possibly a man, slowly rises from a chair, his hand swollen by gout, grasping for something. In the background, an electric toothbrush sits on a nearby countertop.",
+  "word_count": 30,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

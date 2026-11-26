@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A tree stands alone in a serene landscape, its branches swaying gently in the breeze. A small mouse sits at its base, listening intently to a speaker's words. In the background, a blues musician plays a soulful melody on a guitar.",
+  "llm_input": {
+    "speech": "At last, the little mice stayed away also, and the tree sighed. After all, it was very pleasant when the sleek little mice sat around me and listened to what I told them.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene tree stands alone in a peaceful clearing, its branches swaying gently in the breeze. A lone figure sits at its base, surrounded by a faint, nostalgic atmosphere, with a faint hint of a blues melody drifting through the air.",
   "word_count": 41,
-  "clip_tokens": 52,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

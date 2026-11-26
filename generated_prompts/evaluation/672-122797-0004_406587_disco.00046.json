@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A hare leaps over a small tree in a snowy winter landscape, with a water tap or faucet in the background, pouring water into a sink.",
-  "word_count": 26,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "In winter, when the snow-lake littering on the ground, a hare would often come leaping along and jump right over to the little tree.",
+    "sound_events": [
+      "Pour",
+      "Water",
+      "Trickle, dribble",
+      "Water tap, faucet",
+      "Liquid",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A hare leaps and jumps over a small tree in a winter wonderland, surrounded by a serene lake frozen in snow, with a gentle liquid flowing from a water tap into a sink in the background, and a hip-hop beat plays in the distance.",
+  "word_count": 44,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

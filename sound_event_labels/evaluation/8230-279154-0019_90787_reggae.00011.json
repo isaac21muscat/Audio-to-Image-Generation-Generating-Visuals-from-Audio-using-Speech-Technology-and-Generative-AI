@@ -7,15 +7,10 @@
     {
       "label": "Skateboard",
       "score": 0.3675
-    },
-    {
-      "label": "Outside, rural or natural",
-      "score": 0.1046
     }
   ],
   "keywords": [
-    "Skateboard",
-    "Outside, rural or natural"
+    "Skateboard"
   ],
   "reference": [
     "Walk, footsteps"

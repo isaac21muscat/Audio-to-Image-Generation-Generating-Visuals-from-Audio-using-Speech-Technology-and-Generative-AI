@@ -1,0 +1,20 @@
+{
+  "source_file": "2961-961-0002_132903_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "And therefore, to you I turn to me as citizen of Lachris, who are at once a philosopher and a statesman. And to you, prettiest, from all opinions known to be similarly accomplished, and to her devotees, who is also fitted by nature and education to share in our discourse.",
+  "combined_file": "2961-961-0002_132903_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "AND THEREFORE TO YOU I TURN TIMAEUS CITIZEN OF LOCRIS WHO ARE AT ONCE A PHILOSOPHER AND A STATESMAN AND TO YOU CRITIAS WHOM ALL ATHENIANS KNOW TO BE SIMILARLY ACCOMPLISHED AND TO HERMOCRATES WHO IS ALSO FITTED BY NATURE AND EDUCATION TO SHARE IN OUR DISCOURSE",
+  "wer": 0.2127659574468085,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 3,
+  "hits": 40,
+  "reference_words": 47,
+  "utterance_id": "2961-961-0002",
+  "speaker_id": "2961",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit city street at night, with a lone figure walking down the sidewalk, set against a backdrop of a distant disco club, its flashing lights and vibrant colors illuminating the darkened sky.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "By the time he reached his own street he was keenly alive to the difficulties of his situation and wished over and over that some solution would offer itself that he could see his way out",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A young man walks down a dimly lit street, his face illuminated by a faint streetlamp, as he paces with a look of concern, his hands clasped behind his back, amidst a distant disco dance party in a nearby club, with flashing lights and a pulsating crowd.",
+  "word_count": 47,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

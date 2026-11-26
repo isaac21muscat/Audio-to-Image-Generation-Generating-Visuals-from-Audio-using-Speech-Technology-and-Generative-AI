@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial room with a lone figure standing in the shadows, surrounded by metal machinery and a faintly visible, metal music-inspired mural on the wall, with a hint of a cityscape through a distant window.",
-  "word_count": 37,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Our confidence or lack of confidence in the accuracy of a memory image must in fundamental cases be based upon a characteristic of the image itself since we cannot evoke the past bodily and compare it with the present image.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, minimalist study with a lone figure sitting at a desk, surrounded by stacks of dusty books and papers, with a faint glow emanating from a computer screen in the background, and a faintly pulsing metal music playlist playing in the background.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A seated figure, facing a rugged rock formation, sits in defiance, set against a backdrop of a serene landscape with distant hills and a clear blue sky.",
-  "word_count": 27,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "If a man were slain in battle, it was an old custom to place his body against a traitor rock in a sitting position always facing the enemy to indicate his undaunted defiance and bravery even in death.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A rugged, windswept coastline with a rocky outcropping in the foreground, where a lone figure sits in a defiant pose, back to the viewer, facing a distant, ominous landscape.",
+  "word_count": 29,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

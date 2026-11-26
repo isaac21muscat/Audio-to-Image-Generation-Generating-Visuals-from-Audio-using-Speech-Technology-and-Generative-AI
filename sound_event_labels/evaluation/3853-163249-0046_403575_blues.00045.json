@@ -15,17 +15,12 @@
     {
       "label": "Telephone bell ringing",
       "score": 0.22
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1039
     }
   ],
   "keywords": [
     "Alarm clock",
     "Alarm",
-    "Telephone bell ringing",
-    "Inside, small room"
+    "Telephone bell ringing"
   ],
   "reference": [
     "Alarm",

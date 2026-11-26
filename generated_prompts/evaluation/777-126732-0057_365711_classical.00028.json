@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a worn, sleeveless dress stands on a rug, looking up at her husband, while she searches for slippers with her bare feet. A camera sits nearby, possibly a single-lens reflex camera.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Her bare feet, as if poked through the bottom of an unadorned sleeve, Calical sack, button tightly at neck and wrists, felt over the rug for the slippers while she looked upward into her husband's face.",
+    "sound_events": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman in a worn, buttoned Calical sack dress stands on a rug, her bare feet searching for slippers as she looks up at her husband. In the background, a photographer holds a Single-lens reflex camera, with music playing in the air.",
+  "word_count": 42,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

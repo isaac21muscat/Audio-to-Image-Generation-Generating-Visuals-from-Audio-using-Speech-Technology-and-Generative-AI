@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman, Mother Carrie Rising, stands in a cozy bedroom, surrounded by the warm tones of a traditional home, with a faint image of a vehicle or car visible through a window in the background.",
-  "word_count": 35,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Olive has another lovely gift for the Yellow House, said Mother Carrie Rising. And to carry out the next part of the program, we shall have to go in procession upstairs to my bedroom.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman, likely Mother Carrie Rising, stands in a bedroom, surrounded by the warm, inviting atmosphere of the Yellow House. In the background, a procession of people moves upstairs. A vehicle drives by outside, and a car is parked nearby. A country music player is on in the background.",
+  "word_count": 49,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

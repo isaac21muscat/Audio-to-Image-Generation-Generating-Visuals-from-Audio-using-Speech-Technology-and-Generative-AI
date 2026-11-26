@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a kitchen, surrounded by cooking utensils and a stovetop, with a tender Abelone dish on the counter, partially fried and partially in a chowder.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Under ordinary circumstances, the Abelone is tough and unpalatable. But after the deft manipulation of Herbert, they are tender and make a fine dish, either fried, as chowder or alanoverk.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a chef standing at a stove, surrounded by cooking utensils and a large pot of chowder simmering on the stovetop, while a radio plays softly in the background.",
+  "word_count": 33,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

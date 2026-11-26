@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desolate, war-torn landscape with a lone figure, a local guru, standing amidst the ruins, with a distant, ominous silhouette of a machine gun in the background, set against a backdrop of a hiphop-inspired cityscape.",
-  "word_count": 35,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Since last Thursday, I, this is all, have been the local guru of the blue country, but now that you are conquered by pulling short, I suppose I am conquered too, and you have no guru at all.",
+    "sound_events": [
+      "Machine gun"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A desolate, war-torn landscape with a lone figure, the local guru, standing amidst ruins. In the distance, a city lies in shambles, with a machine gun visible on the ground. A hip-hop music video plays in the background, with a DJ spinning tracks.",
+  "word_count": 43,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

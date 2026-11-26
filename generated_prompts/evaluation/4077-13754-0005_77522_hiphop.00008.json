@@ -7,8 +7,25 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands by a sink, with a water tap in the background, as they pour water into a basin.",
-  "word_count": 20,
-  "clip_tokens": 25,
+  "llm_input": {
+    "speech": "They knew no north, no south, no east, no west. They stood positively by the constitution, and would have nothing to do in the bloody strife between brothers. Unless indeed they were summoned by the authority to which they had already once lawfully responded, the furnishment and harms for the country's need.",
+    "sound_events": [
+      "Water",
+      "Liquid",
+      "Pour",
+      "Toilet flush",
+      "Trickle, dribble",
+      "Drip",
+      "Water tap, faucet",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene, dimly lit bathroom scene: a person stands near a sink, with a faucet dripping water into a basin below. In the background, a cityscape or a neutral background, with a faint, low-key hip-hop music playing in the distance.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

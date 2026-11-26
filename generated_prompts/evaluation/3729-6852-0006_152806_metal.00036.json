@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit, ornate theater, surrounded by elegant chandeliers and velvet curtains, with a faintly lit stage in the background, as a faint outline of a cityscape is visible through a distant window.",
-  "word_count": 37,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Sylvia did not think that her good conduct was a merit. For she knew that she was virtuous only because her self-love compelled her to be so, and she never exhibited any pride or assumed any superiority towards her theatrical sisters. Although satisfied to shine by their talent or their beauty, they cared little about rendering themselves conspicuous by their virtue.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman stands on a dimly lit stage, surrounded by fellow actresses, with a subtle spotlight shining on her. In the background, a cityscape is visible through a window, with a faint glow of a city at night. A hip-hop music playlist is playing in the background.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

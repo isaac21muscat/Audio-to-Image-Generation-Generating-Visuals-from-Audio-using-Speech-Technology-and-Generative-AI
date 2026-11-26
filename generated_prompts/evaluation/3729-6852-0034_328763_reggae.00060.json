@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a crowd, with a reggae song playing in the background, amidst a gathering of people who seem wise beyond their years, with some individuals looking on with curiosity and others with a sense of freedom.",
-  "word_count": 39,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Let a man run and everybody will run after him. The crowd will not stop unless a man is proved to be mad. But to prove it is indeed a difficult task. Because we have a crowd of men who, mad from their birth, are still considered wise. Why am I being mean? Won't you get to see me? These songs are freedom",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A lone figure stands on a stage, surrounded by a sea of expectant faces. In the background, a reggae band performs, with a guitarist, bassist, and drummer lost in the rhythm. The crowd's attention is focused on the speaker, who gestures emphatically with one hand.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

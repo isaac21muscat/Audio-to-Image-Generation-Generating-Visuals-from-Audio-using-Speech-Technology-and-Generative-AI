@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate study with a large, leather-bound bookshelf and a single, flickering candle on a wooden desk, where a figure sits, surrounded by papers and quills, with a faint, shadowy thump and tap of footsteps echoing in the background, amidst a subtle, hiphop-inspired atmosphere.",
-  "word_count": 46,
-  "clip_tokens": 68,
+  "llm_input": {
+    "speech": "They believed that through me they possessed the Philosopher's know. The Universal Panacea, the intercourse with all the elementary, heavenly and infernal spirits, and they had no doubt whatever that, thanks to my sublime science, they could find out the secrets of every government in Europe.",
+    "sound_events": [
+      "Thump, thud",
+      "Tap"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a lone figure sitting at a wooden desk, surrounded by dusty tomes and flickering candles. A dog lies at their feet, while a nearby door creaks with a thump and thud, followed by a faint tap on the wall. A hip-hop beat plays softly in the background.",
+  "word_count": 53,
+  "clip_tokens": 72,
   "fits_clip_limit": true
 }

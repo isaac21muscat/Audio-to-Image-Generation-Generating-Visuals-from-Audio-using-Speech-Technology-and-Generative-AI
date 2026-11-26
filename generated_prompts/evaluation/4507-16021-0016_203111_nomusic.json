@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by scissors and other objects, with a faint clicking sound in the background, amidst a dimly lit, possibly cluttered space.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Can one imagine a naturalist refusing to study the viper, the bat, the scorpion, the centipede, the tarantula, and one who would cast them back into their darkness, saying, oh, how ugly that is?",
+    "sound_events": [
+      "Scissors",
+      "Clicking"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A naturalist stands amidst a dimly lit, dark forest, surrounded by a viper, a bat, a scorpion, a centipede, and a tarantula, with a pair of scissors and a clicking insect nearby.",
+  "word_count": 32,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

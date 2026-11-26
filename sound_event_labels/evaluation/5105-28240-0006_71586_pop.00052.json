@@ -11,16 +11,11 @@
     {
       "label": "Crumpling, crinkling",
       "score": 0.198
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1535
     }
   ],
   "keywords": [
     "Crunch",
-    "Crumpling, crinkling",
-    "Inside, small room"
+    "Crumpling, crinkling"
   ],
   "reference": [
     "Tearing"

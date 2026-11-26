@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old, and abandoned room with a lone figure standing in the shadows, surrounded by dusty, worn-out furniture and a faintly lit window, with a faintly visible, old, leather-bound book lying open on a nearby table.",
-  "word_count": 38,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "The shadow of his evil gift clung to him, yet like the smell of a doubly drug in an old vile poison empty here, useless, ready to be thrown away upon the rubbish heap of things that it served their time.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, abandoned alleyway with a lone figure standing in the center, shrouded in darkness, amidst a backdrop of crumbling brick walls and trash-filled dumpsters, with a faint glow of a distant cityscape in the background, and a faint, pulsating light emanating from a nearby streetlamp.",
+  "word_count": 47,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

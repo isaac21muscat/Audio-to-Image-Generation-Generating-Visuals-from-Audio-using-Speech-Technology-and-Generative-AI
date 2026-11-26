@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty forest glade at dusk, with a large elm tree in the center, surrounded by a few guests, including neighbors and country people, sitting on wooden benches. A frog perches on a nearby rock, a cricket chirps in the underbrush, and an insect flits through the air.",
-  "word_count": 49,
-  "clip_tokens": 65,
+  "llm_input": {
+    "speech": "This was the first occasion within a generation when such an entertainment had been given an elmmerst, and the only one within the memory of man where the neighbors and country people had been the invited guests.",
+    "sound_events": [
+      "Frog",
+      "Croak",
+      "Insect",
+      "Cricket"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene countryside setting with a lush green meadow and a majestic elm tree, surrounded by a group of neighbors and country people seated on wooden benches, amidst a lively atmosphere with a frog perched on a nearby rock, a cricket chirping in the underbrush, and a gentle melody playing in the background.",
+  "word_count": 53,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

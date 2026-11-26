@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified, middle-aged man stands in a dimly lit, old-fashioned room, surrounded by faint echoes of a lone figure snapping their fingers in rhythmic applause, set against a backdrop of a cityscape at dusk, with a faint, distant rock concert in the background.",
-  "word_count": 43,
-  "clip_tokens": 58,
+  "llm_input": {
+    "speech": "In this incident, contrasting the creative and the destructive spirit of the factions, the immigrant aid society of Massachusetts finds its most honorable and triumphant vindication.",
+    "sound_events": [
+      "Finger snapping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, ornate auditorium with a grand piano at its center, its keys gently pressed by a lone musician. A spotlight shines on the piano, casting a warm glow on the surrounding velvet curtains. In the background, a crowd of people, dressed in attire from the 1960s, applaud with their hands.",
+  "word_count": 52,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

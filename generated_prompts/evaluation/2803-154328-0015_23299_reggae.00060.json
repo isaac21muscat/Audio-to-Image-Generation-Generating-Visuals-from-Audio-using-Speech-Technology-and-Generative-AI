@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a kitchen, surrounded by a stir, dishes, pots, and pans, and cutlery, with a sizzling pot on the stovetop. In the background, a person is digging through a wall, with a native guard watching nearby.",
-  "word_count": 39,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Wilson and Obernette joined their companions and all united to dig through the wall. John was the dagger, the others were stung taking from the ground, or was her nail while while Warrattie stretched along the ground, watched the native guard for a credit of the matty.",
+    "sound_events": [
+      "Stir",
+      "Dishes, pots, and pans",
+      "Cutlery, silverware",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A woman, likely Warrattie, stretches along the ground, watched by a native guard. In the background, a group of people, including John, dig through a wall, surrounded by cooking utensils, including stirrers, dishes, pots, pans, and cutlery, with a sizzling meal on the ground.",
+  "word_count": 44,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

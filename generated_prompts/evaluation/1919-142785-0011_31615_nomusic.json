@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bird perches on a branch in a rural landscape, surrounded by environmental noise, with a nearby body of water in the distance.",
-  "word_count": 23,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "Some springs are so highly impregnated with salt as to have received the name of brine springs and are supposed to have become so by passing through the salt rocks below ground and thus dissolving a portion of this mineral substance.",
+    "sound_events": [
+      "Bird vocalization, bird call, bird song",
+      "Chirp, tweet",
+      "Bird"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene forest glade with a small clearing, surrounded by lush greenery and tall trees, features a bird perched on a branch, singing with open beak, while another bird flies in the distance, chirping and tweeting.",
+  "word_count": 36,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

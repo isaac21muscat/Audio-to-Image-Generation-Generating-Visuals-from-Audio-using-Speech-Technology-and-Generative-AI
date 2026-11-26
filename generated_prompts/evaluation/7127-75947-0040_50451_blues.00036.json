@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest scene with a deer and a fox, set amidst a tranquil landscape with a single-lens reflex camera in the distance, under a blues-inspired sky.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "In this way, the fet of the whole court was a fet also for the mysterious inhabitants of the forest. For certainly the deer and the brave, the fesent on the branch, the fox in its hole, were all listening.",
+    "sound_events": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene forest scene with a single-lens reflex camera perched on a branch, surrounded by a deer, a fox in its nearby hole, and a subtle hint of a blues musician in the distance, perhaps sitting on a tree stump, strumming a guitar.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

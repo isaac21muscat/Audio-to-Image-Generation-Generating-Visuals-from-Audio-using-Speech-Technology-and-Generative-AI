@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone woman stands in a desolate landscape, surrounded by a distant vehicle, under a melancholic sky with a hint of country music playing in the background.",
-  "word_count": 27,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "The Ordeal is best met alone where no curious or pitiating eyes embarrass her Where all nature says to her spirit his love his love",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A lone figure stands at the edge of a desolate landscape, surrounded by vast, open plains. In the distance, a lone vehicle drives along a winding road. A guitar plays softly in the background, the melody carried on a gentle breeze.",
+  "word_count": 41,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

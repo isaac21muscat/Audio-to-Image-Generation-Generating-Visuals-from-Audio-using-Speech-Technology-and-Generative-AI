@@ -9,17 +9,12 @@
       "score": 0.146
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.1321
-    },
-    {
       "label": "Run",
       "score": 0.1092
     }
   ],
   "keywords": [
     "Vehicle",
-    "Outside, urban or manmade",
     "Run"
   ],
   "reference": [

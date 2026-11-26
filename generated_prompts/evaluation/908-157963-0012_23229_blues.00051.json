@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pearly throne sits atop a cloudy hillside, with a faint, rising sun behind it, as a faint cloud, Val, disappears into the distance.",
-  "word_count": 24,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "But Val is like a faint cloud, kindle that the rising sun. I vanish from my pearly throne and who shall find my place?",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A pearly throne sits atop a hill, surrounded by a faint mist, as the rising sun kindles the sky. A lone figure, shrouded in mist, slowly rises from the throne. In the distance, a blues musician plays a melancholic tune on a guitar, the instrument's curves reflected in the nearby lake.",
+  "word_count": 51,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

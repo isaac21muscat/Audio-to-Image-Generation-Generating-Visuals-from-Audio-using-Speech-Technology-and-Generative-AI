@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a rural or natural outdoor setting, near a skateboard, with a hiphop music background featuring a mix of genres including reggae, blues, and rock.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "It would seem that only rather recent events can be placed at all accurately by means of feelings giving their temporal relation to the present, but it is clear that such feelings must play an essential part in the process of dating remembered events.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder in a city street at dusk, with a hip-hop music playlist playing in the background, under a streetlamp casting long shadows, amidst a backdrop of urban architecture.",
+  "word_count": 29,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a room, speaking to someone off-camera, with a cityscape visible through a window behind them. A dog sits calmly on the floor, and a city street is visible through the window.",
-  "word_count": 35,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "The Sugar Manufacturer who says, Loaf clarified, lumps, faster, common, burnt. This honest manufacturer talks to me.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a factory or workshop, surrounded by industrial equipment, with a look of concentration on their face. They hold a mixing bowl and a spoon, with a loaf of bread on a nearby counter. A hip-hop music playlist plays in the background.",
+  "word_count": 45,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

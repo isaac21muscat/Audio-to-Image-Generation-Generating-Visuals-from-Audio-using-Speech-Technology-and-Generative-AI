@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bespectacled individual sits in a dimly lit room, surrounded by books and papers, with a faintly visible burp and a grunt emanating from the background, set against a backdrop of a hiphop-inspired cityscape at dusk.",
-  "word_count": 36,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Of course, the words this has existed before are a very inadequate translation of what actually happens when we form a judgment of recognition. But that is unavoidable. Words are framed to express a level of thought, which is by no means primitive, and are quite incapable of expressing such an elementary occurrence as a recognition.",
+    "sound_events": [
+      "Burping, eructation",
+      "Grunt"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person sits in a quiet room, speaking at a desk with a book and papers scattered around them. A dog lies nearby, looking up at the speaker. In the background, a hip-hop music video plays on a TV, with a cityscape visible through the window.",
+  "word_count": 46,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit industrial setting with a jackhammer, an engine, and a vehicle in the foreground, amidst a cityscape at dusk.",
-  "word_count": 21,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "The standard Edison meter practice was to remove the cells once a month to the meter room of the central station company for examination. Another set being substitute.",
+    "sound_events": [
+      "Jackhammer",
+      "Engine",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A city street scene: a jackhammer operator stands amidst a cloud of dust, with a vehicle driving by in the background. In the distance, a large engine roars, and a hip-hop music video plays on a nearby billboard.",
+  "word_count": 38,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

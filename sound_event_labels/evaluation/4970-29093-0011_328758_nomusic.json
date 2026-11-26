@@ -15,17 +15,12 @@
     {
       "label": "Alarm clock",
       "score": 0.121
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1109
     }
   ],
   "keywords": [
     "Smoke detector, smoke alarm",
     "Alarm",
-    "Alarm clock",
-    "Inside, small room"
+    "Alarm clock"
   ],
   "reference": [
     "Alarm",

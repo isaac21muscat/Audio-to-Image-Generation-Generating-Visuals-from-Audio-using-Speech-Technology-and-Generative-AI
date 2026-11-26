@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style prison yard at dawn, with a lone figure, Mr. North, standing near a dormitory door where a dispute is taking place. In the background, a vehicle drives by.",
-  "word_count": 32,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "About dawn the next morning, Mr. North, who, amongst other vagaries, not approved of by his bishop, had a habit of prowling about the prison there, unofficial hours, was attracted by a dispute at the door of the dormitory.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit prison yard at dawn, with a figure, Mr. North, walking towards a dormitory where a dispute is unfolding at the door. A vehicle drives by in the distance, and in the background, a reggae band plays on a nearby stage.",
+  "word_count": 43,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

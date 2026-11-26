@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0009_320273_rock.00076.wav",
+  "model": "Whisper base",
+  "transcription": "All dissent, all non-compliance, all hesitation, all mere silence even were in their strong whole towns like Levin Ward, branded as abolitionism, declared to be hostility to the public welfare, and punished with proscription, personal violence, expulsion, and frequently death.",
+  "combined_file": "7729-102255-0009_320273_rock.00076.wav",
+  "condition": "evaluation",
+  "reference": "ALL DISSENT ALL NON COMPLIANCE ALL HESITATION ALL MERE SILENCE EVEN WERE IN THEIR STRONGHOLD TOWNS LIKE LEAVENWORTH BRANDED AS ABOLITIONISM DECLARED TO BE HOSTILITY TO THE PUBLIC WELFARE AND PUNISHED WITH PROSCRIPTION PERSONAL VIOLENCE EXPULSION AND FREQUENTLY DEATH",
+  "wer": 0.10256410256410256,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 37,
+  "reference_words": 39,
+  "utterance_id": "7729-102255-0009",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

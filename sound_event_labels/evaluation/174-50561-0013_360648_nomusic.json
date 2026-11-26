@@ -15,17 +15,12 @@
     {
       "label": "Stir",
       "score": 0.5473
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.121
     }
   ],
   "keywords": [
     "Frying (food)",
     "Sizzle",
-    "Stir",
-    "Inside, small room"
+    "Stir"
   ],
   "reference": [
     "Dishes, pots, and pans",

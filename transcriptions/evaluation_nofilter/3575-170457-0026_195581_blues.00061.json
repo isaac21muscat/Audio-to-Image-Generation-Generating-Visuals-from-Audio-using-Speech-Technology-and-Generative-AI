@@ -1,0 +1,20 @@
+{
+  "source_file": "3575-170457-0026_195581_blues.00061.wav",
+  "model": "Whisper base",
+  "transcription": "P.S. Pricer excuse me for writing to you second time. I could not help writing. Partly to tell you how thankful I am for your kindness. And partly to let you know that your advice shall not be wasted. However, sorefully and reluctantly it may be at first followed. C.B.",
+  "combined_file": "3575-170457-0026_195581_blues.00061.wav",
+  "condition": "evaluation",
+  "reference": "P S PRAY SIR EXCUSE ME FOR WRITING TO YOU A SECOND TIME I COULD NOT HELP WRITING PARTLY TO TELL YOU HOW THANKFUL I AM FOR YOUR KINDNESS AND PARTLY TO LET YOU KNOW THAT YOUR ADVICE SHALL NOT BE WASTED HOWEVER SORROWFULLY AND RELUCTANTLY IT MAY BE AT FIRST FOLLOWED C B",
+  "wer": 0.07407407407407407,
+  "substitutions": 2,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 50,
+  "reference_words": 54,
+  "utterance_id": "3575-170457-0026",
+  "speaker_id": "3575",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

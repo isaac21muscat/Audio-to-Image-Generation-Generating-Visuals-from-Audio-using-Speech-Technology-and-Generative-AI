@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet, possibly dimly lit room, surrounded by books and papers, with a faint image of a Snickers candy bar on a nearby shelf, and a reggae music scene unfolding in the background.",
-  "word_count": 37,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "If beauty or comfort is achieved and it is more or less fortuitous circumstance if they are, they must be achieved by means and methods that commend themselves through the great economic law of wasted effort.",
+    "sound_events": [
+      "Snicker"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene, tropical beach scene unfolds: a serene woman sits on a rock, surrounded by lush greenery and a tranquil ocean. In the distance, a monkey perches on a tree branch, its face contorted in a mischievous snicker. A reggae tune plays softly in the background.",
+  "word_count": 46,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

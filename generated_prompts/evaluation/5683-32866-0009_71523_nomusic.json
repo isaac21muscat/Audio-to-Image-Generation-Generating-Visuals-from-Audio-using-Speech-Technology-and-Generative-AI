@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A mysterious woman stands in a rainy landscape, surrounded by raindrops on the ground and rain falling from the sky.",
-  "word_count": 20,
-  "clip_tokens": 25,
+  "llm_input": {
+    "speech": "I don't know and can't say how you find gentleman to find wickedness. Only as an obscure female, I speak according to my lights, and he has generally thought the wickedest man in this county.",
+    "sound_events": [
+      "Rain",
+      "Rain on surface",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman stands under a rainy sky, a raindrop falling from her hat brim, with a gentleman in the background, looking out at the rain on a rural county road.",
+  "word_count": 30,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

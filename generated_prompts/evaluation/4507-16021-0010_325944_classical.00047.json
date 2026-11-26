@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, surrounded by papers and a pen, in a dimly lit room with a faint disco glow emanating from a distant source.",
-  "word_count": 27,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "We have always thought that it was sometimes a courageous act and at least a simple and useful deed worthy of the sympathetic attention which duty accepted and fulfilled merits",
+    "sound_events": [
+      "Writing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by books and papers, with a pen in hand, writing in a notebook. In the background, a musician plays an instrument, with a subtle, energetic atmosphere.",
+  "word_count": 33,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

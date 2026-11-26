@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene New England college campus at sunset, with a professor standing near a pond, surrounded by a flock of Fowl, including a Goose, amidst a tranquil atmosphere.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Henry Lord with a degree of PhD to his credit had been professor of zoology at a New England college but had resigned his post in order to write a series of scientific textbooks.",
+    "sound_events": [
+      "Fowl",
+      "Goose",
+      "Honk"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene New England college quad, with a professor, likely Henry Lord, sitting at a desk, surrounded by stacks of books and papers, a nearby pond reflecting the peaceful atmosphere, a goose wading in the water, and a few birds perched on a nearby tree.",
+  "word_count": 45,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

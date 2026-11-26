@@ -1,0 +1,20 @@
+{
+  "source_file": "8224-274384-0008_425664_rock.00076.wav",
+  "model": "Whisper base",
+  "transcription": "The good-natured audience in pity to fallen majesty show for once greater difference to the king than to the minister and sound the sound which the former had called for.",
+  "combined_file": "8224-274384-0008_425664_rock.00076.wav",
+  "condition": "evaluation",
+  "reference": "THE GOOD NATURED AUDIENCE IN PITY TO FALLEN MAJESTY SHOWED FOR ONCE GREATER DEFERENCE TO THE KING THAN TO THE MINISTER AND SUNG THE PSALM WHICH THE FORMER HAD CALLED FOR",
+  "wer": 0.12903225806451613,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 27,
+  "reference_words": 31,
+  "utterance_id": "8224-274384-0008",
+  "speaker_id": "8224",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

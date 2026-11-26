@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with a fair complexion and sandy hair, dressed in attire from the early 19th century, walks light-footed in a lush, green landscape with a distant, hilly horizon, under a clear blue sky with a few puffy white clouds.",
-  "word_count": 40,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Do not suppose however that Mrs. Poiser was elderly or shrewish in her appearance. She was a good looking woman, not more than 8 and 30, a fair complexion and sandy hair, while shaping light-footed.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman with a fair complexion and sandy hair, dressed in attire from the early 20th century, stands light-footed in a dimly lit room with a vintage radio playing hip-hop music in the background.",
+  "word_count": 35,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

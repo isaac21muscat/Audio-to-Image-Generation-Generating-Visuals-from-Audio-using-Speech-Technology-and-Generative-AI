@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a dimly lit, possibly urban, setting, with a confident expression, as if yelling to be heard. In the background, a faint, uncertain, and possibly hiphop-influenced musical scene unfolds.",
-  "word_count": 32,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Variations, whether they be deviations into the higher, finer and rarer, or deteriorations and monstrosities, appear suddenly on the scene in the greatest exuberance and splendor. The individual dares to be individual and attach himself.",
+    "sound_events": [
+      "Yell"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A lone figure stands in a grand, ornate setting, surrounded by vibrant, swirling patterns. In the background, a dog is seen barking loudly, its fur fluffed up in agitation. A lively, pulsating melody fills the air, with an unseen musician playing an instrument.",
+  "word_count": 43,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

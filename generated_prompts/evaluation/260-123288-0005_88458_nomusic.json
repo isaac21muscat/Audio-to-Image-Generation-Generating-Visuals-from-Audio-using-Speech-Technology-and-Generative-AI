@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit room with a dense gray floor, where a sheep lies down, lost in the shadows. In the background, a collection of old machinery, including a ratchet and pawl, gears, and pulleys, stands still.",
-  "word_count": 37,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "From time to time a fleecey tucked up miss, with yet some gleaming light left upon it, props down upon the dense floor of gray and loses itself in the opaque and impenetrable mass.",
+    "sound_events": [
+      "Mechanisms",
+      "Ratchet, pawl",
+      "Gears",
+      "Rub",
+      "Pulleys",
+      "Filing (rasp)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A small, fluffy sheep lies on a dense, gray forest floor, surrounded by old, worn machinery with cogs and gears, amidst a clearing with a faint, fading light.",
+  "word_count": 28,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

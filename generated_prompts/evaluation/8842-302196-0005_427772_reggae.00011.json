@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest glade with a bird perched on a branch, surrounded by lush greenery, with a subtle hint of a whistling figure in the distance, set against a warm, sunny sky.",
-  "word_count": 32,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Often would he avail himself of any special grace of his own idiom and epoch if only his will belonged to him. Often would some cadence serve him, but for his author's structure, some structure but for his author's cadence. Often the beautiful turn of a stanza must be weakened to adopt some rhyme which will tally, and he sees the poet reveling in abundance of language where himself is scantily supplied.",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird",
+      "Whistling",
+      "Whistle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A poet sits at a desk, surrounded by lush greenery, with a bird perched on a nearby branch, singing a sweet melody, while a whistler walks in the distance, lost in thought, amidst a serene natural setting.",
+  "word_count": 37,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a single door, partially ajar, in a warm, muted color palette, with a faint hint of a person standing near the door, surrounded by a subtle, nostalgic atmosphere.",
-  "word_count": 33,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "It will be seen that I did not succeed in my design, and that however much I may have met with that was new and strange. I have been unable to reap any pecuniary advantage.",
+    "sound_events": [
+      "Door"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit room with a closed door, a lone figure sitting at a desk, surrounded by papers and books, with a faint glow of a nearby lamp casting a warm ambiance.",
+  "word_count": 32,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bird perches on a branch in a rural landscape, surrounded by a few scattered trees, with a distant hillside in the background.",
-  "word_count": 23,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "Sawyer recommends that each slice should be cut into pieces as soon as it is buttered and went all already That they should be piled lightly on the dish they are intended to be served on",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene outdoor setting with a bird perched on a branch, its feathers a gentle brown, surrounded by lush greenery and a nearby picnic scene: a buttered slice of bread on a plate, cut into pieces, piled lightly, with a dish in the background.",
+  "word_count": 44,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

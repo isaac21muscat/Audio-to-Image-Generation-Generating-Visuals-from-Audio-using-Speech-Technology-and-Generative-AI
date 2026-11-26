@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by old books and papers, with a faint image of a rock band visible in the background, as a person in the foreground reads a letter aloud.",
-  "word_count": 35,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "However, remembering what you told me, namely that you had commended the matter to a higher decision than ours, and that you were resolved to submit with resignation to that decision whatever it might be, I hold it my duty to yield also and to be silent and may be all for the best.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, empty room with a lone figure seated, head bowed in contemplation, surrounded by soft, warm candlelight and the faint, gentle glow of a nearby window, with a subtle, unseen melody playing in the background.",
+  "word_count": 37,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

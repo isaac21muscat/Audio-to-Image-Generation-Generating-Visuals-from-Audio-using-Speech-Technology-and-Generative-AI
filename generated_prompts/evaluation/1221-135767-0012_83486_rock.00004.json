@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style arched door, flanked by narrow towers with lattice windows, stands at the edge of a racing track, where a vehicle, a car, and a motorcycle speed by, with a race car revving in the distance, and a tire screeching in the background, set against a backdrop of a rock music-inspired landscape.",
-  "word_count": 53,
-  "clip_tokens": 74,
+  "llm_input": {
+    "speech": "They approached the door, which was of an arched form, and flanked on each side by a narrow tower or projection of the edifice, in both of which were lattice windows, the wooden shutters to close over them at need.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Motorcycle",
+      "Accelerating, revving, vroom",
+      "Race car, auto racing",
+      "Tire squeal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A sleek, high-performance race car speeds down a winding track, flanked by two narrow towers with lattice windows, as a cheering crowd watches from the grandstands, with a rock band performing in the background, their energetic performance filling the air.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

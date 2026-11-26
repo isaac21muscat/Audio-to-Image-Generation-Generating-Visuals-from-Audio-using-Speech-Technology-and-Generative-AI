@@ -1,0 +1,20 @@
+{
+  "source_file": "2035-147961-0032_274151_classical.00071.wav",
+  "model": "Whisper base",
+  "transcription": "The first thing either of them noticed was a new sound that broke into the clean air. Louder than they had ever heard it before, the bell of the monastery of their own village for early prayers.",
+  "combined_file": "2035-147961-0032_274151_classical.00071.wav",
+  "condition": "evaluation",
+  "reference": "THE FIRST THING EITHER OF THEM NOTICED WAS A NEW SOUND THAT BROKE INTO THE CLEAR AIR LOUDER THAN THEY HAD EVER HEARD IT BEFORE THE BELL OF THE MONASTERY OF THEIR OWN VILLAGE RINGING FOR EARLY PRAYERS",
+  "wer": 0.05263157894736842,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 38,
+  "utterance_id": "2035-147961-0032",
+  "speaker_id": "2035",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

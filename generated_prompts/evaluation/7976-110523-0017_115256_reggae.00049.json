@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a dimly lit kitchen, surrounded by old appliances, with a large wooden spoon in her hand, next to a small dog, and a warm oven behind her, with a faint reggae-inspired atmosphere in the background.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Creep ends at the witch and see if it is hot enough and then we will put in the bread But she intended when Greta got in to shut up the oven and let her bake so that she might eat her as well as an angel",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a woman standing at a counter, surrounded by a warm oven glow, a mixing bowl, and a loaf of bread. In the background, a radio plays softly, its presence hinted by a faint, unseen speaker.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

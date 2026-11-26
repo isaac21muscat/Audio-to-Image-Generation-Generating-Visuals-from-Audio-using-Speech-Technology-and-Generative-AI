@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit room, surrounded by a castanet girl, her mother, and sister, amidst a cluttered space with a faintly visible Squish toy in the corner, set against a backdrop of a cityscape at dusk.",
-  "word_count": 39,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "It was plain that his castanet girl, his mother and sister took a pleasure in crediting her daily with some fresh and unpleasant instrument. Could have had neither taste, money, nor honesty to such a point as this.",
+    "sound_events": [
+      "Squish"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman, likely the speaker's mother or sister, plays a castanet, while a girl, possibly the speaker's sister, holds an unpleasant, squished object, amidst a lively hip-hop music performance.",
+  "word_count": 30,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a lone figure, likely a shepherd, standing amidst a flock of sheep, with a distant mountain range in the background. In the foreground, a person is cooking at a campfire, with a frying pan sizzling over the flames.",
-  "word_count": 42,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "It will be well for you. You join not with those who instead of kites fly falcons. Instead of obeying the last words of the great cloud shepherd, to feed his sheep, live the lives, how much less than vanity, of the war wolf and the gear eagle.",
+    "sound_events": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a lone figure standing near a peaceful lake, surrounded by a few trees and a distant mountain range. In the foreground, a person is cooking outdoors, with a sizzling pan over a fire, and a frying pan nearby. In the background, a hip-hop music video is being filmed, with a DJ spinning tracks and a crowd dancing.",
+  "word_count": 61,
+  "clip_tokens": 74,
   "fits_clip_limit": true
 }

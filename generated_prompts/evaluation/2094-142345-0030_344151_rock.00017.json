@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A white pig with a wobbling run and a succulent appearance stands in a dairy, surrounded by a dimly lit, rustic setting with a hint of a cityscape in the background.",
-  "word_count": 31,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Tati, however, had descended from her chair with great swiftness and was already in retreat towards the dairy, with a sort of wobbling run and an amount of fat on the nape per neck which made her look like the metamorphosis of a white succulent pig.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman in a wobbling run, fleeing towards a dairy, with a rounded back and a visible amount of fat on her neck, set against a background of a dimly lit, possibly rural, interior with a hint of a lively, energetic atmosphere.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit library setting with a lone figure sitting at a wooden desk, surrounded by old books and a faintly visible, dimly lit window in the background, with a faint, uncertain presence of a person in the background, possibly playing a reggae-inspired instrument.",
-  "word_count": 45,
-  "clip_tokens": 60,
+  "llm_input": {
+    "speech": "This attitude springs from a false conception of sin. The conception that sin is a small matter, easily taken care of by good works, that we must present ourselves unto God with good conscience, that we must feel no sin before we",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, seated figure, surrounded by dusty tomes and a faintly lit fireplace. A faint, unseen melody drifts through the air, its source a nearby radio or gramophone.",
+  "word_count": 34,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

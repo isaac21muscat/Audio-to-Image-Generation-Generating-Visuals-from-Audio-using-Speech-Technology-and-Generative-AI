@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A festive dinner table with roast beef, surrounded by a quiet, dimly lit room with an alarm clock on a bedside table, a telephone nearby, and a book lying open on a nearby chair.",
-  "word_count": 34,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "He tells us that at this festive season of the year, with Christmas and roast beef looming before us, Simmelies drawn from eating and its results occur most readily to the mind.",
+    "sound_events": [
+      "Alarm clock",
+      "Alarm",
+      "Telephone bell ringing"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits in a room with a festive atmosphere, surrounded by Christmas decorations. An alarm clock and a telephone sit on a nearby table, with a ringing telephone bell in the foreground.",
+  "word_count": 33,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

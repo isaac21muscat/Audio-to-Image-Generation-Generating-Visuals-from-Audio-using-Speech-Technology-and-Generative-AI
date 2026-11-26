@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit room with a single, seated woman, surrounded by old books and a faint, domestic cat in the background, with a faint, hiphop-inspired cityscape visible through a window.",
-  "word_count": 31,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "In the meantime, after what Mrs. Presty had confessed, the cruel falsehood which had checked poor Kitty's natural inquiries raised an insupporable obstacle to a meeting between father and child.",
+    "sound_events": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned parlour with a stern-looking father and a curious child seated on a worn couch, a cat lounging on a nearby armchair, its ears perked up as it caterwauls in the background, while a hip-hop melody plays softly in the background.",
+  "word_count": 44,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

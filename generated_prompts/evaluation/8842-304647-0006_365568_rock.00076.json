@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark, misty forest with twisted trees and a winding path, where a powerful beast, resembling a mix of a bear and a child, stands chained, its confused and terrified face illuminated by a faint, flickering light.",
-  "word_count": 37,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "The people is a beast of muddy brain, but knows not its own force and therefore stands loaded with wood and stone, the powerless hands of a mere child guided with bit and rain. One kick would be enough to break the chain, but the beast fears and what the child demands. It does. Nor its own terror understands, confused and stupified by Budbear's vein.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A child stands amidst a forest, holding reins, with a wooden yoke and stones on the ground. A bit is in the child's mouth. A nearby tree has a gnarled, twisted trunk, resembling a vein.",
+  "word_count": 35,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

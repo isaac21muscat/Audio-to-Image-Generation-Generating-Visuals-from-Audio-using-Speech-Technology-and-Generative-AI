@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit room, surrounded by the faint glow of a guitar, with a char woman in the background, amidst a quiet, ordinary house with a faint sound of a person burping in the distance.",
-  "word_count": 39,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "The lady in the guitar certainly passed the night at Hillview Villa, but when his mother very angry and very frightened came up with him at about noon the house looked just as usual and no one was there but the char woman.",
+    "sound_events": [
+      "Burping, eructation"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A woman sits on a porch, playing a guitar, with a serene villa in the background. A man stands beside her, looking worried. A nearby house appears ordinary, with a gardener in the yard. In the distance, a person burps.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

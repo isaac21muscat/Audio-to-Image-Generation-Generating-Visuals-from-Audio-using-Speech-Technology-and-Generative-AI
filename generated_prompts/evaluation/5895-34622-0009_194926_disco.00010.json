@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A mysterious figure stands in a dimly lit alleyway, with a skateboard leaning against a nearby wall, its wooden surface worn and weathered.",
-  "word_count": 23,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "Unknown people had worked upon his face. He, on the other hand, had worked on his mind. And behind this well-executed mask, he had placed all that he could have thought.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A young skateboarder in a vibrant, sun-drenched cityscape, with a reggae soundtrack playing in the background, as he performs tricks on a concrete ramp, his face set in a determined expression, with a cityscape or park in the distance.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval-style wine cellar, with a large wooden barrel in the center, surrounded by stone walls and wooden beams, a small coin lies on the stone floor, a person in a traditional outfit stands near the barrel, breaking a bottle with a loud crash.",
-  "word_count": 44,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "One can almost imagine himself in one of the famous lraths' scullers of old Heidelberg. Not at the Schloss, of course. For here you cannot look down on the visor as it flows beneath the windows of the great winech through the hill.",
+    "sound_events": [
+      "Breaking",
+      "Chink, clink",
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-world wine cellar, with stone walls and wooden barrels, features a lone figure standing near a large, ornate coin purse, as a nearby coin drops to the stone floor, amidst the faint clinking of glasses and the distant sound of a door creaking open.",
+  "word_count": 47,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

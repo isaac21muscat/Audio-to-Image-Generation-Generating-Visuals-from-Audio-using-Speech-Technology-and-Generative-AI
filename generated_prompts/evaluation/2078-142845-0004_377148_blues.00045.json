@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A large earthenware bowl sits on a table, surrounded by a wooden spoon and a sponge, with a vehicle or car driving by in the background, set against a serene countryside landscape with rolling hills and a clear blue sky.",
-  "word_count": 40,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Mode. Put the flower into a large earthenware bowl or deep pan. Then with a strong metal or wooden spoon hollow out the middle. But do not clear it entirely away from the bottom of the pan, as in that case the sponge or a lemon, as it was formerly termed, would stick to it, which it ought not to do.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman stands in a garden, surrounded by lush greenery and a large earthenware bowl containing a hollowed-out sponge. In the background, a vehicle drives by on a winding road, with a car following closely behind. A country song plays in the distance.",
+  "word_count": 43,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

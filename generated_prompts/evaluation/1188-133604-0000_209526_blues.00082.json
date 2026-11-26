@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit skatepark at dusk, with a lone skateboarder in the foreground, and a distant cityscape reflected in the ripples of a nearby pond, under a melancholic rock music sky with a hint of nostalgia.",
-  "word_count": 36,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "You will find me continually speaking of four men, Tishin, Holbein, Turner, and Tintarat, and almost the same terms.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A skateboarder glides on a concrete path, surrounded by a cityscape, with a rock band performing in the background, their energetic crowd cheering and waving their arms.",
+  "word_count": 27,
+  "clip_tokens": 35,
   "fits_clip_limit": true
 }

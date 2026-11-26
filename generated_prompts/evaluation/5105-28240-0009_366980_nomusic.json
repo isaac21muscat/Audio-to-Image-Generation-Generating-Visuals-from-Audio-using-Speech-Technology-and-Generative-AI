@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sailboat on calm waters, with a car driving by on a nearby shore, and a person nearby with keys jangling in their hand.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "slightly changing her course, she first struck her main sale, and in order to facilitate the movements of her helmsman, soon carried nothing but her two top sales, Brigantine and Jib.",
+    "sound_events": [
+      "Keys jangling",
+      "Car",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A sailboat on a calm body of water, with a helmsman at the wheel, and two sails, a Brigantine and a Jib, billowing in the breeze. In the foreground, a car or vehicle drives by, with keys jangling from the ignition.",
+  "word_count": 41,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

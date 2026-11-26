@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified, middle-aged man sits in a dimly lit, ornate room, surrounded by old books and faintly visible, Gothic-style architectural details. He is smiling slightly, with a hint of amusement, as he chuckles to himself.",
-  "word_count": 35,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "In the present case, that this event is doubled for while the sins of the Church, however heinous, were still such as the commit of being expressed in words, the sins of the Heathen World against which she thought were utterly indescribable, and the Christian apologists accused us compelled for the sake of peace and sea, to state the Church's case far more deeply than the thoughts to serve.",
+    "sound_events": [
+      "Chuckle, chortle",
+      "Laughter",
+      "Snicker"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a serene, possibly ancient, outdoor setting, with a distant, tranquil body of water. They are surrounded by lush greenery and a few trees. In the foreground, a person is seated, smiling, with a gentle, amused expression, surrounded by subtle hints of a lively atmosphere, with a faint, rhythmic beat in the background.",
+  "word_count": 56,
+  "clip_tokens": 72,
   "fits_clip_limit": true
 }

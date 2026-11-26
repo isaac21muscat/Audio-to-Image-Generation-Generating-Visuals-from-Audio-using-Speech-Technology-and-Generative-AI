@@ -3,15 +3,8 @@
   "model": "CNN14 (PANNs, pretrained AudioSet)",
   "confidence_threshold": 0.1,
   "top_k": 10,
-  "detections": [
-    {
-      "label": "Inside, public space",
-      "score": 0.1155
-    }
-  ],
-  "keywords": [
-    "Inside, public space"
-  ],
+  "detections": [],
+  "keywords": [],
   "reference": [
     "Chatter",
     "Cough",

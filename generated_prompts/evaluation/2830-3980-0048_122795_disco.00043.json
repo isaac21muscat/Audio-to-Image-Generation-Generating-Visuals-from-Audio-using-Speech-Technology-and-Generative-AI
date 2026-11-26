@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in an urban or manmade setting, surrounded by a vehicle, with a car in the background, and a person running in the distance.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "He came down to earth, lived among men, suffered, was crucified, and then he died, standing clearly before us so that our hearts and eyes may fasten upon him.",
+    "sound_events": [
+      "Vehicle",
+      "Run",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A rugged, rocky landscape with a distant cityscape, a lone figure standing on a hilltop, arms outstretched in crucifixion, a speeding car in the foreground, and a runner in the distance, with a rock band performing in the valley below.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

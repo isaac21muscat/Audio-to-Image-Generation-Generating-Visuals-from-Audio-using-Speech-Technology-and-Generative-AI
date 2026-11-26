@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a distant state line, a 2000 border-ruffian reserve in the background, and a subtle reggae vibe.",
-  "word_count": 20,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "For general service, therefore, requiring no special effort, the numerical strength of the factions was about equal. While on extraordinary occasions, the 2000 border-ruffian reserve, lying a little farther back from the state line, could it any time easily turn to scale?",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene landscape with a distant state line, a tranquil lake or river in the foreground, and a subtle hint of a reggae music festival in the background, with a few relaxed individuals sitting on the grass, surrounded by trees and a warm, sunny sky.",
+  "word_count": 45,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

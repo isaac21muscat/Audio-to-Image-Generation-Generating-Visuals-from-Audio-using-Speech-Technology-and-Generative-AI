@@ -7,8 +7,24 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vintage train, with a steam whistle blowing in the distance, chugs along a railroad track, surrounded by a misty, atmospheric landscape, under a clear blue sky.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Four and twenty hours ago, and he deemed himself the most miserable and ford lore of human beings. And now all the blessings of the world seem showered at his feet.",
+    "sound_events": [
+      "Steam whistle",
+      "Train",
+      "Rail transport",
+      "Railroad car, train wagon",
+      "Train whistle",
+      "Vehicle",
+      "Train horn"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A vintage train chugs along a railroad track, steam rising from its whistle, as a jazz band plays lively music on board, with a conductor standing at the front, surrounded by a nostalgic landscape of rolling hills and old-fashioned buildings.",
+  "word_count": 40,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

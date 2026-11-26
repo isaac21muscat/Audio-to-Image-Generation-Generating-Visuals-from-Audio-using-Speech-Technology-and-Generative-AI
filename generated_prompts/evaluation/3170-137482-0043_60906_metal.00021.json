@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rowboat glides across a serene lake, surrounded by gentle splashes and ripples on the water's surface, set against a subtle urban backdrop.",
-  "word_count": 23,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "I might be told that if I had wished to follow the rules of pure morality, I ought either to have declined intimate intercourse with them or to have undecided them.",
+    "sound_events": [
+      "Slosh",
+      "Rowboat, canoe, kayak",
+      "Water",
+      "Splash, splatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene lake scene: a rowboat glides across the water, creating gentle ripples and a splash in its wake. In the distance, a hip-hop beat plays from a nearby speaker, its rhythm carried across the calm surface.",
+  "word_count": 37,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

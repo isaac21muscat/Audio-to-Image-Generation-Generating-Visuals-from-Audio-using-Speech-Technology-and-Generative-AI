@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a chamber, surrounded by opulent furnishings, with a domesticated dog by her side, its tail wagging gently.",
-  "word_count": 21,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "Miss Woodley O'Veadeon pleased that down, and though her thoughts and heart were in the chamber of her friend, she never marked by one impertinent word or by one line of her face that restraints she suffered.",
+    "sound_events": [
+      "Animal",
+      "Bow-wow",
+      "Dog",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits in a chamber, surrounded by domestic animals, pets, including a dog, which is standing nearby, barking loudly. In the background, a piano plays an unknown melody.",
+  "word_count": 29,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

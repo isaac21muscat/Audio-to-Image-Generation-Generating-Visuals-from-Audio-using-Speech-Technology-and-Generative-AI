@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene evening at the Heidelberg Inn, with a concert underway, features a crowd gathered near a vehicle, a car parked in the background, and a lively hiphop music performance.",
-  "word_count": 30,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "But if you really love good music, music that has melody and rhythm and soothing cadences, go to the Heidelberg Inn and listen to the concert, which is a feature of the place every evening.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene evening at the Heidelberg Inn, with a live concert underway. A car drives by on the distant road. In the foreground, a crowd gathers to enjoy the music, with a hip-hop band performing on a stage.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

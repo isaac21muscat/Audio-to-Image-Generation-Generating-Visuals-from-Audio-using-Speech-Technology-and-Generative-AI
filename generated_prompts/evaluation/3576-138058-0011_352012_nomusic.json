@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene forest landscape with a tree-lined clearing, a cricket perched on a branch, and an insect hovering nearby, amidst a tranquil atmosphere with no discernible music presence.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "He trembled with fear and made for another tree where the very same thing happened to him and he fell a shouting Calling upon Dongkyo to come and protect him",
+    "sound_events": [
+      "Cricket",
+      "Insect"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands under a tree, trembling with fear, as crickets and insects chirp and buzz around him in the evening air, the tree's branches swaying gently in the breeze.",
+  "word_count": 30,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

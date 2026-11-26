@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, metal-themed room with a lone figure sitting on a worn, black leather couch, surrounded by heavy metal band posters and a faintly visible, metal music-inspired mural on the wall.",
-  "word_count": 32,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Also, in all loves and friendships, one has the experience that nothing of the kind continues when the discovery has been made that in using the same words, one of the two parties has feelings, thoughts, intuitions, wishes, or fears, different from those of the other.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, minimalist room with a lone figure sitting on a couch, surrounded by books and a faintly lit fireplace. In the background, a metal band performs on a dimly lit stage, with a crowd of people headbanging and moshing.",
+  "word_count": 41,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

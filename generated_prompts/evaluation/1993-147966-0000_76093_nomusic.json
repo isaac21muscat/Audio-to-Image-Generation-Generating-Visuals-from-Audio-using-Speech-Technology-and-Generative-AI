@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small, dimly lit room with a grey slush-covered slope outside, a black water-filled gutter, and a windmill in the background, features a cap gun and a person in a small room.",
-  "word_count": 32,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The week following Christmas brought in a thaw, and by New Year's Day all the world about us was a broth of grey slush, and the guttered slope between the windmill and the barn was running black water.",
+    "sound_events": [
+      "Cap gun",
+      "Gunshot, gunfire",
+      "Machine gun"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A desolate winter landscape with a grey slush-covered slope, a windmill, and a barn in the background. A black water-filled ditch runs between the structures. A figure stands near the windmill, holding a cap gun, while another figure in the distance fires a machine gun.",
+  "word_count": 45,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

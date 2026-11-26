@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a kitchen, surrounded by a saucepan, a stove, and a kitchen island, with a wooden spoon and a lemon resting on the counter. A telephone sits on the kitchen island, with a cord plugged into it. In the background, a rock band performs on a dimly lit stage.",
-  "word_count": 52,
-  "clip_tokens": 66,
+  "llm_input": {
+    "speech": "Put the sugar with 1 ¼ pint of water in a saucepan over the fire. Remove the scum as it rises and add the lemon peel and ginger with the outside scraped off. When the syrup is tolerably thick, take it off the fire and when cooled, wipe the cucumbers dry and put them in.",
+    "sound_events": [
+      "Beep, bleep",
+      "Telephone dialing, DTMF"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a stove, a saucepan, and a kitchen counter. A saucepan with a spoon rests on the stove, where a fire crackles. A kitchen sink and a window are visible in the background. A telephone sits on the counter, with a person's hand dialing.",
+  "word_count": 51,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

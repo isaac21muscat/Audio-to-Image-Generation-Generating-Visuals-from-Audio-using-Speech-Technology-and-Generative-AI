@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit kitchen with a wooden table, a chair, and a sink in the background. A person sits at the table, surrounded by a dog, a violin, and various kitchen utensils, including a metal rub, a rasp, cutlery, and dishes.",
-  "word_count": 42,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "Nothing will be more precious to you, I think, in the practical study of art than the conviction, which will force itself on you more and more every hour, of the way all things are bound together little and great, in spirit and in matter.",
+    "sound_events": [
+      "Rub",
+      "Filing (rasp)",
+      "Cutlery, silverware",
+      "Dishes, pots, and pans"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, dimly lit kitchen with a worn wooden table at its center. A person sits, hands moving in a deliberate motion, surrounded by a scattering of cutlery, dishes, and pots. A small, worn rug lies beneath the table, and a faint, dusty glow emanates from a nearby window.",
+  "word_count": 49,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

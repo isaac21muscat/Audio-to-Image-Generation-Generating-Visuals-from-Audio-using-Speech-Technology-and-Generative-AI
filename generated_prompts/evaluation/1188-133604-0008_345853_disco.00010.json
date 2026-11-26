@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bird perches on a grassy plot, surrounded by a serene landscape, with a cock robin in the foreground, its beauty radiating vibrant colors. In the distance, a squawking bird takes flight, its wings spread wide.",
-  "word_count": 36,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "For, believe me, the final philosophy of art can only ratify their opinion that the beauty of a cock robin needs to be read, and of a grass plot to be green, and the best skill of art is an instantly seizing on the manifold deliciousness of light, which you can only and sees by precision of instantaneous touch.",
+    "sound_events": [
+      "Squawk",
+      "Chirp, tweet",
+      "Bird",
+      "Bird vocalization, bird call, bird song"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene garden scene with a cock robin perched on a lush green grass plot, its vibrant plumage glistening in the sunlight. In the background, a bird sits on a branch, softly singing its morning song. A blues melody drifts through the air, played on a nearby instrument.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

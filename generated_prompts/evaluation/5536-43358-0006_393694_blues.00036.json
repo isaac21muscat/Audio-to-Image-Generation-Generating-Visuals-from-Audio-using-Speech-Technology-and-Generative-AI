@@ -7,8 +7,26 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside setting with a dog standing in a lush green meadow, surrounded by wildflowers, with a distant farmhouse in the background, under a clear blue sky with a few puffy white clouds.",
-  "word_count": 34,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "The first bend day, or religious retreat, marked an epoch in the life of the youth, which may be compared to that of confirmation or conversion in the Christian experience.",
+    "sound_events": [
+      "Bow-wow",
+      "Dog",
+      "Animal",
+      "Domestic animals, pets",
+      "Bark",
+      "Yip",
+      "Canidae, dogs, wolves",
+      "Whimper (dog)",
+      "Howl"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene landscape with a tranquil lake in the background, a dog standing on a grassy hill, its tail wagging, and a faintly visible person in the distance, walking towards the lake, with a gentle, rustic cabin in the foreground, surrounded by trees and a warm, sunny sky.",
+  "word_count": 48,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

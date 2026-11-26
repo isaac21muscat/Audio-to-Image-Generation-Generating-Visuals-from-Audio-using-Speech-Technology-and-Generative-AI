@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a dimly lit room, surrounded by old books and papers, with a glass on a nearby table, partially shattered, and a faint reggae rhythm plays in the background, with a faintly visible speaker or record player in the corner.",
-  "word_count": 43,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "In the supposed depths of this dialogue, the Neo-Platonists found hidden meanings in connections with the Jewish and Christian scriptures, and out of them, they elicit the doctrines quite as variance with the spirit of playtale.",
+    "sound_events": [
+      "Chink, clink",
+      "Glass",
+      "Breaking"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ornate study with a lone figure sitting at a wooden desk, surrounded by dusty tomes and flickering candles. A glass shatters on the floor, and a dog stands nearby, its owner frantically trying to clean up the mess. Reggae music plays softly in the background.",
+  "word_count": 48,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

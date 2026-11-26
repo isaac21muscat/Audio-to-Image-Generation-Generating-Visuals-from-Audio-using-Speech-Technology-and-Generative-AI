@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, rolling landscape with a lone cricket, set against a warm, golden sky with a few wispy clouds.",
-  "word_count": 19,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "Organ of rut, not reason, is the Lord who from the body politic, Doth drain, lost for himself, instead of toil and pain. Leaving us mean as crickets, undribe sward.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A lone figure stands amidst a desolate, overgrown landscape, surrounded by wildflowers and a worn, weathered stone path. In the distance, a rustic cabin or barn sits, smoke drifting lazily from its chimney. A guitar or similar instrument is being played.",
+  "word_count": 41,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

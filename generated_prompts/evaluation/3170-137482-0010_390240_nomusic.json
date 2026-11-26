@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small, dimly lit room with a table and benches, surrounded by tools such as an electric toothbrush, a drill, and power tools, with a few personal items scattered about.",
-  "word_count": 30,
+  "llm_input": {
+    "speech": "Yet there are a few private rooms which contain a table surrounded with benches, in which a respectable family or a few friends can enjoy themselves in a decent way.",
+    "sound_events": [
+      "Electric toothbrush",
+      "Drill",
+      "Power tool",
+      "Electric shaver, electric razor",
+      "Tools"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A private room with a table and benches, surrounded by a family or friends, with an electric toothbrush, drill, power tool, electric shaver, and tools scattered around the space.",
+  "word_count": 29,
   "clip_tokens": 39,
   "fits_clip_limit": true
 }

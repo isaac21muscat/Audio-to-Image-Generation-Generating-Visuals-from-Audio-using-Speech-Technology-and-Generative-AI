@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial workshop with a ratchet, pawl, and gears on a workbench, a bicycle leaning against a wall, and a bucket of water nearby, with a faint, metal music concert in the background.",
-  "word_count": 35,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "that at all times debasing. At this particular time it was infamous that a vice unworthy of any man was doubly sinful in a man of education and a minister of God in vain.",
+    "sound_events": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Gears",
+      "Water",
+      "Bicycle",
+      "Tools"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A man, dressed in 18th-century attire, stands in a dimly lit, old-fashioned workshop, surrounded by gears, tools, and a bicycle, with a ratchet and pawl mechanism in the foreground, and a faintly visible, industrial-style music playing in the background.",
+  "word_count": 39,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

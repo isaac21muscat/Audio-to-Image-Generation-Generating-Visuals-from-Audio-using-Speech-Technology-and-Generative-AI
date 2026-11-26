@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A plane soars above a desolate landscape, with a distant tent pitched on a rocky outcropping. In the foreground, a car alarm blares, a police siren wails in the distance, and a lone figure stands amidst the ruins of a once-thriving city, set against a backdrop of a pop music concert.",
-  "word_count": 51,
-  "clip_tokens": 67,
+  "llm_input": {
+    "speech": "While the liberated exiles rejoiced on the plane of Meef, the tent of the abit of Iona was pitched on the wrath of Tara, a fact which would seem to indicate that already, in little more than a century since the interdict had fallen on it, the edifices which made so final show in the days of Patrick will ruin an uninhabitable.",
+    "sound_events": [
+      "Car alarm",
+      "Siren",
+      "Police car (siren)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A police car is parked on a desolate, ruined landscape with a distant cityscape in the background, a car alarm blares in the foreground, and a siren wails in the distance, with a pop music playlist playing in the background.",
+  "word_count": 40,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

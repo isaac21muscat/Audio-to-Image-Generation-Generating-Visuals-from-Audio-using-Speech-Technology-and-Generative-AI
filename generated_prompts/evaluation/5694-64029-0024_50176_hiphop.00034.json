@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a country, looking out at the landscape, with a faint smile on his face, as a distant figure in the background laughs and a nearby person snickers, set against a backdrop of rolling hills and a clear blue sky.",
-  "word_count": 43,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "I saw and felt that he was not fighting for glory, but that he was fighting for his country because he loved that country. And he was willing to give his life for his country and the success of our cause.",
+    "sound_events": [
+      "Snicker",
+      "Laughter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dignified man stands proudly, looking out over a lush green landscape, with a distant flag waving in the breeze. In the foreground, a group of people laugh and chuckle together, one of them snickering quietly. A lively hip-hop beat pulses in the background.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

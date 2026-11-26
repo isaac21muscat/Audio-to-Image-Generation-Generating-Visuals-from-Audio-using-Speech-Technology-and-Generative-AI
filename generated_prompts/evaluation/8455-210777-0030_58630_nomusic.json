@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified gentleman, Mr. Neverbend, stands in a formal setting, addressing a president, with a nearby bathroom containing an electric toothbrush on a countertop.",
-  "word_count": 24,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Mr. Neverbend began the captain, and I observed that up to that moment he had generally addressed me as President. The cannot be denied that we have come here on an unpleasant mission.",
+    "sound_events": [
+      "Electric toothbrush"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A bathroom scene with a person brushing their teeth, standing in front of a sink with a toothbrush and toothpaste nearby, under a window with a view of a cloudy sky.",
+  "word_count": 31,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a detective sitting at a desk, surrounded by papers and a faintly visible steam pipe, with a sizzling sound effect emanating from a nearby steam-powered device.",
-  "word_count": 32,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "He appeared to know, for he told me at once that he was detective Greiss, a man who had grown old in solving just such baffling problems as these.",
+    "sound_events": [
+      "Hiss",
+      "Sizzle",
+      "Steam"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, fog-shrouded alleyway with a lone, middle-aged man in a fedora and trench coat, standing confidently with a pipe in hand, set against a backdrop of a city's atmospheric steam and fog, with a faint, pulsating glow emanating from a nearby streetlamp.",
+  "word_count": 44,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

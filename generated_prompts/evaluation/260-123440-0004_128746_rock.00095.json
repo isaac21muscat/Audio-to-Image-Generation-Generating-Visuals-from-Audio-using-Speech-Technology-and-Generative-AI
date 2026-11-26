@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a garden or a outdoor setting, wearing a hat and gloves, stands near a toilet and a water source, with a nearby bucket or container, surrounded by lush greenery and a clear blue sky.",
+  "llm_input": {
+    "speech": "Alice took up the fan and gloves and as the haul was very hot she kept fanning herself all the time she went on talking. Dear, dear, how clear everything is today.",
+    "sound_events": [
+      "Toilet flush",
+      "Water",
+      "Pour",
+      "Liquid"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman stands outdoors on a clear day, fanning herself with a fan and wearing gloves. In the background, a toilet flushes, and a person pours water from a container. Nearby, music plays with a lively atmosphere.",
   "word_count": 37,
-  "clip_tokens": 44,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

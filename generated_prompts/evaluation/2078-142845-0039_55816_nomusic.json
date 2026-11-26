@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a cozy kitchen, surrounded by mixing bowls and baking utensils, as she holds a tray of freshly baked hot cross buns.",
-  "word_count": 25,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "These buns may be varied by adding a few currents, candied peel, or caraway seeds to the other ingredients, and the above mixture answers for hot cross buns by putting in a little ground all spice, and by pressing a 10 mold in the form of a cross in the center of the bun.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by mixing bowls and baking utensils, with a wooden spoon in hand, amidst a warm and inviting atmosphere, with a 10-shaped mold on a nearby counter, and a mixing bowl containing a mixture of dough and spices.",
+  "word_count": 44,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

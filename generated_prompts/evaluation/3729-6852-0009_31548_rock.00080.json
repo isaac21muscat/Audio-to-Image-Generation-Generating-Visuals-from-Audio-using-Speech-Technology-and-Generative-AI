@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned funeral parlor with a coffin at the center, surrounded by mourners in Victorian attire, including a woman in a long, black dress, and a man in a top hat, with a faintly visible \"Thunk\" sound wave emanating from a nearby casket, set against a backdrop of a rock music-inspired cityscape at dusk.",
-  "word_count": 56,
-  "clip_tokens": 79,
-  "fits_clip_limit": false
+  "llm_input": {
+    "speech": "You will forgive me dear reader if I have made you attend the funeral of Sylvia ten years before her death. Believe me, I have no intention of performing miracles. You may console yourself with the idea that I shall spare you that unpleasant task when poor Sylvia dies.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a coffin in the center, surrounded by dusty bookshelves and a faintly lit candelabra. A dog stands near the coffin, looking up at a solemn, middle-aged man sitting in a worn armchair, while a rock band plays in the background.",
+  "word_count": 46,
+  "clip_tokens": 65,
+  "fits_clip_limit": true
 }

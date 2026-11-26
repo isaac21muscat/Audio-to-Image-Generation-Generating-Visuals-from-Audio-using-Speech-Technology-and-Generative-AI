@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene woman stands in a lush orchard, surrounded by dim, desolate winter weather, with a plain-faced traveler in the background, amidst the gentle tick of a clock.",
-  "word_count": 28,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "She only wished for May and the orchard instead of January and the dingy dusty waiting room, the plain-faced preoccupied travelers, the dim, desolate weather.",
+    "sound_events": [
+      "Tick",
+      "Tick-tock"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene woman stands amidst a lush orchard in bloom, surrounded by vibrant flowers and a tranquil pond, with a grandfather clock in the background, its gentle tick-tock marking the passage of time, as a reggae melody drifts lazily through the air.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

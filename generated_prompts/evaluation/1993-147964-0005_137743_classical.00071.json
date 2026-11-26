@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young boy stands in a doorway, looking at his grandmother with a sly expression, as a hatchet hangs from his belt, set against a rustic, possibly rural, background with a wooden door and possibly a horse nearby.",
-  "word_count": 38,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "When he mounted his horse at the door, I saw that he had a hatchet slung to his belt, and he gave grandmother a meaning look, which told me he was planning a surprise for me.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A young boy stands in a doorway, holding a hatchet and looking at a grandmother with a sly expression, as a man on horseback exits the scene in the background, with a nearby tree and a rustic door visible.",
+  "word_count": 39,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

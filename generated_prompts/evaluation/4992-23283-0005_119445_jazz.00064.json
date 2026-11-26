@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small room, surrounded by an electric shaver and an electric toothbrush, with a calm expression on her face.",
-  "word_count": 23,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "Not that I know of, not one more that I know of, he was fine, with astonishment at what she had insinuated, and yet with a perfect assurance that she was in the wrong.",
+    "sound_events": [
+      "Electric shaver, electric razor",
+      "Electric toothbrush"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A man stands in a bathroom, with an electric shaver and electric toothbrush on the countertop. In the background, a person plays a metal guitar.",
+  "word_count": 25,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

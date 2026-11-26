@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A stoic figure stands in an urban or manmade setting, surrounded by the sounds of a distant vehicle and a motorcycle, amidst a desolate landscape devoid of music.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "He lived and died for the service of mankind, but the life and death of Socrates had likewise been devoted to the cause of religion and justice, and although the stoic or the hero may disdain the humble virtues of Jesus, the tears which he shed over his friend and country may be esteemed the purest evidence of his humanity.",
+    "sound_events": [
+      "Vehicle",
+      "Motorcycle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a distant road, a lone figure standing in the foreground, looking out at a tranquil countryside with a few trees and a gentle hill in the background, a vehicle and a motorcycle parked nearby.",
+  "word_count": 38,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

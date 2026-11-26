@@ -5,16 +5,11 @@
   "top_k": 10,
   "detections": [
     {
-      "label": "Inside, small room",
-      "score": 0.2802
-    },
-    {
       "label": "Sigh",
       "score": 0.2422
     }
   ],
   "keywords": [
-    "Inside, small room",
     "Sigh"
   ],
   "reference": [

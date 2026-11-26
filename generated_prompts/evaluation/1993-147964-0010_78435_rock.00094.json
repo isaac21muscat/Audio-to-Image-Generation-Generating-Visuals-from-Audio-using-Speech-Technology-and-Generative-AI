@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a table in the center, where a man with a heavy face and a twisted mustache sits with another man who has a half ear and a savage scar, amidst a faintly audible crowd applauding in the background, set against a backdrop of a rock music-inspired aesthetic.",
-  "word_count": 52,
-  "clip_tokens": 64,
+  "llm_input": {
+    "speech": "I can see them now, exactly as they looked, working about the table in the lamp light. Jake with his heavy features so rudely moulded that his face seemed somehow unfinished. Otto with his half ear and the savage scar that made his upper lip curls so ferociously under his twisted mustache.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit room with a wooden table at its center, where two men, Jake and Otto, sit amidst a warm glow of a lamp. A crowd in the background erupts in applause, while a rock band plays in the distance, their energetic performance filling the air.",
+  "word_count": 47,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young child stands in a bright, morning-lit room, surrounded by subtle hints of a hip-hop beat, with a faint, distant cityscape visible through a window.",
-  "word_count": 26,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "They were now illuminated by the morning radiance of a young child's disposition, but later in the day of earthly existence might be prolific of the storm and whirlwind.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young child stands in a bright, morning-lit room, surrounded by gentle, swaying curtains. In the background, a person sits at a desk, fingers moving over a keyboard, with a subtle, rhythmic glow emanating from a nearby computer.",
+  "word_count": 38,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

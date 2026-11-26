@@ -32,126 +32,126 @@
     "with_music": {
       "clips": 800,
       "reference_words": 31762,
-      "corpus_wer": 0.10679428247591462,
-      "sub_rate": 0.07124866192305271,
-      "del_rate": 0.009319312385869907,
-      "ins_rate": 0.026226308166992004,
-      "S": 2263,
-      "D": 296,
-      "I": 833
+      "corpus_wer": 0.10084377558088281,
+      "sub_rate": 0.07083936779799761,
+      "del_rate": 0.011680624645803162,
+      "ins_rate": 0.018323783137082047,
+      "S": 2250,
+      "D": 371,
+      "I": 582
     },
     "without_music": {
       "clips": 200,
       "reference_words": 7761,
-      "corpus_wer": 0.11338745007086716,
+      "corpus_wer": 0.05811106816131942,
       "sub_rate": 0.044195335652622084,
       "del_rate": 0.005153975003221235,
-      "ins_rate": 0.06403813941502384,
+      "ins_rate": 0.008761757505476099,
       "S": 343,
       "D": 40,
-      "I": 497
+      "I": 68
     }
   },
   "asr_mixed_extra": {
-    "clips_wer_zero": 156,
-    "max_wer": 4.63265306122449,
-    "median_wer": 0.06896551724137931
+    "clips_wer_zero": 160,
+    "max_wer": 1.0,
+    "median_wer": 0.0693664795509222
   },
   "asr_clean_vs_mixed": {
     "pairs": 1000,
-    "mixed_worse": 562,
-    "equal": 354,
+    "mixed_worse": 561,
+    "equal": 355,
     "mixed_better": 84,
-    "wilcoxon_statistic": 15706.0,
-    "wilcoxon_p": 4.083753096908847e-78,
-    "rank_biserial": 0.8496896847081792,
-    "nonzero_pairs": 646
+    "wilcoxon_statistic": 15434.0,
+    "wilcoxon_p": 2.2087052300517613e-78,
+    "rank_biserial": 0.8518347853217174,
+    "nonzero_pairs": 645
   },
   "asr_worst_clips": [
     {
-      "file": "1919-142785-0005_344603_jazz.00064.wav",
-      "utterance": "1919-142785-0005",
-      "music": "jazz",
-      "sound_event": "Squeak",
-      "reference_words": 49,
-      "mixed_wer": 4.63265306122449,
-      "clean_wer": 0.02040816326530612,
+      "file": "6295-244435-0033_124720_rock.00046.wav",
+      "utterance": "6295-244435-0033",
+      "music": "rock",
+      "sound_event": "Fill_(with_liquid), Trickle_and_dribble, Liquid, Pour",
+      "reference_words": 30,
+      "mixed_wer": 1.0,
+      "clean_wer": 0.1,
       "S_D_I": [
-        3,
-        1,
-        223
+        0,
+        30,
+        0
       ],
-      "reference": "MODE PARE AND SLICE THE CUCUMBERS AS FOR THE TABLE SPRINKLE WELL WITH SALT AND LET THEM REMAIN FOR TWENTY FOUR HOURS STRAIN OFF THE LIQUOR PACK IN JARS A THICK LAYER OF CUCUMBERS AND SALT ALTERNATELY TIE DOWN CLOSELY AND WHEN WANTED FOR USE TAKE OUT THE QUANTITY REQUIRED",
-      "mixed_hypothesis": "Mode. Parent slice a cucumbers as for the table. Sprinkle well with salt and let them remain for 24 hours. Strain off the liquor, pack in jars, a thick layer of cucumbers and salt, ultimately. Tie down closely and when wanted for use, take out the quantity required. I'm not sure if I can get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to get a chance to",
-      "clean_hypothesis": "Mode. Pair and slice the cucumbers as for the table. Sprinkle well with salt and let them remain for 24 hours. Strain off the liquor, pack in jars, a thick layer of cucumbers and salt alternately. Tie down closely and when wanted for use take out the quantity required."
+      "reference": "IT WAS AFTERNOON WHEN HE REACHED THE LITTLE STATION OF WINTON AND LEFT THE TRAIN A TALL STURDY BOY THE SUPERIOR OF MANY A MAN IN SIZE STRENGTH AND AGILITY",
+      "mixed_hypothesis": "",
+      "clean_hypothesis": "It was afternoon when he reached the little station of Wynton, and left the train, a tall, sturdy boy, disappear of many a man in size, strength and agility."
     },
     {
-      "file": "2300-131720-0017_337200_nomusic.wav",
-      "utterance": "2300-131720-0017",
-      "music": "none",
-      "sound_event": "Purr, Cat, Domestic_animals_and_pets, Animal",
-      "reference_words": 48,
-      "mixed_wer": 3.5,
+      "file": "7127-75946-0014_118080_country.00076.wav",
+      "utterance": "7127-75946-0014",
+      "music": "country",
+      "sound_event": "Telephone, Alarm",
+      "reference_words": 27,
+      "mixed_wer": 0.8148148148148148,
+      "clean_wer": 0.037037037037037035,
+      "S_D_I": [
+        1,
+        0,
+        21
+      ],
+      "reference": "THE QUEENS HAD TAKEN THEIR SEATS UPON A MAGNIFICENT DIAS OR PLATFORM ERECTED UPON THE BORDERS OF THE LAKE IN A THEATER OF WONDERFUL ELEGANCE OF CONSTRUCTION",
+      "mixed_hypothesis": "The Queens had taken their seats upon a magnificent dais or platform erected upon the borders of the lake in a theater of wonderful elegance of construction. And it would be so sweet when all alone I'm dreaming. Just know you still remember me. Yeah. Yeah. Yeah.",
+      "clean_hypothesis": "The Queens had taken their seats upon a magnificent dais or platform erected upon the borders of the lake in a theater of wonderful elegance of construction."
+    },
+    {
+      "file": "2078-142845-0031_25274_hiphop.00039.wav",
+      "utterance": "2078-142845-0031",
+      "music": "hiphop",
+      "sound_event": "Crowd, Cheering, Human_group_actions",
+      "reference_words": 41,
+      "mixed_wer": 0.8048780487804879,
       "clean_wer": 0.0,
       "S_D_I": [
+        1,
         0,
-        0,
-        168
+        32
       ],
-      "reference": "EDISON HAD INSTALLED HIS HISTORIC FIRST GREAT CENTRAL STATION SYSTEM IN NEW YORK ON THE MULTIPLE ARC SYSTEM COVERED BY HIS FEEDER AND MAIN INVENTION WHICH RESULTED IN A NOTABLE SAVING IN THE COST OF CONDUCTORS AS AGAINST A STRAIGHT TWO WIRE SYSTEM THROUGHOUT OF THE TREE KIND",
-      "mixed_hypothesis": "Edison had installed his historic first great Central Station system in New York on the multiple arc system covered by his feeder and main invention, which resulted in a notable saving in the cost of conductors as against a straight two-wire system throughout of the tree kind. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head.",
-      "clean_hypothesis": "Edison had installed his historic first great Central Station system in New York on the multiple arc system covered by his feeder and main invention, which resulted in a notable saving in the cost of conductors as against a straight two-wire system throughout of the tree kind."
+      "reference": "CUT AS MANY NICE EVEN SLICES AS MAY BE REQUIRED RATHER MORE THAN ONE QUARTER INCH IN THICKNESS AND TOAST THEM BEFORE A VERY BRIGHT FIRE WITHOUT ALLOWING THE BREAD TO BLACKEN WHICH SPOILS THE APPEARANCE AND FLAVOUR OF ALL TOAST",
+      "mixed_hypothesis": "Cut as many nice even slices as may be required. Rather more than one footer inch in thickness, and toast them before a very bright fire, without allowing the bread to blacken, which spoils the appearance and flavor of all toast. I'm sure the record deal streets it knows It's a deal Made sure that I never go on It's a deal Every ghetto, every city It's a deal",
+      "clean_hypothesis": "Cut as many nice even slices as may be required, rather more than one quarter inch in thickness, and toast them before a very bright fire without allowing the bread to blacken, which spoils the appearance and flavor of all toast."
     },
     {
-      "file": "3536-23268-0017_154431_nomusic.wav",
-      "utterance": "3536-23268-0017",
-      "music": "none",
+      "file": "174-50561-0008_235506_hiphop.00008.wav",
+      "utterance": "174-50561-0008",
+      "music": "hiphop",
+      "sound_event": "Vehicle_horn_and_car_horn_and_honking, Alarm, Car, Motor_vehicle_(road), Vehicle",
+      "reference_words": 44,
+      "mixed_wer": 0.7954545454545454,
+      "clean_wer": 0.06818181818181818,
+      "S_D_I": [
+        4,
+        1,
+        30
+      ],
+      "reference": "BUT IF I PLAY YOU A ROUNDEL LADY GET ME A GIFT FROM THE EMPEROR'S DAUGHTER HER FINGER RING FOR MY FINGER BRING THOUGH SHE'S PLEDGED A THOUSAND LEAGUES OVER THE WATER LADY LADY MY FAIR LADY O MY ROSE WHITE LADY",
+      "mixed_hypothesis": "But if I play you around a lady, get me a gift from the Emperor's Lotter. Her finger ring for my finger ring, though she's pledged to thousands leagues over the water. Lady, lady, my fair lady, oh my rose white lady. You A C D N U T You're so cool! Let's just get cold! So we go! Let's just get cold! Let's just get cold!",
+      "clean_hypothesis": "But if I play you a round old lady, get me a gift from the Emperor's daughter. Her finger ring for my finger ring, though she's pledged a thousand leagues over the water. Lady, lady, my fair lady, oh my rose white lady."
+    },
+    {
+      "file": "3729-6852-0035_232418_hiphop.00054.wav",
+      "utterance": "3729-6852-0035",
+      "music": "hiphop",
       "sound_event": "Writing, Domestic_sounds_and_home_sounds",
-      "reference_words": 57,
-      "mixed_wer": 3.017543859649123,
-      "clean_wer": 0.05263157894736842,
-      "S_D_I": [
-        3,
-        1,
-        168
-      ],
-      "reference": "AT THE USUAL HOUR MISTER DORRIFORTH AND HIS WARD WERE SUMMONED TO TEA HE ENTERED WITH A COUNTENANCE WHICH EVINCED THE REMAINS OF ANGER HIS EYE GAVE TESTIMONY OF HIS ABSENT THOUGHTS AND THOUGH HE TOOK UP A PAMPHLET AFFECTING TO READ IT WAS PLAIN TO DISCERN THAT HE SCARCELY KNEW HE HELD IT IN HIS HAND",
-      "mixed_hypothesis": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance which evins the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head. I'm going to put it on the top of the head.",
-      "clean_hypothesis": "At the usual hour Mr. Doraphorth and his ward were summoned to tea. He entered with accountonance, which evinced the remains of anger. His eye gave testimony of his absent thoughts, and though he took up a pamphlet affecting to read, it was plain to discern that he scarcely knew he held it in his hand."
-    },
-    {
-      "file": "4507-16021-0016_203111_nomusic.wav",
-      "utterance": "4507-16021-0016",
-      "music": "none",
-      "sound_event": "Scissors, Domestic_sounds_and_home_sounds",
-      "reference_words": 34,
-      "mixed_wer": 2.4705882352941178,
-      "clean_wer": 0.0,
-      "S_D_I": [
-        0,
-        0,
-        84
-      ],
-      "reference": "CAN ONE IMAGINE A NATURALIST REFUSING TO STUDY THE VIPER THE BAT THE SCORPION THE CENTIPEDE THE TARANTULA AND ONE WHO WOULD CAST THEM BACK INTO THEIR DARKNESS SAYING OH HOW UGLY THAT IS",
-      "mixed_hypothesis": "Can one imagine a naturalist refusing to study the viper, the bat, the scorpion, the centipede, the tarantula, and one who would cast them back into their darkness, saying, oh, how ugly that is? I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing. I'm going to do a little bit of the same thing.",
-      "clean_hypothesis": "Can one imagine a naturalist refusing to study the Viper, the Bat, the Scorpion, the Centipede, the Tarantula, and one who would cast them back into their darkness, saying, oh, how ugly that is?"
-    },
-    {
-      "file": "8463-294825-0002_360649_reggae.00011.wav",
-      "utterance": "8463-294825-0002",
-      "music": "reggae",
-      "sound_event": "Cutlery_and_silverware, Domestic_sounds_and_home_sounds",
-      "reference_words": 22,
-      "mixed_wer": 1.8636363636363635,
-      "clean_wer": 0.09090909090909091,
+      "reference_words": 53,
+      "mixed_wer": 0.7924528301886793,
+      "clean_wer": 0.03773584905660377,
       "S_D_I": [
         1,
-        0,
+        1,
         40
       ],
-      "reference": "FIRST AS A PARIS STOCKBROKER LATER AS A CELEBRATED AUTHOR AND YACHTSMAN HE WENT ON FREQUENT VOYAGES TO BRITAIN AMERICA THE MEDITERRANEAN",
-      "mixed_hypothesis": "First as a Paris stockbroker, later as a celebrated author and yachtsman, he went on frequent forages to Britain, America, the Mediterranean. Once my goal is over, you're all right. Don't drop mine, I'm gonna get it in that hole. Oh, oh, oh, oh, oh. I like it, I like it, I like it. So I can still be laughing at it.",
-      "clean_hypothesis": "First, as a Paris stockbroker, later as a celebrated author and yotsman, he went on frequent forages to Britain, America, the Mediterranean."
+      "reference": "IT SEEMS TO ME I REPLIED THAT SUCH APPROVAL SUCH RATIFICATION OF THE OPINION EXPRESSED BY THE KING THE PRINCES OF THE BLOOD ET CETERA IS RATHER A PROOF OF THE AFFECTION FELT FOR THEM BY THE NATION FOR THE FRENCH CARRY THAT AFFECTION TO SUCH AN EXTENT THAT THEY BELIEVE THEM INFALLIBLE",
+      "mixed_hypothesis": "It seems to me, I replied, that such approval, such ratification of the opinion expressed by the king, the princes of the blood, etc. Is rather a proof of the affection felt for them by the nation, for the French carry that affection to such an extent that they believe them infallible. But this applies to the power of an empty dog. The T-U-N-V will go to stress and that prevents you from doing your best. Take a second to clean your head and don't get mad too.",
+      "clean_hypothesis": "It seems to me, I replied, that such approval, such ratification of the opinion expressed by the king, the princes of the blood, etc., is rather a proof of the affection felt for them by the nation, for the French carry that affection to such an extent that they believe them infallible."
     }
   ]
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit study with a grandfather clock stands tall in the corner, its gentle tick-tock echoing softly. A single, leather-bound book lies open on a nearby desk, its pages filled with elegant, handwritten script.",
-  "word_count": 36,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "Test thou yet to learn that the love of the human is love, is divine, is but a lower form of the part of the love of God.",
+    "sound_events": [
+      "Tick-tock",
+      "Tick",
+      "Clock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, dimly lit study with a grandfather clock standing tall, its wooden face displaying a gentle tick-tock rhythm. A single, leather-bound book lies open on a nearby desk, with a quill pen resting beside it, as if paused mid-thought.",
+  "word_count": 40,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rainy street scene with a woman standing in the distance, looking out at a seemingly endless road, with raindrops falling from the sky, and a faint pop music performance in the background.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "There certainly was no end to it, and even Ruth was Philadelphia enough to believe that a street ought not to have any end, or architectural point on which the weary eye could rest.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "pop"
+    }
+  },
+  "prompt": "A rainy street scene: a woman, likely Ruth, stands on a sidewalk, gazing down a seemingly endless street lined with old buildings, with raindrops falling from the grey sky above, and a pop song plays in the background.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

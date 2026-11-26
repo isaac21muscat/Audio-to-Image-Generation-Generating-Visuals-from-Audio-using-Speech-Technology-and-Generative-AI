@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, icy landscape unfolds, with massive, cloud-like glaciers pouring forth streams of muddy water. In the distance, a sewing machine hums quietly, its metal body and cord visible against the frozen backdrop.",
-  "word_count": 33,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "They are broad, rugged, crevice, cloud-like masses of down-grinding ice, pouring forth streams of muddy water as measures of the work they are being sculpturing the rocks beneath them. Very unlike the long, majestic glaciers of Alaska, that river-like go winding down the valleys through the forests to the sea.",
+    "sound_events": [
+      "Sewing machine"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A rugged, icy landscape with broad, cloud-like masses of down-grinding ice and streams of muddy water, amidst a serene forest with a winding river in the distance, under a serene sky. A sewing machine sits on a rocky outcropping, and a faint melody drifts through the air.",
+  "word_count": 47,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

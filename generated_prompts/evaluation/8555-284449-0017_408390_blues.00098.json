@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A throne room in a grand, ornate building, with a princess standing at the far end, surrounded by a group of laughing blues musicians, one of whom is playing a guitar.",
-  "word_count": 31,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "When first they entered the throne room, they tried to be as haughty and scornful as ever. But the blues who were assembled there all laughed at the end year of them. But there was not a single person in all the three country he loved, the princess, the least little bit.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A haughty royal couple stands amidst a gathering of joyful blues musicians in a grand, ornate throne room, with a princess and a crowd of people from a far-off land looking on.",
+  "word_count": 32,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

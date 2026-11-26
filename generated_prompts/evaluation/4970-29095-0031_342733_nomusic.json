@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a cricket and an insect in a lush green meadow, set against a warm and sunny sky with a few wispy clouds.",
-  "word_count": 26,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "He doesn't say exactly what it is, to agree a little dubiously. But it's something about land and railroads and he knows father. That fortunes are made and nobody knows exactly how in a new country.",
+    "sound_events": [
+      "Cricket",
+      "Insect"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands near a railroad, surrounded by a serene landscape with a cricket and an insect in the nearby grass.",
+  "word_count": 21,
+  "clip_tokens": 25,
   "fits_clip_limit": true
 }

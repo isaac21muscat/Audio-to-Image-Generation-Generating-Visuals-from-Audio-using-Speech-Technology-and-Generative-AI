@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A crested bird with iridescent green and black feathers, a white collar, and a chestnut-red breast sits in a small room, surrounded by the sounds of crumpling and crunching.",
-  "word_count": 29,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "The Morgantzer had a crested head of iridescent green black, a broad collar of lustrous white, black back, black and white wings, white belly, sides finely penciled in black and white, and a breast of rich chestnut red streaked with black.",
+    "sound_events": [
+      "Crumpling, crinkling",
+      "Crunch"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A majestic bird with a crested head of iridescent green and black, perched on a surface amidst crumpled and crinkled paper, with a nearby crunchy snack.",
+  "word_count": 26,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

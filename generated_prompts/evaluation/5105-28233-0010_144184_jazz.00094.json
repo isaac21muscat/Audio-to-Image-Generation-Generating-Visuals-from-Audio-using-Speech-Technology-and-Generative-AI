@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a wooden desk, a worn armchair, and bookshelves filled with leather-bound volumes. A bespectacled man sits at the desk, surrounded by papers and a quill pen. A dog lies at his feet, and a wooden filing cabinet stands in the corner.",
-  "word_count": 47,
-  "clip_tokens": 65,
+  "llm_input": {
+    "speech": "A Mike his master, he made no pretension to any gift of poetic power, but his inexhaustible memory made him a living encyclopedia, and for his stock of anecdotes and troopers' tales he was matchless.",
+    "sound_events": [
+      "Rub",
+      "Filing (rasp)",
+      "Wood"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A bespectacled man sits at a desk, surrounded by books and papers, with a wooden filing cabinet in the background. A dog lies at his feet, while a nearby woodpile hints at the outdoors. In the corner, a record player spins a vinyl record, its blues music filling the air.",
+  "word_count": 50,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

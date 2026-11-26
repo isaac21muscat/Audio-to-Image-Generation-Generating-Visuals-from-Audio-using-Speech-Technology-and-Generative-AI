@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pig stands on a raft in a whirlwind, surrounded by a fireball with white and blue hues.",
-  "word_count": 18,
-  "clip_tokens": 22,
+  "llm_input": {
+    "speech": "The fireball, half of it white, half a zero blue, and the sides of the ten inch shell move so late about the raft, but revolving on its own axis with astonishing velocity as if with round by the force of the whirlwind.",
+    "sound_events": [
+      "Roar",
+      "Animal",
+      "Grunt",
+      "Pig"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A raft in the midst of a whirlwind, with a large shell rotating rapidly on its axis, surrounded by a pig and a pig's sounds of a roar and grunt, set against a backdrop of a hip-hop music performance.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

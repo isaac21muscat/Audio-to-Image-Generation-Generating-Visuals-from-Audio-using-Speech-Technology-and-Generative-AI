@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A piazza scene with children's blocks and toys scattered on the floor, set against a backdrop of a metal music concert.",
-  "word_count": 21,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "For instance, one day, the children had been playing upon the piazza with blocks and other waypins, and finally had gone into the house, leaving all the things on the floor of the piazza instead of putting them away in their places as they ought to have done.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A piazza with a few blocks and toys scattered on the floor, a house in the background, and a group of children inside. In the distance, a metal band is performing on a stage, with a crowd of people gathered to watch.",
+  "word_count": 42,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

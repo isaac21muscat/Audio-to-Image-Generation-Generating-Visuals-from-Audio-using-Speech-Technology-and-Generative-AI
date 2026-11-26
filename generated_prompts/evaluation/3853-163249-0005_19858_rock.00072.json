@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A prancing figure, likely a person, set against a backdrop of a vehicle or car, perhaps on a road or in a parking lot, with a subtle hint of a rural or countryside setting, possibly with a distant landscape or trees in the background.",
-  "word_count": 44,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "I'm not a talker, you know, and as the laws of gravitation forbid my soaring aloft anywhere, I can only express my joyfully uplifted state of mind by prancing, as you call it.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A prancing person on a road, with a car in the background, and a lively atmosphere with a vehicle nearby, set against a backdrop of a city or countryside.",
+  "word_count": 29,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A historic figure stands in a serene landscape, with a vehicle passing by in the distance, amidst a gentle, rolling hills and a clear blue sky.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Indeed, if ever a general deserved honor, Grant had won it. He had opened the Mississippi to navigation and had captured nearly 100,000 prisoners and arms.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A stately gentleman stands on a riverbank, overlooking a tranquil Mississippi scene. In the distance, a vehicle drives by. To his left, a lively country band plays on a wooden stage, surrounded by trees and a warm sunset.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

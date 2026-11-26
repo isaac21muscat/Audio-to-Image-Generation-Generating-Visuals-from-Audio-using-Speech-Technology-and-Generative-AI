@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A horse grazes in a lush, rural landscape with a cricket perched on a nearby plant, surrounded by environmental noise and a faint insect buzzing in the air, set against a warm, sunny sky.",
-  "word_count": 34,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Occasionally, one of the horses would tear off with his teeth, a plant full of blossom, and walk along, lunching it, the flower is nodding in time to his bite at the 8-down on court them.",
+    "sound_events": [
+      "Insect",
+      "Cricket",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene meadow scene with a horse grazing on a blooming flower, surrounded by a cricket and an insect in the grass, with a subtle background of a hip-hop music performance.",
+  "word_count": 31,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

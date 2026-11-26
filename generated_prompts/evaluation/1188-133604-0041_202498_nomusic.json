@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, rural landscape with a gleaner standing amidst a lush field, holding a sheath of corn and a worn, mossy watermelon. In the background, a small crowd is seated, applauding softly.",
-  "word_count": 32,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "It is a gleaner bringing down her one sheath of corn to an old watermelon, itself mossy and rent, scarcely able to get its stones to turn.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A gleaner stands amidst a lush field, holding a sheath of corn, with an old, mossy watermelon in the background, its stones scattered around. In the distance, a crowd applauds.",
+  "word_count": 30,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

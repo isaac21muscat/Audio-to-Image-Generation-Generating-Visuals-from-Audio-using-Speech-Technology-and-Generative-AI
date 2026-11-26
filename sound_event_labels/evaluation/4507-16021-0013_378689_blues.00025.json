@@ -3,15 +3,8 @@
   "model": "CNN14 (PANNs, pretrained AudioSet)",
   "confidence_threshold": 0.1,
   "top_k": 10,
-  "detections": [
-    {
-      "label": "Inside, small room",
-      "score": 0.1614
-    }
-  ],
-  "keywords": [
-    "Inside, small room"
-  ],
+  "detections": [],
+  "keywords": [],
   "reference": [
     "Cutlery, silverware",
     "Tap",

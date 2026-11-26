@@ -7,15 +7,10 @@
     {
       "label": "Thunk",
       "score": 0.598
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1226
     }
   ],
   "keywords": [
-    "Thunk",
-    "Inside, small room"
+    "Thunk"
   ],
   "reference": [
     "Run"

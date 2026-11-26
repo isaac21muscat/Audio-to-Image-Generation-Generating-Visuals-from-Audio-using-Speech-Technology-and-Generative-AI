@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman, Sylvia, stands in a warm, inviting dining room, surrounded by relatives, with a doorbell ringing in the background, its brass surface gleaming in the soft light.",
-  "word_count": 28,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "To celebrate the arrival of her son, Sylvia gave a splendid supper to which she had invited all her relatives, and it was a good opportunity for me to make their acquaintance.",
+    "sound_events": [
+      "Doorbell"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman, Sylvia, stands in a warm and inviting home, surrounded by relatives gathered at a dinner table. A doorbell hangs on a nearby wall, its brass surface reflecting the soft light of the room.",
+  "word_count": 35,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

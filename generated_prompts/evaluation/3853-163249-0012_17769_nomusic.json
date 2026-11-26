@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a garden, surrounded by a cityscape, ties roses and X-rays, with a vehicle and an aircraft flying overhead.",
-  "word_count": 21,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "Then they went back to their work, little dreaming as they tied roses and twined similar X-rays, how near that other chance was, how soon they were to be called upon to keep their promise, and how well each was to perform the part given them in life and death.",
+    "sound_events": [
+      "Vehicle",
+      "Aircraft",
+      "Fixed-wing aircraft, airplane"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene garden scene unfolds, with people in the distance tying roses and X-rays, oblivious to the approaching Vehicle and soaring Fixed-wing aircraft in the sky.",
+  "word_count": 26,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

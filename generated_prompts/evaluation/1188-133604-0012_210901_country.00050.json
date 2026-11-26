@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined, elegant woman stands in a serene, natural setting, surrounded by subtle hints of a rock concert: a distant crowd, a faint guitar riff, and a burst of vibrant, pop-inspired energy.",
-  "word_count": 32,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "It may be that a great colorless will use his utmost force of color as a singer his full power of voice But loud or low the virtue is in both cases always in refinement never in loud",
+    "sound_events": [
+      "Burst, pop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A singer stands on a stage, microphone in hand, surrounded by a dimly lit concert hall. A crowd of people sit in the audience, some with their heads bowed, others with their eyes closed. A burst of colorful lights illuminates the scene, accompanied by a faint pop of a guitar string.",
+  "word_count": 51,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

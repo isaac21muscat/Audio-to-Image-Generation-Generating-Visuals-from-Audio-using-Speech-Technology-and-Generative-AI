@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young boy stands tall, with a handsome head and stormy grey eyes, set against a serene background, perhaps a countryside or a forest, with a subtle hint of a rustic, country-inspired atmosphere.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "He was a splendid figure of a boy, tall and straight as a young pine tree, with a handsome head and stormy grey eyes deeply set under a serious brown.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A young boy stands tall, like a pine tree, with a handsome head and stormy grey eyes. He is set against a serene background, with a gentle, rustic atmosphere, evoked by the presence of soft, country music playing in the distance.",
+  "word_count": 41,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

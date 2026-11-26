@@ -1,0 +1,20 @@
+{
+  "source_file": "4446-2271-0004_81555_blues.00045.wav",
+  "model": "Whisper base",
+  "transcription": "You know, Alexander, May Hall looked with complexity up into the top of the handsome and rubbed his pink cheek with his beloved finger. You know, I sometimes think of taking to criticism seriously myself.",
+  "combined_file": "4446-2271-0004_81555_blues.00045.wav",
+  "condition": "evaluation",
+  "reference": "DO YOU KNOW ALEXANDER MAINHALL LOOKED WITH PERPLEXITY UP INTO THE TOP OF THE HANSOM AND RUBBED HIS PINK CHEEK WITH HIS GLOVED FINGER DO YOU KNOW I SOMETIMES THINK OF TAKING TO CRITICISM SERIOUSLY MYSELF",
+  "wer": 0.19444444444444445,
+  "substitutions": 4,
+  "deletions": 2,
+  "insertions": 1,
+  "hits": 30,
+  "reference_words": 36,
+  "utterance_id": "4446-2271-0004",
+  "speaker_id": "4446",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

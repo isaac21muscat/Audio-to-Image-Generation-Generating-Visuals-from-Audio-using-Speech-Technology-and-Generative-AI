@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene monk sits in a rustic wooden room, surrounded by a sawed wooden beam, a wooden chair, and a wooden table, with a faintly visible hip-hop music-inspired mural on the wall in the background.",
-  "word_count": 35,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "How comes it that while the first Beatitude promises the Kingdom of Heaven to the poor of heart, the second Beatitude promises also to the meek that they shall possess the land?",
+    "sound_events": [
+      "Sawing",
+      "Wood",
+      "Rub"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a meek figure standing in a lush, green meadow, surrounded by a wooden fence with a sawing machine in the distance, and a wooden object being rubbed in the foreground, with a hip-hop music playlist playing in the background.",
+  "word_count": 43,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

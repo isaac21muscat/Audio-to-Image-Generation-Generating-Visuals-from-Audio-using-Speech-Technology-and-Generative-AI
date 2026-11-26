@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit room, surrounded by old books and a faintly glowing lamp, as a disco ball spins in the background, casting a kaleidoscope of colors across the space.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "What happier future could await her, especially if she justified Randall's past experience of all that was candid and truthful in her character, then to become his friend's wife.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman sits in a dimly lit room, surrounded by old photographs and a piano, with a faint disco ball spinning above her head, casting a kaleidoscope of colors across the walls.",
+  "word_count": 32,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

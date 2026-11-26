@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit lobby with a chair by an opening, a person sitting, and a typewriter on a nearby table, with a faint disco dance floor in the background.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Whether he got anything else, it would be impossible to say from his manner as he finally sank into a chair by one of the openings and looked down on the lobby below.",
+    "sound_events": [
+      "Thunk",
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A man sits in a chair by a window, looking down at a lobby below. A typewriter sits on a nearby table, and a door slams shut in the distance, its impact marked by a single \"Thunk\". A faint melody plays in the background.",
+  "word_count": 44,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

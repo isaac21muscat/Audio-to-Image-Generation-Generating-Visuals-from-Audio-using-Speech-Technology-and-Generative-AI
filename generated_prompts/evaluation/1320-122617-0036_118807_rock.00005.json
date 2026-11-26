@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wise, elderly man stands in a serene, natural setting, surrounded by lush greenery, with a gentle, melancholic atmosphere. In the distance, a lone figure blows a soft, mournful whistle.",
-  "word_count": 30,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "God bless you friend, I do believe your sin is not greatly wrong when the matter is duly considered and keeping eternity before the eyes, though much depends on the natural gifts and the force of temptation.",
+    "sound_events": [
+      "Whistle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene, dimly lit room with a calm, bespectacled individual sitting on a worn armchair, surrounded by old books and a faint, distant rock band playing in the background, with a faint, high-pitched whistle emanating from a nearby window.",
+  "word_count": 39,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a dimly lit, possibly rustic, setting, with a heavy expression on his face, surrounded by faint echoes of a distant, metal music performance.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Then heaving a heavy sigh, probably among the last he ever drew in pining for a condition he had so long abandoned. He added, it is what I would wish to practice myself as one without a cross of blood, though it is not always easy to deal with an indian as you would with a fellow Christian.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A lone figure stands in a dimly lit, rustic landscape, surrounded by sparse trees and a distant, misty horizon. In the foreground, a man sits on a worn wooden bench, his head bowed in contemplation, with a faint, flickering candle casting a warm glow.",
+  "word_count": 44,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

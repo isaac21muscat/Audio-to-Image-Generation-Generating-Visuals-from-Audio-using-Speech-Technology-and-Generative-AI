@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A group of pale boys dash to meet a pack train, surrounded by slow-living birds on a lawn, with a reggae soundtrack playing in the background, featuring a mix of guitars and drums.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "With a shout the boys dash pale male to meet the pack train and falling in behind the slow-living birds Hersh the lawn The reverse of shouts and sundry resounding slaps on the animal's flanks",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A group of boys, likely pale and male, rush to meet a pack train, with birds flying behind. In the distance, a lawn is being tended by a figure, possibly Hersh. A reggae band plays in the background, with a musician slapping a drum.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

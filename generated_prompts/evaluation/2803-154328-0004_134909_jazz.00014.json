@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Christian man stands in a rainy outdoor setting, with a sizzling frying pan nearby, amidst a hip-hop influenced soundscape.",
-  "word_count": 20,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "If it is decreed that we die tomorrow, let us die bravely, like Christian men, ready to appear without pair before the Supreme Judge.",
+    "sound_events": [
+      "Frying (food)",
+      "Rain on surface",
+      "Rain",
+      "Raindrop",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A solemn, bearded Christian man stands bravely in the rain, with a cityscape blurred in the background. A sizzling frying pan lies on the ground nearby, with raindrops falling around it. In the distance, a hip-hop music video plays on a TV or radio.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

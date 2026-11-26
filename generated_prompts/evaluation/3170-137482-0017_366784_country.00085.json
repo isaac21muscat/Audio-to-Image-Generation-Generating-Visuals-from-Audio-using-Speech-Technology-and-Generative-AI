@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic two-sword tavern setting with a lone cat sitting on a wooden table, surrounded by empty mugs and a faintly visible wooden floor.",
-  "word_count": 26,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "It went on to say that the two men who had carried her off had taken her to such a place where they had an hour later Been met by the other six and that they had all repaired to the two swords where they had spent an hour in drinking",
+    "sound_events": [
+      "Cat",
+      "Animal",
+      "Meow",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit tavern scene: a cat sits on a wooden table, meowing softly, as patrons in the background raise mugs in a rowdy, country music-filled atmosphere, with a rustic wooden bar and warm, golden lighting.",
+  "word_count": 36,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

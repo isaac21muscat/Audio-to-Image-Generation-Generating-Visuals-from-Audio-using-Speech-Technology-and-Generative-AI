@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a garden, surrounded by Greek-inspired architecture, with a kind expression on her face, looking out at the viewer. In the background, a person is jingling keys and dropping a coin.",
-  "word_count": 34,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "She has lifted her eyes off her manuscript. She is looking out with kindling countenance over the gardens of the museum. The ripe, curling Greek lips, such as we never see now, even among her own wives and sisters, open.",
+    "sound_events": [
+      "Keys jangling",
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman stands in a garden, looking out with a gentle expression, surrounded by lush greenery and perhaps a few statues. In the background, a person is walking, jingling keys, while another person nearby drops a coin. A hip-hop beat plays in the distance.",
+  "word_count": 44,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

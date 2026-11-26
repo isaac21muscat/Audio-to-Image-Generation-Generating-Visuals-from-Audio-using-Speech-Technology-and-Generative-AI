@@ -7,8 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a quiet, possibly empty, room, with a book or papers in front of him, as he reads or writes.",
-  "word_count": 23,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "He has no traditions to bind him or guide him, and his impulse is to break away from the occupation his father has followed, and make a new way for himself.",
+    "sound_events": [],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A young man stands in a quiet, possibly rural, landscape with a distant horizon, surrounded by open fields or a garden. He is alone, with no visible signs of occupation or family influence.",
+  "word_count": 33,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

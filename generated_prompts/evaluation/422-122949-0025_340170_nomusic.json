@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined, sorrowful landscape with a distant car passing by, its sleek silhouette fading into the horizon, amidst a desolate, empty road.",
-  "word_count": 22,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Profound suffering makes noble, it separates. One of the most refined forms of disguise was epicurism, along with a certain ostentatious boldness of taste, which takes suffering lightly and puts itself on the defensive against all that is sorrowful and profound.",
+    "sound_events": [
+      "Car",
+      "Vehicle",
+      "Car passing by"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a distant road, a lone car passing by in the distance, its sleek silhouette fading into the horizon, amidst a tranquil atmosphere with no discernible music.",
+  "word_count": 30,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

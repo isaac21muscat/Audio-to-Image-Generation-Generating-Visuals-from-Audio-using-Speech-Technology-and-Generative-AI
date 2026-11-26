@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A heavy, handsome door stands in a dimly lit, possibly 19th-century, garden setting, with a carriage and pair visible in the background, amidst a serene, hiphop-infused atmosphere.",
-  "word_count": 27,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "For it is a solid, heavy, handsome door, and must once have been in the habit of shutting with a sonorous bang behind the livery lackey who had just seen his master and mistress off the grounds in a carriage and pair.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A handsome, heavy door stands in a grand entrance, with a carriage and pair visible in the background, awaiting its master and mistress. A livery lackey is absent, but a door knocker in the shape of a lion's head hints at their departure.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

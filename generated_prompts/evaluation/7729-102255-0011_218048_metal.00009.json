@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, natural landscape with a small pond or lake in the foreground, surrounded by lush greenery and tall trees, features a frog sitting on a rock or lily pad, its vibrant green skin blending with the surroundings.",
-  "word_count": 38,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "The present chapters can only touch upon the more sailing at movements of the Civil War in Kansas, which happily are not sanguinary. If, however, the individual and more isolated cases of bloodshed could be described, they would show a startling aggregate of barbarity and loss of life for opinions",
+    "sound_events": [
+      "Frog",
+      "Animal",
+      "Wild animals",
+      "Croak"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene landscape with a tranquil pond, surrounded by tall grasses and wildflowers, where a frog sits on a lily pad, its throat puffed out in a gentle croak, amidst a warm sunlit day, with a distant figure reading a book in the background, and a faint melody playing in the air.",
+  "word_count": 52,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

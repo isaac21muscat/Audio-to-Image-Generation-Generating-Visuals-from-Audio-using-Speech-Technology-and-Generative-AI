@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged landscape with a distant vehicle in the foreground, set against a backdrop of a rocky outcropping and a sparse, windswept tree.",
-  "word_count": 23,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "The cunning man is afraid that his breath will blow up on his brothers and take away their courage too, continued David, improving the hint he received. They must stand further off.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A rugged landscape with a dirt path winding through it, a vehicle driving in the distance, and a figure standing at a safe distance, looking back at the vehicle, with a concerned expression on their face.",
+  "word_count": 36,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

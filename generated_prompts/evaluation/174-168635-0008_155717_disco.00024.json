@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 19th-century-style study with a wooden desk and leather armchair, features a bespectacled man in a suit, surrounded by old books and papers, with a faint disco-era dance floor in the background.",
-  "word_count": 34,
+  "llm_input": {
+    "speech": "Nature, a difference of 50 years, had set a profound goal between Jean-Fauljon and Couset. Death to be filled in this goal.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A serene, moonlit forest glade at dusk, with a lone figure, Jean-Fauljon, standing amidst ancient trees, lost in thought. In the distance, a disco ball spins, casting a kaleidoscope of colors across the forest floor.",
+  "word_count": 35,
   "clip_tokens": 52,
   "fits_clip_limit": true
 }

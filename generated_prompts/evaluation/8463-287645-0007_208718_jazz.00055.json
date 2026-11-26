@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young girl, half grown, stands at a window, washing, with a cityscape or a house in the background.",
-  "word_count": 19,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "Another case said John Wesley was a little girl, half grown, who was washing windows upstairs one day, and, unluckily, fell asleep in the window. And in this position was found by her mistress. In a rage, the mistress hid her, a heavy slap, knocked her out of the window, and she fell to the pavement, and died in a few hours from the effects thereof.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A young girl, half-grown, stands at an open window, washing. In the background, a woman, likely the girl's mistress, stands with a look of rage, while a city street scene unfolds below.",
+  "word_count": 32,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

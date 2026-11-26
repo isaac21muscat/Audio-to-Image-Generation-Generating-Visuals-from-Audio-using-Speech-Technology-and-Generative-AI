@@ -19,18 +19,13 @@
     {
       "label": "Domestic animals, pets",
       "score": 0.621
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1984
     }
   ],
   "keywords": [
     "Cat",
     "Meow",
     "Animal",
-    "Domestic animals, pets",
-    "Inside, small room"
+    "Domestic animals, pets"
   ],
   "reference": [
     "Animal",

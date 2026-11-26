@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a pulpit, surrounded by a desert landscape with date palms, under a starry night sky with a crescent moon. In the distance, a dog runs freely.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Sometimes he thought he would like to stand in a suspicious pulpit and humbly preach the gospel of repentance. And it even crossed his mind that it would be noble to give himself to a missionary life to some benigned region where the date palm grows and the night and gale's voice is and the bowl bowl sings on the off-nights.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A lone figure stands in a dimly lit, rustic pulpit, surrounded by palm trees swaying in the wind, with a serene desert landscape unfolding in the background, under a starry night sky.",
+  "word_count": 32,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

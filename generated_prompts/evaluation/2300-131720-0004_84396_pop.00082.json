@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, urban street scene at dusk, with a lone figure in the background, set against a backdrop of a city's densely populated districts. In the foreground, a domestic animal, possibly a cat, sits calmly.",
-  "word_count": 36,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Owing to his insistence on low pressure, direct current for use in densely populated districts as the only safe and truly universal, profitable way of delivering electrical energy to the consumers. Edison has been frequently spoken of as an opponent of the alternating curve.",
+    "sound_events": [
+      "Animal",
+      "Roaring cats (lions, tigers)",
+      "Wild animals",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, urban street scene at dusk, with a dense crowd of people in the background. In the foreground, a lion or tiger, possibly domesticated, stands on a leash, roaring loudly, while a hip-hop music performance takes place in the distance, with a DJ or rapper in the spotlight.",
+  "word_count": 50,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

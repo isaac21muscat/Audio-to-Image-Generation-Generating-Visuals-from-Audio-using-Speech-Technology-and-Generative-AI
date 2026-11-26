@@ -1,4 +1,4 @@
-﻿# Python
+# Python
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
@@ -26,6 +26,11 @@ source_datasets/
 *.mp3
 !input_audio_files/*.wav
 
+# Local-only folders (not part of the published results)
+archive_v1/
+inspection/
+Survey/Audio/
+
 # Folders no longer used by the pipeline
 Unused Files/
 mood_labels/
@@ -38,6 +43,5 @@ desktop.ini
 .vscode/
 .idea/
 
-Add-Content .gitignore "`n# Generated images (about 3 GB): shared separately, see README`ngenerated_images/"
 # Generated images (about 3 GB): shared separately, see README
 generated_images/

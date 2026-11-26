@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone house stands on a street in a bustling urban landscape, surrounded by the sounds of a revving engine, accelerating vehicle, and the hum of city life, with a vehicle parked nearby.",
-  "word_count": 33,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "He trusts not to be considered as unpartinably offending by laying out a street that infringes upon nobody's private rights, and appropriating a lot of land which had no visible owner, and building a house of materials long and used for constructing castles in the air.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Motorcycle",
+      "Engine starting",
+      "Accelerating, revving, vroom"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone house stands amidst a newly laid street, its castle-like structure built from materials that once seemed destined for airy ambitions. In the distance, a vehicle speeds by, a motorcycle and car following close behind, their engines roaring as they accelerate.",
+  "word_count": 42,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

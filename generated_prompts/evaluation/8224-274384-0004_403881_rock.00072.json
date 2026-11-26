@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A group of men in ancient Israel attire stand in a desert landscape, with one of them coughing, as a distant figure on a horse rides by in the background, set against a backdrop of a rocky hillside.",
-  "word_count": 38,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "And the men of Israel answered the men of Judah and said, We have ten parts in King, And we have also more right in David than ye, Why then did ye despise us? So our advice should not be first had in bringing back our King.",
+    "sound_events": [
+      "Cough"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A group of men in ancient Israel attire stand in a desert landscape, with a distant cityscape in the background. A man in the foreground coughs, while another man in the distance speaks, with a lyre or similar instrument lying nearby, its strings vibrating softly.",
+  "word_count": 45,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

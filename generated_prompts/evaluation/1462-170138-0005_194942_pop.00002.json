@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pink-cheeked, red-fingered man stands outdoors, looking up at a handsome building with a mixture of plexiglass and other materials. In the background, a disco dance party takes place, with a flock of birds flying overhead.",
-  "word_count": 36,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Do you know Alexander? Manehall looked with plexigy up into the top of the handsome and rubbed his pink cheek with his red finger. Do you know I sometimes think of taking to criticism seriously myself?",
+    "sound_events": [
+      "Fowl"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A young, pink-cheeked boy with a red finger on a sunny outdoor patio, surrounded by a lush garden, with a majestic bird perched on a nearby branch, and a distant disco party in full swing.",
+  "word_count": 35,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

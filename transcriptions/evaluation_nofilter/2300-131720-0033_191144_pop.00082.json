@@ -1,0 +1,20 @@
+{
+  "source_file": "2300-131720-0033_191144_pop.00082.wav",
+  "model": "Whisper base",
+  "transcription": "In December 1888, Mr. W.J. Janks read an interesting paper before the American Institute of Electrical Engineers on the six years of practical experience had up to that time with the media, then more generally in use than any other.",
+  "combined_file": "2300-131720-0033_191144_pop.00082.wav",
+  "condition": "evaluation",
+  "reference": "IN DECEMBER EIGHTEEN EIGHTY EIGHT MISTER W J JENKS READ AN INTERESTING PAPER BEFORE THE AMERICAN INSTITUTE OF ELECTRICAL ENGINEERS ON THE SIX YEARS OF PRACTICAL EXPERIENCE HAD UP TO THAT TIME WITH THE METER THEN MORE GENERALLY IN USE THAN ANY OTHER",
+  "wer": 0.04878048780487805,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 41,
+  "utterance_id": "2300-131720-0033",
+  "speaker_id": "2300",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

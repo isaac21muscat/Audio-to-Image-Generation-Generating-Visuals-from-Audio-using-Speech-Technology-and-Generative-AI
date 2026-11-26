@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands amidst a lush garden, surrounded by fragrant herbs like lavender and rosemary, with a faintly visible guitar in the background, set against a warm, sunny sky with a few fluffy white clouds.",
-  "word_count": 35,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Other sweet herbs are cultivated for purposes of medicine and perfumery. They are most grateful both to the organs of taste and smell. And to the aroma derived from them is due, in a great measure, the sweet and exhilarating fragrance of our flowery meats.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, candle-lit dining room with a long, ornate table set for a feast. Fresh herbs adorn the table, releasing a sweet fragrance into the air. A gentle melody plays softly in the background, its source a nearby, unseen instrument.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

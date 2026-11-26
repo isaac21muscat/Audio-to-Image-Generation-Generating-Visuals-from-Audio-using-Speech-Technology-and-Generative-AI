@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "In a dimly lit, ornate theater, a lone musician plays a melancholic blues tune on a stage, surrounded by a few scattered audience members, while a single \"Ding\" sound effect echoes through the empty seats.",
-  "word_count": 35,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "When the music by its bursts of melody carried away these illustrious dancers, when the simple, untudored pantomime of that period only the more natural on account of the very indifferent acting of the August actors had reached its culminating point of triumph, the theater shook with tumultuous applause.",
+    "sound_events": [
+      "Ding"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A grand, ornate theater filled with illustrious dancers, amidst a tumultuous crowd, with a spotlight shining on the stage. In the foreground, a lone musician plays a blues melody on an old instrument, while in the background, a single \"Ding\" bell tolls, its metal surface reflecting the stage lights.",
+  "word_count": 49,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

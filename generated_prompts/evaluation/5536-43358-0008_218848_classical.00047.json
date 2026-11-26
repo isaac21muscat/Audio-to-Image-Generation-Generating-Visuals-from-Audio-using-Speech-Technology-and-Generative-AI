@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A solitary figure stands at the edge of a serene landscape at sunrise, overlooking the glory of the earth. In the foreground, a person is engaged in the act of frying food over a sizzling pan, with a nearby body of water in the distance. In the background, a heavy metal concert takes place, with a crowd of people gathered to enjoy the music.",
-  "word_count": 64,
-  "clip_tokens": 74,
+  "llm_input": {
+    "speech": "At the solemn hour of sunrise or sunset, you took up this position overlooking the glory of earth and facing the great mystery. And there here remains naked erect, violent and motionless, exposed to the elements and forces of his own. For a night and a day, two days and nights, so rarely longer.",
+    "sound_events": [
+      "Frying (food)",
+      "Water",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A figure stands naked, exposed to the elements, on a rocky outcropping overlooking a serene landscape at sunset. In the distance, a person cooks food on a sizzling pan, and a glass of water sits nearby. In the background, a metal band plays a lively performance.",
+  "word_count": 46,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

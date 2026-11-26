@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned bathroom with a toilet and sink, amidst a subtle, serene atmosphere, features a toilet flush in the background, while a glass of water sits on the edge of the sink.",
-  "word_count": 34,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Nor was Rudolfo less surprised than they, and the better to assure himself of so wonderful the fact, he begged Locadia to give him some token which should make perfectly clear to him that which indeed he did not doubt since it was authenticated by his parents.",
+    "sound_events": [
+      "Toilet flush",
+      "Water"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit bathroom with a toilet in the center, its lid closed. A sink with running water is to the side, and a person, likely a man, stands nearby, looking at a woman, likely Locadia, who holds a small token in her hand.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

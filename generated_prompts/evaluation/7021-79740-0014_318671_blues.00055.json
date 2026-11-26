@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by faint sounds of a Spray and a Hiss. In the background, a person speaks in English, reading a passage about treating cases and avoiding similar faults.",
-  "word_count": 35,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "And this message of treating the case was much more effective in making them disposed to avoid committing a similar fault another time than any direct Reduques or expressions of this pleasure addressed personally to them would have been.",
+    "sound_events": [
+      "Spray",
+      "Hiss",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, misty landscape with a tranquil lake in the distance, surrounded by lush greenery. A dog stands on a rocky shore, its ears perked up, as a spray of water rises from the lake's surface. In the background, a faint melody plays on a distant instrument.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

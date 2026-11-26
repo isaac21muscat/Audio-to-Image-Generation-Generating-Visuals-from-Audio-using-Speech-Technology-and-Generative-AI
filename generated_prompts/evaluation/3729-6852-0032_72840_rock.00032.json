@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young girl stands beside a carriage, holding a snuff box, in a Parisian street scene, with a crowd of people applauding in the background, set against a backdrop of a cityscape with a mix of 19th-century and modern architecture.",
-  "word_count": 40,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Simply by stopping her carriage two or three times before the shock to have her snuff box filled and by saying aloud to the young girl who handed back the box that her snuff was the very best in Paris.",
+    "sound_events": [
+      "Applause"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A lavish carriage pauses on a Parisian street, a young girl handing a snuff box to a refined woman, who proudly declares the high quality of her Parisian snuff. In the background, a crowd applauds, and a rock band performs on a nearby stage.",
+  "word_count": 44,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

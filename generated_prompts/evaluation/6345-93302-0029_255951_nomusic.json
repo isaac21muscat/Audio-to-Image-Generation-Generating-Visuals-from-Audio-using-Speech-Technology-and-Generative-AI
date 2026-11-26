@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vehicle drives on a distant road, set against a backdrop of a vast, open landscape, with a figure in the distance, walking away from the viewer, amidst a sparse, dry environment.",
-  "word_count": 32,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "So he enlisted and went to South Africa, and he never came home covered with medals and glory, which was rather his idea, to the few simple words of explanation that would have made all straight and repaid her and him for all the past.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone figure stands on a desolate, medal-covered beach, with a distant vehicle driving away in the background, under a vast, open sky.",
+  "word_count": 23,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a flowing gown rushes towards a young girl with a child's face, embracing her tightly and showering her with kisses, set against a dimly lit, possibly 19th-century, background with a hint of a tropical or island landscape in the distance.",
-  "word_count": 43,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "Beholding it, Hester was constrained to rush towards the child, to pursue the little elf in the flight Which she invariably began, to snatch her to her bosom with a close pressure and earnest kisses. Not so much from overflowing love as to assure herself that Pearl was flesh and blood and not utterly delusive.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A woman in a flowing gown rushes towards a young girl in a garden, embracing her tightly and showering her with kisses, as a gentle breeze stirs the trees and a reggae melody drifts through the air.",
+  "word_count": 37,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

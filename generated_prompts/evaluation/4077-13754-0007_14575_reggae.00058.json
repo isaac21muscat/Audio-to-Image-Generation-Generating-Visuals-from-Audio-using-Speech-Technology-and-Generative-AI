@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a serene, natural setting, surrounded by lush greenery, with a subtle reggae rhythm playing in the background. A telephone is nearby, with a person's hand resting on the receiver.",
-  "word_count": 33,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "We believe in a literal resurrection and an actual hereafter, in which future states shall be recognized every sanctified and authorized relationship existing here on Earth. Of parent and child, brother and sister, husband and wife.",
+    "sound_events": [
+      "Telephone dialing, DTMF"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene domestic scene: a family sits together, a parent and child, brother and sister, husband and wife, in a warm, intimate setting. A telephone rings in the background, its keypad illuminated as someone dials a number. Soft reggae music plays in the distance, the gentle rhythm filling the air.",
+  "word_count": 50,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

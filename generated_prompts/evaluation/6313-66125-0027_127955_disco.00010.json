@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure stands at the edge of a forest, torch in hand, with a tree looming behind them. In the distance, a rocky cliffside stretches out, and a small clearing is visible below.",
-  "word_count": 33,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Nor was the sense of security increased when, in shifting his position, the torch fell from his grasp. The fact that the scattering is a slip down between the limbs of the tree and whirling in ever-dimensioned circles until finally he heard them platter on the rocks below.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A lone figure stands beneath a tree, a torch lying at their feet. In the distance, a tree's branches stretch out, its limbs tangled together.",
+  "word_count": 25,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

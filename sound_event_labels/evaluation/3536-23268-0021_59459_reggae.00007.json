@@ -19,18 +19,13 @@
     {
       "label": "Belly laugh",
       "score": 0.1187
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1076
     }
   ],
   "keywords": [
     "Baby laughter",
     "Laughter",
     "Giggle",
-    "Belly laugh",
-    "Inside, small room"
+    "Belly laugh"
   ],
   "reference": [
     "Laughter"

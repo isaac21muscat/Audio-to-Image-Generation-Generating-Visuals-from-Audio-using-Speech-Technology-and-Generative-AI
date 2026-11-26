@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman in a long, silk dress runs across a park, with a lake in the background, set against a backdrop of a country music scene.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Let us run then, set all three, and gracefully lifting up the long skirts of their silk dresses. They lightly ran across the open space between the lake and the thickest covered of the park.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman in a silk dress runs across a park, with a serene lake in the background. In the distance, a figure in a similar dress follows, also running. The atmosphere is peaceful, with a subtle hint of a country music performance in the air.",
+  "word_count": 45,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

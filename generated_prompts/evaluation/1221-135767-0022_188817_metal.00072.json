@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a garden, surrounded by lush greenery and vibrant flowers, amidst a serene and peaceful atmosphere, with a faint hint of a cityscape in the background, under a clear blue sky.",
-  "word_count": 34,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "But the proprietor appeared already to have relinquished us hopeless, the effort to perpetuate on this side of the Atlantic in a hard soil and amid the close struggle for subsistence, the native English taste for ornamental gardening.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, rustic garden on a worn, Atlantic coast, with overgrown flowers and a lone, weathered English gardener standing amidst the weeds, surrounded by a worn, wooden fence, with a faint, distant cityscape in the background.",
+  "word_count": 37,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

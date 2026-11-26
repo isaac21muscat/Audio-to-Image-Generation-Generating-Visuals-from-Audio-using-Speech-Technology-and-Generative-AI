@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a winding canal and a lagoon in the background, a small pig in the foreground, surrounded by lush greenery and a tranquil creek.",
-  "word_count": 27,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Here lay the reading of the riddle, with infinite work and pain someone had dug a canal from the lagoon to the creek, into which the former had drained by a long and crooked way, thus allowing it to empty directly.",
+    "sound_events": [
+      "Oink"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape with a winding canal, a tranquil lagoon, and a meandering creek. In the distance, a pig stands near the water's edge, its snout raised in a gentle oink.",
+  "word_count": 31,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

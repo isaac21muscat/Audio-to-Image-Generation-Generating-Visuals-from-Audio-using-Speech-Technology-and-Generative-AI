@@ -1,0 +1,20 @@
+{
+  "source_file": "777-126732-0079_235554_pop.00054.wav",
+  "model": "Whisper base",
+  "transcription": "The other day, Stephen got older one and there was a story in it of a German soldier officer tearing half off the ear of a recruit and nothing was done to him for it. The brute!",
+  "combined_file": "777-126732-0079_235554_pop.00054.wav",
+  "condition": "evaluation",
+  "reference": "THE OTHER DAY STEVIE GOT HOLD OF ONE AND THERE WAS A STORY IN IT OF A GERMAN SOLDIER OFFICER TEARING HALF OFF THE EAR OF A RECRUIT AND NOTHING WAS DONE TO HIM FOR IT THE BRUTE",
+  "wer": 0.07894736842105263,
+  "substitutions": 2,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 35,
+  "reference_words": 38,
+  "utterance_id": "777-126732-0079",
+  "speaker_id": "777",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

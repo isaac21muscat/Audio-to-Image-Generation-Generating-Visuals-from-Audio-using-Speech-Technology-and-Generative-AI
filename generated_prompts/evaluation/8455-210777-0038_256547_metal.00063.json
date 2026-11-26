@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified, middle-aged man stands in a formal setting, with a water tap in the background, pouring liquid into a container.",
-  "word_count": 21,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "Therefore, I feel myself quite able as president of this republic to receive you with a courtesy due to the servants of a friendly ally.",
+    "sound_events": [
+      "Water",
+      "Pour",
+      "Liquid",
+      "Water tap, faucet"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dignified president stands in a formal, elegant room with a polished wooden floor, surrounded by ornate furnishings. In the background, a servant pours water from a gleaming faucet into a delicate glass, while a distant metal band plays in the adjacent room.",
+  "word_count": 43,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

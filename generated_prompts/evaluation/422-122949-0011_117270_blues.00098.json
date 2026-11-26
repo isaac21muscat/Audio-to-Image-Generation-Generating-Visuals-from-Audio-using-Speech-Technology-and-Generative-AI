@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a desolate landscape, with a distant vehicle driving by, amidst a rocky landscape with a faint silhouette of a person in the background, under a dark and ominous sky.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "The most varied experience teaches it what are the qualities to which it principally owes the fact that it still exists in spite of all gods and men and is hitherto then victorious. These qualities it calls virtues and these virtues alone it develops to maturity.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a winding road in the distance, a lone vehicle driving by, and a person standing off to the side, looking out at the scene. In the foreground, a figure sits on a rock, reading a book.",
+  "word_count": 40,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

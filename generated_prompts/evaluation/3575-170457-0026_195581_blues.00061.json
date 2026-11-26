@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A handwritten letter sits on a desk, with a vintage typewriter in the background, amidst a warm and cozy room with a warm wooden floor, a few books on a shelf, and a window with a view of a serene landscape at sunset.",
-  "word_count": 43,
+  "llm_input": {
+    "speech": "P.S. Pricer excuse me for writing to you second time. I could not help writing. Partly to tell you how thankful I am for your kindness. And partly to let you know that your advice shall not be wasted. However, sorefully and reluctantly it may be at first followed. C.B.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person sits at a desk, writing a letter with a quill pen, surrounded by old books and papers. A piano plays a lively hip-hop tune in the background, with a smiling person in the foreground, looking relieved and grateful.",
+  "word_count": 40,
   "clip_tokens": 50,
   "fits_clip_limit": true
 }

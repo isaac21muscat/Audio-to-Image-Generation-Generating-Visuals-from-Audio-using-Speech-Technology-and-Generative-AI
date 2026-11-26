@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A boat on a calm sea, with a vehicle and a car in the distance, under a disco-lit sky.",
-  "word_count": 19,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "They look something alike, you know. Suggested if the captain of the boat looking for one to be ordeals out there. And they're nearly the same size, they extend the boat from this high leg. They've both got the same style of whiskers and they're both of them Arps in it in dangerous, so they ought to make a good patch. landed",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A small boat on a calm sea, with a dog standing on its bow, its fur fluffed up in the wind. In the distance, a car drives along a coastal road, its tires kicking up dust. A disco dance party is underway on a nearby beach, with colorful lights and a lively crowd.",
+  "word_count": 53,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

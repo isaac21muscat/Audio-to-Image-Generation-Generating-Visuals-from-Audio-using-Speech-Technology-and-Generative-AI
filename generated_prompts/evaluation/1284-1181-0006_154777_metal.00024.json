@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A servant stands in a commentary setting, with a faint blues melody playing in the background, amidst a dimly lit room with a hint of a wooden desk and a chair.",
-  "word_count": 31,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Well, that may be true, agreed Mark a lot. But on the commentary, a servant with too much brains is sure to become independent and high in mighty and feel above her work.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, modest room with a single chair and a desk in the background. A servant sits in the chair, looking confident and slightly above her station. A radio plays softly in the corner, its vintage speakers emitting a mellow blues melody.",
+  "word_count": 43,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

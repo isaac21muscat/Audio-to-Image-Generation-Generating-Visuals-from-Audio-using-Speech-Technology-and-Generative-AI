@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, moonlit garden at night, with a lone figure standing near a partially buried, worn wooden handle, possibly a shovel or axe, with a nearby clearing and a few scattered trees in the background.",
-  "word_count": 36,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The John Mangles inserted the blade of his conured, avoided at night, was not protruded above the soil, but seems the hand that wielded it.",
+    "sound_events": [
+      "Chop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A lone figure, likely a man, stands in a darkened landscape at night, holding a machete with its blade partially inserted into the ground, as a nearby axe chops wood in the distance, with a rock band playing in the background.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

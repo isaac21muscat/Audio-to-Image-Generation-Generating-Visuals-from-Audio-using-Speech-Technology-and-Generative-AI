@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark, eerie landscape unfolds with a lone figure standing amidst twisted, nightmarish trees, their face contorted in a scream, as a faint, distant cityscape looms in the background, with a hint of a city street and a few skyscrapers.",
-  "word_count": 40,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "Then they strove to break the silver cord of life. And thrust my soul into the body of a foul nightmare that their sorcery summoned up from hell. Ah!",
+    "sound_events": [
+      "Yell"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dark, hellish landscape with a twisted, nightmarish figure in the foreground, its body contorted in agony. In the background, a cityscape is ablaze, with flames engulfing skyscrapers. A hip-hop DJ spins a turntable in the distance, surrounded by a haze of smoke.",
+  "word_count": 43,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

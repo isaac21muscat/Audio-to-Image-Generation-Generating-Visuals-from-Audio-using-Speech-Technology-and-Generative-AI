@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with soft, jet black hair and great dark eyes stands in a desolate, war-torn landscape amidst artillery fire and the distant sound of gunfire, with a reggae melody playing softly in the background.",
-  "word_count": 35,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Curiously enough, the blood of Wabi ran almost pure to his Indian forefathers. While Minotaki, as she became older, developed less of the wild beauty of her mother and more of the softer loveliness of the white race. Her wealth of soft, jet black hair and her great dark eyes contrasting with the lighter skin of her father's blood.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Artillery fire",
+      "Fusillade"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A woman with jet black hair and dark eyes stands amidst a battlefield, with artillery fire and fusillade in the background, a man lying wounded nearby, and a distant gunshot echoing through the air, as a reggae melody plays in the distance.",
+  "word_count": 42,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

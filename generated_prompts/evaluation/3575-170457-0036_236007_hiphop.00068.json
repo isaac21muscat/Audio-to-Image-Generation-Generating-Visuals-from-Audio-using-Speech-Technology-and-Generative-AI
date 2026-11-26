@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A melancholic figure sits in a dimly lit room, surrounded by old books and papers, with a faint hint of a cityscape outside the window, as a faint silhouette of a person in the distance walks by.",
-  "word_count": 37,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "My eyes feel at tears when I contrast the bliss of such a state, brightened by hopes of the future, with the melancholy state I now live in, uncertain that I ever felt true contrition. Wondering, in thought, and deed, longing for holiness which I shall never, never obtain, smitten at times to the heart, with the conviction that ghastly, Calvinistic doctrines are true, darkened in short by the very shadows of spiritual death.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, melancholic room with a lone figure sitting on a worn couch, surrounded by shadows, with a faint, hopeful glow emanating from a nearby window, and a faint, pulsing beat emanating from a nearby speaker playing a hip-hop melody.",
+  "word_count": 41,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

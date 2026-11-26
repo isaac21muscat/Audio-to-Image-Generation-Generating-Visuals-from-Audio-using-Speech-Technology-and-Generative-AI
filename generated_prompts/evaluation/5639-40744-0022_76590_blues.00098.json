@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, moonlit scene unfolds on a tranquil beach, with a mother cat cradling her kittens in the foreground, amidst a backdrop of gentle waves and a distant, uncertain reggae melody.",
-  "word_count": 31,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Time rolled on. The hour of her delivery arrived. It took place in the Atmos Sea for some. Her mother taken up on her the office of Midwine, as she gave birth to a son. What are the most beautiful ever seen?",
+    "sound_events": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene beach scene unfolds at the Atmos Sea, with a mother cat giving birth to a kitten. In the distance, a cat meows softly, while nearby domestic animals, including a cat, laze in the sun. A lively melody plays in the background.",
+  "word_count": 43,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

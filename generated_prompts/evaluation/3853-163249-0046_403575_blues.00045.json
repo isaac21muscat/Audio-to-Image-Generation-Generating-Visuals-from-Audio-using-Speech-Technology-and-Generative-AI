@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by the faint glow of a bedside alarm clock, with a telephone nearby, its bell ringing softly in the background.",
-  "word_count": 28,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "Surely I shall if I give you and myself to the cause and I do it gladly Though I know that my heart has got to ache as it never has ached yet when my courage fails as it will buy and buy And my selfish soul counts the cost of my offering after the excitement is over",
+    "sound_events": [
+      "Alarm clock",
+      "Alarm",
+      "Telephone bell ringing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A person stands in a dimly lit room, surrounded by the soft glow of a bedside lamp, with a clock radio on a nearby nightstand, its alarm blaring loudly. A telephone sits on a nearby table, its bell ringing persistently. In the background, a blues musician plays a melancholic tune on a guitar.",
+  "word_count": 53,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

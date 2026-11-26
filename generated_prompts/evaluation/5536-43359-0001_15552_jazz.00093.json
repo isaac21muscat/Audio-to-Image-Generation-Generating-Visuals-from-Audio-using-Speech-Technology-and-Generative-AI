@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene woman sits in a peaceful, natural setting, surrounded by lush greenery, with a gentle, blues-inspired melody playing softly in the background, evoking a sense of calm and brotherhood with nature.",
-  "word_count": 32,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Her attitude and secret meditations must be such as to instill into the receptive soul of the unborn child, the love of the great mystery, and the sense of brotherhood with all creation.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene woman sits in a peaceful outdoor setting, surrounded by lush greenery and vibrant flowers, with a gentle breeze rustling her hair. In the background, a musician plays a soulful blues melody on a guitar.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

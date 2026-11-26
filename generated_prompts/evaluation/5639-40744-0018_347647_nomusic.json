@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, smoke-filled room with a father and child seated on a worn couch, amidst a backdrop of a war-torn cityscape, with a distant artillery fire and a faint sound of a gunshot echoing in the air, a machine gun lying on the floor nearby.",
-  "word_count": 46,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "That would be very well, my child, replied a father. If your plan were not liable to be frustrated by ordinary cunning, but no doubt this image had been already missed by its owner, and he will have set it down for certain that it was taken out of the room by the person he locked up there.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Artillery fire",
+      "Machine gun"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A father stands in a dimly lit room, looking concerned, with a child beside him. In the background, a cityscape is ravaged by war, with buildings destroyed and smoke billowing from artillery fire and machine gun fire.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

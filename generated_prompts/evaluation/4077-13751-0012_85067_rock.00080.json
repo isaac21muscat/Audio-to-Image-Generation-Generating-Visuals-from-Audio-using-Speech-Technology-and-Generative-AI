@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 19th-century-style study with a wooden desk and leather armchair, features a stern-looking man, Littleburn W. Boggs, sitting at the desk, surrounded by books and papers, with a faintly visible reggae-inspired music scene in the background.",
-  "word_count": 38,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "The Lieutenant Governor, Littleburn W. Boggs, afterward governor, was a pronounced Mormon hater, and throughout the period of the troubles, he manifests his sympathy with the persecutors.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, ornate 19th-century government chamber with a wooden podium at its center, where a stern-looking man, likely Littleburn W. Boggs, stands addressing a crowd, his hands clasped behind his back.",
+  "word_count": 32,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by a cityscape, with a vehicle driving by outside. In the background, a rock band plays music with a lead singer.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "It is probable that the relation of the ideas to God or of God to the world was different we can see by it at different times of his life.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A person sits in a vehicle, likely a car, on a road, with a cityscape or countryside visible in the background. In the foreground, a person is speaking, with their mouth open, and their hands gesturing. A rock music playlist is playing in the background.",
+  "word_count": 45,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

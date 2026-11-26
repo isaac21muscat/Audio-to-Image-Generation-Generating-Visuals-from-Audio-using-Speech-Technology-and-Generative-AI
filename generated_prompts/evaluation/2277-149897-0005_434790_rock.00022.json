@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a dimly lit room, surrounded by old books and papers, with a letter slowly sealed in an envelope on a nearby desk.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "It was with great opposition after two or three hours of the most urgent mental affirmation in trial. That at last he got a envelope placed in as the recessed amount and slowly sealed it up.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, formal room with a single figure seated at a desk, surrounded by papers and a pen. In the background, a radio or record player softly plays an unknown genre of music.",
+  "word_count": 34,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, antebellum-era Charleston street scene unfolds, with a snake slithering through the shadows, its body sinuous and dark, set against a warm, golden-hued backdrop of old brick buildings and a tranquil, southern sky.",
-  "word_count": 34,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "The south, she had not thought of, seriously, and yet, knowing of its delightful hospitality and mild climate, he was not averse to Charleston or New Orleans.",
+    "sound_events": [
+      "Snake",
+      "Hiss"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, humid swamp scene unfolds, with a snake coiled in the foreground, its forked tongue hissing. In the background, a cityscape of Charleston or New Orleans looms, with a jazz band playing an energetic tune, the musicians' faces obscured by the darkness.",
+  "word_count": 44,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

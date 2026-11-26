@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a state of agitation, surrounded by a zipper sound, in a dimly lit room with a faint, distant sound of a zipper in the background.",
-  "word_count": 29,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "I had always known him to be restless in his manner, but on this particular occasion he was in such a state of uncontrollable agitation that it was clear something very unusual had occurred.",
+    "sound_events": [
+      "Zipper (clothing)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man stands in a state of agitation, his hands clenched and his face tense, with a partially unzipped jacket and a zipper hanging open, as if he has just hastily dressed or undressed.",
+  "word_count": 34,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

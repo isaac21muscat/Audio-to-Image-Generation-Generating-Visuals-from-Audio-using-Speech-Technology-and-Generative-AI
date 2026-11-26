@@ -1,0 +1,20 @@
+{
+  "source_file": "4507-16021-0039_178885_metal.00072.wav",
+  "model": "Whisper base",
+  "transcription": "One perceives without understanding a hideous murmur, sounding almost like human accents, but more nearly resembling a howl in an articulate word.",
+  "combined_file": "4507-16021-0039_178885_metal.00072.wav",
+  "condition": "evaluation",
+  "reference": "ONE PERCEIVES WITHOUT UNDERSTANDING IT A HIDEOUS MURMUR SOUNDING ALMOST LIKE HUMAN ACCENTS BUT MORE NEARLY RESEMBLING A HOWL THAN AN ARTICULATE WORD",
+  "wer": 0.08695652173913043,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 23,
+  "utterance_id": "4507-16021-0039",
+  "speaker_id": "4507",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

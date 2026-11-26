@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned church interior with a single spotlight shining on a podium, where a church leader stands, surrounded by pews and stained glass windows, with a distant vehicle driving by outside.",
-  "word_count": 33,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "They brought before the minds of church men a thousand new questions which must be solved, unless the church was to relinquish forever and claims as the great teacher and that's how this fire would be even so.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A dimly lit, smoke-filled church interior with a grand pipe organ at its center. A lone figure sits at the organ, fingers dancing across the keys, as a sleek, vintage car drives by outside through a stained glass window.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

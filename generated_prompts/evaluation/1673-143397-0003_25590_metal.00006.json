@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient city street scene unfolds, with a lone figure, Carol, standing amidst the ruins, as a distant vehicle rumbles in the background, its engine knocking loudly, while a metal band plays in the distance, their heavy riffs echoing through the desolate landscape.",
-  "word_count": 45,
+  "llm_input": {
+    "speech": "The zeal of Carol exposed him to the penalties of the Julian law. But as in his feeble government and the superstitious age, he was the cure of and even a praise.",
+    "sound_events": [
+      "Vehicle",
+      "Engine knocking"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, ancient city street at dusk, with a lone figure, Carol, standing in the center, surrounded by crumbling architecture. A speeding vehicle rushes by, and a nearby engine sputters with a loud knock. In the background, a metal band plays a loud, energetic concert.",
+  "word_count": 46,
   "clip_tokens": 62,
   "fits_clip_limit": true
 }

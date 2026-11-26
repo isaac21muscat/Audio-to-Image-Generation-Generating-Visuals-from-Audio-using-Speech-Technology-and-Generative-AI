@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A table with a delicate omelet, artichokes, and two small ducklings, set amidst a rustic workshop scene featuring a rubbing block, a piece of wood, a filing cabinet, a sanding block, and a saw.",
-  "word_count": 34,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "There was watercress soup and soul and a delightful omelet stuffed with mushrooms and truffles and two small rare ducklings and artichokes and a dry yellow-roan wine of which partly had always been very fond.",
+    "sound_events": [
+      "Rub",
+      "Wood",
+      "Filing (rasp)",
+      "Sanding",
+      "Sawing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A formal dining room with a long table set for a meal, featuring a steaming bowl of watercress soup, a plate of omelet with mushrooms and truffles, and a pair of small rare ducklings. In the background, a person is working with wood, sanding and sawing, while disco music plays in the distance.",
+  "word_count": 53,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

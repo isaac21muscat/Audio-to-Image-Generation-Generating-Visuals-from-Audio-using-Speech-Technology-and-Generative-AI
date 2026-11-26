@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a large city district, near a sink being filled with water from a nearby water tap, faucet.",
-  "word_count": 21,
-  "clip_tokens": 26,
+  "llm_input": {
+    "speech": "He soon foresaw that still greater economy would be necessary for commercial success, not alone for the larger territory opening, but for the compact district of large cities.",
+    "sound_events": [
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Water"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A large cityscape with a compact district of towering buildings and bustling streets, featuring a water tap or faucet in the foreground, with a sink nearby, and a nearby water source in the background.",
+  "word_count": 34,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

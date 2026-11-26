@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a smoke detector on the wall, an alarm clock on a nearby shelf, and a person, Gringo, standing with their back turned, looking away with a hint of contempt.",
-  "word_count": 35,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Oh, very well, said Gringo, turning away with a shade of contempt. You'll find, if you are going into literature and newspaper work, that you can't afford a conscience like that.",
+    "sound_events": [
+      "Smoke detector, smoke alarm",
+      "Alarm",
+      "Alarm clock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A man, Gringo, stands with his back turned, a look of disdain on his face, in a dimly lit room with a smoke detector in the corner, an alarm clock on a nearby table, and a newspaper or book nearby.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

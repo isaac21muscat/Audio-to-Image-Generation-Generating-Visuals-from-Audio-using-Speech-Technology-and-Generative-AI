@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A monk sits in a dimly lit, ancient library, surrounded by dusty tomes and flickering candles, as a faint sizzle crackles in the background amidst a soft hum of pink noise.",
-  "word_count": 31,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The vanity of Palestine was flattered by the appeal, and the partial version of a monk decided the faith of the Pope, who with his Latin clergy was ignorant of the language, the arts, and the theology of the Greeks.",
+    "sound_events": [
+      "Sizzle"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, medieval-style monastery with a faint sizzle emanating from a bubbling cauldron over an open flame in the center of the room, surrounded by rows of ancient, leather-bound tomes and a few hooded monks seated at wooden desks.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

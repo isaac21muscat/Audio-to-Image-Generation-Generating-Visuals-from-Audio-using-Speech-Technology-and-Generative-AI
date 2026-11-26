@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval town square scene unfolds, with a group of sentinels standing watch on the roads, a horse-drawn vehicle in the distance, and a nearby alarm blaring from a car. In the background, a lively hiphop music performance takes place, with a crowd of people dancing and cheering.",
-  "word_count": 48,
-  "clip_tokens": 62,
+  "llm_input": {
+    "speech": "At this instant, one or two of those fires who were posted and sentiners on the roads to watch who came along then and report what passed to their truth came up and said, Signora, there is a great throughput people not far coming along the road to Barcelona.",
+    "sound_events": [
+      "Alarm",
+      "Car alarm",
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A city street scene at dusk, with a group of sentinels standing guard on the road, watching a crowd of people approaching from the distance, a car alarm blaring in the background, and a hip-hop music playlist playing in the vicinity.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

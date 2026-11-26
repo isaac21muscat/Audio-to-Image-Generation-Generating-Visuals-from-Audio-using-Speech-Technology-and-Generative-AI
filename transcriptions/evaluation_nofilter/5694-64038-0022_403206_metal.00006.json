@@ -1,0 +1,20 @@
+{
+  "source_file": "5694-64038-0022_403206_metal.00006.wav",
+  "model": "Whisper base",
+  "transcription": "Those old soldiers had long, long as well forgotten about that old wall of the longed-on past. But Jim had tried to evade up in his memory, blow these many years, and he thought it would serve him now as it had no doubt frequently done in the past.",
+  "combined_file": "5694-64038-0022_403206_metal.00006.wav",
+  "condition": "evaluation",
+  "reference": "THOSE OLD SOLDIERS HAD LONG LONG AGO FORGOTTEN ABOUT THAT OLD LAW OF THE LONG GONE PAST BUT JIM HAD TREASURED IT UP IN HIS MEMORY LO THESE MANY YEARS AND HE THOUGHT IT WOULD SERVE HIM NOW AS IT HAD NO DOUBT FREQUENTLY DONE IN THE PAST",
+  "wer": 0.1875,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 2,
+  "hits": 41,
+  "reference_words": 48,
+  "utterance_id": "5694-64038-0022",
+  "speaker_id": "5694",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -1,0 +1,20 @@
+{
+  "source_file": "3729-6852-0003_97669_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Madame corrected me with a patronizing air for my pronunciation of the word «Squevra», which means divided, saying that it ought to be pronounced «Squeurra», and she added that I ought to be very glad to have learned so much on the first day of my arrival in Paris telling me that it would be an important day in my life.",
+  "combined_file": "3729-6852-0003_97669_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "MADAM CORRECTED ME WITH A PATRONIZING AIR FOR MY PRONUNCIATION OF THE WORD SCEVRA WHICH MEANS DIVIDED SAYING THAT IT OUGHT TO BE PRONOUNCED SCEURA AND SHE ADDED THAT I OUGHT TO BE VERY GLAD TO HAVE LEARNED SO MUCH ON THE FIRST DAY OF MY ARRIVAL IN PARIS TELLING ME THAT IT WOULD BE AN IMPORTANT DAY IN MY LIFE",
+  "wer": 0.04918032786885246,
+  "substitutions": 3,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 58,
+  "reference_words": 61,
+  "utterance_id": "3729-6852-0003",
+  "speaker_id": "3729",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

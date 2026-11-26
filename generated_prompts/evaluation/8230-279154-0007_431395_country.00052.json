@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands near a stream, pouring water, with a frying pan nearby, amidst a metal music scene with a dark, industrial landscape in the background.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "Habit is a concept involving the occurrence of similar events at different times. If the behavior is still confident that there is such a phenomenon as habit, that can only be because he trusts his members when it assures him that there have been other times.",
+    "sound_events": [
+      "Pour",
+      "Water",
+      "Frying (food)",
+      "Stream",
+      "Rain on surface"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A person stands in a kitchen, pouring water from a pot, with a frying pan on the stovetop, as rain falls outside, with a faint metal melody playing in the background.",
+  "word_count": 31,
+  "clip_tokens": 40,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A desolate, war-torn landscape with a lone horseman riding in the distance, set against a backdrop of a vast, open plain with a few scattered trees.",
-  "word_count": 26,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "A week after the battle, my brother rode by there on a cavalry expedition and made the horrible discovery that Homs were eating up the bodies of our dead heroes. That too was war.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A desolate, war-torn landscape with a lone horseman riding in the distance, a brother, amidst a ravaged battlefield where skeletal remains of soldiers are being consumed by vultures, Homs, in the foreground.",
+  "word_count": 32,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

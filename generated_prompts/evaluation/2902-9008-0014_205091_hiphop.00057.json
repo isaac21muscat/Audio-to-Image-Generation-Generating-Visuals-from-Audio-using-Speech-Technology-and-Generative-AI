@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a park, surrounded by a skateboarder and a basketball player, on a cloudy day with a distant cityscape.",
-  "word_count": 22,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "And her voice took a tone which made it somewhat uncertain weather, in spite of all the lofty impassability which she felt bound to possess, she did not hate Pelagia with the most human and Monday hatred.",
+    "sound_events": [
+      "Skateboard",
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A skateboarder glides on a concrete court, surrounded by a basketball hoop and a basketball bouncing on the ground, with a lively atmosphere and a person in the background, likely Pelagia, with a complex expression.",
+  "word_count": 35,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient library with worn stone walls and dusty tomes, a lone figure sits at a wooden desk, surrounded by scrolls and quills, as a reggae band plays in the background, with a drummer tapping on a drum set, a guitarist thunking on a guitar, and a bassist in the distance, amidst a faint haze of smoke.",
-  "word_count": 59,
-  "clip_tokens": 74,
+  "llm_input": {
+    "speech": "Nor could it seem strange or incredible that the first of these eons, the logos, more word of thought, of the same substance that the father should descend upon earth to deliver the human race from vice and error, and to conduct them in the paths of life and immortality.",
+    "sound_events": [
+      "Tap",
+      "Thunk",
+      "Machine gun",
+      "Gunshot, gunfire"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene landscape with a lone figure standing in the distance, surrounded by a tranquil lake and lush greenery. In the foreground, a dog stands near a tranquil lake's edge, while a distant cityscape is shrouded in a haze of smoke, with a reggae music festival unfolding in the background.",
+  "word_count": 50,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

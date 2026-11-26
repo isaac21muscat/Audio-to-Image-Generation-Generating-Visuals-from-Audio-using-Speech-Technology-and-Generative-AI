@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young girl sits in a small room, looking down without lifting her face, surrounded by a garden with fresh flowers and tied-up plants, with a faint sound of a door creaking in the background.",
-  "word_count": 35,
+  "llm_input": {
+    "speech": "I'm not thinking about the garden, Mama. Reply the young girl without lifting up her face. We can plant new flowers and tie up even some of these afresh.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A young girl sits with her face lowered, surrounded by a garden with overgrown flowers, a few of which are tied up with twine. In the background, a record player plays music with a steady beat.",
+  "word_count": 36,
   "clip_tokens": 44,
   "fits_clip_limit": true
 }

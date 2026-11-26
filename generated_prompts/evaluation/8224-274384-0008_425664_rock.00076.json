@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A king stands on a stage, with a grand audience in attendance, in a grand hall with a high ceiling, surrounded by ornate decorations, and a large, ornate throne at the king's side.",
-  "word_count": 33,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "The good-natured audience in pity to fallen majesty show for once greater difference to the king than to the minister and sound the sound which the former had called for.",
+    "sound_events": [
+      "Pant",
+      "Toothbrush"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A regal figure sits on a throne, surrounded by a crowd of people in a grand hall, with a toothbrush lying on the floor nearby. In the background, a hip-hop DJ spins records, with a turntable and speakers set up.",
+  "word_count": 40,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a lone figure standing amidst a gentle rain, with raindrops falling from the sky, surrounded by lush greenery, under a grey and cloudy sky.",
-  "word_count": 28,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "We should like above all things, said Eucanian. To see this land full of people once more, for without neighbors and friends, the world is a very lonely place indeed.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A lone figure stands amidst a rain-soaked landscape, surrounded by empty streets and buildings. Raindrops fall from the sky, pattering against the ground. In the distance, a rock band performs on a deserted stage, their instruments and equipment scattered about.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

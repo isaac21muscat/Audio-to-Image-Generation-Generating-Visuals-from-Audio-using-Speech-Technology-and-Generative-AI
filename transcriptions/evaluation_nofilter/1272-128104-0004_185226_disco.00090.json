@@ -1,0 +1,20 @@
+{
+  "source_file": "1272-128104-0004_185226_disco.00090.wav",
+  "model": "Whisper base",
+  "transcription": "Lynille's pictures are a sort of up guards and atom paintings and Mason's exquisite ittles are as national as a jingo poem. Mr. Burke Foster's landscapes smile at one much in the same way that Mr. Carker used to flash his teeth and Mr. John Collier gives his sitter a cheerful slap from the back before he says like a shan, who were in a Turkish bath. Next man!",
+  "combined_file": "1272-128104-0004_185226_disco.00090.wav",
+  "condition": "evaluation",
+  "reference": "LINNELL'S PICTURES ARE A SORT OF UP GUARDS AND AT EM PAINTINGS AND MASON'S EXQUISITE IDYLLS ARE AS NATIONAL AS A JINGO POEM MISTER BIRKET FOSTER'S LANDSCAPES SMILE AT ONE MUCH IN THE SAME WAY THAT MISTER CARKER USED TO FLASH HIS TEETH AND MISTER JOHN COLLIER GIVES HIS SITTER A CHEERFUL SLAP ON THE BACK BEFORE HE SAYS LIKE A SHAMPOOER IN A TURKISH BATH NEXT MAN",
+  "wer": 0.1267605633802817,
+  "substitutions": 6,
+  "deletions": 1,
+  "insertions": 2,
+  "hits": 64,
+  "reference_words": 71,
+  "utterance_id": "1272-128104-0004",
+  "speaker_id": "1272",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

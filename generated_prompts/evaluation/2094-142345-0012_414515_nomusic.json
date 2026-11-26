@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit study with a woman sitting at a desk, surrounded by books and papers, amidst a faintly lit cityscape at dusk, with a distant explosion or fireworks display in the background.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The family likeness between her and her niece, Dynamores, with a contrast between her keenness and Dynus' Seraphic gentleness of expression, might have served a painter as an excellent suggestion for Amartha and Mary.",
+    "sound_events": [
+      "Explosion",
+      "Fireworks",
+      "Firecracker",
+      "Burst, pop",
+      "Artillery fire"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, tranquil landscape with a distant, serene lake in the background, a gentle, serene woman and her serene, gentle niece walking side by side, amidst a serene, peaceful explosion of colorful fireworks and firecrackers bursting in the sky.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

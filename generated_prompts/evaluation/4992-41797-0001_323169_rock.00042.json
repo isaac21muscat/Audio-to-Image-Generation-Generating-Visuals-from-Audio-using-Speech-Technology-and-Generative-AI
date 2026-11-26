@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a dimly lit room, surrounded by worn furniture, with a faint image of a cityscape visible through a grimy window. A single, worn table holds a cup and a newspaper, with a faint sound of a tap echoing in the background.",
-  "word_count": 45,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "Well, as I say, it's an awful queer world. They clap all the burglars in jail and the murderers and the white feeders. I always thought a gentleman's truth would be enough punishment for the white feeders, because he probably has a lot of provocation that nobody knows. And the firebugs can't think of the right name, something like Cindy Eri. And the breakers of the peace and whatnot, and yet the law has nothing to say to a man I can't lord.",
+    "sound_events": [
+      "Tap"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A man stands in a dimly lit alleyway, surrounded by crumbling brick walls, with a faintly lit streetlamp casting long shadows. In the distance, a lone figure plays a melancholic tune on a worn, acoustic guitar. Nearby, a person taps their foot impatiently.",
+  "word_count": 43,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

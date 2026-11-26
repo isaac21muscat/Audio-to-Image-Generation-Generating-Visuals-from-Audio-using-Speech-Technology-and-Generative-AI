@@ -1,0 +1,20 @@
+{
+  "source_file": "2094-142345-0038_51058_rock.00093.wav",
+  "model": "Whisper base",
+  "transcription": "I can no more help spending my life in trying to do what I can for the souls of others. Then you could help running if you heard little toddy crying at the other end of the house. The voice would go to your heart. You would think the dear child was in trouble or in danger. And you couldn't rest without running to help her and comfort her.",
+  "combined_file": "2094-142345-0038_51058_rock.00093.wav",
+  "condition": "evaluation",
+  "reference": "I CAN NO MORE HELP SPENDING MY LIFE IN TRYING TO DO WHAT I CAN FOR THE SOULS OF OTHERS THAN YOU COULD HELP RUNNING IF YOU HEARD LITTLE TOTTY CRYING AT THE OTHER END OF THE HOUSE THE VOICE WOULD GO TO YOUR HEART YOU WOULD THINK THE DEAR CHILD WAS IN TROUBLE OR IN DANGER AND YOU COULDN'T REST WITHOUT RUNNING TO HELP HER AND COMFORT HER",
+  "wer": 0.02857142857142857,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 68,
+  "reference_words": 70,
+  "utterance_id": "2094-142345-0038",
+  "speaker_id": "2094",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

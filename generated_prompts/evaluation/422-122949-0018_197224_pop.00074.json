@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate door with a doorbell, set against a backdrop of a grand, old-fashioned hallway with a hint of a room beyond, where a figure sits amidst a cluttered, antique study with books and papers scattered about.",
-  "word_count": 39,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "In our very democratic or rather very plebeian age, education and culture must be essentially the art of deceiving, deceiving with regard to origin, with regard to the inherited plebeianism and body and soul.",
+    "sound_events": [
+      "Ding-dong",
+      "Jingle, tinkle",
+      "Doorbell"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, ornate door with a brass door knocker, set against a backdrop of a grand, old-world mansion. A dog stands by the door, looking up at it. A butler in a tailcoat stands to the side, holding a small, ornate box.",
+  "word_count": 43,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

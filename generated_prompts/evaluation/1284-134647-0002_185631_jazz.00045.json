@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by the faint glow of a telephone, its bell ringing softly in the background, as they speak in a hushed tone, a blues melody playing in the distance.",
-  "word_count": 36,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "But this inestimable privilege was soon violated with a knowledge of truth, the emperor imbibed the maxims of persecution, and the sects which dissented from the Catholic Church were afflicted and oppressed by the triumph of Christianity.",
+    "sound_events": [
+      "Telephone bell ringing",
+      "Telephone",
+      "Ringtone"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, ornate study with a grand, wooden desk at its center, upon which a single, flickering candle casts a warm glow. A stately, middle-aged man sits, surrounded by dusty tomes and papers, a telephone on a nearby side table, its receiver lifted in mid-ring.",
+  "word_count": 46,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, ancient Greek landscape unfolds, with a lone philosopher strolling through a lush, vibrant garden, surrounded by towering trees and a distant, majestic mountain range, under a clear blue sky.",
+  "llm_input": {
+    "speech": "The place seemed fragrant with all the riches of Greek thought and song since the days when Tolemieta La Delphis walked there with Euclid and The Aquinas, Kalamakis and Lycafron.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "In a grand, ancient Greek amphitheater, a lone musician plays a metal instrument, surrounded by intricately carved marble statues of philosophers Euclid and The Aquinas, with a distant, serene cityscape beyond.",
   "word_count": 31,
-  "clip_tokens": 41,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

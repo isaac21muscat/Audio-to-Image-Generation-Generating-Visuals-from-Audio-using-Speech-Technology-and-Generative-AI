@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, rocky landscape with a distant vehicle on a winding road, set against a backdrop of a hazy, sun-scorched sky. In the foreground, a strong, ascended figure stands, arms raised in triumph, amidst a desolate, barren terrain.",
-  "word_count": 38,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "delivered in a strong tone of ascent. Announced the gratification, the savage would receive and witnessing such an exhibition of weakness in an enemy so long hated and so much feared.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rugged, rocky landscape with a distant savannah in the background, a triumphant figure standing at the forefront, a vehicle driving off into the distance, and a faint cityscape visible on the horizon, with a DJ booth in the foreground, surrounded by turntables and a hip-hop inspired graffiti mural.",
+  "word_count": 49,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

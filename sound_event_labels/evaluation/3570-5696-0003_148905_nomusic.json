@@ -29,10 +29,6 @@
       "score": 0.2147
     },
     {
-      "label": "Inside, small room",
-      "score": 0.2111
-    },
-    {
       "label": "Domestic animals, pets",
       "score": 0.1611
     }
@@ -44,7 +40,6 @@
     "Meow",
     "Animal",
     "Sliding door",
-    "Inside, small room",
     "Domestic animals, pets"
   ],
   "reference": [

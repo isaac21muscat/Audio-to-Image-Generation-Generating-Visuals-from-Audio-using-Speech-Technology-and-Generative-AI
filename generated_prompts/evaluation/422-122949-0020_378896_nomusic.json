@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, surrounded by a cluttered room, with a typewriter on a nearby table, its keys worn from use, and a piece of paper crumpled in their hand, as they ponder a passage about the nature of nations.",
-  "word_count": 42,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "On this account, the people of one nation understand one another better than those belonging to different nations, even when they use the same language. Or, rather, when people have lived long together under similar conditions, of climate, soil, danger, requirement, toil, their originates, they're from an entity that understands itself, namely a nation.",
+    "sound_events": [
+      "Typewriter",
+      "Crumpling, crinkling"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits at a desk, typing on a typewriter, surrounded by papers with scribbled notes. Nearby, a hand crumples and crinkles a sheet of paper. A quiet, empty room with a desk and chair fills the background.",
+  "word_count": 38,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

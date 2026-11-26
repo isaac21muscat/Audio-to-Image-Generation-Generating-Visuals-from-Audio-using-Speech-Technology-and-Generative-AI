@@ -12,6 +12,22 @@ audio ─┬─ ASR (Whisper base) ───────────────
                                                     Llama 3.1 8B-Instruct → prompt → SDXL → image
 ```
 
+## Main results
+
+On 1,000 synthetic 30-second clips that mix LibriSpeech speech, FSD50K sound events and held-out GTZAN music (Chapter 5 of the dissertation):
+
+| Component | Metric | Unmixed source | Mixed clips |
+|---|---|---|---|
+| Speech (Whisper base, silence filter) | Corpus WER | 4.69% | 9.25% |
+| Sound events (CNN14) | Micro F1 | 0.416 | 0.292 |
+| Music gate (AST, threshold 0.144) | F1 / ROC-AUC | – | 0.994 / 0.993 |
+| Genre (DistilHuBERT, used by the pipeline) | Top-1 accuracy, before reject option | 0.830 | 0.311 |
+| Genre (AST, comparison only) | Top-1 accuracy, before reject option | 0.720 | 0.560 |
+| Prompts (Llama 3.1 8B) | Within SDXL's 77-token limit | – | 99.0% |
+| Images (SDXL) | Mean CLIPScore (image vs. its prompt) | – | 0.858 |
+
+CLIPScore did not register the errors made before image generation, and genre accuracy varied strongly between genres. Full results, the bias analysis and the human evaluation are reported in the dissertation.
+
 ## Pipeline stages
 
 | Stage | Module | Model | Output folder |
@@ -20,14 +36,14 @@ audio ─┬─ ASR (Whisper base) ───────────────
 | 2. Sound event detection | `audio_classification_module.py` | PANNs CNN14 (AudioSet). Threshold 0.10, top 10; speech, music and environment classes removed | `sound_event_labels/` |
 | 3. Music analysis | `genre_classification_module.py` | AST music gate (threshold 0.144), then DistilHuBERT fine-tuned on GTZAN, with a reject option (confidence ≥ 0.4, entropy ≤ 2.5 bits) | `genre_labels/` |
 | 4. Fusion | `fusion_module.py` | None: allow-list merge of the branch outputs; evaluation-only fields are removed | `fused_outputs/` |
-| 5. Prompt generation | `prompt_generation_module.py` | Llama 3.1 8B-Instruct, 4-bit NF4, greedy decoding, 50-word limit | `generated_prompts/` |
+| 5. Prompt generation | `prompt_generation_module.py` | Llama 3.1 8B-Instruct, 4-bit NF4, greedy decoding, 50-word limit. It sees only a reduced view of the fused record (transcript, sound event labels, music `none`/`unknown`/genre) | `generated_prompts/` |
 | 6. Image generation | `image_generation_module.py` | Stable Diffusion XL base 1.0: 1024×1024, 30 steps, CFG 7.0, seed 42 | `generated_images/` |
 
 Every stage names its output after the input audio file (`clip.wav` → `clip.json` / `clip.png`), so any image can be traced back through every stage. In evaluation mode, each stage writes to an `evaluation/` subfolder of its output folder instead.
 
 ## Installation
 
-Requires Python 3.10 or later and an NVIDIA GPU. Everything was run on an 8 GB GPU: Llama is loaded in 4-bit and SDXL uses CPU offloading. [FFmpeg](https://ffmpeg.org/) must be on your `PATH` for Whisper.
+Requires Python 3.10 or later and an NVIDIA GPU. The results were produced with Python 3.14 and PyTorch 2.13 (CUDA 13.2) on an 8 GB laptop GPU: Llama is loaded in 4-bit and SDXL uses CPU offloading. [FFmpeg](https://ffmpeg.org/) must be on your `PATH` for Whisper.
 
 ```bash
 git clone https://github.com/isaac21muscat/Audio-to-Image-Generation-Generating-Visuals-from-Audio-using-Speech-Technology-and-Generative-AI.git
@@ -37,7 +53,7 @@ venv\Scripts\activate          # Windows  (Linux/macOS: source venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Install the PyTorch build that matches your CUDA version from [pytorch.org](https://pytorch.org/get-started/locally/) if `requirements.txt` gives you a CPU-only build.
+`requirements.txt` pins the exact environment, including the CUDA 13.2 builds of PyTorch from the PyTorch package index. For another CUDA version, install PyTorch first from [pytorch.org](https://pytorch.org/get-started/locally/) and remove the `torch` and `torchvision` lines.
 
 **Llama 3.1 is a gated model.** Accept the licence on its [Hugging Face page](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct), then log in once:
 
@@ -95,11 +111,14 @@ python tune_gate_threshold.py      # writes threshold_tuning/
 
 ```bash
 python main.py --mode evaluation
-python asr_module.py --mode clean  # Whisper on the unmixed speech, for the clean/mixed comparison
-python asr_module.py --mode evaluation --no-silence-filter --tag nofilter   # silence filter ablation
+
+# Comparison runs (Sections 5.2.4 and 5.5.4); they write to separate folders
+python asr_module.py --mode clean                                           # Whisper on the unmixed speech
+python asr_module.py --mode evaluation --no-silence-filter --tag nofilter   # → transcriptions/evaluation_nofilter/
+python genre_classification_module.py --mode evaluation --genre-backend ast --tag ast   # → genre_labels/evaluation_ast/
 ```
 
-Each branch scores itself against the ground truth in the dataset metadata. The ASR branch reports WER, the sound event branch precision, recall and F1, and the music branch the gate's F1 and genre accuracy with coverage.
+Each branch scores itself against the ground truth in the dataset metadata. The ASR branch reports WER, the sound event branch precision, recall and F1, and the music branch the gate's F1 and genre accuracy with coverage. The prompt stage saves the exact reduced view it gave the LLM with each prompt (`llm_input`).
 
 ### 5. Collect metrics and figures
 
@@ -114,7 +133,7 @@ Figures are saved as both `.png` and `.pdf`.
 
 | Experiment | Scripts |
 |---|---|
-| 1. Speech recognition | `e1_summary.py`, `thesis_stats.py` |
+| 1. Speech recognition | `thesis_stats.py` |
 | 2. Sound event detection | `e2_summary.py`, `e2_split.py` |
 | 3–4. Music gate and genre classification | `e34_summary.py`, `check_gtzan_split.py` |
 | 5. Prompt generation | `e5_summary.py` |
@@ -122,7 +141,7 @@ Figures are saved as both `.png` and `.pdf`.
 | 7. Bias | `gender_terms_check.py`, `select_for_inspection.py` (writes `inspection/` with a checklist for manual coding) |
 | 8. Human evaluation | `select_for_survey.py` |
 
-These scripts only read saved results, and each prints the figures reported in the dissertation.
+These scripts only read saved results, and each prints the figures reported in the dissertation. Their outputs are included (`thesis_stats.json`, `e2_summary.json`, `e34_summary.json`, `e5_summary.json`, `e6_summary.json`). The comparisons with the first evaluation run (before the silence filter, the removal of acoustic-environment classes and the reduced LLM input) read a local `archive_v1/` folder that is not included, and are skipped when it is missing.
 
 ## Repository layout
 
@@ -144,11 +163,14 @@ input_audio_files/      test clips for main.py
 evaluation_dataset/     metadata of the 1,000 evaluation clips (audio not included)
 tuning_dataset/         metadata of the 200 tuning clips (audio not included)
 transcriptions/  sound_event_labels/  genre_labels/  fused_outputs/  generated_prompts/
-                        saved outputs of every stage (evaluation runs in evaluation/ subfolders)
+                        saved outputs of every stage (evaluation runs in evaluation/ subfolders;
+                        clean_reference/, evaluation_nofilter/ and evaluation_ast/ hold the
+                        comparison runs)
 evaluation/             metrics, tables and figures
 threshold_tuning/       gate threshold tuning results
 metadata/               cached AudioSet class list and ontology
-Survey/  Survey Images/ human evaluation materials
+Survey/Images/          the 24 images used in the human evaluation (audio not included)
+Survey/Forms/           information letter, consent form, survey and data management plan
 ```
 
 ## Generated images

@@ -1,0 +1,20 @@
+{
+  "source_file": "6319-275224-0006_426333_hiphop.00057.wav",
+  "model": "Whisper base",
+  "transcription": "Then the wind took another frolic round the garden and made up to the large white lily. And to whose refined ear he whispered a doubt as to the necessity or advantage of her thick, powerful stem being propped up against a stupid ugly stick.",
+  "combined_file": "6319-275224-0006_426333_hiphop.00057.wav",
+  "condition": "evaluation",
+  "reference": "THEN THE WIND TOOK ANOTHER FROLIC ROUND THE GARDEN AND MADE UP TO THE LARGE WHITE LILY INTO WHOSE REFINED EAR HE WHISPERED A DOUBT AS TO THE NECESSITY OR ADVANTAGE OF HER THICK POWERFUL STEM BEING PROPPED UP AGAINST A STUPID UGLY STICK",
+  "wer": 0.045454545454545456,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 43,
+  "reference_words": 44,
+  "utterance_id": "6319-275224-0006",
+  "speaker_id": "6319",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

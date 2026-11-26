@@ -15,17 +15,12 @@
     {
       "label": "Sliding door",
       "score": 0.1982
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1289
     }
   ],
   "keywords": [
     "Door",
     "Thunk",
-    "Sliding door",
-    "Inside, small room"
+    "Sliding door"
   ],
   "reference": [
     "Door",

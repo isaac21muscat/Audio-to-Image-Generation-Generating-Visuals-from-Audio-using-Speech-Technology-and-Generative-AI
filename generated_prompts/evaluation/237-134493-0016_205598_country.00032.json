@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside scene unfolds, with Osage orange hedges standing tall along a winding road, their glossy greens contrasting with the vibrant yellow fields. In the distance, a domestic animal grazes peacefully.",
-  "word_count": 32,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "On either side of the road, for a mile before you reach the foot of the hill, stood tall, Osage, orange hedges, their glossy greens marking off the yellow fields.",
+    "sound_events": [
+      "Animal",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene countryside scene: a winding road lined with tall Osage orange hedges, their glossy greens contrasting with the adjacent yellow fields. In the distance, a domesticated animal, such as a dog, plays in the yard, while a lively country tune plays in the background.",
+  "word_count": 45,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

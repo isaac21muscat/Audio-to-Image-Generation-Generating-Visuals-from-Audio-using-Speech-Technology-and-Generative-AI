@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a dimly lit room, surrounded by old books and papers, with a faint image of a rural landscape visible in the background, as a faint outline of a guitar and a pair of cowboy boots are subtly suggested.",
-  "word_count": 42,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "The greater the danger, the greater is the need of agreeing quickly and readily about what is necessary. Not to misunderstand one another in danger. That is what cannot at all be dispensed within intercourse.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, rustic room with a lone figure sitting on a worn couch, surrounded by old wooden furniture. A faintly lit fireplace crackles in the background, casting warm shadows. A guitar lies on the figure's lap, strings vibrating softly.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

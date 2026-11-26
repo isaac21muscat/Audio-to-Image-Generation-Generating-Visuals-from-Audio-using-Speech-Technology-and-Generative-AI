@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A squire stands in a rural landscape with a drill and camera equipment nearby, a single-lens reflex camera and power tools scattered about.",
-  "word_count": 23,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "One of the squires observed in his mixture of gaspone and cattle. This captain of ours would make a better fryer than highwayman. If he wants to be so generous another time, let it be with his own property in not hours.",
+    "sound_events": [
+      "Drill",
+      "Camera",
+      "Single-lens reflex camera",
+      "Power tool",
+      "Tools"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A squire stands amidst a mixture of gaspones and cattle, with a nearby drill and power tools scattered about. In the distance, a single-lens reflex camera lies on the ground, and a camera is visible in the background. A disco dance party is underway, with a DJ spinning tracks.",
+  "word_count": 49,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

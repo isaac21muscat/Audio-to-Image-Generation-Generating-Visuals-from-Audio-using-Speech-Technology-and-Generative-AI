@@ -1,0 +1,20 @@
+{
+  "source_file": "908-31957-0021_408209_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "Oh, to shoot my soul's full meaning into future years, that they should lend it utterance, and salute, love that endures, from life that disappears.",
+  "combined_file": "908-31957-0021_408209_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "OH TO SHOOT MY SOUL'S FULL MEANING INTO FUTURE YEARS THAT THEY SHOULD LEND IT UTTERANCE AND SALUTE LOVE THAT ENDURES FROM LIFE THAT DISAPPEARS",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 26,
+  "reference_words": 26,
+  "utterance_id": "908-31957-0021",
+  "speaker_id": "908",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

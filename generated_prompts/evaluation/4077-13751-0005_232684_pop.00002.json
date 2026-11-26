@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A tree with branches, a camera, and a single-lens reflex camera sit in a serene landscape.",
-  "word_count": 16,
-  "clip_tokens": 23,
+  "llm_input": {
+    "speech": "Nevertheless, the mustard seed, among the smallest of all seeds, has attained the proportions of a tree, and the birds of the air are nesting in its branches. The acorn is now in poker, offering protection and the suites of satisfaction to every earnest This pilgrim journey its way for truth.",
+    "sound_events": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A tree with a trunk as thick as a house, its branches a haven for birds, stands amidst a poker game with an acorn as the centerpiece, where a pilgrim sits, surrounded by a single-lens reflex camera and a camera, with a hip-hop beat playing in the background.",
+  "word_count": 48,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

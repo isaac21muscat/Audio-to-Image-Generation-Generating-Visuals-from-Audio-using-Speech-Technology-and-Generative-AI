@@ -2,6 +2,7 @@
   "source_file": "5683-32866-0010_399272_hiphop.00026.wav",
   "music_model": "MIT/ast-finetuned-audioset-10-10-0.4593",
   "genre_model": "sanchit-gandhi/distilhubert-finetuned-gtzan",
+  "genre_backend": "distilhubert",
   "thresholds": {
     "music_presence": 0.144,
     "min_confidence": 0.4,

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands near a sink, with a water tap in the background, amidst a dimly lit, possibly industrial or modern kitchen setting, with a faint, old-fashioned, possibly literary atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Assuratively, if the tongue which a nation or a province has spoken is worthy of interest, the language which has been spoken by a misery is still more worthy of attention than study.",
+    "sound_events": [
+      "Water",
+      "Sink (filling or washing)",
+      "Water tap, faucet"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a kitchen, near a sink and water tap, with a water-filled basin in the background.",
+  "word_count": 19,
+  "clip_tokens": 26,
   "fits_clip_limit": true
 }

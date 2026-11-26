@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A family stands in a rain-soaked landscape, with a thunderstorm brewing in the background, amidst a reggae soundtrack.",
-  "word_count": 18,
-  "clip_tokens": 25,
+  "llm_input": {
+    "speech": "They began with the one in the family sitting. Colonel Wheeler, Ralph Thurston, Mr. and Mrs. Bill Harmon with Natty and Ruffus. Mr. and Mrs. Popham with Dick B and Lally Joy, all standing in admiring groups and thrilling with delight at the order of events.",
+    "sound_events": [
+      "Thunder",
+      "Thunderstorm",
+      "Gunshot, gunfire",
+      "Rain"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A group of people, including Colonel Wheeler, Ralph Thurston, Mr. and Mrs. Bill Harmon, Natty, Ruffus, Mr. and Mrs. Popham, Dick B, and Lally Joy, stand in admiring groups amidst a stormy sky with dark clouds, a distant thunderstorm, and rain, with a reggae band playing in the background.",
+  "word_count": 49,
+  "clip_tokens": 74,
   "fits_clip_limit": true
 }

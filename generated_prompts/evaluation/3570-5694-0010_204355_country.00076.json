@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a single, worn armchair sits in the center, surrounded by stacks of dusty books and papers. A faint, antique desk lamp casts a warm glow on the cluttered workspace.",
-  "word_count": 35,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "The objection of course presents itself that expenditure on women's stress and household paraphernalia is an obvious exception to this rule. But it will appear in the sequel that this exception is much more obvious and substantial.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, minimalist study with a single desk in the foreground, featuring a lone figure typing on a computer. In the background, a faintly lit room with a faint hum of a radio or music player, and a faint, muffled \"Thunk\" sound emanates from a nearby bookshelf.",
+  "word_count": 48,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

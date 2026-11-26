@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene coastal landscape with a distant ship on the horizon, its top mast visible above the waves. In the foreground, a person stands with their fingers snapping in a lively, rhythmic motion, surrounded by a subtle, atmospheric glow.",
-  "word_count": 39,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "It was quite true that a vessel was in sight, hardly more than six miles from the shore, but owing to the increase in the Earth's convexity and the consequent limitation of the range of vision, the rigging of the top mast alone was visible above the water.",
+    "sound_events": [
+      "Finger snapping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A person stands on a shore, looking out at a distant ship with visible top mast rigging. In the foreground, a person snaps their fingers. In the background, a person plays a guitar.",
+  "word_count": 33,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

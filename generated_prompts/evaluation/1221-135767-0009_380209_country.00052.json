@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young girl, Pearl, stands in a workshop amidst a flurry of activity, with a power tool, a drill, and a saw in the background, surrounded by wood shavings and a partially cut piece of wood.",
-  "word_count": 36,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "But Pearl, who was a don'tless child, after frowning, stamping her foot and shaking her little hand with a variety of threatening gestures, suddenly made a rush at the knot of her enemies and put them all to flight.",
+    "sound_events": [
+      "Power tool",
+      "Drill",
+      "Wood",
+      "Sawing",
+      "Tools",
+      "Rub"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A young girl, likely Pearl, stands in a workshop amidst a flurry of activity, with a power tool and drill nearby, surrounded by wood shavings and a sawn wooden plank, as a person in the background works with tools, with music playing in the background.",
+  "word_count": 45,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

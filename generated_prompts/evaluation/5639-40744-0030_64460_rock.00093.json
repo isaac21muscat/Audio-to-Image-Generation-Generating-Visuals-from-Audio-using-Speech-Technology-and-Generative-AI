@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style courtyard with a woman, Leokaria, at its center, surrounded by men, with a cross in the background, amidst a chaotic scene of gunfire and artillery fire, with a distant landscape of rolling hills.",
-  "word_count": 37,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Just then Leokaria came to herself, and embracing the cross seemed changed into a sea of tears, and the gentlemen remaining in utterly woven, until his wife had repeated to him from beginning to end, Leokaria's whole story, and he believed it, through the blessed dispensation which had confirmed it, by so many convincing testimonies.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Artillery fire",
+      "Fusillade"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A woman, possibly Leokaria, stands amidst a chaotic battlefield, surrounded by men in military attire, with a cross in her hand. In the background, artillery fire and gunfire erupt, while a machine gun and fusillade add to the mayhem. A country tune plays in the distance.",
+  "word_count": 46,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

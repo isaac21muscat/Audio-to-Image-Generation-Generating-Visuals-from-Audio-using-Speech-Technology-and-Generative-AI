@@ -1,0 +1,20 @@
+{
+  "source_file": "2078-142845-0032_207132_blues.00025.wav",
+  "model": "Whisper base",
+  "transcription": "Sawyer recommends that each slice should be cut into pieces as soon as it is buttered and went all already That they should be piled lightly on the dish they are intended to be served on",
+  "combined_file": "2078-142845-0032_207132_blues.00025.wav",
+  "condition": "evaluation",
+  "reference": "SOYER RECOMMENDS THAT EACH SLICE SHOULD BE CUT INTO PIECES AS SOON AS IT IS BUTTERED AND WHEN ALL ARE READY THAT THEY SHOULD BE PILED LIGHTLY ON THE DISH THEY ARE INTENDED TO BE SERVED ON",
+  "wer": 0.10810810810810811,
+  "substitutions": 3,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 33,
+  "reference_words": 37,
+  "utterance_id": "2078-142845-0032",
+  "speaker_id": "2078",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

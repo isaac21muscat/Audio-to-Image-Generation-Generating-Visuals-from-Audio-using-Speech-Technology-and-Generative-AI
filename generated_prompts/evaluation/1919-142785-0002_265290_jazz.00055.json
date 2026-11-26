@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person in a dimly lit, old-fashioned study sits at a wooden desk, surrounded by dusty tomes and a faintly visible phonograph, with a faint silhouette of a person in the background, near a faintly visible window, as a person in the foreground snaps their fingers.",
-  "word_count": 46,
-  "clip_tokens": 64,
+  "llm_input": {
+    "speech": "Originally, the most valuable of these were found in the spice islands or mollucas of the Indian Ocean, and were highly prized by the nations of antiquity.",
+    "sound_events": [
+      "Finger snapping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, ornate study with a figure seated at a wooden desk, surrounded by ancient tomes and a faintly lit globe. A nearby figure snaps their fingers, while in the background, a musician plays an instrument, lost in the rhythm.",
+  "word_count": 41,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

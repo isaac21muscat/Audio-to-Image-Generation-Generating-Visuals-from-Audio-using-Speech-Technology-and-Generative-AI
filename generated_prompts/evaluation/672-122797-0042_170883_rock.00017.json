@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, abandoned loft with a single, eerie spotlight shines down on a serene, green frog perched on a worn, wooden beam, surrounded by the faint, eerie echoes of a distant, heavy metal music scene.",
-  "word_count": 36,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "But they dragged him out of the room and up the stairs into the loft. And here in a dark corner where no daylight could enter, they left him.",
+    "sound_events": [
+      "Frog",
+      "Croak"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, cramped loft space with a figure in the shadows, a small pond or garden in the foreground, and a frog perched on a nearby rock, letting out a loud croak.",
+  "word_count": 33,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

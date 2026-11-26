@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit suburban street scene at dusk, with a door creaking open, a vehicle driving by, and a skateboarder in the distance. In the background, a person sits on a couch, surrounded by the faint sounds of a hiphop music session.",
-  "word_count": 42,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "He gave up work some time ago I have been told. My husband went down. But evidently a great case still has its alertment for him.",
+    "sound_events": [
+      "Door",
+      "Vehicle",
+      "Skateboard",
+      "Power windows, electric windows"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A suburban street scene: a man stands on the sidewalk, looking at a house with a closed door, while a skateboarder glides by, a car drives down the street, and a vehicle passes by in the distance, with a hip-hop music playing in the background.",
+  "word_count": 45,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

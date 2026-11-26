@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, snowy winter scene unfolds with a lone figure, likely a Rottweiler, standing amidst a festive gathering, as an ambulance and police car speed by in the distance, their sirens blaring, amidst a backdrop of snow-covered trees and a distant cityscape.",
-  "word_count": 43,
-  "clip_tokens": 58,
+  "llm_input": {
+    "speech": "At the end of the year from the time of the day, the Rottles made a public feast and gave away the clothing and other gifts, while the lock of hair was interred with appropriate ceremonies.",
+    "sound_events": [
+      "Emergency vehicle",
+      "Siren",
+      "Ambulance (siren)",
+      "Police car (siren)",
+      "Car alarm"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A festive gathering takes place at the end of the year, with a Rottweiler at its center. In the background, a police car with flashing lights speeds by, while an ambulance and a car alarm add to the commotion.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

@@ -7,15 +7,10 @@
     {
       "label": "Scissors",
       "score": 0.8407
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.3883
     }
   ],
   "keywords": [
-    "Scissors",
-    "Inside, small room"
+    "Scissors"
   ],
   "reference": [
     "Scissors"

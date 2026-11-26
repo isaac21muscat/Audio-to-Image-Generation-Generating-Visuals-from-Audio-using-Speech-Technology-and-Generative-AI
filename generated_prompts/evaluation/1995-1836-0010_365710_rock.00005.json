@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, Victorian-era parlour with a warm, golden glow, features a refined, middle-aged gentleman speaking at length to a seated woman, while a faint, reggae rhythm plays softly in the background.",
-  "word_count": 32,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The Vanderpoole was sure of this in the English and Instancing India. He became quite eloquent. Mrs. Gray was mystified but hardly dared. The general trend of the conversation seemed to be that most individuals needed to be submitted to the Sharper scrutiny before being allowed much education. And as for the lower races, it was simply criminal to open such useless opportunities to them.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A refined gentleman sits in a dimly lit, ornate room, surrounded by colonial-era furnishings, with a stern-looking woman seated across from him. A reggae tune plays softly in the background, with a faintly visible record player on a nearby console.",
+  "word_count": 40,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

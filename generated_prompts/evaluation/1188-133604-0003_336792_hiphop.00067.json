@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A skateboarder stands on a concrete sidewalk, with a cityscape in the background, amidst a hiphop music scene, with a crowd of people in the distance, some of whom are dancing.",
-  "word_count": 31,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "My first and principal reason was that they enforced beyond all resistance. On any student who might attempt to copy them, this method of laying portions of distinct",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder in a dimly lit alleyway, with a graffiti-covered wall behind them, a cityscape in the distance, and a faint, energetic crowd in the foreground, with a DJ booth in the center, spinning a lively hip-hop track.",
+  "word_count": 38,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

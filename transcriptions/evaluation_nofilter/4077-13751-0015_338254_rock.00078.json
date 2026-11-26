@@ -1,0 +1,20 @@
+{
+  "source_file": "4077-13751-0015_338254_rock.00078.wav",
+  "model": "Whisper base",
+  "transcription": "A small settlement had been founded by Roman families on Shoel Creek, and here on the 30th of October, 1838, a company of 240, sell up on the hapless settlers and butcher the store.",
+  "combined_file": "4077-13751-0015_338254_rock.00078.wav",
+  "condition": "evaluation",
+  "reference": "A SMALL SETTLEMENT HAD BEEN FOUNDED BY MORMON FAMILIES ON SHOAL CREEK AND HERE ON THE THIRTIETH OF OCTOBER EIGHTEEN THIRTY EIGHT A COMPANY OF TWO HUNDRED AND FORTY FELL UPON THE HAPLESS SETTLERS AND BUTCHERED A SCORE",
+  "wer": 0.24242424242424243,
+  "substitutions": 7,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 26,
+  "reference_words": 33,
+  "utterance_id": "4077-13751-0015",
+  "speaker_id": "4077",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

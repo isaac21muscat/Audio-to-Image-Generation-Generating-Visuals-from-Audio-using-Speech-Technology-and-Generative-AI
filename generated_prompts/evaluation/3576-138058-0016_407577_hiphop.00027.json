@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young man in a city street, with a girl escaping in the background, looks on as a group of people, possibly his choirs, stand ready to take action. In the distance, a skateboarder and a runner are visible, both in motion.",
-  "word_count": 42,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "He saw that his choirs, or so they called those who followed that trade, were about to rifle San Chopinza, but he ordered them to desist and was at once obeyed, so the girl escaped.",
+    "sound_events": [
+      "Run",
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young skateboarder in a city street, with a girl in the background, escaping from a group of people, while a skateboarder in the foreground rapidly moves on the pavement, with a hip-hop music playing in the background.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

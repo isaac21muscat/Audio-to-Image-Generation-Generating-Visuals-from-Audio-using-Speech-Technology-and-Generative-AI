@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a plain environment, speaking to an unseen audience. Nearby, a sheep bleats, a baby cries, and a goat grazes in the distance.",
-  "word_count": 26,
+  "llm_input": {
+    "speech": "Of course, there are some people with whom you can't be perfectly playing, but I shall be as plain as I can. There's a way and a manner of doing that kind of thing.",
+    "sound_events": [
+      "Bleat",
+      "Sheep",
+      "Goat",
+      "Animal",
+      "Baby cry, infant cry"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene landscape with a sheep and a goat grazing in a lush green meadow, a baby lying nearby, and a subtle hint of a lively melody playing in the distance.",
+  "word_count": 31,
   "clip_tokens": 36,
   "fits_clip_limit": true
 }

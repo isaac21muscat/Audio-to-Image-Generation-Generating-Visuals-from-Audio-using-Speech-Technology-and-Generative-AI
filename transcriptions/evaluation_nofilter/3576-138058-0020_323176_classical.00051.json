@@ -1,0 +1,20 @@
+{
+  "source_file": "3576-138058-0020_323176_classical.00051.wav",
+  "model": "Whisper base",
+  "transcription": "Nobody need have any doubt about that, said Sancio. For my master has a very happy neck of matchmaking. It's not many days since he forced another man to marry, who, in the same way backfell of his promise to another man. And if it had not been for his persecutors, the enchanters, changing the man's proper shape into a lackeys, the said maiden would not be one this minute.",
+  "combined_file": "3576-138058-0020_323176_classical.00051.wav",
+  "condition": "evaluation",
+  "reference": "NOBODY NEED HAVE ANY DOUBT ABOUT THAT SAID SANCHO FOR MY MASTER HAS A VERY HAPPY KNACK OF MATCHMAKING IT'S NOT MANY DAYS SINCE HE FORCED ANOTHER MAN TO MARRY WHO IN THE SAME WAY BACKED OUT OF HIS PROMISE TO ANOTHER MAIDEN AND IF IT HAD NOT BEEN FOR HIS PERSECUTORS THE ENCHANTERS CHANGING THE MAN'S PROPER SHAPE INTO A LACQUEY'S THE SAID MAIDEN WOULD NOT BE ONE THIS MINUTE",
+  "wer": 0.0945945945945946,
+  "substitutions": 5,
+  "deletions": 2,
+  "insertions": 0,
+  "hits": 67,
+  "reference_words": 74,
+  "utterance_id": "3576-138058-0020",
+  "speaker_id": "3576",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

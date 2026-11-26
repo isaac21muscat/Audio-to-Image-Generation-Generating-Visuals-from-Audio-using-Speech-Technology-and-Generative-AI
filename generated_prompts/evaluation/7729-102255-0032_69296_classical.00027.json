@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A stone building, the Free State Hotel, stands three stories high, with a small room inside, and a person sits at a table, surrounded by the sounds of a rock music performance, with a musician's energetic movement causing a thud.",
-  "word_count": 40,
-  "clip_tokens": 51,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "The Free State Hotel, a stone building, in dimensions 50 by 70 feet, three stories high and handsomely furnished, previously occupied only for lodging rooms, on that day for the first time opened its table accommodations to the public and provided a free dinner and honor the occasion.",
+    "sound_events": [
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A stone building, the Free State Hotel, stands three stories high, with a 50 by 70 feet footprint, amidst a bustling scene. A crowd gathers outside, while inside, tables are set and a free dinner is being served. A lone figure enters with a heavy object, causing a single \"Thunk\" sound. In the background, a rock band plays music.",
+  "word_count": 59,
+  "clip_tokens": 79,
+  "fits_clip_limit": false
 }

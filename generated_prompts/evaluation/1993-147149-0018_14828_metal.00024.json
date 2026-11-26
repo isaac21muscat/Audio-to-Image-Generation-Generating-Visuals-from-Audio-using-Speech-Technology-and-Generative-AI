@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sleek, high-performance race car speeds down a track, surrounded by a cheering crowd, with a rock band performing in the background, their energetic lead singer belting out a powerful tune, while a woman with silvery hair and a gentle voice whispers sweet nothings in the ear of a man standing nearby, both set against a bright, sunny day with a clear blue sky.",
-  "word_count": 64,
-  "clip_tokens": 79,
-  "fits_clip_limit": false
+  "llm_input": {
+    "speech": "He did not speak, as though fearing to destroy by sound or motion happiness at that moment, when her soft hair touched thrilled through his frame, and her silvery voice was whispering tenderness in his ear.",
+    "sound_events": [
+      "Car",
+      "Vehicle",
+      "Skidding",
+      "Tire squeal",
+      "Race car, auto racing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A sleek, high-performance race car speeds down a track, its tires screeching in protest, as a cheering crowd watches in the background, with a rock band performing in the foreground, their energetic instruments and dynamic lights filling the air.",
+  "word_count": 39,
+  "clip_tokens": 51,
+  "fits_clip_limit": true
 }

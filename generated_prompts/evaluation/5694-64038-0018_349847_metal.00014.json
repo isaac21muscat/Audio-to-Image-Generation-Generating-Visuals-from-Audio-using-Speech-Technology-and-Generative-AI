@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone figure stands amidst a desolate, rugged landscape, with a distant mountain range in the background, under a grey and ominous sky. In the foreground, a metal helmet sits atop a rocky outcropping, and a worn, leather-bound book lies open on the ground.",
-  "word_count": 44,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "We were ennored to privations and hardships, had been upon every march, in every battle, in every skirmish, in every advance, in every retreat, in every victory, in every defeat.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A lone soldier stands atop a rugged, rocky outcropping, overlooking a desolate, barren landscape. In the distance, a marching band plays a loud, energetic metal song, with a drummer beating a powerful rhythm.",
+  "word_count": 33,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

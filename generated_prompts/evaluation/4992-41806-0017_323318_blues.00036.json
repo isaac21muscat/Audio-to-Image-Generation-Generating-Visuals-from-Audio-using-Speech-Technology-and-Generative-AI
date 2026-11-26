@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a distant figure in the shade, surrounded by blooming flowers and a cornfield, with a dog standing nearby, set against a warm sunlit sky.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "We shot our eyes, the flowers bloom on. Remember but the cornyers fill. We choose the shadow but the sun that casted shines behind us still.",
+    "sound_events": [
+      "Animal",
+      "Pant",
+      "Dog",
+      "Roar"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a dog standing in the distance, surrounded by blooming flowers and a sunny sky with a shadowy figure in the foreground, under the warm glow of a hip-hop music performance.",
+  "word_count": 34,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, surrounded by a dimly lit room, with a computer keyboard in front of them, as they type away.",
-  "word_count": 24,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Among other persons of distinction who united themselves to him was Lord Napier of Merchiston, son of the famous inventor of the logarithms, the person to whom the title of a great man is more justly due than to any other whom his country ever produced.",
+    "sound_events": [
+      "Typing",
+      "Computer keyboard"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dignified gentleman sits at a desk, surrounded by the opulence of a 17th-century study, with a large wooden desk in the foreground and a bookshelf behind him. A computer keyboard lies open on the desk, with fingers typing away.",
+  "word_count": 40,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

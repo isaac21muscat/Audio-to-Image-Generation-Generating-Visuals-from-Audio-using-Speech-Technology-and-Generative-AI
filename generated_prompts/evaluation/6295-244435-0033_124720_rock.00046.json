@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands near a sink, with a water tap in the background, as water trickles into a basin.",
-  "word_count": 19,
-  "clip_tokens": 25,
+  "llm_input": {
+    "speech": null,
+    "sound_events": [
+      "Water",
+      "Pour",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Trickle, dribble",
+      "Liquid"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit bathroom with a sink and water running from a faucet, a glass filling with liquid, and a water tap in the background. A metal band plays in the distance, with a crowd of people in the foreground, some with their heads banging to the music.",
+  "word_count": 48,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

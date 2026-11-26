@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small room, surrounded by cotton, with a piece of fabric torn and crumpled on a nearby surface, amidst a quiet, peaceful atmosphere.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Now, for one little half hour, she had been a woman talking to a boy. No, not even that. She had been talking. Just talking. There were no persons in the conversation. Just things. One thing. Cotton.",
+    "sound_events": [
+      "Tearing",
+      "Crumpling, crinkling"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman sits amidst a field of cotton, surrounded by the remnants of a torn and crumpled fabric, with crinkled pieces scattered around her.",
+  "word_count": 24,
+  "clip_tokens": 33,
   "fits_clip_limit": true
 }

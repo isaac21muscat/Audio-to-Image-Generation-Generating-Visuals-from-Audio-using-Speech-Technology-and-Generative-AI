@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a room, speaking into a microphone, with a bookshelf and a window in the background. A dog lies on the floor nearby, and a guitar leans against the wall.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "The governor on his part, becoming doubtful of the legality of employing Missouri militia to enforce Kansas laws, was also eager to secure the help of federal troops.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, rustic room with a wooden desk at its center, where a bespectacled man sits, pen in hand, surrounded by dusty tomes and papers, with a faintly lit fireplace crackling in the background, and a lone, softly playing guitar resting on a nearby chair.",
+  "word_count": 46,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

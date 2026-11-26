@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands near a complex machine with visible gears and a ratchet mechanism, surrounded by a dimly lit industrial setting with a faint, distant cityscape in the background.",
-  "word_count": 29,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Such consumption at tolls through the women is merely incidental to their work. It is a means to their continued labor and not a consumption directed to their own comfort and fullness of life.",
+    "sound_events": [
+      "Mechanisms",
+      "Ratchet, pawl",
+      "Gears"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A group of women work at tolls, surrounded by old machinery with visible mechanisms, a ratchet and pawl system, and interlocking gears, in a dimly lit, industrial setting with worn stone or brick walls.",
+  "word_count": 34,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

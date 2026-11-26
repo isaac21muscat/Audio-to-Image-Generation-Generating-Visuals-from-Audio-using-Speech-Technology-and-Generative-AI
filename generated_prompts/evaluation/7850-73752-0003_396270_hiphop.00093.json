@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person strolls along Charles Street, lost in thought, with a city park in the background. A shattered window lies on the ground, and nearby, a broken object has been smashed, with a crack in the pavement nearby.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "This violent and triumphant revolution in his prospects and his fortunes was hardly yet completely completely Hended by our friend Ferdinand Armani and when he had left a note for the generous Meribal Whose slumbers he would not disturb at this early hour even with good news He strolled along up Charles Street and to the park in one of those wild and joyous reveries in which we brewed over Can create a thousand glorious consequences?",
+    "sound_events": [
+      "Shatter",
+      "Smash, crash",
+      "Crack"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young man, likely Ferdinand Armani, strolls along Charles Street, heading towards a park, lost in a joyful reverie. In the background, a figure, possibly Meribal, sleeps peacefully. Nearby, a shattered window lies broken, with shards of glass scattered around.",
+  "word_count": 40,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A fairy stands behind hangings in a grand hall, surrounded by a sloshing liquid, with a glass of water nearby, amidst a disco dance party.",
-  "word_count": 25,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "One of the young fairies overhearing her and bansing she might work some mischief to the little baby. When and hinder self behind the hangings in the hall so as to be able to have the last word and undo any harm the old fairy might wish to work.",
+    "sound_events": [
+      "Water",
+      "Liquid",
+      "Slosh"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A young fairy stands behind a lavish hall's hangings, watching over a sleeping baby. In the background, a person is near a splashing water source, with liquid sloshing out. A disco dance party is in full swing, with colorful lights and lively atmosphere.",
+  "word_count": 43,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

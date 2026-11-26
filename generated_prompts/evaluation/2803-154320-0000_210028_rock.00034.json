@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a tranquil lake, surrounded by lush greenery, with a subtle hint of a distant metal concert in the background, featuring a crowd of people.",
-  "word_count": 28,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "Fortunately, Wellhally was not a man in a hurry and did not use a press of canvas, or his have come down.",
+    "sound_events": [
+      "Water"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene lake shore with a calm body of water in the foreground, surrounded by lush greenery and a distant, rugged landscape. A man sits on a rock, reading a book, while a faint, energetic crowd in the background suggests a nearby metal music festival.",
+  "word_count": 45,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

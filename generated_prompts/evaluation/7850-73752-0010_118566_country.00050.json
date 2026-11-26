@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside landscape with a distant vehicle on a winding road, set against a backdrop of rolling hills and a clear blue sky, with a faint silhouette of a person walking in the distance.",
-  "word_count": 35,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "He could not flatter himself that he indeed married it such singular blessings, and yet with all his faults, which with him were the consequences of his fiery youth, Verdenand had been faithful to Henrietta.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene countryside scene with a horse-drawn carriage on a winding road, surrounded by lush greenery and a distant rolling hill. In the background, a rock band performs on a stage, with a lead singer and musicians playing instruments.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

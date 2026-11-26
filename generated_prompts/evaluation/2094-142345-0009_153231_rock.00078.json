@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rustic barn scene with a large wooden door thrown wide open, men in the background mending harnesses under the supervision of a suited gentleman, with a dog standing nearby, a wooden door creaking in the distance.",
-  "word_count": 37,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "For the great barn doors are thrown wide open and men are busy there mending the harness under the superintendents of Mr. Gobey the would-ah otherwise Sadler who entertains them with the latest trestle ston gossip",
+    "sound_events": [
+      "Thunk",
+      "Door",
+      "Slam"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A rustic barn scene: men in overalls stand near open doors, mending harnesses under a stern-looking man, while another man in the background entertains them with a lively conversation, amidst a lively blues band playing in the corner.",
+  "word_count": 38,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

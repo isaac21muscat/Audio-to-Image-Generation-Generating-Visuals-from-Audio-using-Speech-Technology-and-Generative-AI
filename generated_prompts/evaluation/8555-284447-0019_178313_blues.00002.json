@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sheep grazes on a lush green hillside amidst a lively disco party, with a goat and a bleating animal in the background, set against a vibrant and colorful cityscape with a distant city skyline.",
-  "word_count": 35,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Before any good stop, he butted his majesty so furiously that the king said it's farmed to be air and tumbled in a heap among the benches where he lay money and money.",
+    "sound_events": [
+      "Sheep",
+      "Bleat",
+      "Goat",
+      "Animal",
+      "Livestock, farm animals, working animals"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A regal goat stands on a rustic farm bench amidst a lively disco party, surrounded by sheep and other farm animals, with a king lying in the background amidst scattered coins.",
+  "word_count": 31,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

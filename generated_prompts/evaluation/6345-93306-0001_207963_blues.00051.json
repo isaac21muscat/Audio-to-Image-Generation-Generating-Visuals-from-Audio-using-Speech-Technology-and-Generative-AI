@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young man sits at a writing table, surrounded by the warm glow of candles in solid silver candlesticks, as the late summer dusk falls outside.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "The young man drew a deep breath of his meat and lighted the box candles in the solid silver candle sticks on his writing table. For now the late summer dusk was falling and that organ pleaded heaven, made true the measure of the days of printed clothing.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young man sits at a writing table, surrounded by the warm glow of candles in solid silver candlesticks, as the late summer dusk falls outside, with a serene landscape of a peaceful heaven in the background, and a faint hint of a hip-hop music playing in the air.",
+  "word_count": 49,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene graveyard scene unfolds, with a stroll and meditation in the background. A sewing machine hums quietly in a small, dimly lit room, while a pigeon perches nearby. A distant cityscape looms in the background, with a faint hint of a hiphop beat emanating from the atmosphere.",
-  "word_count": 48,
-  "clip_tokens": 62,
+  "llm_input": {
+    "speech": "The pleasant graveyard of Mount Soul with sentimental cypress trees and flowers is filled. Then I am a stroll and meditation at my ease.",
+    "sound_events": [
+      "Sewing machine",
+      "Pigeon, dove",
+      "Machine gun"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene graveyard scene with cypress trees and flowers, a person strolling and meditating in the distance. In the foreground, a sewing machine hums, a pigeon perches on a nearby branch, and a cityscape looms in the background, with a distant, ominous presence of a machine gun.",
+  "word_count": 47,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

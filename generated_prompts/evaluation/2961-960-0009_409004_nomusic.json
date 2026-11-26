@@ -7,8 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient library with worn stone walls and dusty tomes, features a lone figure, a scholar, seated at a wooden desk, surrounded by scrolls and quills, with a faint, forgotten cityscape visible through a nearby window.",
-  "word_count": 38,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "The dialogue is primarily concerned with the animal creation, including under this term, the heavenly bodies, and with man only as one among the animals.",
+    "sound_events": [],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, dimly lit, ancient library scene: a lone figure sits at a wooden desk, surrounded by dusty tomes and flickering candles, with a faint, leather-bound book open on a pedestal nearby, as the soft, golden glow of a nearby window illuminates the space.",
+  "word_count": 44,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rustic, rural setting at dusk, with a figure, Joseph, standing outside a small smithy, wearing clean clothes and holding a violin, while a wild animal, possibly a lion or tiger, is depicted in the background, roaring in the distance.",
-  "word_count": 40,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "One winter evening, as soon as his work was over for the day Joseph locked the door of his Smithy, washed himself well, put on clean clothes, and taking his violin set out for test Mary was expecting him to tea.",
+    "sound_events": [
+      "Roar",
+      "Animal",
+      "Roaring cats (lions, tigers)",
+      "Wild animals"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged outdoorsman, dressed in clean clothes, walks through a winter evening landscape, violin in hand, as a majestic lion or tiger, its fur a warm golden coat, emerges from the darkness, its powerful roar echoing through the air.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate gallery with a grand piano at its center, two men running towards it, one in the foreground and one in the background, amidst a faintly lit, possibly rock-influenced, background scene.",
-  "word_count": 34,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "For some little time, that is, it seemed long, though I believe it was not more than a minute before two men came running from the musician's gallery.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A grand, dimly lit gallery with a lone musician in the foreground, playing an instrument. Two men, dressed in attire from a bygone era, rush towards the musician, their faces filled with urgency.",
+  "word_count": 33,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

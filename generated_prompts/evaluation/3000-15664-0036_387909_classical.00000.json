@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene rocky landscape with a distant water source, a lone figure in the distance, and a vintage typewriter on a rocky outcropping, set against a backdrop of a rocky cliffside.",
-  "word_count": 31,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Under certain conditions, you may hear the roar of the water rushing from the rock at a distance of half a mile or even more. Or you may not hear it until within a few rods.",
+    "sound_events": [
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a distant rocky shoreline, where a calm body of water laps gently against the shore. In the foreground, a person sits at a desk, fingers poised over a vintage typewriter, as a rock band plays in the background, with a lead singer belting out energetic lyrics.",
+  "word_count": 50,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

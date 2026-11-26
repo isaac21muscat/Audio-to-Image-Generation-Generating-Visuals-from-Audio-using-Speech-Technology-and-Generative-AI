@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a room surrounded by books, with a sewing machine on a nearby table, and a bookshelf in the background, as a person speaks in the foreground, with a faint hip-hop beat playing in the background.",
-  "word_count": 39,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "Throughout the entire revolution of conspicuous expenditure, whether of books or of services or human life, runs the obvious implication that in order to effectively mend the consumer's good fame, it must be an expenditure of superfood.",
+    "sound_events": [
+      "Thunk",
+      "Sewing machine"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by books and papers, with a sewing machine nearby, as a hip-hop music playlist plays in the background, with a faintly visible speaker or turntable in the corner.",
+  "word_count": 35,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, urban alleyway with a lone figure standing on a ledge, surrounded by a tangle of overgrown, twisted vines and shop signs, set against a backdrop of a city's towering skyscrapers.",
-  "word_count": 33,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Even on this ledge of human society, there was a stunted grog of shoplets, which had taken Invergitated somehow, though as in an air mercantile of the bleakin'.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, rundown street scene at dusk, with a lone figure standing on a worn, cracked sidewalk, surrounded by a row of shuttered, graffiti-covered storefronts, and a faint, pulsating glow emanating from a nearby, dimly lit music venue.",
+  "word_count": 39,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

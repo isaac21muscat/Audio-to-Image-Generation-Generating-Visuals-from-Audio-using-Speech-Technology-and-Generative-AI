@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rainy landscape with a woman turning into gold, surrounded by a cityscape, with a distant, uncertain metal music presence, faintly detectable in the background.",
-  "word_count": 25,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "Don't know about things, can't really comment it, Mr. L.A. Literally boring cotton, and oh well, as much as to ask, what's the use? She turned again to gold.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman stands in a field of golden, swaying cotton, under a grey sky with rain falling from above, creating a rhythmic pattern of raindrops on the ground, accompanied by the faint, upbeat melody of an unknown instrument.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

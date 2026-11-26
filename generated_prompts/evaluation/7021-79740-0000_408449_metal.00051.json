@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by books, with a faint hint of a cityscape outside the window. In the background, a person is reading a book, with a subtle nodding motion, while a faint outline of a cityscape is visible through the window.",
-  "word_count": 46,
-  "clip_tokens": 56,
+  "llm_input": {
+    "speech": "To such person, these indirect modes of training children in habit of subordination to their will or rather of yielding to their influence are especially useful.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person sits in a quiet room, surrounded by books and a desk, with a calm expression. In the background, a person is playing a hip-hop instrument, such as a turntable or a keyboard.",
+  "word_count": 34,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

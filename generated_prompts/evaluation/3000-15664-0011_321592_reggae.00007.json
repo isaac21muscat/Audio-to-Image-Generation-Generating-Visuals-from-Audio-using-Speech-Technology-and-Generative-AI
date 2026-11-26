@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene mountain landscape with 12-fetched trees, their branches forming a natural canopy, sheltering from the rain. A person pours water from a container, with a trickle and a small pool of water nearby.",
-  "word_count": 34,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Slight rainstorms are likely to be encountered in a trip around the mountain, but one may easily find shelter in the 12-fetched trees that shed the rain like a roof.",
+    "sound_events": [
+      "Pour",
+      "Trickle, dribble",
+      "Water"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene mountain landscape with 12 trees, their branches forming a natural canopy, sheltering from the rain. In the foreground, a gentle stream flows, its waters pouring, trickling, and dripping into a calm pool. In the distance, a lively melody plays.",
+  "word_count": 41,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

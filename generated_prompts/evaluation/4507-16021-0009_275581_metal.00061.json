@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit room with a table in the center, where a person sits with a glass that is being shattered, as a nearby object breaks, amidst a faintly visible, hip-hop influenced atmosphere.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "When it is a question of holding a room, a goal, a society, since when has it been considered wrong to go too far? To go to the bottom.",
+    "sound_events": [
+      "Breaking",
+      "Chink, clink",
+      "Shatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit room with a shattered glass table, shards scattered across the floor, as a figure stands confidently amidst the destruction, a hip-hop beat pulsating in the background, with a faint image of a breaking glass reflected in the nearby window.",
+  "word_count": 42,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

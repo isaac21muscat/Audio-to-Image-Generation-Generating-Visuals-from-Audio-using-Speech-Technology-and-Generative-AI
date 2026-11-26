@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient Greek-inspired scene unfolds, with a lone figure, Nistorius, standing before a sea of judgment, as a distant dog watches from the shadows, set against a backdrop of a serene, possibly reggae-influenced landscape.",
-  "word_count": 36,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "Nistorius, who depended on the near approach of his Eastern friends, persisted, like his predecessor Chrysostom, to disclaim the jurisdiction and to disobey the summons of his enemies. They hastened his trial, and his accuser presided in the sea of judgment.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, ancient courtroom scene: a bespectacled judge sits at a wooden desk, surrounded by stone pillars, with a stern-looking man, Nistorius, standing before him. A dog sits quietly at the judge's feet. In the background, a reggae band plays a lively tune.",
+  "word_count": 44,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged landscape with a distant train chugging along the tracks, a lone vehicle driving in the distance, and a group of brave men standing together, one of them speaking passionately to the others, set against a backdrop of rolling hills and a clear blue sky.",
-  "word_count": 46,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "The boys bless their brave hearts, have done nobly. But older men are needed now. We cannot sacrifice all the gallant lads, and we who have more to lose than they must take our turn and try to do as well.",
+    "sound_events": [
+      "Vehicle",
+      "Car",
+      "Train"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rugged landscape with a dirt road, a vintage car driving in the distance, a train chugging along the tracks in the background, and a group of older men standing together, looking out at the scene with a mix of determination and concern.",
+  "word_count": 43,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

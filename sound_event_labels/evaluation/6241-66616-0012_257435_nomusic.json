@@ -13,10 +13,6 @@
       "score": 0.1262
     },
     {
-      "label": "Inside, small room",
-      "score": 0.1236
-    },
-    {
       "label": "Alarm",
       "score": 0.1208
     },
@@ -28,7 +24,6 @@
   "keywords": [
     "Smoke detector, smoke alarm",
     "Vehicle",
-    "Inside, small room",
     "Alarm",
     "Buzzer"
   ],

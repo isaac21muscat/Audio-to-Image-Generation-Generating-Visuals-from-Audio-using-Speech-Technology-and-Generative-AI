@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A Victorian-era housemate, Mrs. Poiser, scolds Molly in a dimly lit, cluttered room with a broken glass on a worn wooden table, amidst the sound of a person clinking dishes in the background.",
-  "word_count": 33,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "The fact that it was churning day was another reason why it was inconvenient to have the widows. And why consequently, Mrs. Poiser should scold Molly the housemate with unusual severity.",
+    "sound_events": [
+      "Chink, clink",
+      "Breaking",
+      "Shatter",
+      "Glass"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman, Mrs. Poiser, stands in a kitchen, scolding a young girl, Molly, who is near a sink with a broken glass, surrounded by the remnants of a shattered object, amidst a background of a domestic setting with a churning washing machine in the background, with a faintly visible radio playing in the distance.",
+  "word_count": 54,
+  "clip_tokens": 71,
   "fits_clip_limit": true
 }

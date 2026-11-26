@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-161169-0003_191133_blues.00082.wav",
+  "model": "Whisper base",
+  "transcription": "And so, through many questions and many experiments, they learn at last how to use the contents of this one storehouse.",
+  "combined_file": "2803-161169-0003_191133_blues.00082.wav",
+  "condition": "evaluation",
+  "reference": "AND SO THROUGH MANY QUESTIONS AND MANY EXPERIMENTS THEY LEARN AT LAST HOW TO USE THE CONTENTS OF THIS ONE STOREHOUSE",
+  "wer": 0.0,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 21,
+  "reference_words": 21,
+  "utterance_id": "2803-161169-0003",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A mother and daughter sit together in a country they were once warmly received in, surrounded by a table with a few glasses and plates, as a faint sound of a \"Ding\" and \"Chink, clink\" echoes in the background, with a subtle hip-hop atmosphere.",
-  "word_count": 44,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "She taught her daughter, then, by her own affection for it, that loved her a country where they had both been hospitably received and where a brilliant future opened for them.",
+    "sound_events": [
+      "Ding",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A woman stands in a kitchen, surrounded by a table and chairs, with a daughter by her side. On the table, a tea set and a vase with flowers are visible. In the background, a cityscape with a bright sky and a few tall buildings is seen.",
+  "word_count": 47,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

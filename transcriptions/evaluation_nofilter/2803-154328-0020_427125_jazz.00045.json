@@ -1,0 +1,20 @@
+{
+  "source_file": "2803-154328-0020_427125_jazz.00045.wav",
+  "model": "Whisper base",
+  "transcription": "But softly as the name was breathed, Mary Grant already awakened by the sound of the hut, slipped over toward Bernardin and teased the hand, all stained with earth. She covered it with kisses.",
+  "combined_file": "2803-154328-0020_427125_jazz.00045.wav",
+  "condition": "evaluation",
+  "reference": "BUT SOFTLY AS THE NAME WAS BREATHED MARY GRANT ALREADY AWAKENED BY THE SOUNDS IN THE HUT SLIPPED OVER TOWARD GLENARVAN AND SEIZING THE HAND ALL STAINED WITH EARTH SHE COVERED IT WITH KISSES",
+  "wer": 0.11764705882352941,
+  "substitutions": 4,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 30,
+  "reference_words": 34,
+  "utterance_id": "2803-154328-0020",
+  "speaker_id": "2803",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

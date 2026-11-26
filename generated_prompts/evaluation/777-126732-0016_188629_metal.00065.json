@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial kitchen with a low ceiling, featuring a man in a threadbare blue surge suit, standing near a ratchet and pawl, surrounded by mechanisms, a drill, and gears, with a power tool and tools on the counter.",
-  "word_count": 40,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "Alexander Ossipin got up tall on his threadbare blue surge suit under the low ceiling. Check off the stiffness of long immobility, and stroll the way into the kitchen, fancy steps, to look over Stevie's shoulder.",
+    "sound_events": [
+      "Ratchet, pawl",
+      "Mechanisms",
+      "Drill",
+      "Gears",
+      "Power tool",
+      "Tools"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A man in a threadbare blue jumpsuit stands under a low ceiling, checking his stiffness before strolling into a kitchen. Nearby, a person operates power tools, surrounded by mechanisms, gears, and tools. In the background, a metal band plays.",
+  "word_count": 39,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

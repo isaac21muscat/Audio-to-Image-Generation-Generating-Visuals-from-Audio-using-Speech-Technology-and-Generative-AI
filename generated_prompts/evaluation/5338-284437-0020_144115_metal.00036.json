@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified public servant stands in a grand hall, surrounded by the sound of breaking glass, a shattering sound, and the faint clinking of objects, set against a backdrop of a cityscape at dusk.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Therefore, I am a mere agent to direct the laws, which are the will of the people. And I'm only a public servant obliged constantly to guard the welfare of my subjects.",
+    "sound_events": [
+      "Breaking",
+      "Shatter",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dignified public servant stands in a grand, ornate room with a large wooden desk, surrounded by shards of broken glass on the floor, and a nearby table with a vase and a few glasses that have fallen and shattered, while a faint melody plays softly in the background.",
+  "word_count": 49,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

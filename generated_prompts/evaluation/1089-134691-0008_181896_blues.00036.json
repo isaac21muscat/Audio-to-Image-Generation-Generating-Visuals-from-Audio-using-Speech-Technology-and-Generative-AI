@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone figure stands on a desolate, urban coastline, surrounded by two people with stained faces, as a vehicle drives by in the distance.",
-  "word_count": 24,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "The uncouth faces passed him two by two, stained yellow or red or livid by the sea, and as he strove to look at them with ease and indifference, the faint stain of personal shame and commiseration rose to his own face.",
+    "sound_events": [
+      "Vehicle",
+      "Run"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A lone figure stands on a windswept beach, gazing out at a procession of people walking by in pairs, their faces weathered and worn. In the distance, a vehicle speeds by, and a runner dashes across the shore, while a country tune plays softly in the background.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

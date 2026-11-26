@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit kitchen with a sink and stove, a person standing at the counter, surrounded by glasses, a broken glass on the floor, and a stack of dishes, pots, and pans nearby.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "If it be granted first, that the thoughts of a certain character should be known to the audience, and secondly, that Soliloquy or the habit of thinking allowed is in opposition to modern stage technique, how will Soliloquy be avoided without damage to the play?",
+    "sound_events": [
+      "Chink, clink",
+      "Breaking",
+      "Glass",
+      "Dishes, pots, and pans"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a cluttered table with dishes, pots, and pans, a broken glass on the floor, and a nearby sink with a faucet that has been turned on, causing water to flow.",
+  "word_count": 38,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

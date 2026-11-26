@@ -1,0 +1,20 @@
+{
+  "source_file": "7729-102255-0024_377602_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "The free-state men clung to their prairie towns and prairie veins with all the obstinacy and courage of true defenders of their homes and fire sites.",
+  "combined_file": "7729-102255-0024_377602_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "THE FREE STATE MEN CLUNG TO THEIR PRAIRIE TOWNS AND PRAIRIE RAVINES WITH ALL THE OBSTINACY AND COURAGE OF TRUE DEFENDERS OF THEIR HOMES AND FIRESIDES",
+  "wer": 0.11538461538461539,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 24,
+  "reference_words": 26,
+  "utterance_id": "7729-102255-0024",
+  "speaker_id": "7729",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

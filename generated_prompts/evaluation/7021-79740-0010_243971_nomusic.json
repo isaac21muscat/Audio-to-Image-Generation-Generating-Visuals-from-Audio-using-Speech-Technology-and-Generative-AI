@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a parlor surrounded by children, with rain falling outside, as evidenced by raindrops on the surface and rain in the background.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Dellia came to the parlor and with an air of great mystery, back in the children's side and set to them in a whisper, leave and down and rosely here and don't say a word to them.",
+    "sound_events": [
+      "Rain on surface",
+      "Rain",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit parlor with a mysterious woman, Dellia, standing in the background, whispering to children seated on a couch, while outside, rain falls gently onto a surface, with raindrops hitting the ground.",
+  "word_count": 33,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

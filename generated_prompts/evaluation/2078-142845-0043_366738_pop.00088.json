@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a kitchen, whisking an egg in a large mixing bowl, surrounded by a wooden table, a window, and a few kitchen utensils and ingredients, including a sugar bowl, a butter dish, and a bag of flour.",
-  "word_count": 40,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "Mode, whisk the egg, stir in the sugar, and beat these ingredients well together. Beat the butter to a cream, stir in the ground rice, currents, and candied peel, and as much flour as we'll make it of such a consistency that it may be rolled into seven or eight balls.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a kitchen, whisking an egg in a bowl, with a mixing bowl and various ingredients on a nearby counter. A mixing spoon lies on the counter next to the bowl. In the background, a radio plays music.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

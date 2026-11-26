@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, worn wooden table stands in a quiet, possibly rural, setting, with a single, worn, leather-bound book lying open on its surface, a hand resting on the page, and a faint, worn, wooden chair in the background, amidst a faint, muted, blues-inspired color palette.",
-  "word_count": 46,
-  "clip_tokens": 67,
+  "llm_input": {
+    "speech": "The great wiles of our country once held to be boundless and exhaustible are being rapidly invaded and overrun in every direction and Everything destructible in them is being destroyed",
+    "sound_events": [
+      "Thunk",
+      "Tap"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, worn wooden table in a rustic room, with a faintly lit cigarette box and a half-empty whiskey glass, sits amidst a backdrop of a worn, peeling wallpaper. A dog paces in the corner, while a person in the background types away on an old typewriter, with a faint blues melody playing in the air.",
+  "word_count": 57,
+  "clip_tokens": 72,
   "fits_clip_limit": true
 }

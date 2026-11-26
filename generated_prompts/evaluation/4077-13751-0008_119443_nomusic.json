@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by an electric shaver and an electric toothbrush, with a book or speech notes nearby, as they speak in a quiet, indoor environment.",
-  "word_count": 31,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "It is notable that the Indian tribes have generally regarded their religion of the latter-day saints with favor, seeing in the Book of Mormon striking agreement with their own traditions.",
+    "sound_events": [
+      "Electric shaver, electric razor",
+      "Electric toothbrush"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person stands in a bathroom, surrounded by a sink and a mirror, with an electric shaver and an electric toothbrush on a countertop, and a toothbrush holder nearby.",
+  "word_count": 29,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

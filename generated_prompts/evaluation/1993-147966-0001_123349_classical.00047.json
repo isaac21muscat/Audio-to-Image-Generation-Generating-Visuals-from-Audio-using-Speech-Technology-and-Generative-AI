@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman, likely Mrs. Shemerda, stands in a domestic setting, surrounded by carpets, curtains, and furniture, with her daughter by her side, examining the interior with a critical eye.",
-  "word_count": 29,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "It was the first time Mrs. Shemerda had been to our house, and she ran about examining our carpets and curtains and furniture, all the while commenting upon them to her daughter in an envious complaining tone.",
+    "sound_events": [
+      "Alarm clock",
+      "Alarm"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman, likely Mrs. Shemerda, stands in a domestic setting, surrounded by carpets, curtains, and furniture, examining the interior with her daughter by her side. In the background, a clock and an alarm are visible, and music plays in the air.",
+  "word_count": 41,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A reserved girl, Evie Pench, stands in a dimly lit, possibly old-fashioned room, surrounded by faint echoes of a metal band's energetic performance.",
-  "word_count": 23,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "My name is Evie Pench, a girl with a manner of some reserve, for she was aware that her new acquaintance could be no other than the Garotages, of whose lawless propensities the old maid had given her a disagreeable idea.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A reserved girl, Evie Pench, stands in a dimly lit room, surrounded by old furniture, with a stern expression on her face, as a faint melody plays softly in the background, the air thick with anticipation.",
+  "word_count": 36,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

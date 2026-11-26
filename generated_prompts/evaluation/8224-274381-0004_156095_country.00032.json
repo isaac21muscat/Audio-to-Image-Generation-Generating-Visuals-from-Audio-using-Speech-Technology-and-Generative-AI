@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A historic battlefield scene unfolds with a lone figure, Lord Elko, standing amidst a sprawling army of 6000 men at Perth. In the distance, a vehicle, bicycle, car, and motorcycle speed by, their metallic silhouettes reflected in the fading light.",
-  "word_count": 40,
-  "clip_tokens": 58,
+  "llm_input": {
+    "speech": "500 men more who had been levied by the Covenanters were persuaded to embrace the royal cause and with this combined force he hastened to attack Lord Elko, who lay at Perth with an army of 6000 men, assembled upon the first news of the Irish invasion.",
+    "sound_events": [
+      "Vehicle",
+      "Bicycle",
+      "Car",
+      "Motorcycle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A historic battlefield scene unfolds with a cavalry charge in the distance: a horse-drawn carriage, a speeding bicycle, a speeding car, and a speeding motorcycle speed across the landscape, as a lone figure on horseback, Lord Elko, stands amidst a gathering army of 6000 men, with a cityscape of Perth in the background, under a blues soundtrack.",
+  "word_count": 57,
+  "clip_tokens": 76,
   "fits_clip_limit": true
 }

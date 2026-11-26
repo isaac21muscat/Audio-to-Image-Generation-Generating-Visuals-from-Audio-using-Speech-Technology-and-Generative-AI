@@ -1,0 +1,20 @@
+{
+  "source_file": "1320-122617-0036_118807_rock.00005.wav",
+  "model": "Whisper base",
+  "transcription": "God bless you friend, I do believe your sin is not greatly wrong when the matter is duly considered and keeping eternity before the eyes, though much depends on the natural gifts and the force of temptation.",
+  "combined_file": "1320-122617-0036_118807_rock.00005.wav",
+  "condition": "evaluation",
+  "reference": "GOD BLESS YOU FRIEND I DO BELIEVE YOUR SCENT IS NOT GREATLY WRONG WHEN THE MATTER IS DULY CONSIDERED AND KEEPING ETERNITY BEFORE THE EYES THOUGH MUCH DEPENDS ON THE NATURAL GIFTS AND THE FORCE OF TEMPTATION",
+  "wer": 0.02702702702702703,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 36,
+  "reference_words": 37,
+  "utterance_id": "1320-122617-0036",
+  "speaker_id": "1320",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

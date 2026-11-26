@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape unfolds with a sun shining down, a patient Earth mother in the background, and a man standing amidst a spray of water and a faint hiss in the air, set against a backdrop of a rocky landscape with a distant disco-inspired cityscape.",
-  "word_count": 45,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "From the sun, as the universal father proceeds the quickening fiscal in nature, and in the patient and fruitful womb of our mother, the Earth, are hidden embryos and plants and men.",
+    "sound_events": [
+      "Spray",
+      "Hiss"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a majestic tree at its center, its branches stretching towards a bright sun. In the foreground, a gentle spray rises from a nearby body of water, while in the distance, a hissing steam vent emits a misty plume. A lively rock band plays in the background.",
+  "word_count": 50,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

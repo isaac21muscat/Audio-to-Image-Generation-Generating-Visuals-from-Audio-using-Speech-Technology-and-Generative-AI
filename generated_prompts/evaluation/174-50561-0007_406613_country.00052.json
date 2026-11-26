@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands on a beach, with a cat in the foreground, meowing softly. The cat is domestic, with a calm demeanor. In the background, a singer is performing a country song, with a gentle, soothing melody.",
+  "llm_input": {
+    "speech": "She would not speak that we danced O'keek with her thoughts of thousands leagues over the water Singer singer wandering singer. Oh my honey sweet singer",
+    "sound_events": [
+      "Cat",
+      "Animal",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene beachside scene unfolds: a woman dances alone, her thoughts drifting over the vast ocean. In the distance, a cat perches on a rocky outcropping, meowing softly. Nearby, a singer strums a guitar, singing sweet melodies.",
   "word_count": 37,
-  "clip_tokens": 50,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

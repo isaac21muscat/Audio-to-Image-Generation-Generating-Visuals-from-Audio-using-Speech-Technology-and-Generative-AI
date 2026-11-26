@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, metal-themed room with a father standing in the center, surrounded by a beautiful home filled with furniture and a large window, with a faint image of an animal lurking in the shadows.",
-  "word_count": 35,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "One was the father who thought he would kill for his children a beautiful home Putting into it everything they could mean or desires throughout their lives",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A father stands in a beautiful home, surrounded by the trappings of a life well-lived. In the background, a dog is present, its presence a reminder of the family's love and companionship. A metal band plays in the distance, their energetic music filling the air.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pupil sits at a desk in a dimly lit room, surrounded by books and papers, with a coin lying on the floor nearby, and a faintly visible teacher standing in the background, amidst a subtle rock music ambiance.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "I am a very unpleasant pupil, always asking questions, curious, troublesome, insatiable, and even supposing that I could meet with the teacher I require. I am afraid I am not rich enough to pay him.",
+    "sound_events": [
+      "Coin (dropping)",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A young boy sits at a wooden desk in a dimly lit, old-fashioned classroom, surrounded by dusty books and a faintly visible chalkboard. A dog lies nearby, its head cocked to the side. In the background, a rock band plays on a small stage.",
+  "word_count": 44,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

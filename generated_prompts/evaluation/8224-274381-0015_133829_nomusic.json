@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a partially open drawer, a closed door, and a sliding door in the background, with a faint, unidentifiable object making a \"thunk\" sound on a nearby surface.",
-  "word_count": 33,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Though the discipline of the former parliamentary army was not contemptible, a more exact plan was introduced and rigorously executed by these new commanders.",
+    "sound_events": [
+      "Drawer open or close",
+      "Thunk",
+      "Door",
+      "Sliding door"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit room with a large wooden door, partially ajar, and a nearby drawer slightly ajar, with a faint outline of a door handle and a drawer pull visible.",
+  "word_count": 30,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

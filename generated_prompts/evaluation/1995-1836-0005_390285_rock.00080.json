@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a dimly lit, possibly old-fashioned, classroom, surrounded by wooden desks and a blackboard, with a faintly visible cityscape or countryside outside the window.",
-  "word_count": 27,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Mrs. Gray had met southerners before but not intimately and she always had a mind vividly their cool T.C. Poor Negroes, a subject she made important to introduce in fourth with.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned classroom with a bespectacled teacher, Mrs. Gray, standing at a wooden desk, surrounded by rows of students, with a faintly visible guitar player in the corner, lost in the intense, distorted riffs of a metal song.",
+  "word_count": 40,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

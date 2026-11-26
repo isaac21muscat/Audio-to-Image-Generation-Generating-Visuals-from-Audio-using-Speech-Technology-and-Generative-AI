@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified gentleman stands in a small, dimly lit room, surrounded by the gentle sound of a dripping faucet and the soft gurgle of water flowing from a nearby sink.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "For the first day, sir, I think that what you have done gives great hopes of you, and without any doubt you will make rapid progress.",
+    "sound_events": [
+      "Water",
+      "Water tap, faucet",
+      "Sink (filling or washing)",
+      "Liquid",
+      "Drip"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A person stands in a modern kitchen, surrounded by sleek appliances and a sink. A dripping faucet above the sink slowly fills a basin with water. In the background, a jazz band plays softly.",
+  "word_count": 34,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

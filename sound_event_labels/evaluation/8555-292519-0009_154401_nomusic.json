@@ -11,16 +11,11 @@
     {
       "label": "Single-lens reflex camera",
       "score": 0.3053
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1194
     }
   ],
   "keywords": [
     "Camera",
-    "Single-lens reflex camera",
-    "Inside, small room"
+    "Single-lens reflex camera"
   ],
   "reference": [
     "Camera",

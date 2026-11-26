@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A 17th-century Scottish council chamber scene with a cricket and an insect in the foreground, set against a backdrop of a blues music performance with a dimly lit, rustic atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "The King's ears were now open to Montrose's councilors who proposed none but the boldest and most daring agreeably to the desperate state of the royal cause in Scotland",
+    "sound_events": [
+      "Cricket",
+      "Insect"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A 17th-century Scottish landscape with a group of councilors gathered around a monarch, set against a serene backdrop of a cricket and an insect in a lush meadow, with a blues musician playing a lively tune in the distance.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

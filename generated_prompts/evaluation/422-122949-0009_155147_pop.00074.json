@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a dark stormy sky, a distant thunderstorm brewing, and a lone figure standing in the foreground, lost in thought, with a subtle hint of a cityscape in the background, amidst a faintly visible urban landscape.",
-  "word_count": 39,
+  "llm_input": {
+    "speech": "Or he will even say, for many reasons I can delight in the good opinion of others, perhaps because I love and honor them and rejoice in all their joys. Perhaps also because their good opinion endorses and strengthens my belief in my own good opinion. Perhaps because the good opinion of others, even in cases where I do not share it, is useful to me, or gives promise of usefulness. All this, however, is not vanity.",
+    "sound_events": [
+      "Thunder"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene landscape with a distant thunderstorm, a lone figure standing in contemplation, surrounded by lush greenery and a subtle, atmospheric glow, with a faint, rhythmic glow emanating from a nearby speaker, casting a warm, golden light.",
+  "word_count": 37,
   "clip_tokens": 49,
   "fits_clip_limit": true
 }

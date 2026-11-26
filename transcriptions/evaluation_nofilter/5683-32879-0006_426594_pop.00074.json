@@ -1,0 +1,20 @@
+{
+  "source_file": "5683-32879-0006_426594_pop.00074.wav",
+  "model": "Whisper base",
+  "transcription": "There was something of sweetness and fondness in her tones and manner, which was new to Rachel and comforting. And she returned to the greeting as kindly and felt more like her former self.",
+  "combined_file": "5683-32879-0006_426594_pop.00074.wav",
+  "condition": "evaluation",
+  "reference": "THERE WAS SOMETHING OF SWEETNESS AND FONDNESS IN HER TONES AND MANNER WHICH WAS NEW TO RACHEL AND COMFORTING AND SHE RETURNED THE GREETING AS KINDLY AND FELT MORE LIKE HER FORMER SELF",
+  "wer": 0.030303030303030304,
+  "substitutions": 0,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 33,
+  "reference_words": 33,
+  "utterance_id": "5683-32879-0006",
+  "speaker_id": "5683",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

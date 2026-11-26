@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, rustic kitchen with a wooden table and chairs, a large stew pot on the hearth, and a few vegetables scattered about, including turnips, carrots, and bruised potatoes, with a faint disco dance party in the background, featuring a disco ball and a few dancing figures.",
-  "word_count": 48,
-  "clip_tokens": 62,
+  "llm_input": {
+    "speech": "He hoped there would be stew for dinner, turnips and carrots and bruised potatoes and fat and mutton pieces to be ladled out in thick, peppered, floured fat and sauce.",
+    "sound_events": [
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A dimly lit kitchen with a warm, golden glow, a large pot simmering on the stovetop. A dog sits by the window, a basketball bounces in the corner. A disco ball spins above the room, casting a kaleidoscope of colors.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

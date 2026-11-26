@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a relaxed space, with a still bright eye, surrounded by the quiet hum of a sewing machine, in a dimly lit room with a calm atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Their greeting was cordial and the lines on the latter space relaxed alone as he met the still bright eye of the man upon whose instinct and judgment So much reliance had always been placed",
+    "sound_events": [
+      "Sewing machine"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man sits in a relaxed pose, lines on his face softened by age, as he meets the gaze of another. In the background, a sewing machine hums steadily, its metal body and cord visible. A hip-hop beat plays in the distance, the rhythm subtly influencing the scene.",
+  "word_count": 48,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

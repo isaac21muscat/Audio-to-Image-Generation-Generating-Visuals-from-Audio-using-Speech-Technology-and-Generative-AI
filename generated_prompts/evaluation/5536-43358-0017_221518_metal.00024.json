@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A natural philosopher stands in a serene landscape, contemplating the divine, with a subtle hint of a wild animal lurking in the distance, set against a backdrop of rolling hills and a clear blue sky.",
-  "word_count": 35,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Here's the Supreme Mystery that is the essence of worship. Without which there can be no religion and in the presence of this mystery our attitudes cannot be very unlike that of the natural philosopher who beholds with awe the divine and all I'll free you a show.",
+    "sound_events": [
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene natural philosopher stands in a lush, green meadow, surrounded by wildflowers, with a majestic dog by their side, looking out at a distant mountain range, under a clear blue sky with a few puffy white clouds.",
+  "word_count": 38,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

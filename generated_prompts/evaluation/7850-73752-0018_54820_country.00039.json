@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty forest glade with a lone figure sitting on a tree stump, surrounded by a few birds perched on branches, one whistling softly in the distance.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "In exactly ten minutes, it is in the power of every man to free himself from all the tumult of the world, pains of love, the throbs of ambition, the wear and tear of play, the recriminating Boudoir, the conspiring club, the rattling house, and find himself in a sublime Sylvan solitude superior to the Seaters of Lebanon, an inferior only in extent to the Chestnut forced to the metola.",
+    "sound_events": [
+      "Whistling",
+      "Chirp, tweet",
+      "Bird",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene forest glade with a bird perched on a branch, surrounded by ancient trees, with a subtle hint of a whistling melody in the distance, and a faint silhouette of a person sitting on a nearby rock, lost in contemplation.",
+  "word_count": 41,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

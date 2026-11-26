@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman, likely in her 60s, stands on a dimly lit stage, surrounded by a minimalist backdrop, with a hint of a comedy club atmosphere. In the foreground, a spotlight shines on her, and her mouth is open in a loud yell.",
-  "word_count": 42,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "Two years before her death, I saw her perform the character of Mary Ann in the comedy of Maravó and in spite of her age and declining health, the illusion was complete.",
+    "sound_events": [
+      "Yell"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman, likely elderly, stands on a stage, surrounded by a dimly lit theater. She wears a costume, possibly a period dress, and portrays the character Mary Ann. In the background, a band plays an energetic, unidentified tune.",
+  "word_count": 38,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

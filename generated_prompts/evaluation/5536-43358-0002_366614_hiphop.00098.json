@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit room with a skateboarder in the foreground, standing on a wooden floor, surrounded by subtle, muted tones and soft shadows.",
-  "word_count": 24,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "It was silent because all speech is of necessity feeble and imperfect. Therefore, the souls of my ancestors descend to God in wordless adoration.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A skateboarder glides on a deserted urban street at dusk, with a cityscape fading into the background. In the foreground, a skateboarder's silhouette is set against a warm orange sky, with a faint, rhythmic glow emanating from a nearby speaker.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

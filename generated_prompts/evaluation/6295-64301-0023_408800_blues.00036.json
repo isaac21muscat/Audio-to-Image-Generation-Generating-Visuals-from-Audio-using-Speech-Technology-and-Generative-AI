@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a figure standing in the center, surrounded by a faintly visible blues-inspired cityscape at dusk, with a dog by their side, and a faint image of a person in the background, with a subtle hint of a finger snapping sound emanating from the scene.",
-  "word_count": 50,
-  "clip_tokens": 64,
+  "llm_input": {
+    "speech": "When thou loveest man, or woman, or child, ye, or even dog, or right, then wilt thou no longer need that I tell thee, how God and his Christ would not be content with each other alone in the glories even of the eternal, original love, because they could create more love.",
+    "sound_events": [
+      "Finger snapping"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with a lone figure sitting at a wooden desk, surrounded by old books and a faintly lit candelabra. A dog lies at their feet. In the background, a lone musician plays a blues instrument, fingers moving deftly.",
+  "word_count": 42,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

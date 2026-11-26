@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene unfolds, with a woman, Rachel, standing at a small door, extending her hand in welcome. A bird perches on a nearby branch, its feathers a gentle brown, as it softly chirps, its song a melodic trill.",
-  "word_count": 40,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "So there came a step and a little rustling of feminine draperies. The small door opened and Rachel entered with her hand extended and a pale smile of welcome.",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman, Rachel, stands in a doorway, extending her hand in welcome, with a pale smile on her face, amidst a serene garden setting, surrounded by lush greenery and a few birds perched on nearby branches, singing sweet melodies.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

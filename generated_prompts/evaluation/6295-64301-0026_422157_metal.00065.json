@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style throne room with a lone figure sitting on the throne, surrounded by stone walls adorned with mystical symbols, as a metal band's energetic performance unfolds in the background.",
-  "word_count": 32,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "That enchantment had possessed him, assurping as it were the throne of his life and displacing it. When it ceased, he was not his own master.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, medieval-style throne room with a lone figure sitting on the throne, their head bowed in contemplation. In the background, a metal band performs on a raised stage, with a spotlight shining down on the lead singer.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman lies in a house, surrounded by a faintly lit, possibly old-fashioned interior, with a faintly visible bed and a faint, worried expression on her face, as she speaks to someone off-camera, with a faint, awkwardly placed, and somewhat embarrassed-looking person in the background, who has just let out a loud, audible fart.",
-  "word_count": 54,
-  "clip_tokens": 78,
-  "fits_clip_limit": false
+  "llm_input": {
+    "speech": "Unfortunately, the fracture cannot be set till 6 o'clock the next morning, as no surgeon was to be had before that time. And she now lies at her house in a very doubtful and dangerous state.",
+    "sound_events": [
+      "Fart"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman lies in a bed at her house, looking worried and uncertain. In the background, a person sits beside her, likely a nurse or caregiver. Nearby, a clock on the wall reads 6 o'clock, and a faint smell of gas wafts from a nearby chamber pot.",
+  "word_count": 47,
+  "clip_tokens": 60,
+  "fits_clip_limit": true
 }

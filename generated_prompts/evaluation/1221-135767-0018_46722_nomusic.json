@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval woman, dressed in armor, stands in front of a polished mirror, admiring her reflection, with a grandfather clock and a smaller timepiece, likely a pocket watch, on a nearby table.",
-  "word_count": 32,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Little Pearl, who was as greatly pleased with the gleaming armor as she had been with the glittering frontus piece of the house, spent some time looking into the polished mirror of the breastplate.",
+    "sound_events": [
+      "Tick",
+      "Tick-tock",
+      "Clock"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A young girl, Little Pearl, stands in front of a polished mirror, admiring her reflection in a gleaming breastplate, surrounded by a ticking clock and a quiet, still room.",
+  "word_count": 29,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

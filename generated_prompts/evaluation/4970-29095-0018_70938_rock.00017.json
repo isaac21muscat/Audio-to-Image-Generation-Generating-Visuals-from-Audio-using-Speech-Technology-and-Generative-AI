@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A grand, echoing hall with a police car parked outside, its siren blaring in the distance, as a figure stands in the doorway, speaking to a group of enthusiasts.",
-  "word_count": 29,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "Ruth asked the enthusiasts if they would like to live in such a sounding mausoleum with its great halls and echoing rooms and no comfortable place in it for the accommodation of anybody.",
+    "sound_events": [
+      "Police car (siren)",
+      "Siren",
+      "Emergency vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, grand mausoleum with great halls and echoing rooms stands amidst a deserted landscape, a police car with flashing lights and blaring siren parked nearby, while in the distance, a faint melody drifts through the air.",
+  "word_count": 38,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

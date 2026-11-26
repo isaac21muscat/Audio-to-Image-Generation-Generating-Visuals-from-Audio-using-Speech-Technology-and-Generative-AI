@@ -7,8 +7,15 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A father gently carries his sleeping son upstairs in a small, dimly lit room, surrounded by the quiet of a peaceful night.",
-  "word_count": 22,
-  "clip_tokens": 28,
+  "llm_input": {
+    "speech": "But earnest as the father was in watching the yet-living, he had eyes and ears for all that concerned the dead, and sprang gently up, and took his dead son on his hard couch and his arms with tender strength, and carried him upstairs as if afraid of wakening him.",
+    "sound_events": [],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A solemn father carries a sleeping son gently upstairs, cradled in his arms, in a dimly lit, possibly old-fashioned, home with a hard couch in the background.",
+  "word_count": 27,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

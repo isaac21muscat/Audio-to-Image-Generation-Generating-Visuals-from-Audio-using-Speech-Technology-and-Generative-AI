@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ornate Victorian-era parlour with a gentleman, Mr. Burke Foster, standing in the centre, smiling at a seated subject, Mr. John Collier, who gives a cheerful slap on the back, amidst a backdrop of landscapes and artworks, including a painting of Lynille and a sculpture of Mason's exquisite ittles.",
-  "word_count": 51,
-  "clip_tokens": 69,
+  "llm_input": {
+    "speech": "Lynille's pictures are a sort of up guards and atom paintings and Mason's exquisite ittles are as national as a jingo poem. Mr. Burke Foster's landscapes smile at one much in the same way that Mr. Carker used to flash his teeth and Mr. John Collier gives his sitter a cheerful slap from the back before he says like a shan, who in a Turkish bath. Next man!",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit art gallery with a few patrons, a large painting of a cityscape on the wall, and a cheerful man in a suit giving a friendly slap to a seated gentleman, who looks amused.",
+  "word_count": 36,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

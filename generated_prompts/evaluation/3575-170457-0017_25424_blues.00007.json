@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A refined gentleman sits in a dimly lit room, surrounded by the warm glow of a crackling fire, with a steaming pot on the stove, as a sizzling pan and a gentle stir fill the air, amidst a subtle reggae rhythm.",
-  "word_count": 41,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "Though I may be but an ungracious advisor, you will allow me, therefore, to subscribe myself with the best wishes for your happiness here and hereafter with your your friend Robert Selvi.",
+    "sound_events": [
+      "Stir",
+      "Frying (food)",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A man stands in a kitchen, surrounded by a sizzling frying pan and a stove with a lit burner. A friend, Robert, is nearby, smiling. In the background, a reggae band plays, with a guitarist, drummer, and bassist.",
+  "word_count": 38,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty forest with a small pond, where a green frog sits on a lily pad, surrounded by water lilies, amidst a tranquil, misty atmosphere, with a distant, rugged mountain range in the background, under a grey, overcast sky.",
-  "word_count": 40,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "But by and by the wise men thought about it and said himself, we must find out what you could purpose God to be gasp for, we know that he does not make anything for harm only.",
+    "sound_events": [
+      "Frog",
+      "Croak"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene pond scene: a frog sits on a lily pad, its throat open in a deep, resonant croak. In the background, a metal band plays a lively tune, with a guitarist and drummer lost in the music.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

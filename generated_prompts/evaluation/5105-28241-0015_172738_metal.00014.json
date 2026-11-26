@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dog sits on a terraced cityscape, with a hip-hop music scene unfolding in the background, amidst a cityscape with buildings and streets.",
-  "word_count": 23,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "To the surprise of all, and especially of Lieutenant Prokode, the line indicated a bottom at a nearly uniform depth of from four to five fathoms. And although the sounding was persevered with continuously for more than two hours over a considerable area, the differences of level were insignificant, not corresponding in any degree to what would be expected over the sight of a city that had been terraced like the seats of an anthropator.",
+    "sound_events": [
+      "Animal",
+      "Bow-wow",
+      "Domestic animals, pets",
+      "Dog",
+      "Yip",
+      "Whimper (dog)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dog sits on a rocky coastline, overlooking a city-like anthropator's terraced seats, with a distant cityscape in the background. A dog is in the foreground, with a cityscape in the background.",
+  "word_count": 32,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

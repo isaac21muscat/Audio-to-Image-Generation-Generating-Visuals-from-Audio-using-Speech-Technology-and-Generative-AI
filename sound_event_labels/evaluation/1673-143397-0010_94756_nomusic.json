@@ -5,16 +5,11 @@
   "top_k": 10,
   "detections": [
     {
-      "label": "Pink noise",
-      "score": 0.2548
-    },
-    {
       "label": "Sizzle",
       "score": 0.1273
     }
   ],
   "keywords": [
-    "Pink noise",
     "Sizzle"
   ],
   "reference": [

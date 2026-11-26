@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman with long black hair stands in a lush, green landscape, surrounded by a faintly visible, serene lake and a distant, rugged mountain range, with a subtle, blues-inspired atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "But at the urgent entry of the princes of Cossalla, who loved Bunga Chine Vaini, he gave her a lock of his long black hair as a token of remembrance.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A young man sits on a stone bench, surrounded by lush greenery, with a serene lake in the background. He gently holds a lock of long black hair in his hand, lost in thought, as a soft, melodic tune plays in the distance.",
+  "word_count": 43,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

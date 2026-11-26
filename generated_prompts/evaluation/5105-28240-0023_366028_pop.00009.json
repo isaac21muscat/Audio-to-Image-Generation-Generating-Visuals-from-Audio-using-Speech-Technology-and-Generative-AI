@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a distant vehicle on a road, set against a warm and sunny sky with a few wispy clouds.",
-  "word_count": 22,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "A slight diminution in the excessively high temperature which had prevailed for the last few weeks Was the only apparent change in the general order of things But whether this was to be attributed to any alteration in the Earth's orbit was a question which would still require several days to decide",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rural road scene with a vehicle driving by, set against a backdrop of a warm, sunny day with a few trees and a distant landscape. In the foreground, a car is visible, and in the background, a person is walking, with a guitar player sitting on a bench, strumming a country tune.",
+  "word_count": 53,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

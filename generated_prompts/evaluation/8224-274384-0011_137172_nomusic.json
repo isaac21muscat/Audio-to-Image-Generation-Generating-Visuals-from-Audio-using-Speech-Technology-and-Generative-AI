@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial workshop with a large, old-fashioned gear system in the foreground, a ratchet and pawl mechanism nearby, and a few scattered mechanical components on the ground.",
-  "word_count": 29,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "The English, it is evident, had they not been previously assured of receiving the king, would never have parted with so considerable a sum, and while they weakened themselves, by the same measure, have strengthened the people in whom they must afterness, have so material and interest to discuss.",
+    "sound_events": [
+      "Mechanisms",
+      "Ratchet, pawl",
+      "Gears"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, industrial workshop with a large gear system in the background, a ratchet and pawl mechanism on a workbench, and a dog standing near a large metal door, looking out at the scene.",
+  "word_count": 35,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

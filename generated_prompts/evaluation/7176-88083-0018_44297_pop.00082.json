@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a desk, surrounded by a chaotic scene of leaping waves and tossing foam, with a typist's hands moving swiftly over a computer keyboard, as a faintly visible background suggests a calm, serene landscape.",
-  "word_count": 37,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "But this frequent term of the heights of air for all his savage valor was troubled at the leaping waves and the tossing foam of these mad rabbits. He did not understand them.",
+    "sound_events": [
+      "Typing",
+      "Typewriter",
+      "Computer keyboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person sits at a desk, fingers flying across a computer keyboard, with a typewriter nearby. In the background, a person is troubled by a group of wild rabbits, their leaping forms and foamy trail visible in the foreground.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

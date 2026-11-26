@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a serene outdoor setting, surrounded by lush greenery, with a gentle reggae melody playing in the background, the warm sunlight casting a comforting glow on the scene.",
-  "word_count": 31,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "I am a woman and there are few like me. Whoever loves me, flatters me. Whoever flatters me, pleases me. And whoever pleases, well said Montalade, you do not finish.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A woman stands in a serene outdoor setting, surrounded by lush greenery, with a gentle smile on her face. In the background, a reggae band plays a lively tune, with a guitarist strumming a rhythmic melody and a drummer tapping out the beat.",
+  "word_count": 43,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

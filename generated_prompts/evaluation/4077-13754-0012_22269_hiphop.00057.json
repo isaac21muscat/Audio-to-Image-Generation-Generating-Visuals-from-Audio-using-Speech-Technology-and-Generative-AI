@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a dimly lit, possibly rural, setting surrounded by buzzing insects, including a bee, an insect, and a fly, with a distant, serene country landscape unfolding in the background.",
-  "word_count": 32,
-  "clip_tokens": 44,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "This meant that for an alleged misdemeanor, for which Congress prescribed a maximum penalty of six months imprisonment and a fine of $300, a man might be imprisoned for life, eye for many terms of a man's natural life, did the court's power to enforce its sentences his extent so far, and might be fined millions of dollars.",
+    "sound_events": [
+      "Bee, wasp, etc.",
+      "Insect",
+      "Fly, housefly",
+      "Mosquito"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A man stands in a dimly lit, old courtroom, surrounded by dusty wooden benches and a judge's bench, with a faintly visible wooden gavel on the judge's desk. A fly buzzes around a nearby window, and a bee flies in through the open window, while a mosquito hovers near the man's head. A faintly visible country band plays in the background.",
+  "word_count": 61,
+  "clip_tokens": 82,
+  "fits_clip_limit": false
 }

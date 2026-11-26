@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a worn armchair and a wooden desk, features a bespectacled man slumped in the chair, his limbs benumbed, and a faintly visible glass of liquid on the desk beside him, as a throat clearing and cough echo through the room, amidst the faint presence of a rock music melody.",
-  "word_count": 55,
-  "clip_tokens": 74,
+  "llm_input": {
+    "speech": "Occasionally, the waking call comes too late. The chance which gives permission to take action when their best youth, strength for action, have been used up in sitting still, and how many of one, just as he sprang up, has found horror that his limbs are benumbed, and his spirits are now too heavy.",
+    "sound_events": [
+      "Throat clearing",
+      "Cough"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dimly lit, old man sits in a worn armchair, his face etched with age and concern. A faint, rock music melody drifts from a nearby radio. In the background, a man clears his throat and coughs, standing nearby.",
+  "word_count": 39,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

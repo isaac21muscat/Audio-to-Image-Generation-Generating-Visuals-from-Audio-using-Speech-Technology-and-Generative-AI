@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, smoke-filled jazz club setting with a lone figure sitting at a table, surrounded by the faint sounds of a rattle and sizzle, as a jazz musician plays in the background, with a hint of a saxophone's smooth curves and a piano's keys.",
-  "word_count": 45,
-  "clip_tokens": 57,
+  "llm_input": {
+    "speech": "How many incidents, how many characters, how many feelings flitted over his memory, of what sweet and bitter experience that he not chewed could?",
+    "sound_events": [
+      "Rattle",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A man sits in a dimly lit, smoky room, surrounded by the faint glow of candles and the soft haze of cigarette smoke. A jazz band plays in the background, with a saxophonist and trumpeter taking center stage. Nearby, a rattle and sizzle emanate from a crackling fireplace.",
+  "word_count": 48,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a kitchen, surrounded by a sizzling pan of food and a glass of water on a table, with a faintly visible background of a living room.",
-  "word_count": 30,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "and had the case been brought before the judge ordinary by means of her husband's exertion. She would have taken pleasure in reading every word of the evidence, even though her husband should have been ever so roughly handled by the lawyers.",
+    "sound_events": [
+      "Frying (food)",
+      "Water",
+      "Sizzle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A woman sits in a courtroom, surrounded by lawyers and a judge, with a husband being questioned at a wooden table. In the background, a kitchen is visible, with a sizzling pan on the stovetop and a pot of water on the counter. A faint melody plays in the distance.",
+  "word_count": 50,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

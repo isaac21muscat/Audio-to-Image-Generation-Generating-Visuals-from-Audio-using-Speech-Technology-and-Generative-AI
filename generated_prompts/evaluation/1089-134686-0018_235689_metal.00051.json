@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, Gothic-inspired study with a lone figure sitting at a wooden desk, surrounded by dusty tomes and flickering candles, as a metal band's energetic performance takes center stage in the background.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "It was strange too that he found an arid pleasure in following up to the end the rigid lines of the doctrines of the church and penetrating into obscure silences only to hear and feel the more deeply his own condemnation.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dimly lit, Gothic-style church interior with a lone figure standing at the altar, surrounded by stained glass windows casting vibrant, ominous hues. In the background, a metal band performs on a darkened stage.",
+  "word_count": 34,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

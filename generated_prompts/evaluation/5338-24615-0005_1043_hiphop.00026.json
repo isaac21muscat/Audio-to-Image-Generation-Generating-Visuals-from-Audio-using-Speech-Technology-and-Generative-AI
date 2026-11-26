@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A broad, tree-lined avenue with a double row of ancient horse chestnut trees, their branches arched over the road, lined with a vehicle and a motorcycle.",
-  "word_count": 26,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "This avenue was straight and of moderate length running between a double row a very ancient horse chestnuts Planted alternately with thick of words which rose to such huge heights and nourished so luxuriantly that their bows completely over arched the broad road",
+    "sound_events": [
+      "Vehicle",
+      "Motorcycle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene tree-lined avenue with ancient horse chestnut trees, their branches arched over a broad road, lined with a vehicle and a motorcycle, under a warm sun, with a hip-hop music performance in the background.",
+  "word_count": 35,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape unfolds with a majestic black thunder cloud and a vibrant rainbow arch above a mountain, while a white waterfall cascades into the heart of a lush green gorge. In the foreground, a figure pauses in reverence, surrounded by the gentle sounds of clinking cutlery, dishes, and a distant coin drop.",
-  "word_count": 53,
-  "clip_tokens": 66,
+  "llm_input": {
+    "speech": "Whenever in the course of the Daily Hunt, the Red Hunter comes upon a scene that is strikingly beautiful or sublime, a black thunder cloud with the rainbows glowing arch above the mountain. A white waterfall in the heart of the Green Gorge, a vast ferry tinged with the blood red of sunset, he pauses for an instant in the attitude of worship.",
+    "sound_events": [
+      "Cutlery, silverware",
+      "Dishes, pots, and pans",
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene landscape unfolds with a majestic mountain backdrop, a black thunder cloud above, and a vibrant rainbow arch. In the foreground, a white waterfall cascades into the Green Gorge, where a vast ferry glows with the warm hues of sunset.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

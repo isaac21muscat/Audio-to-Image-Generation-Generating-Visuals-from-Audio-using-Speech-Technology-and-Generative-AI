@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A lone figure stands beneath a rainy sky, surrounded by a pigeon or dove perched on a wet surface, with raindrops glistening on the ground.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "It was idle for him to move himself to be generous towards them to tell himself that if he ever came to their gates Stripped of his pride beaten and in beggar's weeds that they would be generous towards him loving him as themselves",
+    "sound_events": [
+      "Rain",
+      "Rain on surface",
+      "Pigeon, dove",
+      "Bird",
+      "Raindrop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A lone figure stands at a gate, dressed in tattered clothing, with a look of longing on their face. In the background, rain pours down, with raindrops hitting the ground. A pigeon perches on a nearby rooftop, while a bird flies overhead, all set against a grey, atmospheric sky with music playing in the distance.",
+  "word_count": 55,
+  "clip_tokens": 70,
   "fits_clip_limit": true
 }

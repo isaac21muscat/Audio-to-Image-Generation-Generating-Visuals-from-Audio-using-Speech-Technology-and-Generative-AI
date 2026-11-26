@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A romantic couple stands on a moonlit beach, surrounded by a serene ocean. In the background, a lone saxophonist plays a melancholic blues tune, with a cityscape silhouetted against the night sky.",
-  "word_count": 32,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "I love thee with a love I seemed to lose with my lost saints. I love thee with the breath, smiles, tears of all my life. And if God chooses, I shall but love thee better after death.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, ornate Victorian-era study with a lone figure sitting at a desk, surrounded by flickering candles and a grand piano playing a melancholic blues melody, as a poet's hands cradle a quill, lost in thought, with a hint of a romantic letter on the desk.",
+  "word_count": 47,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

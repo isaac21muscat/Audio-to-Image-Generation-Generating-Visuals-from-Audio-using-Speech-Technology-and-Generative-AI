@@ -9,10 +9,6 @@
       "score": 0.144
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.1315
-    },
-    {
       "label": "Car",
       "score": 0.1148
     },
@@ -23,7 +19,6 @@
   ],
   "keywords": [
     "Vehicle",
-    "Outside, urban or manmade",
     "Car",
     "Skateboard"
   ],

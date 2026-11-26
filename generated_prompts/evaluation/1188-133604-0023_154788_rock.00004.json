@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly industrial setting with a toilet in the foreground, its lid closed, and a sink nearby, with a small pool of water on the counter. A person stands off to the side, speaking, with a parakeet perched on their arm, and a paintbrush in their hand, as they discuss painting a black bird.",
-  "word_count": 56,
-  "clip_tokens": 72,
+  "llm_input": {
+    "speech": "The colorist says, first of all, as my delicious parake was ruby. So this nasty vipers shall be black. And then is the question, can I round him off, even though he is black, and make him slimy, and yet springy and close down, clotted like a pool of black blood on the earth, all the same.",
+    "sound_events": [
+      "Toilet flush",
+      "Water",
+      "Pour",
+      "Liquid"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A person stands in a dimly lit room, surrounded by dark walls and a black parakeet perched on a windowsill. In the background, a toilet flushes, and a person pours water into a sink, with a pool of liquid forming on the floor. A blues musician plays an instrument in the corner.",
+  "word_count": 52,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

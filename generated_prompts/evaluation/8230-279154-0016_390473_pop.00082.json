@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a quiet room, surrounded by books and papers, with a faint reggae rhythm playing softly in the background, a subtle nod to the distant memories of a bygone era.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "In actual fact, there are doubtless, various factors that can occur in giving us the feeling of greater or less remoteness in some remembered event.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A dimly lit, old library with worn wooden shelves and a single, flickering desk lamp. A person sits at a desk, surrounded by dusty tomes, with a faint, reggae melody playing softly in the background.",
+  "word_count": 35,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

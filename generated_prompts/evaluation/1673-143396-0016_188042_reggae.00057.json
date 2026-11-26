@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a dimly lit, ancient library, surrounded by dusty tomes and illuminated manuscripts, as a faint, rhythmic beat echoes in the background, with a faint, urban, hip-hop influence.",
-  "word_count": 31,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "The worthy friend of Athanasius, the worthy antagonist of Julian, he bravely wrestled with the Aryans and Poloheists. And though he affected the rigor of geometrical demonstration, his commentaries revealed the literal and allegorical sense of the scriptures.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, ancient library with rows of dusty scrolls and a lone scholar sits at a wooden desk, quill in hand, surrounded by papyrus fragments and illuminated manuscripts, with a faint, rhythmic glow emanating from a nearby, ornate lantern.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

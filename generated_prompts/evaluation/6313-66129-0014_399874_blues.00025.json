@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A campfire gathering at sunset, with a lone figure, Sacy, standing near his tent, surrounded by trees in a serene wilderness setting, under a starry night sky.",
-  "word_count": 27,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Subper having been finished, the party gathered about the campfire for their evening chat, after which, it's managing Sacy to keep with his tent and not to go borrowing trouble, the boys turned in for a sound sleep.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A group of people sit around a campfire, with a tent in the background. A guitar lies nearby, and a dimly lit forest surrounds them, with a few stars twinkling above.",
+  "word_count": 31,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

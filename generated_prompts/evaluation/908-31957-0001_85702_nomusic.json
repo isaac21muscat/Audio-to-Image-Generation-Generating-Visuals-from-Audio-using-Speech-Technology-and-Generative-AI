@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, sunlit scene unfolds: a child sits beneath a tree, eyes closed in bliss, surrounded by a wooden picnic bench and a nearby wooden fence, with a wooden object, possibly a wooden block, being rubbed with a gentle, repetitive motion.",
-  "word_count": 41,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "I sit beneath thy looks as children do in the noon sun, with souls that tremble through their happy eyelids, from an unavered yet chronical inward joy.",
+    "sound_events": [
+      "Rub",
+      "Filing (rasp)",
+      "Wood"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene child sits beneath a tree, eyes closed, with a gentle smile, surrounded by a sunny meadow with a few trees and a wooden fence in the background, near a wooden bench where a person is filing a piece of wood, with a nearby wooden object lying on the ground.",
+  "word_count": 51,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

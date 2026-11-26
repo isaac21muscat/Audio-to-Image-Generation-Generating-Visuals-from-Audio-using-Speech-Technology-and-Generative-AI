@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A child stands in a room, holding a coin that has been dropped, as keys jingle in the background and a nearby object shatters. A hip hop music scene unfolds, with a DJ or artist in the background, surrounded by turntables and speakers.",
-  "word_count": 43,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "What you had best due by child is to keep it and pray to it that since it was a witness to your undoing it will Dane to vindicate your cause by its righteous judgment",
+    "sound_events": [
+      "Coin (dropping)",
+      "Keys jangling",
+      "Shatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, worn wooden room with a single, flickering candle. A child sits on a worn, velvet couch, surrounded by scattered coins, a shattered vase, and a set of jingling keys. A hip-hop melody plays softly in the background.",
+  "word_count": 40,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

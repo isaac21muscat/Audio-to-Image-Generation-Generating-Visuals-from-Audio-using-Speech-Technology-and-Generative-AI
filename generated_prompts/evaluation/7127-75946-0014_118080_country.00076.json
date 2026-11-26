@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene lake setting with a magnificent dais or platform in the foreground, surrounded by a theater of elegant construction, with a lone figure standing in the distance, set against a warm, sunlit sky.",
-  "word_count": 34,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "The Queens had taken their seats upon a magnificent dais or platform erected upon the borders of the lake in a theater of wonderful elegance of construction. And it would be so sweet when all alone I'm dreaming. Just know you still remember me. Yeah. Yeah. Yeah.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A regal dais stands on the lake's edge, surrounded by a theater of elegant architecture. A lone figure sits on the dais, surrounded by opulent decorations. In the background, a musician plays a country-style instrument, with a guitar slung over their shoulder.",
+  "word_count": 42,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

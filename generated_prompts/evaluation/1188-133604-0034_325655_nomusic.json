@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval scholar sits at a desk in a dimly lit, ornate study, surrounded by ancient tomes and a toothbrush lies nearby, while a hand holds a cloth, ready to rub a surface.",
-  "word_count": 33,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Exquisite order and universal with eternal life and light. This is the faith and effort of the schools of Christa. And you may describe and complete their work quite literally by taking any verses of Chaucer in his tender mood and observing how he insists on the clearness and brightness first and then on the order.",
+    "sound_events": [
+      "Toothbrush",
+      "Rub"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, candle-lit library scene: a woman sits at a wooden desk, surrounded by ancient tomes, with a gentle, soft-focused light emanating from a nearby lamp. In the background, a toothbrush and a hand rest on a sink, while a gentle, soothing hand rubs a nearby arm.",
+  "word_count": 47,
+  "clip_tokens": 65,
   "fits_clip_limit": true
 }

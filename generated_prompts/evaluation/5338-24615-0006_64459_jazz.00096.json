@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A stormy alleyway scene unfolds, with a shady arc overhead, a broad green alley below, and a distant thunderstorm brewing, as a jazz musician stands, surrounded by a cityscape, with a saxophone in hand.",
-  "word_count": 34,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "It was one of those effects which a painter loves to represent and mingled well with the struggling line Which found its way between the bowels of the shady arc that bolted the broad green alley",
+    "sound_events": [
+      "Thunder",
+      "Thunderstorm",
+      "Rain",
+      "Rain on surface"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "jazz"
+    }
+  },
+  "prompt": "A stormy alleyway scene: a green alley is bolted by a shady arc, with rain pouring down, and thunderstorm clouds looming above. A jazz band plays in the background, with musicians seated on a small stage.",
+  "word_count": 36,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

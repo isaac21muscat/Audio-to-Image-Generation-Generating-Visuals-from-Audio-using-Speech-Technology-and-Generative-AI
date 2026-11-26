@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a dimly lit room, surrounded by faint outlines of a cityscape, with a disco ball spinning in the background, casting a kaleidoscope of colors.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "This person was riddled with, although he had gone to look for his friends had changed his mind in that respect. Nothing can get advisable to acquaint them with what had passed between him and the girl.",
+    "sound_events": [
+      "Run"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A person stands in a dimly lit alleyway, looking back over their shoulder. A disco ball spins in the background, casting a kaleidoscope of colors. In the distance, a figure in the foreground sprints away, their arms and legs in motion.",
+  "word_count": 41,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

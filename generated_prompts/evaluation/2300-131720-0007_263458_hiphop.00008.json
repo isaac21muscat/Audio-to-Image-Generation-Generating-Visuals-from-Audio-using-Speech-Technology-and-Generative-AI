@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vast, open prairie landscape with a lone vehicle driving in the distance, set against a clear blue sky with a few wispy clouds.",
-  "word_count": 24,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "Brought as the prairies and free and thought is the winds that swept up. He is idiosyncratically opposed to lose some voice for matters. The plans of Empower that neglect the poor at the gate.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A rugged, windswept prairie landscape with a lone figure in the distance, walking towards a gate at the edge of a small town. A vehicle drives by on a dirt road, kicking up dust. In the background, a rock band performs on a makeshift stage.",
+  "word_count": 45,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

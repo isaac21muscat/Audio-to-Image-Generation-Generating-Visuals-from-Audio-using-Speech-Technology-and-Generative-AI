@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a figure standing near a table where a knife lies, surrounded by the faint impression of a torn piece of fabric, and the faint echo of footsteps on the stairs outside.",
-  "word_count": 37,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "At some uncertain period in the depths of night, and as it were through the thin veil of a dream, She was conscious of a footstep mounting the stairs heavily, but not with force and decision",
+    "sound_events": [
+      "Chopping (food)",
+      "Tearing",
+      "Walk, footsteps"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit staircase, with a figure ascending slowly, illuminated only by the faint glow of a distant room. In the foreground, a person stands in a kitchen, chopping food on a wooden counter, while another person tears at something nearby, and footsteps echo from the hallway.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene waterfall cascades into a tranquil stream, surrounded by a subtle pink noise ambiance, with a distant hair dryer humming in the background, set against a dreamlike reflection of a smiling infant's face.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Thel is like a watery bone and like a parking clown Like a reflection in a glass like shadows in the water like dreams of infants like a smile upon an infant's face",
+    "sound_events": [
+      "Hair dryer",
+      "Waterfall",
+      "Stream"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene landscape with a gentle waterfall cascading into a tranquil stream, surrounded by a whimsical reflection in a glassy pool, with a smiling infant lying nearby, and a distant figure operating a hair dryer in the background, set against a backdrop of a serene, misty forest.",
+  "word_count": 47,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

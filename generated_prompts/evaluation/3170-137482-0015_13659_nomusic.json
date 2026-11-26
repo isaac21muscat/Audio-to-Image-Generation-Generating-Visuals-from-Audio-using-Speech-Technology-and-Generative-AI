@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A charming creature sits on a chair, surrounded by a camera and a typewriter, in a dimly lit room with old mechanisms nearby, amidst a quiet, empty space.",
-  "word_count": 28,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Our readers may imagine whether we felt inclined to laugh when the charming creature beat us goodnight, thanking us all with perfect good faith.",
+    "sound_events": [
+      "Camera",
+      "Typewriter",
+      "Mechanisms"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A charming creature, likely a person, stands in a room with a camera, a typewriter, and various mechanisms, surrounded by the quiet atmosphere of a peaceful evening.",
+  "word_count": 27,
+  "clip_tokens": 35,
   "fits_clip_limit": true
 }

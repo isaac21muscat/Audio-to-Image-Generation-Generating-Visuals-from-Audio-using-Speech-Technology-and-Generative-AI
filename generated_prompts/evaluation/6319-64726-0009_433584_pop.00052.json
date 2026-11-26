@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure walks through a dense thicket of trees and thorns, with a subtle background of a hiphop-inspired cityscape in the distance, featuring a few silhouetted skyscrapers and a distant highway.",
-  "word_count": 31,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Scarcely had he come to the wood when all the trees and thorns which have made such an impenetable thicket opened on one side and the other to offer him a path.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A lone figure walks through a dense, thorny wood, where a path has opened up, lined with tall trees on either side, their branches stretching towards the sky. In the distance, a hip-hop music performance is underway, with a DJ or rapper taking center stage.",
+  "word_count": 45,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

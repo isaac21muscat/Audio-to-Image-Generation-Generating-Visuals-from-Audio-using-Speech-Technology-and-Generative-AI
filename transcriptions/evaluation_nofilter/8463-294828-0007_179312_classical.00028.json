@@ -1,0 +1,20 @@
+{
+  "source_file": "8463-294828-0007_179312_classical.00028.wav",
+  "model": "Whisper base",
+  "transcription": "Classifying was everything to him, so he knew nothing else. Well, first in a theory of classification, he was poorly first in his practical application, and I doubt that he could tell a sperm whale from a boolean whale.",
+  "combined_file": "8463-294828-0007_179312_classical.00028.wav",
+  "condition": "evaluation",
+  "reference": "CLASSIFYING WAS EVERYTHING TO HIM SO HE KNEW NOTHING ELSE WELL VERSED IN THE THEORY OF CLASSIFICATION HE WAS POORLY VERSED IN ITS PRACTICAL APPLICATION AND I DOUBT THAT HE COULD TELL A SPERM WHALE FROM A BALEEN WHALE",
+  "wer": 0.1282051282051282,
+  "substitutions": 5,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 34,
+  "reference_words": 39,
+  "utterance_id": "8463-294828-0007",
+  "speaker_id": "8463",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

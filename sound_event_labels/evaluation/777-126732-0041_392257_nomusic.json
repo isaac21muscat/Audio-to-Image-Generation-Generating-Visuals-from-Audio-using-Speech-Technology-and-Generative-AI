@@ -17,10 +17,6 @@
       "score": 0.2304
     },
     {
-      "label": "Outside, urban or manmade",
-      "score": 0.1364
-    },
-    {
       "label": "Motor vehicle (road)",
       "score": 0.1085
     }
@@ -29,7 +25,6 @@
     "Vehicle",
     "Traffic noise, roadway noise",
     "Car",
-    "Outside, urban or manmade",
     "Motor vehicle (road)"
   ],
   "reference": [

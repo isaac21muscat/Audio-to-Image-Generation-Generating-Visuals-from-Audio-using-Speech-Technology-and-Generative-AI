@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wild mother, surrounded by a serene landscape with a nearby water source, such as a lake or river, with a water tap or faucet in the distance, and a pump or sink nearby, with a subtle hint of a natural setting.",
-  "word_count": 42,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "This wild mother has not only the experience of her mother and grandmother, and the accepted rules of her people for a guide, but she humbly seeks to learn a lesson from ants, bees, spiders, beavers, and badgers.",
+    "sound_events": [
+      "Water",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Fill (with liquid)",
+      "Pump (liquid)",
+      "Liquid"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene lake scene: a wild mother animal, likely a bear, stands at the water's edge, surrounded by lush vegetation, with a nearby beaver lodge and a few ants, bees, spiders, and badgers observed in the distance, amidst a tranquil water setting with a pump or water tap in the background.",
+  "word_count": 51,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

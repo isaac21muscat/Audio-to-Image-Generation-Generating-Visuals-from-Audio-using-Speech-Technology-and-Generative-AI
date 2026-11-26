@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, modern kitchen with a refrigerator in the background, features a person standing near a cash register, which is open on a countertop, with a few items placed inside.",
-  "word_count": 31,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "While then last, here is Turner's, Greek School of the Highest Class, and you define his art absolutely as firstly displaying intensely and with the sternest intellect of natural form as it is, and then the involvement of it with cloud and fire.",
+    "sound_events": [
+      "Cash register"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned store interior with a worn wooden counter, a vintage cash register in the foreground, its metal surface reflecting the soft glow of a nearby lamp.",
+  "word_count": 29,
+  "clip_tokens": 38,
   "fits_clip_limit": true
 }

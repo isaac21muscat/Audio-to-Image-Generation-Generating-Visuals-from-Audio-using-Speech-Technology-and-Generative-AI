@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a single, ornate chair sits in the center, surrounded by dusty bookshelves and a faintly lit fireplace. A faint, bespectacled figure sits in the chair, surrounded by scattered papers and a faint, flickering candle.",
-  "word_count": 40,
-  "clip_tokens": 59,
+  "llm_input": {
+    "speech": "Besides, we must remember that they had in those times means of putting patience to sleep and of suppressing all suffering. Only then it was called magic, while now it is called anesthesia.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned study with a single, ornate wooden chair sits in the center, surrounded by dusty bookshelves. A faint, ethereal glow emanates from a nearby candelabra, casting flickering shadows on the walls.",
+  "word_count": 34,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

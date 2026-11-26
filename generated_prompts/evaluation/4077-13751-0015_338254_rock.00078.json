@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small, rustic settlement on a creek, with a lone figure standing amidst the trees, under a cloudy sky with a few birds flying overhead, surrounded by a serene, natural landscape with a few trees and a creek in the distance.",
-  "word_count": 41,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "A small settlement had been founded by Roman families on Shoel Creek, and here on the 30th of October, 1838, a company of 240, sell up on the hapless settlers and butcher the store.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rustic, sun-drenched settlement on a serene creek, with a lone figure standing amidst the ruins of a small store, amidst a backdrop of rolling hills and distant trees, under a clear blue sky with a few wispy clouds, with a faint, rustic melody playing in the distance.",
+  "word_count": 48,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

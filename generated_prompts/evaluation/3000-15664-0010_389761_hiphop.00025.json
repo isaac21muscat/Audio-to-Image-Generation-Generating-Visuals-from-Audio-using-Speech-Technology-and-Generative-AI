@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, sunlit forest with a lone figure standing amidst a lush, vibrant meadow, surrounded by tall trees and a gentle, misty atmosphere, with a subtle, rhythmic energy emanating from the scene.",
-  "word_count": 32,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Every crystal dances responsive to the touches of the sun, and the currents of sap in the grown cells of all the vegetation are ever in a vital world and rush, and though many feet and wings are folded, how many are a stir?",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene, misty forest with a lone figure standing at its center, surrounded by lush greenery and towering trees, with a subtle, rhythmic glow emanating from a nearby speaker, playing a hip-hop melody.",
+  "word_count": 33,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

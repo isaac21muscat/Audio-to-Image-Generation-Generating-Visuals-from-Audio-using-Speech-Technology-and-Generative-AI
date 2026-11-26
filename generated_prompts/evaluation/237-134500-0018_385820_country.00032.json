@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rooster stands among colorful branches, surrounded by fallen berries, in a lush summer landscape.",
-  "word_count": 15,
-  "clip_tokens": 20,
+  "llm_input": {
+    "speech": "He reached up among the branches and began to pick the sweet, insipid fruit. Long, every colored berry, tipped with mate's peeps, like white coral, that fall to the ground and heated all summer through.",
+    "sound_events": [
+      "Chicken, rooster",
+      "Crowing, cock-a-doodle-doo",
+      "Fowl",
+      "Cluck",
+      "Bird"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A rooster stands in a lush, green orchard, surrounded by trees heavy with colorful, long berries. Nearby, a chicken pecks at the ground, its feathers a warm, earthy brown. In the distance, a bird perches on a branch, its plumage a vibrant mix of colors.",
+  "word_count": 45,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

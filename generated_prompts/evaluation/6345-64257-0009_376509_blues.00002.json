@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient hall with servants in soft attire, carrying away vessels, stands in the background. In the foreground, a woman sits alone, lost in thought, with a hint of a blues melody playing softly in the air.",
-  "word_count": 39,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "She entered and the servants, soft-footed and silent, were busy carrying away the vessels of hospitality and restoring order, as if already they prepared for another company on the marrow. No one heated her.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A woman stands alone in a dimly lit, ornate room with servants busily clearing tables and restoring order in the background, as a faint, melancholic melody plays softly in the distance.",
+  "word_count": 31,
+  "clip_tokens": 41,
   "fits_clip_limit": true
 }

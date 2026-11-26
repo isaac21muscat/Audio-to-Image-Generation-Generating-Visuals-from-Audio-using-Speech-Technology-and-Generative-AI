@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a serene, dimly lit room, surrounded by a sink and a water-filled container, with a gentle trickle of water flowing into it.",
-  "word_count": 26,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "For at the peril of her own existence, and when the other Helian had deserted her, she repelled invader and of her own accord gave liberty to all the nations within the pillars.",
+    "sound_events": [
+      "Trickle, dribble",
+      "Water",
+      "Liquid",
+      "Pour",
+      "Drip",
+      "Sink (filling or washing)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene, dimly lit bathroom scene: a woman stands near a sink, pouring water from a faucet into a basin, as a gentle, rhythmic melody plays in the background, with a subtle hip-hop beat.",
+  "word_count": 34,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

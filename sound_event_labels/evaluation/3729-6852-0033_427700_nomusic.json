@@ -17,10 +17,6 @@
       "score": 0.1476
     },
     {
-      "label": "Inside, small room",
-      "score": 0.137
-    },
-    {
       "label": "Chuckle, chortle",
       "score": 0.1073
     }
@@ -29,7 +25,6 @@
     "Giggle",
     "Laughter",
     "Baby laughter",
-    "Inside, small room",
     "Chuckle, chortle"
   ],
   "reference": [

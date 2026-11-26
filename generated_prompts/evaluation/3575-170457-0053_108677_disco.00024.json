@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a toilet flush sound emanating from within, a hair dryer humming in the background, and a glass of water sitting on a nearby surface, set against a backdrop of a disco dance floor.",
-  "word_count": 39,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "But Anne had begun to suffer just before the holidays, to Charlotte watch over her younger sisters with a jealous vigilance of some wild creature that changes her very nature if danger threatens her young.",
+    "sound_events": [
+      "Toilet flush",
+      "Water",
+      "Hair dryer"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A woman sits in a bathroom, surrounded by a toilet, sink, and shower, with a hair dryer in her hand, as a younger sister watches her with a vigilant expression, while disco music plays in the background.",
+  "word_count": 37,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

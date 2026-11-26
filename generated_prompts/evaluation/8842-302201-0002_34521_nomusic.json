@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A modest lady stands in a serene outdoor setting, surrounded by a cricket and an insect, both perched on a nearby leaf.",
-  "word_count": 22,
-  "clip_tokens": 27,
+  "llm_input": {
+    "speech": "But when I still speak not, one of them, who before had been talking with another, addressed me by my name, saying, to what am I the most modest lady, saying that thou can't not support her presence?",
+    "sound_events": [
+      "Insect",
+      "Cricket"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, moonlit garden at dusk, with a lone figure standing amidst lush greenery. In the background, a cricket perches on a branch, while an insect flits about nearby, both oblivious to the quiet, contemplative atmosphere.",
+  "word_count": 36,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

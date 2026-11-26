@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval knight stands in a dimly lit kitchen, his face hidden behind a cloak, as a sizzling pan of food cooks on the stove, with a wooden spoon lying nearby.",
-  "word_count": 31,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "They drew their swords, hid their faces in the flaps of their clothes. Turned back and soon came in front of a little part, who had not yet done getting thanks to God for their escape from those audacious men.",
+    "sound_events": [
+      "Frying (food)",
+      "Sizzle",
+      "Stir"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A group of people, faces hidden, stand in front of a small crowd, who are still giving thanks. In the background, a chef cooks at a sizzling frying pan, stirring food with a spatula. A hip-hop party is in full swing, with a DJ spinning tracks.",
+  "word_count": 46,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene English countryside setting with a small, rustic farm in the distance, surrounded by lush greenery and a tranquil atmosphere, with a lone figure standing in the foreground, reading a book.",
-  "word_count": 32,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "When this captain should have taken himself and his vessel back to England, I would retire to a small farm, which I possessed at the furthest side of the island, and there in seclusion would I end my days.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A lone figure stands on a windswept island shore, overlooking a small, rustic farm in the distance. In the foreground, a weathered wooden boat lies abandoned on the beach. A distant, energetic melody plays in the background.",
+  "word_count": 37,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, moonlit beach at dusk, with a lone cat sitting on a rocky outcropping, meowing softly, as the distant sounds of a country music band fade into the night.",
-  "word_count": 30,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "All the images of his past life floated upon his memory. His thoughts sped away to his native friends Only to return again to wonder whether the depth of ocean would reveal any traces of the Algerian metropolis",
+    "sound_events": [
+      "Animal",
+      "Cat",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene, moonlit beach at dusk, with a lone cat wandering along the shoreline, its eyes fixed on the horizon. In the distance, a small sailboat glides across the calm ocean, while a faint, rustic melody drifts on the breeze.",
+  "word_count": 40,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

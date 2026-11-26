@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a strict retirement, surrounded by a serene landscape, with a skateboard and a chopping board in the distance, evoking a hazy, atmospheric scene reminiscent of a hiphop music video.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "She meanwhile passed her life with her parents in the strictest retirement, never letting herself be seen, but shunning every eye-elested should read her misfortune in her face.",
+    "sound_events": [
+      "Skateboard",
+      "Chop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman sits in a quiet, dimly lit room, surrounded by old furniture, with a stern-looking elderly couple in the background. A skateboarder glides by outside a window, and a person is chopping wood in the distance. A hip-hop music playlist plays softly in the room.",
+  "word_count": 47,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

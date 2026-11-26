@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, possibly old-fashioned, room with a toilet in the background, features a modest fellow sitting at a desk, surrounded by books and papers, with a faint disco dance floor scene in the foreground, where people are dressed in 1970s attire, dancing and having fun.",
-  "word_count": 46,
-  "clip_tokens": 63,
+  "llm_input": {
+    "speech": "The modest fellow would have liked fame thrust upon some worthy achievement. It might be for a book or for the skillful management of some great newspaper or for some daring expedition like that of Lucidon's Shrains or Dr. Kane.",
+    "sound_events": [
+      "Toilet flush",
+      "Water",
+      "Liquid"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A dimly lit, modestly furnished room with a toilet in the background, a glass of water on a nearby table, and a bookshelf in the corner. A person sits at a desk, surrounded by papers and a newspaper, with a faint disco dance party in the background.",
+  "word_count": 47,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

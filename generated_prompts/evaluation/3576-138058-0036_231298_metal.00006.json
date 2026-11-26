@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval scene unfolds with a group of horseback riders, pilgrims, and a retinue of women and servants approaching, as a gentle trickle of liquid flows in the background, set against a backdrop of rolling hills and a distant castle.",
-  "word_count": 40,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "And now the squires dispatched to make the prize came up, bringing with them two gentlemen on horseback, two pilgrims on foot, and a cultural of women with some six servants on foot and on horseback and attendance on them, and a couple of mule tears from the gentlemen have with them.",
+    "sound_events": [
+      "Pour",
+      "Water",
+      "Liquid",
+      "Trickle, dribble"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A group of horseback riders and pilgrims on foot, accompanied by women and servants, approach a scene where a couple of mules are tied up, near a small stream where water pours, trickles, and drips into a pool.",
+  "word_count": 38,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

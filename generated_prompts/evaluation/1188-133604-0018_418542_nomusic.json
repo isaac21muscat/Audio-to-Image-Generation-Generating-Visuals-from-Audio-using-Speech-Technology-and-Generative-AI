@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, Gothic-inspired chamber with a rigid, distorted statue in the foreground, surrounded by the faint silhouette of a cityscape at dusk, with a distant, blurred figure holding a machine gun in the background.",
-  "word_count": 35,
+  "llm_input": {
+    "speech": "In all early Gothic art indeed you will find failure of this kind, especially distortion and rigidity, which earn many respects painfully to be compared with the splendid repose of classic art.",
+    "sound_events": [
+      "Machine gun"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, abandoned war zone with a lone, ruined building in the background. In the foreground, a soldier stands rigidly, holding a machine gun, with a look of tense alertness on their face.",
+  "word_count": 34,
   "clip_tokens": 47,
   "fits_clip_limit": true
 }

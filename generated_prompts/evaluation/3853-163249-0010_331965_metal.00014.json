@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval knight stands proudly, sword in hand, with a nearby chest or pouch open, as coins clink and keys jingle in the background, set against a backdrop of a rocky, possibly mountainous landscape.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Excellent. I like pride of your sword, and Petru also becomes you, for you have learned to control it if need be. And the ambition is best of all.",
+    "sound_events": [
+      "Chink, clink",
+      "Coin (dropping)",
+      "Keys jangling"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A medieval knight stands in a dimly lit chamber, surrounded by the soft glow of candles and the faint hum of a lute. A sword leans against the wall, its hilt adorned with intricate engravings. Coins and keys lie scattered on a nearby table.",
+  "word_count": 44,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

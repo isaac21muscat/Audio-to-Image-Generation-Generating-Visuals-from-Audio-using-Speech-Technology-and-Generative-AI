@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a cozy room, surrounded by shelves of jars and bottles, with a contented cat on her lap, looking out the window at a domestic scene.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "It takes me several years to make this magic powder, but at this moment I am pleased to say it is nearly done. You see, I am making it for my good life, Marguelot, who wants to use some of it for a purpose of her own.",
+    "sound_events": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A serene, dimly lit alchemist's workshop with a contented cat lounging on a nearby shelf, surrounded by dusty jars and mortar and pestle. A faint, melancholic melody drifts from a nearby phonograph, playing a soulful blues tune.",
+  "word_count": 37,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

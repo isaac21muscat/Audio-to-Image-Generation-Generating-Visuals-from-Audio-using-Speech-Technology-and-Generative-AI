@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dark, stormy landscape with a thunderstorm brewing in the distance, a lone skateboarder gliding across the wet pavement, and a distant, rugged rock concert in full swing, with a crowd of people singing along to the music.",
-  "word_count": 38,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "All day the Barbie closed Hebrew did a low shut out from home from the excitement of his resort from Carrie and Without the ability to alter his condition one Iota",
+    "sound_events": [
+      "Thunder",
+      "Skateboard",
+      "Thunderstorm",
+      "Rain"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A stormy beach scene: a thunderstorm rages in the background, with dark clouds and flashes of lightning. A skateboarder rides towards the shore, dodging raindrops. In the distance, a resort stands, with a figure (Barbie) watching from the excitement of the storm.",
+  "word_count": 42,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

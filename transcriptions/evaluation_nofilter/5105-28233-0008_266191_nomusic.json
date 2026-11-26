@@ -1,0 +1,20 @@
+{
+  "source_file": "5105-28233-0008_266191_nomusic.wav",
+  "model": "Whisper base",
+  "transcription": "When a private in the 8th cavalry, he had been on the point of quitting the army at 28 years of age, but unexpectedly he had been appointed orderly to Captain Servadek.",
+  "combined_file": "5105-28233-0008_266191_nomusic.wav",
+  "condition": "evaluation",
+  "reference": "WHEN A PRIVATE IN THE EIGHTH CAVALRY HE HAD BEEN ON THE POINT OF QUITTING THE ARMY AT TWENTY EIGHT YEARS OF AGE BUT UNEXPECTEDLY HE HAD BEEN APPOINTED ORDERLY TO CAPTAIN SERVADAC",
+  "wer": 0.03125,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 31,
+  "reference_words": 32,
+  "utterance_id": "5105-28233-0008",
+  "speaker_id": "5105",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

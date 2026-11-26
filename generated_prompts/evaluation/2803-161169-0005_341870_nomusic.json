@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small room with a sloping footpath outside, a little car on one side and an empty car on the other, a person walking carefully, and a nearby buzzer.",
-  "word_count": 29,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Walk down the sloping footpath now and be careful to keep out of the way of the little cars that are coming and going on each side of you. Load it on one side and empty on the other and seeming to run up and down by themselves.",
+    "sound_events": [
+      "Buzzer"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person walks down a sloping footpath, keeping out of the way of small cars that run up and down on either side, loading on one side and emptying on the other. A nearby car's buzzer is attached to its side.",
+  "word_count": 41,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

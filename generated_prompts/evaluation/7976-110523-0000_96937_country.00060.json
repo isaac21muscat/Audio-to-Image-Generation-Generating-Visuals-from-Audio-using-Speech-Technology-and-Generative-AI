@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A couple sits in a dimly lit, large room or hall, surrounded by a bustling crowd, with people chatting in the background.",
-  "word_count": 22,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "He had little enough to break or bite, and once, when there was a great famine in the land, he could hardly procure even his daily bread. And as he lay thinking in his bed one night, he sighed and said to his wife, what will become of us?",
+    "sound_events": [
+      "Chatter",
+      "Crowd"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A couple sits in a dimly lit, possibly rural, bedroom, with a worried expression on their faces. In the background, a lively crowd and people chatting in a nearby room or market are visible through a window. A rock music band plays in the distance.",
+  "word_count": 45,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

@@ -23,10 +23,6 @@
     {
       "label": "Tools",
       "score": 0.1281
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1241
     }
   ],
   "keywords": [
@@ -34,8 +30,7 @@
     "Power tool",
     "Blender",
     "Hair dryer",
-    "Tools",
-    "Inside, small room"
+    "Tools"
   ],
   "reference": [
     "Engine"

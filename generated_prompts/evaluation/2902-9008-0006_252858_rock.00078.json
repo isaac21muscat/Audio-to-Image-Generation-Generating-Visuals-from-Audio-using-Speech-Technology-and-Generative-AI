@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A regal woman stands in a grand, dimly lit dining hall, surrounded by ornate candelabras and fine silverware, with a faintly visible, old-fashioned wine glass on a nearby table.",
-  "word_count": 29,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "To be welcomed into the celestial ranks of the heroine, rise to the immortal gods, to the ineffable powers, unworth, upward ever, through ages and through eternity, to life find my home at last and advantage in the glory of the nameless and the absolute one.",
+    "sound_events": [
+      "Chink, clink",
+      "Cutlery, silverware"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, ethereal woman rises from a grand, ornate table, set with fine silverware and delicate china, amidst a luxurious, dimly lit room, with a faint, unseen melody playing softly in the background.",
+  "word_count": 33,
+  "clip_tokens": 45,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified man, likely in a formal setting, stands amidst a kitchen, with a sink and possibly a stove in the background. Nearby, dishes, pots, and pans are being handled, and a ping of a utensil echoes through the space.",
-  "word_count": 40,
-  "clip_tokens": 53,
+  "llm_input": {
+    "speech": "This I felt was paid to me as being president of the Republic, and I endeavored to behave myself with such mingled humility and dignity as might be fit the occasion. But I could not but feel that something was wanted to the simplicity of my ordinary life.",
+    "sound_events": [
+      "Dishes, pots, and pans",
+      "Ping",
+      "Cutlery, silverware"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dignified man, likely in a formal setting, stands with a mix of humility and poise, surrounded by the quiet hum of domestic life, with a kitchen in the background, where dishes, pots, and pans are being used, and a table set with cutlery and silverware, while a gentle country melody plays softly in the air.",
+  "word_count": 56,
+  "clip_tokens": 70,
   "fits_clip_limit": true
 }

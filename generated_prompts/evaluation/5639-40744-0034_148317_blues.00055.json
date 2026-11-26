@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, candlelit scene unfolds, with a woman in reverence, surrounded by people, as if a heavenly apparition has appeared before them. In the background, a splash of water creates ripples, with a sloshing sound echoing through the air, amidst a subtle, hiphop-inspired atmosphere.",
-  "word_count": 44,
-  "clip_tokens": 65,
+  "llm_input": {
+    "speech": "All rose to do her reverence, as if something from heaven had miraculously appeared before them. But gazing on her and trans to that narration, not one of them was able to address a single word to.",
+    "sound_events": [
+      "Splash, splatter",
+      "Slosh",
+      "Water"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene lake scene unfolds: a woman stands reverently on a dock, surrounded by gentle ripples on the water's surface, where a few droplets splash and splatter, with a sloshing wave in the distance. In the background, a hip-hop melody plays.",
+  "word_count": 41,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, medieval-style chamber with a brother and a judge, both dressed in dark, ornate robes, stand facing each other. A dog, likely a domestic breed, sits at their feet. In the background, a faint blues-inspired scene unfolds, with subtle hints of a cityscape.",
-  "word_count": 45,
+  "llm_input": {
+    "speech": "He must descend with his heart full of charity and severity at the same time as a brother and as a judge Two goes Intimidable casemates were crawl hell now those who bleed and those who deal with Those who reap and those who curse Those who fast and those who devour Those who endure evil and those who inflicted",
+    "sound_events": [
+      "Animal",
+      "Domestic animals, pets",
+      "Dog"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, medieval-style chamber with a brother and a judge seated at a wooden table, surrounded by stone walls adorned with ancient tapestries. A dog lies at their feet, while a faintly lit fireplace crackles in the background, with a blues musician playing a guitar in the corner.",
+  "word_count": 49,
   "clip_tokens": 64,
   "fits_clip_limit": true
 }

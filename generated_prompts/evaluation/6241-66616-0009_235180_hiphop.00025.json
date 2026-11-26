@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged outdoorsman stands in a wilderness setting, surrounded by trees, with a broken glass or object lying nearby, as a hiphop beat plays in the background.",
-  "word_count": 27,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "While the other hand was an Indian in appearance from his moccasins to the crown of his head, Swarthy, Sinui, and Agile as a Lynx, and with every instinct in him frying for the life of the wild.",
+    "sound_events": [
+      "Shatter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rugged outdoorsman stands amidst a wilderness backdrop, dressed in moccasins and a fur-lined headdress, with a fierce expression, as a nearby tree branch shatters in the distance, and a hip-hop beat pulses in the air.",
+  "word_count": 36,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

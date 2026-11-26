@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A cloudy sky with innumerable columns of water rushing upwards into the air, set against a backdrop of a cityscape with a lone figure standing on a rooftop, looking out at the scene.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "From the under surface of the clouds, there are continual emissions of lured life. Electric matter is in continual evolution from their component molecules. The gaseous elements of the air need to be slaked with moisture. For innumerable columns of water rush upwards into the air and fall back again in white foam.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene, misty landscape with towering clouds, a gentle waterfall cascading into a foamy pool below, and a lone figure standing at the water's edge, lost in thought, with a subtle, rhythmic glow emanating from a nearby speaker.",
+  "word_count": 38,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

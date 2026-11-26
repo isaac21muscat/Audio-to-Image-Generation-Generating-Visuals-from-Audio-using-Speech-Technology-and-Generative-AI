@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified gathering in a formal setting, with a dignitary at the podium, surrounded by a few people, including a governor and a chief justice, with a faintly visible coin lying on the ground nearby, set against a backdrop of a rock concert.",
-  "word_count": 43,
-  "clip_tokens": 55,
+  "llm_input": {
+    "speech": "All the territorial dignitaries were present. Governor Shannon presided. John Calhoun, the surveyor general, made the principal speech a denunciation of the abolitionists supporting the speak movement. Chief Justice LeComp dignified the occasion with approving remarks.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dignified gathering in a formal setting, with a stern-faced Governor Shannon at the podium, flanked by a stern-faced Chief Justice LeComp and a stern-faced John Calhoun, amidst a crowd of territorial dignitaries, with a coin lying on the floor nearby, and a rock band playing in the background.",
+  "word_count": 49,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

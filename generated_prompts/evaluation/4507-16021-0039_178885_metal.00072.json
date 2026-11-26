@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial cave with a lone figure in the shadows, surrounded by eerie, flickering torches, as a howling, humanoid figure stands in the distance, amidst a desolate, rocky landscape.",
-  "word_count": 31,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "One perceives without understanding a hideous murmur, sounding almost like human accents, but more nearly resembling a howl in an articulate word.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A dark, misty landscape with a distant, rugged mountain range. In the foreground, a lone figure stands, shrouded in darkness, with a faint, eerie glow emanating from a nearby, flickering torch. A heavy metal band plays in the background, with a crowd of shadowy figures headbanging and moshing.",
+  "word_count": 48,
+  "clip_tokens": 68,
   "fits_clip_limit": true
 }

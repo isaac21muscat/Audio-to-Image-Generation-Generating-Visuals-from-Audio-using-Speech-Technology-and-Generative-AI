@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A quiet, resolute Virgin Man's daughter stands in a desolate, war-torn landscape amidst a fusillade of gunfire, a machine gun's metallic body discarded nearby, with a distant cityscape in the background.",
-  "word_count": 31,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "And so life and death have dispersed the circle of violent radicals and dissenters into which 20 years ago the little quiet, resolute Virgin Man's daughter was received and by whom she was truly loved and honored.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Fusillade"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman stands in a desolate, war-torn landscape amidst a ruined cityscape, with a distant fusillade of gunfire and a machine gun's metallic hum in the background, as a hip-hop beat pulses through the air.",
+  "word_count": 36,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

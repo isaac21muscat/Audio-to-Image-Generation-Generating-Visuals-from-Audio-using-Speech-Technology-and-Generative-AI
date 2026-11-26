@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene harbor scene unfolds in the dazzling sunlight of a southern spring day, with a vast cloud of smoke drifting out to sea. In the distance, a metal band takes the stage, their instruments at the ready.",
-  "word_count": 38,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The smoke itself which had formed a vast cloud over the harbor for to the city was now drifting out to sea Leaving all things at sharply in the dazzling sunlight of our southern spring day",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene cityscape at dawn, with a vast cloud drifting out to sea, set against a backdrop of dazzling sunlight and a clear blue sky. In the foreground, a lone figure stands at the harbor, gazing out at the sea. A metal band plays in the distance, their instruments at the ready.",
+  "word_count": 52,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

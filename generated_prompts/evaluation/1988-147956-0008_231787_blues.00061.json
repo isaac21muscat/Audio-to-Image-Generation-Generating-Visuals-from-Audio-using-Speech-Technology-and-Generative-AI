@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a kitchen, surrounded by a Bohemian woman and a low spread of food, with a lively curiosity on her face. In the background, a skateboarder glides across a concrete surface, set against a backdrop of a cityscape with a rock music-inspired aesthetic.",
-  "word_count": 46,
-  "clip_tokens": 58,
+  "llm_input": {
+    "speech": "She made Mrs. Shamir to understand the friendly intention of our visit. And the Bohemian woman handled a low spread, and even smelled them. And examined the pies with a lively curiosity, explaining much good much thank",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A woman stands in a setting with a low table, surrounded by people, with a lively Bohemian woman examining pastries and a skateboarder in the background, amidst a lively rock music performance.",
+  "word_count": 32,
+  "clip_tokens": 39,
   "fits_clip_limit": true
 }

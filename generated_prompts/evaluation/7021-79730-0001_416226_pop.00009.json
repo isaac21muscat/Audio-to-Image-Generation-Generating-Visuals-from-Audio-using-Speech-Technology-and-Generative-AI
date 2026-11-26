@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A vintage car sits on a deserted road, surrounded by a desolate landscape, with a disco dance party in the background, featuring a crowd of people dancing and laughing together.",
-  "word_count": 30,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "to suppose that the object of this work is to aim in affecting such a substitution as that is entirely to instate its nature and design.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A sleek car drives down a road, with a disco party unfolding in the background, featuring a crowd of people dancing and a DJ spinning records.",
+  "word_count": 26,
+  "clip_tokens": 32,
   "fits_clip_limit": true
 }

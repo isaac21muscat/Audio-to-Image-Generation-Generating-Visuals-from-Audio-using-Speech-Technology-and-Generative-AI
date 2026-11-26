@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small room with an electric shaver, an electric toothbrush, and a tree growing tall, set against a backdrop of a metal music scene with a guitar or a similar metal instrument in the foreground.",
-  "word_count": 35,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "to grow and grow to get older and be tall. Got the tree? That, after all, is the most delightful thing in the world.",
+    "sound_events": [
+      "Electric shaver, electric razor",
+      "Electric toothbrush"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A young person stands near a tree, looking up at its branches. In the background, a bathroom is visible with an electric shaver and electric toothbrush on a countertop. A metal music playlist is playing in the room.",
+  "word_count": 38,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

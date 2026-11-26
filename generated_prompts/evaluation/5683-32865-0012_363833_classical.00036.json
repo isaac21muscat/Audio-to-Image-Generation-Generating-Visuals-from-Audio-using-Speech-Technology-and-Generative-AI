@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A gallant captain stands on a lake's edge, looking out at the water, with a grim expression, while a nearby Mrs. Dorothy holds a coin that he has innocently handed back to her, amidst a serene and peaceful landscape.",
-  "word_count": 39,
-  "clip_tokens": 51,
+  "llm_input": {
+    "speech": "and Wilder left to. More suddenly and noisily, than the humor of the joke seems quite to call for, and glanced a grim look from the corners of his eyes on Lake. But the gallant captain did not seem to perceive it, and after a few seconds more he handed it very innocently back to Mrs. Dorothy, only remarking.",
+    "sound_events": [
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A gallant captain stands on a lake's edge, looking out at the water. In the background, a lake and surrounding landscape stretch out. A woman, Mrs. Dorothy, stands nearby, holding a coin that a man has just dropped. Reggae music plays in the distance.",
+  "word_count": 44,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

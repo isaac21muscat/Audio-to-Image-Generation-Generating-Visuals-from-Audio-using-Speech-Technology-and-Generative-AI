@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A public plaza with a crowd, set against a backdrop of cloudy skies, with a distant figure leading the public, while in the foreground, a person stands near a machine gun, with a nearby gunshot victim lying on the ground.",
-  "word_count": 40,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "He did not come every evening, but when he came, he led the public. A plaza grew into acclimation. Success rose not to the roof, for there was none, but to the clouds, for there were plenty of them.",
+    "sound_events": [
+      "Gunshot, gunfire",
+      "Machine gun",
+      "Fusillade"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A city square with a crowd, led by a figure, amidst a plaza with a cloudy sky. In the background, a machine gun stands on a rooftop, while a fusillade erupts nearby, with a distant gunshot echoing. A hip-hop music festival is in full swing.",
+  "word_count": 45,
+  "clip_tokens": 61,
   "fits_clip_limit": true
 }

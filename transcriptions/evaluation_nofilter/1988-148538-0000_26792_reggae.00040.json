@@ -1,0 +1,20 @@
+{
+  "source_file": "1988-148538-0000_26792_reggae.00040.wav",
+  "model": "Whisper base",
+  "transcription": "In aristocratic communities, the people readily give themselves up to bursts of tumultuous and boisterous beings, which shake off at once the recollection of their privations. The natives of democracies are not fond of being thus violently broken in a pung, and they never lose sight of their own selves without regret.",
+  "combined_file": "1988-148538-0000_26792_reggae.00040.wav",
+  "condition": "evaluation",
+  "reference": "IN ARISTOCRATIC COMMUNITIES THE PEOPLE READILY GIVE THEMSELVES UP TO BURSTS OF TUMULTUOUS AND BOISTEROUS GAYETY WHICH SHAKE OFF AT ONCE THE RECOLLECTION OF THEIR PRIVATIONS THE NATIVES OF DEMOCRACIES ARE NOT FOND OF BEING THUS VIOLENTLY BROKEN IN UPON AND THEY NEVER LOSE SIGHT OF THEIR OWN SELVES WITHOUT REGRET",
+  "wer": 0.058823529411764705,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 49,
+  "reference_words": 51,
+  "utterance_id": "1988-148538-0000",
+  "speaker_id": "1988",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

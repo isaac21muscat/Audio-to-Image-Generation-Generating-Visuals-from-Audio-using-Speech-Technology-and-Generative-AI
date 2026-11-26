@@ -17,16 +17,8 @@
       "score": 0.2825
     },
     {
-      "label": "Sidetone",
-      "score": 0.1643
-    },
-    {
       "label": "Busy signal",
       "score": 0.1553
-    },
-    {
-      "label": "Inside, small room",
-      "score": 0.1073
     },
     {
       "label": "Radio",
@@ -37,9 +29,7 @@
     "Dial tone",
     "Telephone",
     "Telephone dialing, DTMF",
-    "Sidetone",
     "Busy signal",
-    "Inside, small room",
     "Radio"
   ],
   "reference": [

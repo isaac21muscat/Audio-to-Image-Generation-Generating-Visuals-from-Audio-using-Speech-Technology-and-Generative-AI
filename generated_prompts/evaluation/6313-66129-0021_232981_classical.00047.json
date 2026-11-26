@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape with a little Indian pony in the foreground, stretching its neck and galloping across a lush green meadow, with a distant hint of a cityscape in the background, where a person is sitting at a desk, typing away on a computer keyboard.",
+  "llm_input": {
+    "speech": "It was a beautiful race. The little Indian pony, seeming to enter thoroughly into the spirit of the contest, stretching themselves out to their full lengths, and with heads on the level with their backs, fairly flew across the Great Pot of Green.",
+    "sound_events": [
+      "Typing",
+      "Computer keyboard",
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene landscape with a small Indian pony in the foreground, stretching its neck and galloping across a lush green meadow. In the background, a person sits at a desk, fingers poised over a computer keyboard, with a nearby object making a sudden, sharp impact.",
   "word_count": 45,
-  "clip_tokens": 54,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged, rocky landscape with a dark stormy sky, a distant thunderstorm brewing, and a gentle rain falling on a rocky surface, with a lone figure standing in the distance, surrounded by salt mines in the background.",
-  "word_count": 37,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Solid rocks of salt are also found in various parts of the world, and in the country of Chester contains many of these mines. And it is from there that much of our salt comes.",
+    "sound_events": [
+      "Thunder",
+      "Thunderstorm",
+      "Rain",
+      "Rain on surface"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A rugged landscape with a thunderstorm brewing in the distance, dark clouds gathering above a vast, barren salt mine, with rain pouring down and collecting on the rocky surface, and a desolate, windswept road stretching out into the storm.",
+  "word_count": 39,
+  "clip_tokens": 49,
   "fits_clip_limit": true
 }

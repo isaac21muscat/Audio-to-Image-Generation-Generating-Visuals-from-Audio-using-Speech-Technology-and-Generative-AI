@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a kitchen, holding a spoon and a sponge, with a pan on a nearby chair. A cup of milk and water sit on the counter, and a chair is positioned at a convenient height.",
-  "word_count": 38,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Then place the pan on a strong chair or dresser or table of convenient height. Pour into the sponge the remainder of the warm milk and water. Stir into it as much of the flowers you can with the spoon. Then wipe it out clean with your fingers and lay it aside.",
+    "sound_events": [
+      "Cough",
+      "Throat clearing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a room, holding a pan and spoon, with a chair or table nearby. A cup and flowers are on the table. In the background, a person coughs and clears their throat. A hip-hop music playlist is playing in the room.",
+  "word_count": 44,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient Midian temple, with a lone, hooded figure standing before a stone pedestal, where a snake is coiled, hissing softly, while a drill echoes in the background, amidst a distant, urban, hiphop-inspired soundscape.",
-  "word_count": 36,
-  "clip_tokens": 56,
-  "fits_clip_limit": true
+  "llm_input": {
+    "speech": "Prescribed by the civil and ecclesiastical powers of the Empire, the Dorontists still maintain some prophecies particularly in the Midia, their superior numbers, and 400 bishops acknowledge the jurisdiction of their primate.",
+    "sound_events": [
+      "Snake",
+      "Hiss",
+      "Drill"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, ancient temple in the Midia, with a large, imposing stone statue of a serpent in the foreground, its mouth open in a menacing hiss. In the background, a 400-year-old, ornate wooden pulpit stands, with a bishop in a long, flowing robe standing at the lectern, while a drill echoes in the distance.",
+  "word_count": 55,
+  "clip_tokens": 80,
+  "fits_clip_limit": false
 }

@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147149-0027_366760_blues.00061.wav",
+  "model": "Whisper base",
+  "transcription": "There was something of keen, practical shrewdness about her, which contrasted very bewitchingly with the simple, foolish, unworthy ideas she had picked up from the romances which Miss Simmons, young ladies, were in the habit of recommending to each other. Yes.",
+  "combined_file": "1993-147149-0027_366760_blues.00061.wav",
+  "condition": "evaluation",
+  "reference": "THERE WAS SOMETHING OF KEEN PRACTICAL SHREWDNESS ABOUT HER WHICH CONTRASTED VERY BEWITCHINGLY WITH THE SIMPLE FOOLISH UNWORLDLY IDEAS SHE HAD PICKED UP FROM THE ROMANCES WHICH MISS SIMMONDS YOUNG LADIES WERE IN THE HABIT OF RECOMMENDING TO EACH OTHER YES",
+  "wer": 0.04878048780487805,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 39,
+  "reference_words": 41,
+  "utterance_id": "1993-147149-0027",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

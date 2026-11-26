@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval princess stands in a small, dimly lit chamber at the top of a tower, surrounded by stone walls and a single, spinning wheel.",
-  "word_count": 25,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "Now 15 years after the princess was born, she was with the king and queen at one of their castles. And as she was running about by herself, she came to a little chamber at the top of the tower, and there sat an honest old woman spin, but she had never heard of the king's",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A medieval princess stands alone in a small, dimly lit chamber at the top of a castle tower, surrounded by stone walls and a single, elderly woman sits at a spinning wheel, lost in her work.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

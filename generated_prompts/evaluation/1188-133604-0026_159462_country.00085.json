@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A misty Greek school landscape with a pollo and a python, set amidst a scene of shattered glass and a nearby chink of a breaking object, under a clear blue sky with a few trees or towers in the distance.",
-  "word_count": 40,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Here's an equally typical Greek school landscape by Wilson. Lost holy and golden mist, the trees so slightly drawn that you don't know if they are trees or towers, and no care for color whatsoever. Perfectly deceptive and marvelous effect of sunshine through the mist, a pollo and a python.",
+    "sound_events": [
+      "Shatter",
+      "Breaking",
+      "Chink, clink"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene Greek school landscape with a distant python and a rooster standing near a small clearing, surrounded by misty trees that blend into towers. In the foreground, a vase lies shattered, with a broken piece and a few coins scattered nearby, and a small bucket with a few coins and a single coin clinking against the side.",
+  "word_count": 58,
+  "clip_tokens": 67,
   "fits_clip_limit": true
 }

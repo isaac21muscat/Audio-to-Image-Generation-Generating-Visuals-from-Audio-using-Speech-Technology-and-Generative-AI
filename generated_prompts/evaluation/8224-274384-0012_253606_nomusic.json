@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A marching procession accompanied by a vehicle, a jackhammer, an engine, and a helicopter, with people in the background, set against a backdrop of a city or industrial landscape.",
-  "word_count": 29,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "If Annie still retain Rancor against him, in his present condition, they passed in silence. While his well-wishers, more generous than prudent, accompanied his march with tears, with acclimations and with prayers for his safety.",
+    "sound_events": [
+      "Vehicle",
+      "Jackhammer",
+      "Engine",
+      "Helicopter"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A lone figure, likely a man, walks in silence amidst a procession of tearful onlookers. In the background, a helicopter hovers above, while a vehicle drives by, accompanied by the distant rumble of a jackhammer and the revving of an engine.",
+  "word_count": 41,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

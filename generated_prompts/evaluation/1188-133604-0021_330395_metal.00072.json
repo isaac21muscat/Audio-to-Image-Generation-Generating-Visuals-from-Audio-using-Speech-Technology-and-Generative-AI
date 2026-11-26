@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit study with a lone figure sits at a desk, surrounded by half-finished paintings and art supplies, as a faint, metal music melody drifts in the background, with a faint, distant cityscape visible through a window.",
+  "llm_input": {
+    "speech": "It will be wholly impossible for you to retain the tranquility of temper and felicity of faith necessary for noble, purest painting, unless you are actively engaged in promoting the and a piece of practical life.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "metal"
+    }
+  },
+  "prompt": "A serene artist sits at an easel in a peaceful studio, surrounded by half-finished canvases and art supplies. A metronome ticks away on a nearby shelf, marking the steady beat of a metal song playing softly in the background.",
   "word_count": 39,
-  "clip_tokens": 52,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

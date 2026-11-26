@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit chamber with a frail, elderly woman sitting on a throne, her gentle face illuminated by a soft, ethereal glow. In the background, a skateboarder glides effortlessly across a concrete floor.",
-  "word_count": 34,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Her eyes seemed to regard him with mild pity. Her holiness, a strange light flowing faintly upon her frail flesh, did not humiliate the sinner who approached her.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A serene, elderly woman sits in a dimly lit, ornate chapel, her frail face illuminated by a soft, ethereal glow. In the background, a skateboarder glides effortlessly across a concrete courtyard, the sound of wheels on pavement echoing through the air.",
+  "word_count": 41,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

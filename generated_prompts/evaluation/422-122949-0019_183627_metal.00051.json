@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit library setting with a lone figure sitting at a wooden desk, surrounded by old books and a faint, metal-inspired musical ambiance, with a subtle, distant guitar riff and a hint of a powerful, driving beat.",
-  "word_count": 39,
-  "clip_tokens": 52,
+  "llm_input": {
+    "speech": "The noble soul accepts the fact of his egoism without question and also without consciousness of harshness, constraint or arbitraryness therein, but rather is something that may have its basis in the primary law of things. If he sought a designation for it, he would say it is just as itself.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene, dimly lit chamber with a lone figure sitting on a couch, surrounded by soft, warm lighting and subtle shadows. In the background, a faint, instrumental melody plays on a nearby instrument.",
+  "word_count": 33,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

@@ -1,0 +1,20 @@
+{
+  "source_file": "1919-142785-0047_243070_rock.00095.wav",
+  "model": "Whisper base",
+  "transcription": "Other sweet herbs are cultivated for purposes of medicine and perfumery. They are most grateful both to the organs of taste and smell. And to the aroma derived from them is due, in a great measure, the sweet and exhilarating fragrance of our flowery meats.",
+  "combined_file": "1919-142785-0047_243070_rock.00095.wav",
+  "condition": "evaluation",
+  "reference": "OTHER SWEET HERBS ARE CULTIVATED FOR PURPOSES OF MEDICINE AND PERFUMERY THEY ARE MOST GRATEFUL BOTH TO THE ORGANS OF TASTE AND SMELLING AND TO THE AROMA DERIVED FROM THEM IS DUE IN A GREAT MEASURE THE SWEET AND EXHILARATING FRAGRANCE OF OUR FLOWERY MEADS",
+  "wer": 0.044444444444444446,
+  "substitutions": 2,
+  "deletions": 0,
+  "insertions": 0,
+  "hits": 43,
+  "reference_words": 45,
+  "utterance_id": "1919-142785-0047",
+  "speaker_id": "1919",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

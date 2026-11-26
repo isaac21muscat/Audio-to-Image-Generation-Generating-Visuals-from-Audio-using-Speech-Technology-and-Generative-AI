@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene garden scene with a few rose bushes and apple trees, a small dog standing near a weathered wooden fence, set against a warm, sunny sky with a few fluffy white clouds.",
-  "word_count": 33,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "There were a few rose bushes, however, and a number of apple trees, probably the descendants of those planted by the Reverend Mr. Blackstone, the first settler of the peninsula. That half-mythological personage who rides through our early annals, seated on the back of the board.",
+    "sound_events": [
+      "Animal",
+      "Domestic animals, pets",
+      "Dog"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene garden scene with a few rose bushes and apple trees, surrounded by a tranquil landscape. In the distance, a dog plays, and in the background, a reggae band performs on a sunny outdoor stage.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

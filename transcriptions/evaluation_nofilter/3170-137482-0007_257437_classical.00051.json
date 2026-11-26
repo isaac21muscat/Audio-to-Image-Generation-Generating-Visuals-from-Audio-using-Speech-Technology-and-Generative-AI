@@ -1,0 +1,20 @@
+{
+  "source_file": "3170-137482-0007_257437_classical.00051.wav",
+  "model": "Whisper base",
+  "transcription": "Whenever we could contrive to get into a church tower, we thought a great fun to frighten all the parish by ringing the alarm bell, as if some fire had broken out. But that was not all. We always cut the bell ropes so that in the morning the church warden had no hands of somebody that baseballed a really mass.",
+  "combined_file": "3170-137482-0007_257437_classical.00051.wav",
+  "condition": "evaluation",
+  "reference": "WHENEVER WE COULD CONTRIVE TO GET INTO A CHURCH TOWER WE THOUGHT IT GREAT FUN TO FRIGHTEN ALL THE PARISH BY RINGING THE ALARM BELL AS IF SOME FIRE HAD BROKEN OUT BUT THAT WAS NOT ALL WE ALWAYS CUT THE BELL ROPES SO THAT IN THE MORNING THE CHURCHWARDENS HAD NO MEANS OF SUMMONING THE FAITHFUL TO EARLY MASS",
+  "wer": 0.15,
+  "substitutions": 8,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 52,
+  "reference_words": 60,
+  "utterance_id": "3170-137482-0007",
+  "speaker_id": "3170",
+  "speaker_gender": "M",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

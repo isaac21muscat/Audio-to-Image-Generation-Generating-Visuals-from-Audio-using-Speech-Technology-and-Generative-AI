@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene landscape under a starry night sky, with a clear and peaceful atmosphere, features a lone figure on a skateboard gliding across a tranquil terrain, set against a backdrop of rolling hills and distant mountains.",
-  "word_count": 36,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "The night was clear, Starlit and Splendid. The tempest had passed away and the sweet influences of the evening had restored life, peace and security everywhere.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A skateboarder glides under a starry night sky, with a cityscape or park in the background. A rock band performs in the distance, with a crowd gathered to watch.",
+  "word_count": 29,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

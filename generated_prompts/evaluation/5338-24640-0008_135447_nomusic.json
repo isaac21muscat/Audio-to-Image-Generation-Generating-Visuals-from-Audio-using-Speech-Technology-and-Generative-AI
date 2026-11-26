@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A figure stands in a desolate, open field amidst rustling leaves and wind, with a distant, rugged landscape in the background.",
-  "word_count": 21,
-  "clip_tokens": 29,
+  "llm_input": {
+    "speech": "They held conventions in the open fields and being treated with great violence and cruelty by the Scottish government more than once took arms during those rains.",
+    "sound_events": [
+      "Rustling leaves",
+      "Wind"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A group of people stand in a vast, open field amidst a rainy day, surrounded by rustling leaves and strong gusts of wind, with no music playing.",
+  "word_count": 27,
+  "clip_tokens": 34,
   "fits_clip_limit": true
 }

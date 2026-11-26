@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small, dimly lit room, surrounded by crumpled papers and a faint crunching sound, as if she's eating a snack.",
-  "word_count": 24,
-  "clip_tokens": 35,
+  "llm_input": {
+    "speech": "At that word, deception, spoken with such self-intent, the color flashback into Hilda's face had suddenly as if she had been struck by a whip lash.",
+    "sound_events": [
+      "Crumpling, crinkling",
+      "Crunch"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A woman, Hilda, sits in a setting with a vintage or antique feel, surrounded by old photographs or faded wallpaper. A nearby table has a crumpled, crinkled newspaper and a crunchy, broken cookie.",
+  "word_count": 33,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

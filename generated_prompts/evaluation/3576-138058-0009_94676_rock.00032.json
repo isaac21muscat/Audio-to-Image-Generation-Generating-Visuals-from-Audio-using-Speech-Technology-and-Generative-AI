@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A medieval knight, Don Quixote, stands in a desolate landscape, surrounded by a distant highway and a lone vehicle, under a grey sky with a hint of a rocky outcropping in the background.",
-  "word_count": 33,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "Don Quixote gave his promise and swore by the life of his thoughts not to touch so much as a hair of his garments and to leave him entirely free and to his own discretion to whip himself whenever he placed.",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A medieval knight, Don Quixote, stands in a desolate landscape, his armor worn and weathered, with a whip in hand, ready to inflict self-punishment. In the distance, a vehicle drives by, leaving a trail of dust behind. A rock band plays in the background.",
+  "word_count": 44,
+  "clip_tokens": 63,
   "fits_clip_limit": true
 }

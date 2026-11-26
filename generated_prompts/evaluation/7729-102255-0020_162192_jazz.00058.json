@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a rattle and a coin on a table, a person in the background, likely a reader, fleeing in disguise.",
-  "word_count": 25,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "The incident was not violent, nor even dramatic. No posse was summoned, no further effort made, and reader fearing personal violence soon fled in disguise.",
+    "sound_events": [
+      "Rattle",
+      "Coin (dropping)"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, deserted street scene at dusk, with a lone figure fleeing in the distance, wearing a disguise. In the foreground, a rattle and a coin lie on the ground, the coin having recently dropped from someone's pocket. A faint, unidentified melody plays in the background.",
+  "word_count": 47,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

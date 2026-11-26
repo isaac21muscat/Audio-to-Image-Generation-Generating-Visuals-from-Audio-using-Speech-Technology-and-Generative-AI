@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A butterfly perches on a page, surrounded by a dimly lit, old-fashioned study with leather-bound books and a quill pen lying nearby, as a faint, hiphop-inspired beat emanates from a distant radio.",
-  "word_count": 32,
-  "clip_tokens": 48,
+  "llm_input": {
+    "speech": "The author has considered it hardly worth his while therefore, relentlessly to impale the story with its mole as with an iron rod, or rather as by sticking a pen through a butterfly. Thus it wants the prising of life and causing it to stiffen in an ungainly and unnatural attitude.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit, minimalist study with a lone figure sitting at a desk, surrounded by books and papers, with a pen poised over a notebook, as a faint, pulsating glow emanates from a nearby computer or music player, casting an otherworldly ambiance.",
+  "word_count": 42,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

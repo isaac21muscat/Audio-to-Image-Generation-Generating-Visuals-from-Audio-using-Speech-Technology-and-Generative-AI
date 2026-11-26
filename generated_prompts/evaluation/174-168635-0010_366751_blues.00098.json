@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a small room, surrounded by the faint sound of a typewriter, with a faint rock music melody playing softly in the background.",
-  "word_count": 26,
-  "clip_tokens": 31,
+  "llm_input": {
+    "speech": "When these two souls perceive each other, they recognize each other as necessary to each other and embrace each other closely.",
+    "sound_events": [
+      "Typewriter"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A couple embracing each other closely in a dimly lit room, with a vintage typewriter on a nearby desk, and a rock band playing in the background, with a spotlight shining down on the stage.",
+  "word_count": 35,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

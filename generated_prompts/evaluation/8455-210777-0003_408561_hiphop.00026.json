@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dignified gentleman stands in a refined setting, with a hint of a cityscape in the background, as he speaks in a calm, measured tone, with a subtle nod to a nearby figure.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "As I spoke, I made him a gracious bow, and I think I showed him by my mode of address that I did not bear any grudge as to my individual self.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dignified figure, dressed in formal attire, stands with a gracious bow, extending an olive branch to another person, amidst a dimly lit, elegant room with a subtle, rhythmic glow emanating from a nearby speaker.",
+  "word_count": 35,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

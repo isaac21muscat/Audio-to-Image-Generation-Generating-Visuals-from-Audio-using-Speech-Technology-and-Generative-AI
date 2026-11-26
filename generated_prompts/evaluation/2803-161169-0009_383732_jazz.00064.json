@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty hillside at dusk, with a small waterfall cascading down its side, surrounded by lush greenery and towering trees, under a starry night sky, with a faint, flickering light in the distance, perhaps a campfire or a coal fire.",
-  "word_count": 41,
-  "clip_tokens": 54,
+  "llm_input": {
+    "speech": "Burn and calm, mossy, and trees and animals, all perfect, all beautiful, and yet all hidden away under this hill, and burn into shining black coal. Now, I can very well remember when I first saw a coal fire, and how odd it looked to see what seemed to be burning stone.",
+    "sound_events": [
+      "Waterfall"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A serene landscape with a hill shrouded in mist, surrounded by lush green trees and a tranquil waterfall cascading down a rocky slope, with a distant figure sitting by a crackling coal fire, surrounded by the faint glow of a rock concert.",
+  "word_count": 42,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

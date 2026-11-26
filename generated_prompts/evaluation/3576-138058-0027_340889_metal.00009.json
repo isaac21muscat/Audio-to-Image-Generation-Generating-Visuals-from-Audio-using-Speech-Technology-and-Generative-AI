@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, ancient hall with a grand, ornate ceiling, features a group of children playing in the foreground, amidst a backdrop of sorrow and misfortune, with a disco dance party unfolding in the background.",
-  "word_count": 35,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "The servants brought. Claudius swooned a wing again and again, and the whole place seemed the field of sorrow and an abode of misfortune.",
+    "sound_events": [
+      "Children playing"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A grand, dimly lit hall with a faintly glowing chandelier, a lavish table set with fine china, and a faintly visible Claudius slumped in a throne, surrounded by a few servants and children playing in the background, amidst a disco dance floor with flashing lights.",
+  "word_count": 45,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A young woman sits in a vehicle, laughing with another person, as they pass by a scene of a broken object, with shards of glass scattered on the ground, amidst a hiphop music background.",
-  "word_count": 34,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "The description she gave of the coming reception to the women's political leak was so humorous and diverting that they were both laughing heartily over the thing when the young people passed them. And thus Mr. Hopkins failed to notice who the occupants of the other vehicle were.",
+    "sound_events": [
+      "Shatter",
+      "Breaking"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A young woman and a man laugh together on a sidewalk, surrounded by a city street scene with a vehicle passing by. A broken glass lies on the ground nearby. In the background, a hip-hop music performance is underway.",
+  "word_count": 39,
+  "clip_tokens": 48,
   "fits_clip_limit": true
 }

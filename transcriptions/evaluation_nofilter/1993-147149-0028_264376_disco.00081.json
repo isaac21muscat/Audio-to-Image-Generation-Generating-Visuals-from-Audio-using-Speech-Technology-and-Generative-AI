@@ -1,0 +1,20 @@
+{
+  "source_file": "1993-147149-0028_264376_disco.00081.wav",
+  "model": "Whisper base",
+  "transcription": "The old leaven infused years ago by her audester fermented in her little bosom, and perhaps all the more for her father's aversion to the rich and the gentle.",
+  "combined_file": "1993-147149-0028_264376_disco.00081.wav",
+  "condition": "evaluation",
+  "reference": "THE OLD LEAVEN INFUSED YEARS AGO BY HER AUNT ESTHER FERMENTED IN HER LITTLE BOSOM AND PERHAPS ALL THE MORE FOR HER FATHER'S AVERSION TO THE RICH AND THE GENTLE",
+  "wer": 0.06451612903225806,
+  "substitutions": 1,
+  "deletions": 1,
+  "insertions": 0,
+  "hits": 29,
+  "reference_words": 31,
+  "utterance_id": "1993-147149-0028",
+  "speaker_id": "1993",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

@@ -7,8 +7,17 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old, cluttered room with a few trunks in the corner, a faint splash sound coming from a nearby puddle or pond, with a sense of stillness and quietness.",
-  "word_count": 31,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "Time enough had he too for his reflections for days and nights passed on, and nobody came up. And when it last somebody did come, it was only to put some great trunks in a corner out of the way.",
+    "sound_events": [
+      "Plop"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, empty room with a corner cluttered with large trunks, a single splash of water (plop) ripples on a nearby surface, and a lone figure sits in contemplation, lost in thought.",
+  "word_count": 33,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

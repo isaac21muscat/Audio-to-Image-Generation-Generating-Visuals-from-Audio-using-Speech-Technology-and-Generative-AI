@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a faint outline of a prairie landscape on the walls, as described in the spoken words of a rugged, free-state man standing firmly amidst the setting.",
-  "word_count": 32,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The free-state men clung to their prairie towns and prairie veins with all the obstinacy and courage of true defenders of their homes and fire sites.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rugged prairie landscape with a lone figure standing in the distance, gazing out at a small prairie town with a few buildings and a fire burning in the center. In the background, a cityscape with tall buildings and a faint hint of a hip-hop music festival.",
+  "word_count": 47,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet room, surrounded by a table and chairs, with a faint image of a man in the background, possibly a musician, amidst a subtle country music ambiance.",
-  "word_count": 32,
-  "clip_tokens": 40,
+  "llm_input": {
+    "speech": "Mrs. Harmon thought he sang too much and told her husband privately that if he was a Canary bird she should want to keep a table cover of Resad most of the time, but he was immensely popular with the rest of his audience.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A man stands on a stage, surrounded by a crowd of people, with a table or podium behind him. He is singing, with a microphone in front of him. A woman sits in the audience, looking at him with a mixture of amusement and concern.",
+  "word_count": 45,
+  "clip_tokens": 54,
   "fits_clip_limit": true
 }

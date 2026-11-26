@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, misty pond scene at dawn, with a frog perched on a lily pad in the foreground, and a distant silhouette of a person standing near a courthouse in the background, with a mosquito hovering nearby.",
-  "word_count": 37,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "Before this travesty on the administration of law could be brought before the court of last resort and they're met with the reversal and rebuke it deserved, men were imprisoned under sentence of many years' duration.",
+    "sound_events": [
+      "Frog",
+      "Mosquito"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dimly lit, old courtroom with a judge's bench and a wooden desk, a faintly lit window in the background. A frog perched on a dusty bookshelf, a mosquito hovering near a flickering candle.",
+  "word_count": 34,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

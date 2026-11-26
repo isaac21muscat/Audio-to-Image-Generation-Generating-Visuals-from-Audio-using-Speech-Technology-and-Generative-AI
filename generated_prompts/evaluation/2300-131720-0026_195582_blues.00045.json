@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit street scene at night, with a lone arc lamp shining brightly, its metal exterior reflecting the surrounding darkness, as a person stands nearby, speaking into a microphone.",
-  "word_count": 30,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "The arc lamp installed outside a customer's premises or in a circuit for public street lighting burned so many hours nightly, so many nights in the month and was paid for at that rate subject to rebate for hours when the lamp might be out through accident.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit street at night, with an old arc lamp installed outside a building, its metal exterior worn from years of use. In the background, a person is visible, standing near the lamp, with a faint silhouette of a cityscape behind them.",
+  "word_count": 43,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

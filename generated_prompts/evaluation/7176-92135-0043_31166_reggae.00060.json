@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits at a table, enthusiastically breaking bread with a knife, as a background soundscape of a hip-hop party plays on, with people dancing and music instruments visible in the dimly lit room.",
-  "word_count": 34,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Two bites are made and the bread is crumbled with an air of great eagerness. Indeed, one feels that in real life the guest would clutch hold of the putman and say, half a mold, chap, I haven't nearly finished. But the actor's better school business.",
+    "sound_events": [
+      "Chop"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A dimly lit dining room with a table at its center, where a guest enthusiastically breaks bread, crumbs scattered about. A nearby actor, dressed in period attire, sits with a stern expression, while a chef in the background chops vegetables with a large knife.",
+  "word_count": 44,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

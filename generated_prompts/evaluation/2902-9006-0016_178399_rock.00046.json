@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a small room, surrounded by a drill, power tool, blender, and hair dryer, with tools scattered around them.",
-  "word_count": 22,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "That extraordinary reform in morals which reported to South Korea that this contemporary is the bandled conjurer who looked in the revapica, but they all were nothing. They lost more than they gave.",
+    "sound_events": [
+      "Drill",
+      "Power tool",
+      "Blender",
+      "Hair dryer",
+      "Tools"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A person stands in a cluttered workshop, surrounded by tools and machinery: a drill, power tool, blender, and hair dryer are all in use, with various tools laid out on a nearby workbench. In the background, a rock band performs.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

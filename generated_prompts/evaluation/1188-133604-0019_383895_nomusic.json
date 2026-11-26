@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, Gothic-style room with a large, ornate letter on a wooden desk, featuring childish and failing work of an inferior hand, accompanied by a clicking computer keyboard.",
-  "word_count": 29,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The large letter contains, indeed, entirely feeble and ill-drawn figures. That is merely childish and failing work of an inferior hand. It is not characteristic of Gothic, or any other school.",
+    "sound_events": [
+      "Clicking",
+      "Computer keyboard"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A person sits at a desk, surrounded by old books and papers, with a large letter in front of them. A computer keyboard lies open on the desk, with fingers clicking away at the keys.",
+  "word_count": 35,
+  "clip_tokens": 43,
   "fits_clip_limit": true
 }

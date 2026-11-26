@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A bonzer stands near a portal, with a water tap, a sink, and a frying pan in the background, as a freeborn Englishman holds an iron hammer.",
-  "word_count": 27,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "Lifting the iron hammer that hung at the portal, Pester Prin gave a summons which was answered by one of the governor's bonzer. A freeborn Englishman, but now a seven-year slave.",
+    "sound_events": [
+      "Water",
+      "Frying (food)",
+      "Sink (filling or washing)",
+      "Water tap, faucet",
+      "Stir"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A rugged Englishman stands at a portal, holding a heavy iron hammer, with a bonzer, a muscular man, standing nearby. In the background, a kitchen scene unfolds: a water tap drips, a sink fills, a frying pan sizzles, and a person stirs a pot. Reggae music plays in the distance.",
+  "word_count": 50,
+  "clip_tokens": 70,
   "fits_clip_limit": true
 }

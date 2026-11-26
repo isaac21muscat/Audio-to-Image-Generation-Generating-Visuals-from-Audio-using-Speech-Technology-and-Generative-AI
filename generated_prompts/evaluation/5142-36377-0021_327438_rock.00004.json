@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned study with a worn armchair and a wooden desk, features a middle-aged man reading a book. A cat sits on the windowsill, meowing softly.",
-  "word_count": 28,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Invy, hatred, malice and unchartleness are never so essentially detestable to my mind as when they are animated by the sense of propriety and work under the surface. But for my interest in Naomi and my other interest in the little love looks which I now and then surprised passing between her and Ambrose, I should never have sat through that stuff.",
+    "sound_events": [
+      "Cat",
+      "Meow",
+      "Animal",
+      "Domestic animals, pets",
+      "Caterwaul",
+      "Thunk"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, ornate room with a fireplace, a cat on the windowsill, and a grand piano in the background, with a faintly lit candelabra on the piano, and a couple, Naomi and Ambrose, exchanging subtle glances in the foreground.",
+  "word_count": 40,
+  "clip_tokens": 57,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man sits in a room, surrounded by two friends, with a goat standing nearby, as he speaks in a calm tone, a faint smile on his face, with a subtle hint of amusement, amidst a background of a hip-hop music scene, with a cityscape visible through a window.",
-  "word_count": 49,
-  "clip_tokens": 61,
+  "llm_input": {
+    "speech": "unwilling to hurt his vanity by telling him to be mistaken. I took the wild resolution of informing him in the presence of his two friends that I possessed a certain new world calculus which gave answers also numbers to any questions I like to put.",
+    "sound_events": [
+      "Snicker",
+      "Laughter",
+      "Chuckle, chortle",
+      "Goat"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A man stands in a room with two friends, a goat in the background, surrounded by a subtle hip-hop atmosphere, with one friend snickering, another laughing, and the third chuckling and chortling.",
+  "word_count": 32,
+  "clip_tokens": 47,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, hellish mouth, with a distant dog standing at the edge, its ears perked up, amidst a desolate, rocky landscape.",
-  "word_count": 22,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "This opening looked for all the world like a mouth of hell. In the words of the itinerant Puritan preachers, who turned away from it with horror.",
+    "sound_events": [
+      "Animal",
+      "Grunt",
+      "Domestic animals, pets",
+      "Dog",
+      "Oink"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A dark, foreboding landscape with a gaping, hellish mouth in the distance, surrounded by a group of itinerant Puritan preachers, who stand with their backs turned, their faces filled with horror. In the foreground, a dog and a pig roam freely.",
+  "word_count": 41,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

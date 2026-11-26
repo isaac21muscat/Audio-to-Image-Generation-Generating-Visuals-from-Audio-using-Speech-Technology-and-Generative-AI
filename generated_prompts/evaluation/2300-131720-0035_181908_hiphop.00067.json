@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person sits in a small room, surrounded by crumpled papers and crunching sounds emanate from the floor. In the background, a hiphop music scene unfolds with a person dancing.",
-  "word_count": 30,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "In this connection, it should be mentioned that the association of Edison illuminating companies, in the same year, adopted resolutions unanimously to the effect that the Edison meter was accurate, and that its use was not expensive for stations above 1,000 likes, and that the best financial results were invariably secured in a station selling current by meter.",
+    "sound_events": [
+      "Crumpling, crinkling",
+      "Crunch"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a dimly lit room, surrounded by old electrical equipment, with a faint glow emanating from a vintage meter. A nearby desk holds a stack of papers, and a person's hand crumples a newspaper, while another hand crunches a snack, amidst a subtle hip-hop beat playing in the background.",
+  "word_count": 52,
+  "clip_tokens": 69,
   "fits_clip_limit": true
 }

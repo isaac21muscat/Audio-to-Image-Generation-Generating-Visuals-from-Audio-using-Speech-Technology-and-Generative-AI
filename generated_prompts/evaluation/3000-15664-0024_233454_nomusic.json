@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene mountain landscape with a lawn and jagged crags in the background, a toilet flush and a person standing near a water source in the foreground.",
-  "word_count": 27,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "Large flocks dwell here from year to year, winter and summer, descending occasionally into the adjacent sage plains and lava beds to feed, but ever ready to take refuge in the jagged crags of their mountain and every lawn.",
+    "sound_events": [
+      "Toilet flush",
+      "Water"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene mountain landscape with jagged crags and a lawn, dotted with birds in large flocks, some perched on rocky outcroppings, others feeding on the adjacent sage plains and lava beds. A toilet and a water source are nearby.",
+  "word_count": 39,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

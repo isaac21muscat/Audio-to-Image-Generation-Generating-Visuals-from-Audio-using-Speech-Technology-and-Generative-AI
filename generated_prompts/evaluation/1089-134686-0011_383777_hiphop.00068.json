@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A chapel interior with a cushioned kneeling desk at the right of the altar, a cat sitting on the cushion, and a faintly visible group of boys kneeling in the background.",
-  "word_count": 31,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "On Saturday mornings when the sodality met in the chapel to recite the little office, his place was a cushioned kneeling desk at the right of the altar from which he led his wing of boys through the responses.",
+    "sound_events": [
+      "Cat",
+      "Animal",
+      "Domestic animals, pets",
+      "Meow",
+      "Caterwaul"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A chapel interior with a cushioned kneeling desk at the right of the altar, a cat on the floor, and a group of boys kneeling in front of it, with a faintly visible DJ or musician in the background, surrounded by subtle hints of a lively urban atmosphere.",
+  "word_count": 48,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

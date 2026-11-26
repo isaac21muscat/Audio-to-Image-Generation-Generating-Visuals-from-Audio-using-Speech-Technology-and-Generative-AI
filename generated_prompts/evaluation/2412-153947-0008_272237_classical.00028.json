@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a single figure sitting at a desk, surrounded by old books and papers, with a faint hint of a person in the background, possibly a family member or a friend, in a warm, muted color palette.",
-  "word_count": 42,
+  "llm_input": {
+    "speech": "It was written in the Upper Regatata District of the Canabary Province as it then was a New Zealand, an appeared at Christchurch in the Press newspaper June 13, 1863.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, old-fashioned newsroom with a lone figure sitting at a wooden desk, surrounded by dusty papers and flickering gas lamps, with a faintly lit newspaper on the desk displaying a headline about the Upper Regatata District.",
+  "word_count": 38,
   "clip_tokens": 52,
   "fits_clip_limit": true
 }

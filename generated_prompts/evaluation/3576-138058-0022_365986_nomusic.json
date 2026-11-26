@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A wounded gentleman lies with his eyes closed, surrounded by a subtle, fair lady, in a dimly lit room with a filing cabinet in the background, a panting person nearby, and a person engaged in gentle rubbing motions.",
-  "word_count": 38,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "The wounded gentleman opened his all but closed eyes, and recognized in Claudia said, the subtle, fair and mistaken lady, that it is thou that has slain me, a punishment not merited or deserved by my feelings toward thee, for never did I mean to, nor could I, wrongly, in thought or deed.",
+    "sound_events": [
+      "Pant",
+      "Rub",
+      "Filing (rasp)"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A wounded gentleman lies on a surface, his eyes closed, with a subtle, fair lady standing beside him. In the background, a person is panting, a file is being rubbed against something, and a rasp is being used for filing.",
+  "word_count": 40,
+  "clip_tokens": 52,
   "fits_clip_limit": true
 }

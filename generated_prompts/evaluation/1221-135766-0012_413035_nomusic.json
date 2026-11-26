@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A mother stands in a serene, possibly nautical-themed setting, with a single-lens reflex camera nearby, as she contemplates a mysterious, incomprehensible intelligence.",
-  "word_count": 22,
-  "clip_tokens": 36,
+  "llm_input": {
+    "speech": "Brooding over all these matters, the mother felt like one who has a boat to spear it, but by some irregularity in the process of conjuration has failed to win the master word that should control this new and incomprehensible intelligence.",
+    "sound_events": [
+      "Camera",
+      "Single-lens reflex camera"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A mother stands on a shore, looking out at a boat with a spear in hand, as a single-lens reflex camera sits nearby, capturing the scene.",
+  "word_count": 26,
+  "clip_tokens": 34,
   "fits_clip_limit": true
 }

@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, old-fashioned town square with a large, worn stone fountain at its center, surrounded by worn, brick buildings with shuttered windows, under a dark, overcast sky.",
-  "word_count": 28,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "All dissent, all non-compliance, all hesitation, all mere silence even were in their strong whole towns like Levin Ward, branded as abolitionism, declared to be hostility to the public welfare, and punished with proscription, personal violence, expulsion, and frequently death.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, deserted town square with a lone figure standing at its center, surrounded by imposing buildings with boarded-up windows, amidst a backdrop of a desolate, moonlit night sky.",
+  "word_count": 30,
+  "clip_tokens": 42,
   "fits_clip_limit": true
 }

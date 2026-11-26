@@ -9,17 +9,12 @@
       "score": 0.9243
     },
     {
-      "label": "Inside, small room",
-      "score": 0.4464
-    },
-    {
       "label": "Coin (dropping)",
       "score": 0.2232
     }
   ],
   "keywords": [
     "Rattle",
-    "Inside, small room",
     "Coin (dropping)"
   ],
   "reference": [

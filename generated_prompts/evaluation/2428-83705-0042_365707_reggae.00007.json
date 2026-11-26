@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A man stands in a hotel lobby, surrounded by a wedding party, with a hotel room key in hand, smiling as he holds a wedding present.",
-  "word_count": 26,
-  "clip_tokens": 32,
+  "llm_input": {
+    "speech": "He has given us free passes all the way to the end of our journey and all the way back again and coupons for pre-bored and lodging at the hotel. It's a wedding present.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A smiling couple stands in a lush garden, surrounded by vibrant flowers and a serene lake in the background. A hotel looms in the distance, with a wedding cake and a \"just married\" sign on the lawn. A reggae band plays in the foreground, with a guitarist, drummer, and singer.",
+  "word_count": 50,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

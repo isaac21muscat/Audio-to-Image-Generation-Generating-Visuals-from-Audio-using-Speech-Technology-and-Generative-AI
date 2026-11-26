@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, small room with a single figure lost in thought, surrounded by the faint echoes of a reggae melody, with a hint of a blues undertone, and a distant, muted voice whispering philosophical musings.",
-  "word_count": 36,
-  "clip_tokens": 46,
+  "llm_input": {
+    "speech": "Nothing is more legubriest than the contemplation thus in its nudity, in the broad light of thought, of the horrible swarming of slang.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A serene, tropical beach scene unfolds: a lone figure sits cross-legged on a sandy shore, lost in contemplation, with a distant palm tree swaying above. In the background, a reggae band plays on a nearby stage, with a guitarist, drummer, and singer performing amidst a crowd of dancing people.",
+  "word_count": 49,
+  "clip_tokens": 66,
   "fits_clip_limit": true
 }

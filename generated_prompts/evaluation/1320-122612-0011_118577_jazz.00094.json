@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene rural landscape with a bird perched on a rock, surrounded by a gentle rivulet, with a distant bit of earth visible in the foreground.",
-  "word_count": 26,
-  "clip_tokens": 33,
+  "llm_input": {
+    "speech": "If a rock or a rivulet or a bit of earth harder than common, severed the links of the crew they followed. The true eye of a scout recovered them at a distance and seldom rendered the delay of a single moment necessary.",
+    "sound_events": [
+      "Chirp, tweet",
+      "Bird vocalization, bird call, bird song",
+      "Bird"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A serene forest glade with a bird perched on a rock, surrounded by a gentle rivulet and a patch of earth. In the background, a scout stands watch, while a distant crew follows, oblivious to the scene unfolding before them.",
+  "word_count": 40,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

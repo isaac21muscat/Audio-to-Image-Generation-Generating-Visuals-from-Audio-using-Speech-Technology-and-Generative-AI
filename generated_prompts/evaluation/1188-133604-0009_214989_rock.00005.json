@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene study with a single figure sitting at a desk, surrounded by a field of untouched white paper, with a few precious jewels and diamonds scattered around, including a basketball in mid-bounce.",
-  "word_count": 33,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "Now you will see in these studies that the moment the white is enclosed properly and harmonized with the other hues, it becomes somehow more precious and pearly than the white paper. And then I am not afraid to leave a whole field of untreated white paper all around it, being sure that even the little diamonds in the round window will tell as jewels if they're created justly.",
+    "sound_events": [
+      "Basketball bounce"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene room with a large, ornate window, its round shape framing a field of untouched white paper. A basketball sits on a nearby floor, its vibrant colors and texture reflecting off the paper. In the distance, a musician plays a country tune on a guitar.",
+  "word_count": 46,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

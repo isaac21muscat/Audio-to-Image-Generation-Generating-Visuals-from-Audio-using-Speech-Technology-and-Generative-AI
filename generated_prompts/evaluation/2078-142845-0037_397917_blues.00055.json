@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman stands in a kitchen, surrounded by a wooden basin, a mixing bowl, and a wooden spoon, with a hole-punched piece of dough resting on a floured surface in front of her.",
-  "word_count": 33,
-  "clip_tokens": 43,
+  "llm_input": {
+    "speech": "Mode, put the flour into a basin, mix the sugar well with it, make a hole in the center, and stir in the yeast and milk, which should be lukewarm. with enough of the flour to make it the thickness of cream.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A woman stands in a cozy kitchen, surrounded by wooden cabinets and a large stone basin on a wooden table. She holds a wooden spoon and a small bowl of sugar, with a mixing bowl containing a mixture of flour and a few utensils nearby. A radio plays softly in the background.",
+  "word_count": 52,
+  "clip_tokens": 60,
   "fits_clip_limit": true
 }

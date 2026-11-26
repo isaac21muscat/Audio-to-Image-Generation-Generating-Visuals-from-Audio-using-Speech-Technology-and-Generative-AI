@@ -1,0 +1,20 @@
+{
+  "source_file": "3575-170457-0038_159779_blues.00055.wav",
+  "model": "Whisper base",
+  "transcription": "And meantime, I know the greatness of Jehovah. I acknowledge the perfection of his word. I adore the purity of the Christian faith. My theory is right, my practice, is curvy wrong.",
+  "combined_file": "3575-170457-0038_159779_blues.00055.wav",
+  "condition": "evaluation",
+  "reference": "AND MEANTIME I KNOW THE GREATNESS OF JEHOVAH I ACKNOWLEDGE THE PERFECTION OF HIS WORD I ADORE THE PURITY OF THE CHRISTIAN FAITH MY THEORY IS RIGHT MY PRACTICE HORRIBLY WRONG",
+  "wer": 0.06451612903225806,
+  "substitutions": 1,
+  "deletions": 0,
+  "insertions": 1,
+  "hits": 30,
+  "reference_words": 31,
+  "utterance_id": "3575-170457-0038",
+  "speaker_id": "3575",
+  "speaker_gender": "F",
+  "detected_language": "en",
+  "language_mismatch": false,
+  "failed": false
+}

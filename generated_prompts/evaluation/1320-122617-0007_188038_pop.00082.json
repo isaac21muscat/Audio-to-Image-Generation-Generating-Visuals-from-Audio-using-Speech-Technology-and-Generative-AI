@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged outdoorsman, Hawkeye, stands in an urban or manmade setting, with a confident expression, amidst a cityscape with a faintly visible background.",
-  "word_count": 23,
-  "clip_tokens": 34,
+  "llm_input": {
+    "speech": "Come, come, returned Hawkeye, uncacing his honest countenance, the better to assure the wavering confidence of his companion. You may see a skin which, if it be not as white as one of the gentle ones, has no tinge of red to it that the winds of the heaven and the sun have not bestowed. Now, let us to business.",
+    "sound_events": [
+      "Run"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rugged outdoorsman, Hawkeye, stands confidently in a sun-drenched forest, his weathered skin a testament to the elements. In the background, a companion looks on, while a figure in the distance sprints through the trees, shouting \"Run\".",
+  "word_count": 37,
+  "clip_tokens": 53,
   "fits_clip_limit": true
 }

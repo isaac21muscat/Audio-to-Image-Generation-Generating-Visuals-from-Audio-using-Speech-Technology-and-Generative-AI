@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit cavernous space with a figure standing at its center, looking towards a blind individual with a menacing stare, amidst a faintly lit, possibly rock-influenced, atmospheric backdrop.",
-  "word_count": 29,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "He don't understand, he began to stint the blade, but stopped short, intimidated by the dead blackness of the cavernous eyes in the face, turning slowly towards him with a blind stare, as he got it only by the sound.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit cave, with a figure standing at its entrance, slowly turning towards an unseen companion, their face illuminated by faint, cavernous eyes, with a blind stare, set against a dark, ominous backdrop, where a faint, unseen melody plays in the distance.",
+  "word_count": 43,
+  "clip_tokens": 58,
   "fits_clip_limit": true
 }

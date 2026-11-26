@@ -7,8 +7,23 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A small, dimly lit room with a sliding door, a cat sitting on a windowsill, and a person standing near a door, with a few objects and a person in the background.",
-  "word_count": 32,
-  "clip_tokens": 42,
+  "llm_input": {
+    "speech": "A reconciliation between the two conflicting requirements is affected by a resort to make believe. Many an intricate polite observances and social duties of a ceremonial nature are developed. Many organisations are founded with some species object of amelioration embodied in their official style and title. There is much coming and going and a deal of talk. To the end, that the talk is may not have occasion to reflect on what is the effectual economic value of their traffic.",
+    "sound_events": [
+      "Thunk",
+      "Door",
+      "Cat",
+      "Meow",
+      "Animal",
+      "Sliding door",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A group of people in a room, with a cat on a windowsill, a domestic animal nearby, and a sliding door open, amidst a scene of coming and going, with people talking and a door creaking in the background.",
+  "word_count": 39,
+  "clip_tokens": 50,
   "fits_clip_limit": true
 }

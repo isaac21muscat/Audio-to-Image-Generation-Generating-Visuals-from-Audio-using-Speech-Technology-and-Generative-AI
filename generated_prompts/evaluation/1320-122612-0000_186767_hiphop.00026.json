@@ -7,8 +7,20 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A rugged wilderness landscape with a hunter or savage in the distance, surrounded by a belt of dense, thriving settlements. In the foreground, a person is breaking or shattering something, with nearby objects clinking or shattering.",
-  "word_count": 36,
-  "clip_tokens": 47,
+  "llm_input": {
+    "speech": "Since the period of our tale, the active spirit of the country has surrounded it with a belt of rich and thriving settlements, though none but the hunter or the savage is ever known even now to penetrate its wild recesses.",
+    "sound_events": [
+      "Chink, clink",
+      "Shatter",
+      "Breaking"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A rugged wilderness scene with a dense forest, a hunter in the distance, and a clearing with a shattered glass object and a broken item amidst the underbrush, while a hip-hop music playlist plays in the background.",
+  "word_count": 37,
+  "clip_tokens": 46,
   "fits_clip_limit": true
 }

@@ -7,8 +7,21 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A sheep stands in a field, surrounded by a goat and a distant bleating animal, set against a serene landscape with a faint, hiphop-inspired cityscape in the background.",
-  "word_count": 28,
-  "clip_tokens": 37,
+  "llm_input": {
+    "speech": "As a sample of the press comments against the brutality of the Missourians I quote a paragraph from the Quincy Argus, March 16th, 1839.",
+    "sound_events": [
+      "Bleat",
+      "Sheep",
+      "Goat",
+      "Animal"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A sheep and a goat graze in a lush, green meadow, surrounded by rolling hills and a distant, old-fashioned town. In the background, a figure sits at a wooden desk, surrounded by papers and a quill pen, with a faint, rhythmic glow emanating from a nearby phonograph.",
+  "word_count": 47,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A skateboarder stands on a beach, with a reggae-inspired background, as a person in a diving suit and a submarine are mentioned in the background.",
+  "llm_input": {
+    "speech": "His specifications for an open-sea submarine at a self-containing diving suit were decades before their time. Yet, modern technology bears the mount triumphantly.",
+    "sound_events": [
+      "Skateboard"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "reggae"
+    }
+  },
+  "prompt": "A skateboarder glides on a sunlit, oceanfront boardwalk, with a distant open-sea submarine in the background, while a reggae band plays on a nearby stage.",
   "word_count": 25,
-  "clip_tokens": 33,
+  "clip_tokens": 37,
   "fits_clip_limit": true
 }

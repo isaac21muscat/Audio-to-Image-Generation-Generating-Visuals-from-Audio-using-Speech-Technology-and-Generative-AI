@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, narrow street at night, lined with gas lamps, features a lone figure pacing from one lamp to the next, with a nearby old clock's ticking audible in a nearby bedroom, while a distant vehicle passes by.",
-  "word_count": 39,
-  "clip_tokens": 49,
+  "llm_input": {
+    "speech": "Down below in the quiet narrow street measured footsteps approach the house, then died away unhurried infirm As if the passerby had started to pace out all eternity from gas lamp to gas lamp in the night without end And the drowsy ticking of the old clock on the landing they came distinctly audible in the bedroom",
+    "sound_events": [
+      "Vehicle"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A dimly lit, narrow street at night, lined with old gas lamps, under a dark sky. A lone figure, possibly an elderly person, paces slowly, pausing between lamps. In the background, a clock ticks away, and a vehicle drives by.",
+  "word_count": 40,
+  "clip_tokens": 55,
   "fits_clip_limit": true
 }

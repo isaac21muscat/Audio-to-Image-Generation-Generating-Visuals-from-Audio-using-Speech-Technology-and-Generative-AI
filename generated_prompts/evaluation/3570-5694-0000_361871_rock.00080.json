@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A woman sits in a quiet room, surrounded by a single-lens reflex camera and a bookshelf, with a faintly visible hip-hop music scene unfolding in the background, as she reads a dense, leather-bound book.",
-  "word_count": 34,
-  "clip_tokens": 50,
+  "llm_input": {
+    "speech": "But already at a point in economic evolution, far and stating the emergence of the lady, specialized consumption of goods as an evidence of pecuniary strength had begun to work out in a more or less elaborate system.",
+    "sound_events": [
+      "Single-lens reflex camera",
+      "Camera"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a room, holding a Single-lens reflex camera, with a Camera nearby. In the background, a person, likely a lady, is visible, with a subtle, refined atmosphere suggesting a setting of economic or social status.",
+  "word_count": 38,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

@@ -7,8 +7,22 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A house with two or three high-nero and steep-roofed buildings stands in an enclosure, surrounded by a dog and a domestic animal, with a rock music background featuring a guitar or other metal instrument.",
-  "word_count": 34,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "The house, which seemed to consist of two or three high-nero and steep-roofed buildings, projecting from each other at right angles, formed one side of the enclosure.",
+    "sound_events": [
+      "Bow-wow",
+      "Dog",
+      "Animal",
+      "Yip",
+      "Domestic animals, pets"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "rock"
+    }
+  },
+  "prompt": "A dog stands in front of a two or three building enclosure with steep roofs, set against a backdrop of a serene landscape. A domestic pet, possibly a small dog, is nearby, while in the distance, a rock music performance is underway.",
+  "word_count": 42,
+  "clip_tokens": 51,
   "fits_clip_limit": true
 }

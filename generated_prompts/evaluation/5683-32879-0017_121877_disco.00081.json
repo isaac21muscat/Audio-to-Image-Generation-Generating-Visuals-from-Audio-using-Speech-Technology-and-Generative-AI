@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, 1970s-style disco dance floor with a disco ball spinning above, a man in the foreground speaking passionately to another, a distant car driving by outside through a large window.",
-  "word_count": 32,
-  "clip_tokens": 45,
+  "llm_input": {
+    "speech": "of Mark Wilder, I say this. His name has been for years hateful to me and recently it has become frightful and you will promise me simply this. You will never ask me to speak again about him.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "disco"
+    }
+  },
+  "prompt": "A dimly lit, deserted city street at night, with a lone figure standing in the center, speaking passionately to an unseen audience. A sleek car drives by in the background, its headlights casting a faint glow. A disco dance floor scene unfolds in the distance, with flashing lights and a vibrant crowd.",
+  "word_count": 52,
+  "clip_tokens": 64,
   "fits_clip_limit": true
 }

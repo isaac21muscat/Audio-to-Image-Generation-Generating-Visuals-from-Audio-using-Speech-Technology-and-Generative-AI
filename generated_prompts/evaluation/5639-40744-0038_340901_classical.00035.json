@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, dimly lit ancient temple setting with a lone, hooded figure standing amidst a sea of tears, with a faint, blues-inspired melody drifting in the background, where a lone, hooded figure stands amidst a sea of tears.",
+  "llm_input": {
+    "speech": "Just at the moment, when the tears of the pitting behold was flowed fastest, and their ejaculations were most expressive of despair, the Okedia gave signs of recovery and brought",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "blues"
+    }
+  },
+  "prompt": "A dimly lit, ancient temple interior with a lone figure, the Okedia, slowly recovering on a stone pedestal, surrounded by a faintly lit, dimly colored, blues-inspired musical ambiance, with soft, warm lighting and a sense of quiet contemplation.",
   "word_count": 38,
-  "clip_tokens": 50,
+  "clip_tokens": 59,
   "fits_clip_limit": true
 }

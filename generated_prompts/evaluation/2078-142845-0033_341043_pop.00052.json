@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A person stands in a kitchen, surrounded by sliced bread, with a butter knife in hand, near a counter with a fat liquid pool.",
-  "word_count": 24,
-  "clip_tokens": 30,
+  "llm_input": {
+    "speech": "He says that by cutting through four or five slices at a time all the butter is squeezed out of the upper ones while the bottom one is swimming in fat liquid",
+    "sound_events": [
+      "Gunshot, gunfire"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A person stands in a kitchen, surrounded by a countertop and a lower cabinet, with a butter knife and a block of butter on the counter. A handgun lies on the floor nearby, and a hip-hop music video plays on a TV in the background.",
+  "word_count": 45,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }

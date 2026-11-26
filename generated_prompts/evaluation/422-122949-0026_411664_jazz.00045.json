@@ -7,8 +7,25 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene countryside setting with a dog standing in a lush green meadow, surrounded by wildflowers, with a distant rolling hill in the background, under a clear blue sky with a few puffy white clouds.",
-  "word_count": 35,
-  "clip_tokens": 41,
+  "llm_input": {
+    "speech": "The highest instinct for purity places him who is affected with it in the most extraordinary and dangerous isolation as a saint. For it is just holding us the highest spiritualization of the instinct in question.",
+    "sound_events": [
+      "Bow-wow",
+      "Dog",
+      "Animal",
+      "Domestic animals, pets",
+      "Yip",
+      "Whimper (dog)",
+      "Bark",
+      "Canidae, dogs, wolves"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "country"
+    }
+  },
+  "prompt": "A serene countryside scene with a dog standing alone in a lush green meadow, surrounded by wildflowers, with a distant farmhouse in the background, and a guitar player sitting on a porch, strumming a country tune.",
+  "word_count": 36,
+  "clip_tokens": 44,
   "fits_clip_limit": true
 }

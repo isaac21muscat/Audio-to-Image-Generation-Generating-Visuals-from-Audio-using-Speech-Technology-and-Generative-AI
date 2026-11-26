@@ -7,8 +7,19 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A pink-cheeked, finger-scratching child sits on a complex, handsome face, amidst a cityscape with a vehicle driving by in the distance, under a hazy sky with a hip-hop influenced atmosphere.",
-  "word_count": 30,
-  "clip_tokens": 44,
+  "llm_input": {
+    "speech": "You know, Alexander, May Hall looked with complexity up into the top of the handsome and rubbed his pink cheek with his beloved finger. You know, I sometimes think of taking to criticism seriously myself.",
+    "sound_events": [
+      "Vehicle",
+      "Car"
+    ],
+    "music": {
+      "music": "present",
+      "genre": "hip-hop"
+    }
+  },
+  "prompt": "A car drives down a road, with a driver's hand visible on the steering wheel, and a passenger in the backseat, looking out the window at a complex, handsome building in the distance, with a pink-cheeked child sitting on a nearby sidewalk, being comforted by a loving adult.",
+  "word_count": 48,
+  "clip_tokens": 62,
   "fits_clip_limit": true
 }

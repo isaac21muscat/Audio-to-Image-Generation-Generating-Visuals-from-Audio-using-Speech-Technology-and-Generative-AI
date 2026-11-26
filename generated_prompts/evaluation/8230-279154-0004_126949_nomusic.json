@@ -7,8 +7,18 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A serene, natural landscape with a cricket and an insect in the foreground, set amidst a tranquil, possibly rural environment, with a subtle, overgrown or wildflower-filled background.",
-  "word_count": 27,
-  "clip_tokens": 38,
+  "llm_input": {
+    "speech": "There is no logical impossibility in the hypothesis that the world sprang into being five minutes ago, exactly as it then was, with a population that remembered a wholly unreal past.",
+    "sound_events": [
+      "Insect",
+      "Cricket"
+    ],
+    "music": {
+      "music": "none"
+    }
+  },
+  "prompt": "A serene, sun-drenched meadow with a lone cricket perched on a tall blade of grass, its wings folded, amidst a lush green landscape with a few scattered wildflowers.",
+  "word_count": 28,
+  "clip_tokens": 36,
   "fits_clip_limit": true
 }

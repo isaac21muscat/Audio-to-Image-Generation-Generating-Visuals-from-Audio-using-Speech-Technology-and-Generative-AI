@@ -7,8 +7,16 @@
     "load_in_4bit": true,
     "prompt_word_limit": 50
   },
-  "prompt": "A dimly lit, industrial room with a lone figure sitting at a metal desk, surrounded by dusty files and papers, with a faint, distant cityscape visible through a grimy window.",
-  "word_count": 30,
-  "clip_tokens": 39,
+  "llm_input": {
+    "speech": "The remote or degrees of kinship are fully recognized and that not as a matter of form only. First cousins were known as brothers and sisters and name of cousins after two of the binding plans. And the rigid morality for baby areas can help any one of the babies or other words within the plan.",
+    "sound_events": [],
+    "music": {
+      "music": "present",
+      "genre": "unknown"
+    }
+  },
+  "prompt": "A dimly lit, rustic room with a lone figure sitting on a worn couch, surrounded by old family portraits and dusty tomes. A faint, melancholic melody drifts from a nearby radio, its static-filled broadcast a relic of a bygone era.",
+  "word_count": 40,
+  "clip_tokens": 56,
   "fits_clip_limit": true
 }
