@@ -32,10 +32,7 @@ Notes
 Usage
 -----
   python check_gtzan_split.py
-  python check_gtzan_split.py --genre-backend ast   # clean accuracy of the AST classifier
 """
-
-import argparse
 
 import librosa
 import numpy as np
@@ -46,15 +43,10 @@ from genre_classification_module import (
 )
 
 
-def main(backend: str | None = None) -> None:
+def main() -> None:
     """Classify every held-out GTZAN recording and print overall and per-genre accuracy."""
     pool = load_gtzan_heldout_pool()   # decoded arrays at GTZAN's native rate
-    classifier = load_genre_model(backend)
-    if classifier.get("backend") != "distilhubert":
-        # The split check only applies to the GTZAN-fine-tuned model; for the
-        # AST backend this is simply its clean accuracy on the held-out clips.
-        print("[Check] Note: genre backend is not DistilHuBERT-GTZAN; the result is a "
-              "clean-accuracy figure, not a check of the fine-tuning split.")
+    classifier = load_genre_model()
 
     correct = 0
     per_genre: dict[str, list[int]] = {}   # genre → [correct, total]
@@ -93,7 +85,4 @@ def main(backend: str | None = None) -> None:
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser(description="Clean accuracy on the held-out GTZAN recordings")
-    parser.add_argument("--genre-backend", choices=("distilhubert", "ast"), default=None,
-                        help="genre classifier (default: GENRE_BACKEND in genre_classification_module)")
-    main(parser.parse_args().genre_backend)
+    main()

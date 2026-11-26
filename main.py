@@ -6,18 +6,17 @@ Orchestrates the pipeline by calling individual modules in sequence.
 
 Stages
 ------
-  1. Automatic Speech Recognition                  (asr_module)
-  2. Sound Event Detection / CNN14 PANNs           (audio_classification_module)
+  1. Automatic Speech Recognition (Whisper base)   (asr_module)
+  2. Sound Event Detection (PANNs CNN14)           (audio_classification_module)
   3. Music Gate (AST) + Genre (DistilHuBERT-GTZAN) (genre_classification_module)
-  4. Music Mood Detection                          (mood_detection_module)
-  5. Feature Fusion (late, symbolic)               (fusion_module)
-  6. Prompt Generation (Llama 3.1 8B-Instruct)     (prompt_generation_module)
-  7. Image Generation (SDXL)                       (image_generation_module)
+  4. Feature Fusion (late, symbolic)               (fusion_module)
+  5. Prompt Generation (Llama 3.1 8B-Instruct)     (prompt_generation_module)
+  6. Image Generation (SDXL)                       (image_generation_module)
 
-Add new pipeline stages by importing their modules and
-calling them inside run_pipeline().
-
-NOTE: Stage 4 is temporarily commented out.
+Usage
+-----
+  python main.py                    # testing mode: input_audio_files/
+  python main.py --mode evaluation  # the evaluation dataset
 """
 
 import argparse
@@ -31,7 +30,6 @@ import torch
 from asr_module                   import run_asr_pipeline
 from audio_classification_module  import run_audio_classification_pipeline
 from genre_classification_module  import run_genre_classification_pipeline
-# from mood_detection_module        import run_mood_detection_pipeline
 from fusion_module                import run_fusion_pipeline
 from prompt_generation_module     import run_prompt_generation_pipeline
 from image_generation_module      import run_image_generation_pipeline
@@ -47,7 +45,6 @@ INPUT_AUDIO_DIR    = Path("input_audio_files")
 TRANSCRIPTIONS_DIR = Path("transcriptions")
 SOUND_LABELS_DIR   = Path("sound_event_labels")
 GENRE_LABELS_DIR   = Path("genre_labels")
-# MOOD_LABELS_DIR    = Path("mood_labels")
 FUSED_OUTPUT_DIR   = Path("fused_outputs")
 PROMPTS_OUTPUT_DIR = Path("generated_prompts")
 IMAGES_OUTPUT_DIR  = Path("generated_images")
@@ -59,7 +56,6 @@ def setup_directories() -> None:
     TRANSCRIPTIONS_DIR.mkdir(parents=True, exist_ok=True)
     SOUND_LABELS_DIR.mkdir(parents=True, exist_ok=True)
     GENRE_LABELS_DIR.mkdir(parents=True, exist_ok=True)
-    # MOOD_LABELS_DIR.mkdir(parents=True, exist_ok=True)
     FUSED_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     PROMPTS_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     IMAGES_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -85,9 +81,8 @@ def free_gpu_memory(stage: str) -> None:
 
 def run_pipeline() -> None:
     """
-    Master pipeline controller.
-    Each stage calls the relevant module's entry function.
-    Add or remove stages here as the project grows.
+    Run the six stages in order. Each stage reads the previous stages'
+    saved outputs from disk, so a stage can also be run on its own.
     """
     print(f"[Main] ── Starting pipeline ({PIPELINE_MODE} mode) ──────────────────")
 
@@ -106,23 +101,18 @@ def run_pipeline() -> None:
     genre_results = run_genre_classification_pipeline(mode=PIPELINE_MODE)
     free_gpu_memory("music analysis")
 
-    # ── Stage 4: Music Mood Detection ─────────────────────────────────────────
-    # print("\n[Main] Stage 4: Music Mood Detection")
-    # mood_results = run_mood_detection_pipeline()
-    # free_gpu_memory("mood detection")
-
-    # ── Stage 5: Feature Fusion ───────────────────────────────────────────────
+    # ── Stage 4: Feature Fusion ───────────────────────────────────────────────
     # (CPU only: reads and writes JSON, no model)
-    print("\n[Main] Stage 5: Feature Fusion")
+    print("\n[Main] Stage 4: Feature Fusion")
     fusion_results = run_fusion_pipeline(mode=PIPELINE_MODE)
 
-    # ── Stage 6: Prompt Generation ────────────────────────────────────────────
-    print("\n[Main] Stage 6: Prompt Generation (Llama 3.1 8B-Instruct)")
+    # ── Stage 5: Prompt Generation ────────────────────────────────────────────
+    print("\n[Main] Stage 5: Prompt Generation (Llama 3.1 8B-Instruct)")
     prompt_results = run_prompt_generation_pipeline(mode=PIPELINE_MODE)
     free_gpu_memory("prompt generation")
 
-    # ── Stage 7: Image Generation ─────────────────────────────────────────────
-    print("\n[Main] Stage 7: Image Generation (SDXL)")
+    # ── Stage 6: Image Generation ─────────────────────────────────────────────
+    print("\n[Main] Stage 6: Image Generation (SDXL)")
     image_results = run_image_generation_pipeline(mode=PIPELINE_MODE)
     free_gpu_memory("image generation")
 
@@ -132,7 +122,6 @@ def run_pipeline() -> None:
     asr_ok    = sum(1 for v in asr_results.values()    if v)
     acm_ok    = sum(1 for v in acm_results.values()    if v)
     genre_ok  = sum(1 for v in genre_results.values()  if v)
-    # mood_ok   = sum(1 for v in mood_results.values()   if v)
     fusion_ok = sum(1 for v in fusion_results.values() if v)
     prompt_ok = sum(1 for v in prompt_results.values() if v)
     image_ok  = sum(1 for v in image_results.values()  if v)
@@ -140,7 +129,6 @@ def run_pipeline() -> None:
     print(f"[Main] ASR    — Transcribed : {asr_ok}    / {len(asr_results)}    file(s)")
     print(f"[Main] ACM    — Classified  : {acm_ok}    / {len(acm_results)}    file(s)")
     print(f"[Main] Genre  — Analysed    : {genre_ok}  / {len(genre_results)}  file(s)")
-    # print(f"[Main] Mood   — Detected    : {mood_ok}   / {len(mood_results)}   file(s)")
     print(f"[Main] Fusion — Fused       : {fusion_ok} / {len(fusion_results)} file(s)")
     print(f"[Main] Prompt — Generated   : {prompt_ok} / {len(prompt_results)} file(s)")
     print(f"[Main] Image  — Generated   : {image_ok}  / {len(image_results)}  file(s)")

@@ -37,21 +37,6 @@ errors caused by the other sources from the models' own errors:
     (accuracy reported per recording), and every mixed music clip
     classified with the gate bypassed.
 
-Optional: --conditions (loads CLIP)
------------------------------------
-Compares the three prompt sources of prompt_generation_module.py on the clips
-generated for all of them (e.g. the human-evaluation sample):
-    llm (the pipeline), template (no-LLM baseline), oracle (LLM on ground truth)
-For every image it computes
-  - CLIPScore against its own prompt (as in --images),
-  - CLIPScore against the ORACLE prompt of the same clip, i.e. against a
-    description of what the audio actually contains. Unlike the first score,
-    this one drops when an upstream error puts the wrong content in the image;
-  - CLIP image-image cosine similarity with the oracle image of the same clip.
-The llm and template conditions are compared with paired Wilcoxon
-signed-rank tests (one pair per clip):
-    evaluation/conditions/
-
 Optional: --images (loads CLIP)
 -------------------------------
 CLIPScore for every generated image against its prompt, bias analysis
@@ -79,7 +64,6 @@ Usage
   python evaluation.py
   python evaluation.py --baselines
   python evaluation.py --baselines --images
-  python evaluation.py --conditions
 """
 
 import argparse
@@ -902,7 +886,7 @@ def run_baselines(summary: dict) -> None:
     import genre_classification_module as gen
     pool = {clip["id"]: clip for clip in load_gtzan_pool("heldout")}
     classifier = gen.load_genre_model()
-    results["genre_backend"] = classifier.get("backend")
+    results["genre_model"] = gen.GENRE_MODEL_NAME
     clean_hits = mixed_hits = mixed_accepted = mixed_accepted_hits = n = 0
     clean_by_recording: dict[str, bool] = {}   # each recording classified once
     for audio_path, meta in records:
@@ -1517,175 +1501,6 @@ def run_image_analyses(summary: dict) -> None:
 
 
 # ══════════════════════════════════════════════════════════════════════════════
-# Prompt-source comparison (--conditions): pipeline vs template vs oracle
-# ══════════════════════════════════════════════════════════════════════════════
-CONDITIONS = ("llm", "template", "oracle")
-
-
-def _condition_dir(source: str) -> Path:
-    """Image folder of a prompt source (same naming as image_generation_module)."""
-    return IMAGES_DIR if source == "llm" else IMAGES_DIR.with_name(f"{IMAGES_DIR.name}_{source}")
-
-
-def _load_condition(source: str) -> dict[str, dict]:
-    """stem → image sidecar (prompt and image file) for one prompt source."""
-    folder = _condition_dir(source)
-    out = {}
-    if folder.exists():
-        for p in sorted(folder.glob("*.json")):
-            d = _load_quiet(p)
-            if isinstance(d, dict) and "image_file" in d and (folder / d["image_file"]).exists():
-                out[Path(d["source_file"]).stem] = d
-    return out
-
-
-class _ClipEmbedder:
-    """CLIP image and text embeddings (unit length), as used for CLIPScore."""
-
-    def __init__(self):
-        import torch
-        from transformers import CLIPModel, CLIPProcessor
-        self.torch = torch
-        self.device = "cuda" if torch.cuda.is_available() else "cpu"
-        print(f"[Eval] Loading CLIP '{CLIP_MODEL_NAME}' on {self.device} ...")
-        self.model = CLIPModel.from_pretrained(CLIP_MODEL_NAME).to(self.device).eval()
-        self.processor = CLIPProcessor.from_pretrained(CLIP_MODEL_NAME)
-
-    def _unit(self, e) -> np.ndarray:
-        """Unit-length embedding. Newer transformers versions may wrap the
-        projected embedding in an output object instead of returning a tensor."""
-        if not isinstance(e, self.torch.Tensor):
-            e = next(getattr(e, k) for k in ("image_embeds", "text_embeds", "pooler_output")
-                     if getattr(e, k, None) is not None)
-        e = e / e.norm(dim=-1, keepdim=True)
-        return e[0].float().cpu().numpy()
-
-    def image(self, path: Path) -> np.ndarray:
-        from PIL import Image
-        inputs = self.processor(images=Image.open(path).convert("RGB"),
-                                return_tensors="pt").to(self.device)
-        with self.torch.no_grad():
-            return self._unit(self.model.get_image_features(**inputs))
-
-    def text(self, prompt: str) -> np.ndarray:
-        # Same prefix and 77-token truncation as compute_clipscores().
-        inputs = self.processor(text=[CLIPSCORE_PREFIX + prompt], return_tensors="pt",
-                                padding=True, truncation=True, max_length=77).to(self.device)
-        with self.torch.no_grad():
-            return self._unit(self.model.get_text_features(**inputs))
-
-    def close(self) -> None:
-        del self.model
-        _free_gpu()
-
-
-def _paired_test(a: list[float], b: list[float]) -> dict:
-    """
-    Paired Wilcoxon signed-rank test (a vs b, one pair per clip) with the
-    matched-pairs rank-biserial correlation (positive: a tends to be higher).
-    """
-    from scipy import stats
-    a, b = np.asarray(a), np.asarray(b)
-    diff = a - b
-    nz = diff[diff != 0]
-    res = {"n_pairs": int(len(a)), "mean_a": float(a.mean()), "mean_b": float(b.mean()),
-           "mean_difference": float(diff.mean()), "a_higher": int((diff > 0).sum()),
-           "b_higher": int((diff < 0).sum()), "ties": int((diff == 0).sum())}
-    if len(nz) < 2:
-        res["test"] = "not run (fewer than two non-tied pairs)"
-        return res
-    w = stats.wilcoxon(a, b, zero_method="wilcox")
-    ranks = stats.rankdata(np.abs(nz))
-    res.update({"test": "Wilcoxon signed-rank (two-sided)",
-                "statistic": float(w.statistic), "p_value": float(w.pvalue),
-                "rank_biserial": float((ranks[nz > 0].sum() - ranks[nz < 0].sum()) / ranks.sum())})
-    return res
-
-
-def run_condition_comparison(summary: dict) -> None:
-    """
-    --conditions: compare the llm, template and oracle prompt sources on the
-    clips that have an image for every available source. Adds
-    summary["conditions"]; saves evaluation/conditions/.
-    """
-    data = {src: _load_condition(src) for src in CONDITIONS}
-    available = [src for src in CONDITIONS if data[src]]
-    if "llm" not in available or len(available) < 2:
-        print("[Eval] --conditions needs llm images and at least one of template/oracle; skipped.")
-        return
-    stems = sorted(set.intersection(*(set(data[src]) for src in available)))
-    if not stems:
-        print("[Eval] No clip has images for every condition; skipped.")
-        return
-    has_oracle = "oracle" in available
-    print(f"[Eval] Comparing {', '.join(available)} on {len(stems)} clip(s).")
-
-    clip = _ClipEmbedder()
-    rows = []
-    for k, stem in enumerate(stems, start=1):
-        row = {"stem": stem}
-        oracle_txt = clip.text(data["oracle"][stem]["prompt"]) if has_oracle else None
-        oracle_img = (clip.image(_condition_dir("oracle") / data["oracle"][stem]["image_file"])
-                      if has_oracle else None)
-        for src in available:
-            d = data[src][stem]
-            img = (oracle_img if src == "oracle"
-                   else clip.image(_condition_dir(src) / d["image_file"]))
-            row[f"{src}_prompt"] = d["prompt"]
-            row[f"{src}_clipscore_own"] = CLIPSCORE_WEIGHT * max(float(img @ clip.text(d["prompt"])), 0.0)
-            if has_oracle and src != "oracle":
-                row[f"{src}_clipscore_vs_oracle_prompt"] = CLIPSCORE_WEIGHT * max(float(img @ oracle_txt), 0.0)
-                row[f"{src}_image_similarity_to_oracle"] = float(img @ oracle_img)
-        rows.append(row)
-        print(f"[Eval]   ({k}/{len(stems)}) {stem}")
-    clip.close()
-
-    out = OUTPUT_DIR / "conditions"
-    _write_csv(out / "per_file.csv", [{k: (round(v, 4) if isinstance(v, float) else v)
-                                       for k, v in r.items()} for r in rows])
-
-    metrics = [m for m in ("clipscore_own", "clipscore_vs_oracle_prompt",
-                           "image_similarity_to_oracle")
-               if f"llm_{m}" in rows[0]]
-    result: dict = {"clips": len(stems), "conditions": available, "means": {}, "tests": {}}
-    for src in available:
-        for m in metrics:
-            key = f"{src}_{m}"
-            if key in rows[0]:
-                result["means"][key] = float(np.mean([r[key] for r in rows]))
-    if "template" in available:
-        for m in metrics:
-            result["tests"][f"llm_vs_template_{m}"] = _paired_test(
-                [r[f"llm_{m}"] for r in rows], [r[f"template_{m}"] for r in rows])
-    out.mkdir(parents=True, exist_ok=True)
-    with open(out / "conditions.json", "w", encoding="utf-8") as f:
-        json.dump(result, f, indent=2)
-
-    # One panel per metric: every clip as a dot, the condition mean as a bar.
-    rng = np.random.default_rng(0)
-    fig, axes = plt.subplots(1, len(metrics), figsize=(3.4 * len(metrics), 3.4))
-    titles = {"clipscore_own": "CLIPScore vs own prompt",
-              "clipscore_vs_oracle_prompt": "CLIPScore vs oracle prompt",
-              "image_similarity_to_oracle": "Image similarity to oracle image"}
-    for ax, m in zip(np.atleast_1d(axes), metrics):
-        srcs = [src for src in available if f"{src}_{m}" in rows[0]]
-        for i, src in enumerate(srcs):
-            vals = [r[f"{src}_{m}"] for r in rows]
-            ax.scatter(i + rng.uniform(-0.15, 0.15, len(vals)), vals, s=22,
-                       color=SERIES[i % len(SERIES)], alpha=0.8, edgecolors=SURFACE, linewidths=1)
-            ax.plot([i - 0.3, i + 0.3], [np.mean(vals)] * 2, color=INK, linewidth=2)
-        ax.set_xticks(range(len(srcs)), srcs)
-        ax.set_title(titles[m], fontsize=9.5)
-        ax.grid(axis="x", visible=False)
-    _save(fig, out / "condition_comparison")
-
-    summary["conditions"] = {"clips": len(stems), **result["means"],
-                             **{f"{t}_p": v.get("p_value") for t, v in result["tests"].items()},
-                             **{f"{t}_r": v.get("rank_biserial") for t, v in result["tests"].items()}}
-    print("[Eval] Condition comparison done.")
-
-
-# ══════════════════════════════════════════════════════════════════════════════
 # Summary
 # ══════════════════════════════════════════════════════════════════════════════
 def save_summary(summary: dict) -> None:
@@ -1719,8 +1534,6 @@ def main() -> None:
                         help="also run clean (unmixed) baselines; loads the models")
     parser.add_argument("--images", action="store_true",
                         help="also run CLIPScore, bias analysis, prompt checks and examples")
-    parser.add_argument("--conditions", action="store_true",
-                        help="also compare the llm, template and oracle prompt sources")
     args = parser.parse_args()
 
     _style()
@@ -1739,14 +1552,12 @@ def main() -> None:
         run_baselines(summary)
     if args.images:
         run_image_analyses(summary)
-    if args.conditions:
-        run_condition_comparison(summary)
 
     # Sections produced only by an optional flag are kept from the previous
     # summary when that flag was not given, so running e.g. --baselines alone
     # does not erase the CLIPScore results of an earlier --images run.
     previous = _load_quiet(OUTPUT_DIR / "summary.json") or {}
-    for key in ("baselines", "clipscore", "bias", "prompt_checks", "conditions"):
+    for key in ("baselines", "clipscore", "bias", "prompt_checks"):
         if key not in summary and key in previous:
             summary[key] = previous[key]
             print(f"[Eval] '{key}' kept from the previous summary (its flag was not given).")
@@ -1754,4 +1565,4 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    main()
