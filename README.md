@@ -1,6 +1,6 @@
 # Audio-to-Image Generation: Generating Visuals from Audio using Speech Technology and Generative AI
 
-Code, evaluation scripts and results for an M.Sc. Artificial Intelligence dissertation (University of Malta, Faculty of ICT).
+Code, evaluation scripts and results for an M.Sc. Artificial Intelligence dissertation (University of Malta, Faculty of ICT). The dissertation itself is included as [`Masters Dissertation.pdf`](Masters%20Dissertation.pdf).
 
 The pipeline takes an audio recording that mixes **speech, sound events and music**. It analyses each source separately, merges the results into a structured JSON record and asks a large language model to write a prompt for a text-to-image model. The result is one image per recording.
 
@@ -146,6 +146,7 @@ These scripts only read saved results, and each prints the figures reported in t
 ## Repository layout
 
 ```
+Masters Dissertation.pdf         the dissertation
 main.py                          runs the full pipeline
 asr_module.py                    stage 1: Whisper
 audio_classification_module.py   stage 2: CNN14
