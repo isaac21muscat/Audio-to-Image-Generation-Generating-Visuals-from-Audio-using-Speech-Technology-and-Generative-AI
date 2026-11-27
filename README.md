@@ -175,11 +175,11 @@ Survey/Forms/           information letter, consent form, survey and data manage
 
 ## Generated images
 
-The 1,000 evaluation images (about 3 GB) are too large for this repository and are available separately:
+The 1,000 evaluation images (1.6 GB, each with a JSON sidecar recording its prompt and generation settings) are too large for this repository and are archived on Zenodo:
 
-**[Download the generated images](LINK-TO-BE-ADDED)**
+**[Download the generated images](https://doi.org/10.5281/zenodo.24578523)** (DOI: 10.5281/zenodo.24578523)
 
-Extract the download so its images sit in `generated_images/evaluation/`. They are needed by the scripts that read images: `evaluation.py --images`, `make_examples.py`, `select_for_inspection.py` and `select_for_survey.py`.
+Extract `generated_images_evaluation.zip` in the repository root; its images go to `generated_images/evaluation/`. They are needed by the scripts that read images: `evaluation.py --images`, `make_examples.py`, `select_for_inspection.py` and `select_for_survey.py`.
 
 ## Licences of models and data
 
