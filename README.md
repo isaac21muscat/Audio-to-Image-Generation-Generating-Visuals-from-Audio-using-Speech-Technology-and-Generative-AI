@@ -139,7 +139,7 @@ Figures are saved as both `.png` and `.pdf`.
 | 5. Prompt generation | `e5_summary.py` |
 | 6. Image generation | `e6_summary.py`, `make_examples.py` |
 | 7. Bias | `gender_terms_check.py`, `select_for_inspection.py` (writes `inspection/` with a checklist for manual coding) |
-| 8. Human evaluation | `analyse_survey.py` (writes `Survey/Results/survey_results.json`), `select_for_survey.py` |
+| 8. Human evaluation | `analyse_survey.py` (writes `Survey/Results/survey_results.json`) |
 
 These scripts only read saved results, and each prints the figures reported in the dissertation. Their outputs are included (`thesis_stats.json`, `e2_summary.json`, `e34_summary.json`, `e5_summary.json`, `e6_summary.json`). The survey analysis needs the raw survey export, which under the study's data management plan is kept off-line and not included; only its aggregate results (`Survey/Results/survey_results.json`) are published. The comparisons with the first evaluation run (before the silence filter, the removal of acoustic-environment classes and the reduced LLM input) read a local `archive_v1/` folder that is not included, and are skipped when it is missing.
 
@@ -158,8 +158,7 @@ dataset_builder.py               builds the evaluation and tuning sets
 evaluation.py                    metrics and figures
 e*_summary.py, e2_split.py, thesis_stats.py, check_gtzan_split.py,
 gender_terms_check.py, tune_gate_threshold.py, make_examples.py,
-select_for_inspection.py, select_for_survey.py,
-analyse_survey.py                analysis scripts
+select_for_inspection.py, analyse_survey.py   analysis scripts
 
 input_audio_files/      test clips for main.py
 evaluation_dataset/     metadata of the 1,000 evaluation clips (audio not included)
@@ -182,7 +181,7 @@ The 1,000 evaluation images (1.6 GB, each with a JSON sidecar recording its prom
 
 **[Download the generated images](https://doi.org/10.5281/zenodo.24578523)** (DOI: 10.5281/zenodo.24578523)
 
-Extract `generated_images_evaluation.zip` in the repository root; its images go to `generated_images/evaluation/`. They are needed by the scripts that read images: `evaluation.py --images`, `make_examples.py`, `select_for_inspection.py` and `select_for_survey.py`.
+Extract `generated_images_evaluation.zip` in the repository root; its images go to `generated_images/evaluation/`. They are needed by the scripts that read images: `evaluation.py --images`, `make_examples.py` and `select_for_inspection.py`.
 
 ## Licences of models and data
 
