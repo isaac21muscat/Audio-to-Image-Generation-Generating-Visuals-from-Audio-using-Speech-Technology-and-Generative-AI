@@ -139,9 +139,9 @@ Figures are saved as both `.png` and `.pdf`.
 | 5. Prompt generation | `e5_summary.py` |
 | 6. Image generation | `e6_summary.py`, `make_examples.py` |
 | 7. Bias | `gender_terms_check.py`, `select_for_inspection.py` (writes `inspection/` with a checklist for manual coding) |
-| 8. Human evaluation | `select_for_survey.py` |
+| 8. Human evaluation | `analyse_survey.py` (writes `Survey/Results/survey_results.json`), `select_for_survey.py` |
 
-These scripts only read saved results, and each prints the figures reported in the dissertation. Their outputs are included (`thesis_stats.json`, `e2_summary.json`, `e34_summary.json`, `e5_summary.json`, `e6_summary.json`). The comparisons with the first evaluation run (before the silence filter, the removal of acoustic-environment classes and the reduced LLM input) read a local `archive_v1/` folder that is not included, and are skipped when it is missing.
+These scripts only read saved results, and each prints the figures reported in the dissertation. Their outputs are included (`thesis_stats.json`, `e2_summary.json`, `e34_summary.json`, `e5_summary.json`, `e6_summary.json`). The survey analysis needs the raw survey export, which under the study's data management plan is kept off-line and not included; only its aggregate results (`Survey/Results/survey_results.json`) are published. The comparisons with the first evaluation run (before the silence filter, the removal of acoustic-environment classes and the reduced LLM input) read a local `archive_v1/` folder that is not included, and are skipped when it is missing.
 
 ## Repository layout
 
@@ -158,7 +158,8 @@ dataset_builder.py               builds the evaluation and tuning sets
 evaluation.py                    metrics and figures
 e*_summary.py, e2_split.py, thesis_stats.py, check_gtzan_split.py,
 gender_terms_check.py, tune_gate_threshold.py, make_examples.py,
-select_for_inspection.py, select_for_survey.py   analysis scripts
+select_for_inspection.py, select_for_survey.py,
+analyse_survey.py                analysis scripts
 
 input_audio_files/      test clips for main.py
 evaluation_dataset/     metadata of the 1,000 evaluation clips (audio not included)
@@ -172,6 +173,7 @@ threshold_tuning/       gate threshold tuning results
 metadata/               cached AudioSet class list and ontology
 Survey/Images/          the 24 images used in the human evaluation (audio not included)
 Survey/Forms/           information letter, consent form, survey and data management plan
+Survey/Results/         aggregate results of the human evaluation (raw responses not included)
 ```
 
 ## Generated images

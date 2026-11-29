@@ -30,6 +30,8 @@ source_datasets/
 archive_v1/
 inspection/
 Survey/Audio/
+# Raw survey export: kept off-line under the data management plan
+Survey/Responses/
 
 # Folders no longer used by the pipeline
 Unused Files/
