@@ -27,7 +27,7 @@ Survey/Responses/ and is not part of the repository.
 
 Usage
   python analyse_survey.py [path/to/export.csv]
-  (default: Survey/Responses/Audio_and_Image_Survey_Submissions.csv;
+  (default: the newest .csv in Survey/Responses/;
    writes Survey/Results/survey_results.json)
 """
 
@@ -63,9 +63,9 @@ HAS_MUSIC = [not c.endswith("nomusic") for c in CLIPS]
 
 # Components of the check clip, as answer options (edit if the clip differs).
 CHECK_EXPECTED = {"Someone speaking", "Music"}
-TEST_BEFORE = "2026-11-20"          # submissions before launch are tests
+TEST_BEFORE = pd.Timestamp("2026-11-20")   # submissions before launch are tests
 PER_FILE = Path("evaluation/images/per_file.csv")
-RESPONSES = Path("Survey/Responses/Audio_and_Image_Survey_Submissions.csv")
+RESPONSES_DIR = Path("Survey/Responses")
 RESULTS = Path("Survey/Results/survey_results.json")
 
 MATCH = "How well does the image reflect what you hear in the audio? (1=Not at all, 5=Completely)"
@@ -86,7 +86,10 @@ def col(base: str, i: int) -> str:
 def load(path: str) -> pd.DataFrame:
     df = pd.read_csv(path)
     df = df[df["Do you agree to take part in this study?"] == "Yes"]
-    return df[df["Submitted at"] >= TEST_BEFORE].reset_index(drop=True)
+    # Tally exports dates as "2026-11-27 09:26:15" or "27/11/2026 09:26"
+    # depending on the export; parse both instead of comparing text.
+    submitted = pd.to_datetime(df["Submitted at"], format="mixed", dayfirst=True)
+    return df[submitted >= TEST_BEFORE].reset_index(drop=True)
 
 
 def matrix(df, base, numeric=False):
@@ -205,4 +208,12 @@ def main(path):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else str(RESPONSES))
+    if len(sys.argv) > 1:
+        path = sys.argv[1]
+    else:
+        exports = sorted(RESPONSES_DIR.glob("*.csv"), key=lambda f: f.stat().st_mtime)
+        if not exports:
+            raise SystemExit(f"No survey export (.csv) found in '{RESPONSES_DIR}'.")
+        path = str(exports[-1])
+    print(f"Reading '{path}'")
+    main(path)

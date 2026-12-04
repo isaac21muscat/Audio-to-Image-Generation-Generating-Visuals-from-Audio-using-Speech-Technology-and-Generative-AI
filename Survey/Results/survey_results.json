@@ -1,28 +1,29 @@
 {
   "sample": {
-    "participants": 9,
+    "participants": 25,
     "device": {
-      "Headphones": 6,
-      "Laptop or computer speakers": 2,
-      "Other speakers": 1
+      "Headphones": 11,
+      "Laptop or computer speakers": 7,
+      "Earphones": 4,
+      "Other speakers": 3
     },
     "surroundings": {
-      "Quiet": 5,
-      "Some background noise": 4
+      "Quiet": 17,
+      "Some background noise": 8
     },
     "familiarity": {
-      "Moderately familiar": 4,
-      "Extremely familiar": 3,
-      "Very familiar": 2
+      "Moderately familiar": 11,
+      "Extremely familiar": 7,
+      "Very familiar": 7
     },
     "check_answers": {
-      "Someone speaking, Music": 5,
+      "Someone speaking, Music": 20,
       "Someone speaking": 3,
-      "Music, Someone speaking": 1
+      "Music, Someone speaking": 2
     }
   },
   "all": {
-    "participants": 9,
+    "participants": 25,
     "correspondence": {
       "matched": {
         "median": 3.0,
@@ -30,32 +31,32 @@
           2.0,
           4.0
         ],
-        "mean": 2.990740740740741,
-        "sd": 1.2933718185921703
+        "mean": 2.796666666666667,
+        "sd": 1.2411515133748705
       },
       "mismatched": {
         "median": 1.0,
         "iqr": [
           1.0,
-          3.0
+          2.0
         ],
-        "mean": 1.8611111111111112,
-        "sd": 1.1394238036662963
+        "mean": 1.7666666666666666,
+        "sd": 1.0176809276276524
       },
-      "participants_higher_matched": 9,
+      "participants_higher_matched": 25,
       "W": 0.0,
-      "p": 0.00390625,
+      "p": 1.2212534653800161e-05,
       "r_rb": 1.0
     },
     "quality": {
       "matched": {
         "median": 3.0,
         "iqr": [
-          3.0,
+          2.0,
           4.0
         ],
-        "mean": 3.2037037037037037,
-        "sd": 1.0479999577232928
+        "mean": 2.9,
+        "sd": 1.1866030321269379
       },
       "mismatched": {
         "median": 3.0,
@@ -63,90 +64,90 @@
           2.0,
           4.0
         ],
-        "mean": 2.824074074074074,
-        "sd": 1.2442668802263066
+        "mean": 2.6333333333333333,
+        "sd": 1.229060966110691
       },
-      "participants_higher_matched": 7,
-      "W": 9.0,
-      "p": 0.125,
-      "r_rb": 0.6
+      "participants_higher_matched": 18,
+      "W": 41.0,
+      "p": 0.005441564826345172,
+      "r_rb": 0.6758893280632411
     },
-    "alpha_correspondence": 0.4225601198527986,
-    "alpha_quality": 0.0938720083213529,
+    "alpha_correspondence": 0.3777103373804236,
+    "alpha_quality": 0.04011493314160053,
     "streams": {
       "speech": {
         "matched": {
-          "responses": 108,
+          "responses": 300,
           "did_not_hear": 0,
-          "Yes": 37,
-          "Partly": 44,
-          "No": 27,
-          "yes_share_of_heard": 0.3425925925925926
+          "Yes": 95,
+          "Partly": 109,
+          "No": 96,
+          "yes_share_of_heard": 0.31666666666666665
         },
         "mismatched": {
-          "responses": 108,
+          "responses": 300,
           "did_not_hear": 1,
-          "Yes": 13,
-          "Partly": 26,
-          "No": 68,
-          "yes_share_of_heard": 0.12149532710280374
+          "Yes": 27,
+          "Partly": 68,
+          "No": 204,
+          "yes_share_of_heard": 0.0903010033444816
         },
         "yes_test": {
-          "n": 9,
-          "p": 0.0078125,
-          "r_rb": 0.9555555555555556
+          "n": 25,
+          "p": 4.4086774834110716e-05,
+          "r_rb": 0.9920948616600791
         },
-        "alpha_nominal": 0.22955896452540747
+        "alpha_nominal": 0.22688854146075543
       },
       "sound": {
         "matched": {
-          "responses": 108,
-          "did_not_hear": 0,
-          "Yes": 30,
-          "Partly": 24,
-          "No": 54,
-          "yes_share_of_heard": 0.2777777777777778
+          "responses": 300,
+          "did_not_hear": 4,
+          "Yes": 79,
+          "Partly": 77,
+          "No": 140,
+          "yes_share_of_heard": 0.2668918918918919
         },
         "mismatched": {
-          "responses": 108,
-          "did_not_hear": 5,
-          "Yes": 4,
-          "Partly": 15,
-          "No": 84,
-          "yes_share_of_heard": 0.038834951456310676
+          "responses": 300,
+          "did_not_hear": 17,
+          "Yes": 11,
+          "Partly": 47,
+          "No": 225,
+          "yes_share_of_heard": 0.038869257950530034
         },
         "yes_test": {
-          "n": 9,
-          "p": 0.0078125,
-          "r_rb": 0.9555555555555556
+          "n": 25,
+          "p": 3.914933792334465e-05,
+          "r_rb": 0.9782608695652174
         },
-        "alpha_nominal": 0.3789473684210527
+        "alpha_nominal": 0.2881307503269457
       },
       "music": {
         "matched": {
-          "responses": 90,
-          "did_not_hear": 0,
-          "Yes": 23,
-          "Partly": 18,
-          "No": 49,
-          "yes_share_of_heard": 0.25555555555555554
+          "responses": 250,
+          "did_not_hear": 5,
+          "Yes": 61,
+          "Partly": 48,
+          "No": 136,
+          "yes_share_of_heard": 0.24897959183673468
         },
         "mismatched": {
-          "responses": 90,
+          "responses": 250,
           "did_not_hear": 1,
-          "Yes": 12,
-          "Partly": 17,
-          "No": 60,
-          "yes_share_of_heard": 0.1348314606741573
+          "Yes": 26,
+          "Partly": 43,
+          "No": 180,
+          "yes_share_of_heard": 0.10441767068273092
         },
         "yes_test": {
-          "n": 9,
-          "p": 0.078125,
-          "r_rb": 0.7857142857142857
+          "n": 25,
+          "p": 0.0005825159727494854,
+          "r_rb": 0.8152173913043478
         },
-        "alpha_nominal": 0.36016624740238423,
-        "no_music_clips_answered_did_not_hear": 32,
-        "no_music_clip_responses": 36
+        "alpha_nominal": 0.2730640820594693,
+        "no_music_clips_answered_did_not_hear": 86,
+        "no_music_clip_responses": 100
       }
     },
     "per_clip": [
@@ -154,190 +155,190 @@
         "item": 1,
         "clip": "84-121123-0024_81207_rock.00046",
         "condition": "matched",
-        "mean_correspondence": 3.22,
-        "mean_quality": 4.0
+        "mean_correspondence": 2.6,
+        "mean_quality": 3.52
       },
       {
         "item": 2,
         "clip": "84-121123-0026_376507_hiphop.00068",
         "condition": "mismatched",
-        "mean_correspondence": 1.89,
-        "mean_quality": 3.22
+        "mean_correspondence": 1.88,
+        "mean_quality": 2.96
       },
       {
         "item": 3,
         "clip": "121-123852-0000_364343_reggae.00040",
         "condition": "matched",
-        "mean_correspondence": 2.78,
-        "mean_quality": 3.11
+        "mean_correspondence": 2.84,
+        "mean_quality": 2.76
       },
       {
         "item": 4,
         "clip": "121-123852-0002_146873_classical.00028",
         "condition": "mismatched",
-        "mean_correspondence": 1.56,
-        "mean_quality": 3.11
+        "mean_correspondence": 1.6,
+        "mean_quality": 2.88
       },
       {
         "item": 5,
         "clip": "121-123852-0003_317533_nomusic",
         "condition": "matched",
-        "mean_correspondence": 2.78,
-        "mean_quality": 3.67
+        "mean_correspondence": 2.68,
+        "mean_quality": 3.2
       },
       {
         "item": 6,
         "clip": "121-123852-0004_35384_hiphop.00098",
         "condition": "mismatched",
-        "mean_correspondence": 1.44,
-        "mean_quality": 2.56
+        "mean_correspondence": 1.36,
+        "mean_quality": 2.48
       },
       {
         "item": 7,
         "clip": "121-123859-0000_167201_pop.00057",
         "condition": "matched",
-        "mean_correspondence": 3.56,
-        "mean_quality": 3.11
+        "mean_correspondence": 3.0,
+        "mean_quality": 3.0
       },
       {
         "item": 8,
         "clip": "121-123859-0001_57587_blues.00055",
         "condition": "mismatched",
-        "mean_correspondence": 3.11,
-        "mean_quality": 3.67
+        "mean_correspondence": 2.76,
+        "mean_quality": 3.04
       },
       {
         "item": 9,
         "clip": "121-123859-0003_350679_disco.00046",
         "condition": "matched",
-        "mean_correspondence": 3.11,
-        "mean_quality": 3.33
+        "mean_correspondence": 2.96,
+        "mean_quality": 2.76
       },
       {
         "item": 10,
         "clip": "121-127105-0023_336754_nomusic",
         "condition": "mismatched",
-        "mean_correspondence": 2.33,
-        "mean_quality": 2.56
+        "mean_correspondence": 2.16,
+        "mean_quality": 2.6
       },
       {
         "item": 11,
         "clip": "121-127105-0024_219004_hiphop.00025",
         "condition": "matched",
-        "mean_correspondence": 3.0,
-        "mean_quality": 3.22
+        "mean_correspondence": 2.88,
+        "mean_quality": 2.92
       },
       {
         "item": 12,
         "clip": "121-127105-0027_153578_nomusic",
         "condition": "mismatched",
-        "mean_correspondence": 2.11,
-        "mean_quality": 3.44
+        "mean_correspondence": 1.64,
+        "mean_quality": 3.0
       },
       {
         "item": 13,
         "clip": "121-127105-0031_166921_classical.00027",
         "condition": "matched",
-        "mean_correspondence": 4.22,
-        "mean_quality": 3.33
+        "mean_correspondence": 3.76,
+        "mean_quality": 2.96
       },
       {
         "item": 14,
         "clip": "121-127105-0035_212956_metal.00072",
         "condition": "mismatched",
-        "mean_correspondence": 1.33,
-        "mean_quality": 1.78
+        "mean_correspondence": 1.32,
+        "mean_quality": 2.04
       },
       {
         "item": 15,
         "clip": "174-50561-0001_174229_metal.00053",
         "condition": "matched",
-        "mean_correspondence": 2.11,
-        "mean_quality": 2.33
+        "mean_correspondence": 1.88,
+        "mean_quality": 2.32
       },
       {
         "item": 16,
         "clip": "174-50561-0007_406613_country.00052",
         "condition": "mismatched",
-        "mean_correspondence": 3.11,
-        "mean_quality": 2.89
+        "mean_correspondence": 2.84,
+        "mean_quality": 2.56
       },
       {
         "item": 17,
         "clip": "174-50561-0008_235506_hiphop.00008",
         "condition": "matched",
         "mean_correspondence": 1.44,
-        "mean_quality": 2.89
+        "mean_quality": 2.72
       },
       {
         "item": 18,
         "clip": "174-50561-0010_132821_reggae.00040",
         "condition": "mismatched",
-        "mean_correspondence": 2.11,
-        "mean_quality": 2.56
+        "mean_correspondence": 1.84,
+        "mean_quality": 2.44
       },
       {
         "item": 19,
         "clip": "174-50561-0013_360648_nomusic",
         "condition": "matched",
-        "mean_correspondence": 2.67,
-        "mean_quality": 2.67
+        "mean_correspondence": 2.64,
+        "mean_quality": 2.48
       },
       {
         "item": 20,
         "clip": "174-50561-0015_410243_pop.00059",
         "condition": "mismatched",
-        "mean_correspondence": 1.11,
-        "mean_quality": 2.22
+        "mean_correspondence": 1.4,
+        "mean_quality": 2.2
       },
       {
         "item": 21,
         "clip": "1272-135031-0024_383788_jazz.00094",
         "condition": "matched",
-        "mean_correspondence": 2.67,
-        "mean_quality": 3.11
+        "mean_correspondence": 3.04,
+        "mean_quality": 3.0
       },
       {
         "item": 22,
         "clip": "1272-141231-0002_26188_pop.00054",
         "condition": "mismatched",
-        "mean_correspondence": 1.22,
-        "mean_quality": 2.67
+        "mean_correspondence": 1.28,
+        "mean_quality": 2.64
       },
       {
         "item": 23,
         "clip": "1272-141231-0010_403541_country.00060",
         "condition": "matched",
-        "mean_correspondence": 4.33,
-        "mean_quality": 3.67
+        "mean_correspondence": 3.84,
+        "mean_quality": 3.16
       },
       {
         "item": 24,
         "clip": "1284-1180-0008_240276_pop.00059",
         "condition": "mismatched",
-        "mean_correspondence": 1.0,
-        "mean_quality": 3.22
+        "mean_correspondence": 1.12,
+        "mean_quality": 2.76
       }
     ],
     "per_clip_range": {
       "matched": [
-        1.4444444444444444,
-        4.333333333333333
+        1.44,
+        3.84
       ],
       "mismatched": [
-        1.0,
-        3.111111111111111
+        1.12,
+        2.84
       ]
     },
     "spearman_clipscore_matched": {
-      "rho": -0.4315816040808399,
-      "p": 0.16123846664678565,
+      "rho": -0.1328671328671329,
+      "p": 0.6805975082860817,
       "n": 12
     }
   },
   "strict": {
     "excluded": 3,
-    "participants": 6,
+    "participants": 22,
     "correspondence": {
       "matched": {
         "median": 3.0,
@@ -345,32 +346,32 @@
           2.0,
           4.0
         ],
-        "mean": 3.0416666666666665,
-        "sd": 1.3576854787302284
+        "mean": 2.784090909090909,
+        "sd": 1.2526673925136118
       },
       "mismatched": {
         "median": 1.0,
         "iqr": [
           1.0,
-          3.0
+          2.0
         ],
-        "mean": 1.8194444444444444,
-        "sd": 1.1546158301270464
+        "mean": 1.7424242424242424,
+        "sd": 1.0028189326740207
       },
-      "participants_higher_matched": 6,
+      "participants_higher_matched": 22,
       "W": 0.0,
-      "p": 0.03125,
+      "p": 3.995899194971748e-05,
       "r_rb": 1.0
     },
     "quality": {
       "matched": {
         "median": 3.0,
         "iqr": [
-          3.0,
+          2.0,
           4.0
         ],
-        "mean": 3.2222222222222223,
-        "sd": 1.077584965732381
+        "mean": 2.8636363636363638,
+        "sd": 1.2069048952594297
       },
       "mismatched": {
         "median": 2.0,
@@ -378,90 +379,90 @@
           1.0,
           4.0
         ],
-        "mean": 2.5555555555555554,
-        "sd": 1.276978044622371
+        "mean": 2.534090909090909,
+        "sd": 1.2265956191821692
       },
-      "participants_higher_matched": 6,
-      "W": 0.0,
-      "p": 0.03125,
-      "r_rb": 1.0
+      "participants_higher_matched": 17,
+      "W": 11.0,
+      "p": 0.0007105205138722198,
+      "r_rb": 0.8842105263157894
     },
-    "alpha_correspondence": 0.415622939840639,
-    "alpha_quality": 0.13120447699227245,
+    "alpha_correspondence": 0.3693591459266464,
+    "alpha_quality": 0.03843091027977896,
     "streams": {
       "speech": {
         "matched": {
-          "responses": 72,
+          "responses": 264,
           "did_not_hear": 0,
-          "Yes": 24,
-          "Partly": 28,
-          "No": 20,
-          "yes_share_of_heard": 0.3333333333333333
+          "Yes": 82,
+          "Partly": 93,
+          "No": 89,
+          "yes_share_of_heard": 0.3106060606060606
         },
         "mismatched": {
-          "responses": 72,
+          "responses": 264,
           "did_not_hear": 1,
-          "Yes": 8,
-          "Partly": 16,
-          "No": 47,
-          "yes_share_of_heard": 0.11267605633802817
+          "Yes": 22,
+          "Partly": 58,
+          "No": 183,
+          "yes_share_of_heard": 0.08365019011406843
         },
         "yes_test": {
-          "n": 6,
-          "p": 0.0625,
-          "r_rb": 0.9047619047619048
+          "n": 22,
+          "p": 0.0001492143547369814,
+          "r_rb": 0.9894736842105263
         },
-        "alpha_nominal": 0.22883076923076917
+        "alpha_nominal": 0.23132218654413705
       },
       "sound": {
         "matched": {
-          "responses": 72,
-          "did_not_hear": 0,
-          "Yes": 19,
-          "Partly": 19,
-          "No": 34,
-          "yes_share_of_heard": 0.2638888888888889
+          "responses": 264,
+          "did_not_hear": 4,
+          "Yes": 68,
+          "Partly": 72,
+          "No": 120,
+          "yes_share_of_heard": 0.26153846153846155
         },
         "mismatched": {
-          "responses": 72,
-          "did_not_hear": 3,
-          "Yes": 3,
-          "Partly": 6,
-          "No": 60,
-          "yes_share_of_heard": 0.043478260869565216
+          "responses": 264,
+          "did_not_hear": 15,
+          "Yes": 10,
+          "Partly": 38,
+          "No": 201,
+          "yes_share_of_heard": 0.040160642570281124
         },
         "yes_test": {
-          "n": 6,
-          "p": 0.0625,
-          "r_rb": 0.9047619047619048
+          "n": 22,
+          "p": 0.0001367814175905844,
+          "r_rb": 0.9714285714285714
         },
-        "alpha_nominal": 0.3913043478260868
+        "alpha_nominal": 0.2857150090769828
       },
       "music": {
         "matched": {
-          "responses": 60,
-          "did_not_hear": 0,
-          "Yes": 14,
-          "Partly": 13,
-          "No": 33,
-          "yes_share_of_heard": 0.23333333333333334
+          "responses": 220,
+          "did_not_hear": 5,
+          "Yes": 52,
+          "Partly": 43,
+          "No": 120,
+          "yes_share_of_heard": 0.24186046511627907
         },
         "mismatched": {
-          "responses": 60,
+          "responses": 220,
           "did_not_hear": 0,
-          "Yes": 7,
-          "Partly": 11,
-          "No": 42,
-          "yes_share_of_heard": 0.11666666666666667
+          "Yes": 21,
+          "Partly": 37,
+          "No": 162,
+          "yes_share_of_heard": 0.09545454545454546
         },
         "yes_test": {
-          "n": 6,
-          "p": 0.1875,
-          "r_rb": 0.7333333333333333
+          "n": 22,
+          "p": 0.0011382950827396913,
+          "r_rb": 0.8051948051948052
         },
-        "alpha_nominal": 0.29440577468419704,
-        "no_music_clips_answered_did_not_hear": 23,
-        "no_music_clip_responses": 24
+        "alpha_nominal": 0.2583969718932191,
+        "no_music_clips_answered_did_not_hear": 77,
+        "no_music_clip_responses": 88
       }
     },
     "per_clip": [
@@ -469,184 +470,184 @@
         "item": 1,
         "clip": "84-121123-0024_81207_rock.00046",
         "condition": "matched",
-        "mean_correspondence": 3.17,
-        "mean_quality": 3.83
+        "mean_correspondence": 2.5,
+        "mean_quality": 3.41
       },
       {
         "item": 2,
         "clip": "84-121123-0026_376507_hiphop.00068",
         "condition": "mismatched",
-        "mean_correspondence": 2.17,
-        "mean_quality": 3.17
+        "mean_correspondence": 1.95,
+        "mean_quality": 2.91
       },
       {
         "item": 3,
         "clip": "121-123852-0000_364343_reggae.00040",
         "condition": "matched",
-        "mean_correspondence": 2.83,
-        "mean_quality": 3.0
+        "mean_correspondence": 2.86,
+        "mean_quality": 2.68
       },
       {
         "item": 4,
         "clip": "121-123852-0002_146873_classical.00028",
         "condition": "mismatched",
-        "mean_correspondence": 1.5,
-        "mean_quality": 3.0
+        "mean_correspondence": 1.59,
+        "mean_quality": 2.82
       },
       {
         "item": 5,
         "clip": "121-123852-0003_317533_nomusic",
         "condition": "matched",
-        "mean_correspondence": 2.83,
-        "mean_quality": 3.5
+        "mean_correspondence": 2.68,
+        "mean_quality": 3.09
       },
       {
         "item": 6,
         "clip": "121-123852-0004_35384_hiphop.00098",
         "condition": "mismatched",
-        "mean_correspondence": 1.33,
-        "mean_quality": 2.17
+        "mean_correspondence": 1.32,
+        "mean_quality": 2.36
       },
       {
         "item": 7,
         "clip": "121-123859-0000_167201_pop.00057",
         "condition": "matched",
-        "mean_correspondence": 3.67,
-        "mean_quality": 3.0
+        "mean_correspondence": 2.95,
+        "mean_quality": 2.95
       },
       {
         "item": 8,
         "clip": "121-123859-0001_57587_blues.00055",
         "condition": "mismatched",
-        "mean_correspondence": 3.0,
-        "mean_quality": 3.67
+        "mean_correspondence": 2.68,
+        "mean_quality": 2.95
       },
       {
         "item": 9,
         "clip": "121-123859-0003_350679_disco.00046",
         "condition": "matched",
-        "mean_correspondence": 3.17,
-        "mean_quality": 3.17
+        "mean_correspondence": 2.95,
+        "mean_quality": 2.64
       },
       {
         "item": 10,
         "clip": "121-127105-0023_336754_nomusic",
         "condition": "mismatched",
-        "mean_correspondence": 2.33,
-        "mean_quality": 2.33
+        "mean_correspondence": 2.14,
+        "mean_quality": 2.55
       },
       {
         "item": 11,
         "clip": "121-127105-0024_219004_hiphop.00025",
         "condition": "matched",
-        "mean_correspondence": 3.33,
-        "mean_quality": 3.33
+        "mean_correspondence": 2.95,
+        "mean_quality": 2.91
       },
       {
         "item": 12,
         "clip": "121-127105-0027_153578_nomusic",
         "condition": "mismatched",
-        "mean_correspondence": 2.17,
-        "mean_quality": 3.33
+        "mean_correspondence": 1.59,
+        "mean_quality": 2.91
       },
       {
         "item": 13,
         "clip": "121-127105-0031_166921_classical.00027",
         "condition": "matched",
-        "mean_correspondence": 4.5,
-        "mean_quality": 3.67
+        "mean_correspondence": 3.77,
+        "mean_quality": 3.0
       },
       {
         "item": 14,
         "clip": "121-127105-0035_212956_metal.00072",
         "condition": "mismatched",
-        "mean_correspondence": 1.33,
-        "mean_quality": 1.67
+        "mean_correspondence": 1.32,
+        "mean_quality": 2.05
       },
       {
         "item": 15,
         "clip": "174-50561-0001_174229_metal.00053",
         "condition": "matched",
-        "mean_correspondence": 2.33,
-        "mean_quality": 2.0
+        "mean_correspondence": 1.91,
+        "mean_quality": 2.23
       },
       {
         "item": 16,
         "clip": "174-50561-0007_406613_country.00052",
         "condition": "mismatched",
-        "mean_correspondence": 3.0,
-        "mean_quality": 2.5
+        "mean_correspondence": 2.77,
+        "mean_quality": 2.41
       },
       {
         "item": 17,
         "clip": "174-50561-0008_235506_hiphop.00008",
         "condition": "matched",
-        "mean_correspondence": 1.5,
-        "mean_quality": 3.5
+        "mean_correspondence": 1.45,
+        "mean_quality": 2.86
       },
       {
         "item": 18,
         "clip": "174-50561-0010_132821_reggae.00040",
         "condition": "mismatched",
-        "mean_correspondence": 2.0,
-        "mean_quality": 2.17
+        "mean_correspondence": 1.77,
+        "mean_quality": 2.32
       },
       {
         "item": 19,
         "clip": "174-50561-0013_360648_nomusic",
         "condition": "matched",
-        "mean_correspondence": 2.17,
-        "mean_quality": 2.83
+        "mean_correspondence": 2.5,
+        "mean_quality": 2.5
       },
       {
         "item": 20,
         "clip": "174-50561-0015_410243_pop.00059",
         "condition": "mismatched",
-        "mean_correspondence": 1.0,
-        "mean_quality": 1.67
+        "mean_correspondence": 1.41,
+        "mean_quality": 2.05
       },
       {
         "item": 21,
         "clip": "1272-135031-0024_383788_jazz.00094",
         "condition": "matched",
-        "mean_correspondence": 2.67,
-        "mean_quality": 3.17
+        "mean_correspondence": 3.09,
+        "mean_quality": 3.0
       },
       {
         "item": 22,
         "clip": "1272-141231-0002_26188_pop.00054",
         "condition": "mismatched",
-        "mean_correspondence": 1.0,
-        "mean_quality": 2.17
+        "mean_correspondence": 1.23,
+        "mean_quality": 2.5
       },
       {
         "item": 23,
         "clip": "1272-141231-0010_403541_country.00060",
         "condition": "matched",
-        "mean_correspondence": 4.33,
-        "mean_quality": 3.67
+        "mean_correspondence": 3.77,
+        "mean_quality": 3.09
       },
       {
         "item": 24,
         "clip": "1284-1180-0008_240276_pop.00059",
         "condition": "mismatched",
-        "mean_correspondence": 1.0,
-        "mean_quality": 2.83
+        "mean_correspondence": 1.14,
+        "mean_quality": 2.59
       }
     ],
     "per_clip_range": {
       "matched": [
-        1.5,
-        4.5
+        1.4545454545454546,
+        3.772727272727273
       ],
       "mismatched": [
-        1.0,
-        3.0
+        1.1363636363636365,
+        2.772727272727273
       ]
     },
     "spearman_clipscore_matched": {
-      "rho": -0.43509039760995244,
-      "p": 0.15748049263339253,
+      "rho": -0.1625533033302505,
+      "p": 0.6137292640794266,
       "n": 12
     }
   }
